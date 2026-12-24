@@ -3,46 +3,194 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ultimate Moodle Bot — Control Panel</title>
+<title>Ultimate Moodle Bot — Control Panel & Logs</title>
 <style>
-  :root { --bg: #0f172a; --card: #1e293b; --border: #334155; --text: #f8fafc; --muted: #94a3b8; --accent: #38bdf8; --green: #22c55e; --warn: #f59e0b; --purple: #a855f7; }
-  * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
-  body { margin: 0; padding: 14px; background: var(--bg); color: var(--text); }
-  .wrap { max-width: 940px; margin: 0 auto; display: grid; gap: 14px; }
-  .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 15px; }
-  h1 { margin: 0 0 4px; font-size: 1.2rem; color: var(--accent); }
-  h2 { margin: 0 0 10px; font-size: 1rem; color: #e2e8f0; }
+  :root {
+    --bg: #0d1117;
+    --card: #161b22;
+    --card-2: #010409;
+    --border: #30363d;
+    --border-soft: #21262d;
+    --text: #e6edf3;
+    --muted: #8b949e;
+    --accent: #58a6ff;
+    --accent-bg: #1f6feb;
+    --green: #3fb950;
+    --green-btn: #238636;
+    --warn: #d29922;
+    --red: #f85149;
+    --purple: #a371f7;
+    --hover: #1c2128;
+  }
+  * { box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; }
+  body { margin: 0; padding: 12px; background: var(--bg); color: var(--text); }
+  .wrap { max-width: 1120px; margin: 0 auto; display: grid; gap: 14px; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 15px; }
+  h1 { margin: 0 0 4px; font-size: 1.18rem; color: var(--text); display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  h2 { margin: 0 0 10px; font-size: 0.98rem; color: var(--text); display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+  .sub { font-size: 0.78rem; color: var(--muted); }
   .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
-  label { display: block; font-size: 0.78rem; color: var(--muted); margin-bottom: 4px; }
-  input, textarea { width: 100%; background: #0b1220; border: 1px solid var(--border); color: var(--text); border-radius: 8px; padding: 8px 10px; font-size: 0.88rem; }
-  textarea { min-height: 68px; font-family: monospace; resize: vertical; }
-  .row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; align-items: center; }
-  button { border: none; border-radius: 8px; padding: 9px 14px; font-weight: 600; cursor: pointer; font-size: 0.88rem; }
-  .btn-primary { background: var(--green); color: #052e16; }
-  .btn-sec { background: #334155; color: var(--text); }
-  .btn-blue { background: var(--accent); color: #082f49; }
-  .btn-warn { background: var(--warn); color: #451a03; }
-  .terminal { background: #020617; border: 1px solid var(--border); border-radius: 8px; padding: 12px; height: 260px; overflow-y: auto; font-family: monospace; font-size: 0.78rem; line-height: 1.45; white-space: pre-wrap; color: #cbd5e1; }
-  .msg { font-size: 0.83rem; color: var(--accent); }
-  .cert-list { display: grid; gap: 8px; max-height: 260px; overflow-y: auto; }
-  .cert-item { display: flex; justify-content: space-between; align-items: center; gap: 8px; background: #0b1220; border: 1px solid var(--border); border-radius: 8px; padding: 8px 12px; font-size: 0.84rem; flex-wrap: wrap; }
-  .cert-item a { text-decoration: none; font-weight: 600; padding: 4px 10px; border-radius: 6px; font-size: 0.8rem; }
-  .dl-pdf { background: #14532d; color: #86efac; }
-  .dl-img { background: #3b0764; color: #d8b4fe; }
-  .badge { display: inline-block; padding: 2px 7px; border-radius: 6px; font-size: 0.72rem; background: #0b1220; border: 1px solid var(--border); color: var(--muted); }
-  .badge-fin { background: #14532d; color: #86efac; border-color: #22c55e; font-weight: 700; }
-  .badge-err { background: #450a0a; color: #fca5a5; border-color: #ef4444; font-weight: 700; }
-  .fin-list { display: grid; gap: 8px; max-height: 260px; overflow-y: auto; }
-  .fin-item { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; background: #0b1220; border: 1px solid var(--border); border-radius: 8px; padding: 10px 12px; font-size: 0.85rem; }
-  .switch-box { display: flex; align-items: center; gap: 10px; background: #0b1220; border: 1px solid var(--border); border-radius: 10px; padding: 10px 14px; margin-bottom: 10px; }
-  .switch-box input[type="checkbox"] { width: 20px; height: 20px; accent-color: var(--purple); cursor: pointer; }
+  label { display: block; font-size: 0.76rem; color: var(--muted); margin-bottom: 4px; }
+  input, textarea, select {
+    width: 100%; background: var(--bg); border: 1px solid var(--border); color: var(--text);
+    border-radius: 6px; padding: 8px 10px; font-size: 0.86rem; outline: none;
+  }
+  input:focus, textarea:focus, select:focus { border-color: var(--accent); box-shadow: 0 0 0 2px rgba(88,166,255,0.2); }
+  textarea { min-height: 66px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; resize: vertical; }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; align-items: center; }
+  button {
+    border: 1px solid transparent; border-radius: 6px; padding: 8px 13px; font-weight: 600;
+    cursor: pointer; font-size: 0.84rem; transition: opacity .15s, background .15s;
+  }
+  button:hover { opacity: 0.92; }
+  .btn-sm { padding: 5px 10px; font-size: 0.76rem; }
+  .btn-primary { background: var(--green-btn); color: #fff; border-color: rgba(240,246,252,0.1); }
+  .btn-sec { background: #21262d; color: var(--text); border-color: var(--border); }
+  .btn-sec:hover { background: #30363d; }
+  .btn-blue { background: var(--accent-bg); color: #fff; }
+  .btn-warn { background: #9e6a03; color: #fff; }
+  .msg { font-size: 0.81rem; color: var(--accent); }
+  .switch-box { display: flex; align-items: center; gap: 10px; background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 10px 12px; margin-bottom: 10px; }
+  .switch-box input[type="checkbox"] { width: 18px; height: 18px; accent-color: var(--purple); cursor: pointer; }
+  .badge { display: inline-flex; align-items: center; gap: 4px; padding: 2px 7px; border-radius: 999px; font-size: 0.71rem; font-weight: 600; background: var(--bg); border: 1px solid var(--border); color: var(--muted); }
+  .badge-fin { background: rgba(63,185,80,0.14); color: var(--green); border-color: rgba(63,185,80,0.45); }
+  .badge-warn { background: rgba(210,153,34,0.14); color: #e3b341; border-color: rgba(210,153,34,0.45); }
+  .badge-err { background: rgba(248,81,73,0.14); color: var(--red); border-color: rgba(248,81,73,0.45); }
+  .badge-run { background: rgba(88,166,255,0.14); color: var(--accent); border-color: rgba(88,166,255,0.45); }
+  .badge-ver { background: rgba(163,113,247,0.14); color: var(--purple); border-color: rgba(163,113,247,0.4); }
+
+  /* ===== GITHUB ACTIONS-STYLE LOG VIEWER ===== */
+  .gh-card { padding: 0; overflow: hidden; }
+  .gh-top {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+    padding: 12px 14px; background: var(--card); border-bottom: 1px solid var(--border);
+  }
+  .gh-title { display: flex; align-items: center; gap: 9px; min-width: 0; }
+  .gh-title-txt { font-weight: 600; font-size: 0.96rem; color: var(--text); }
+  .gh-sub { font-size: 0.75rem; color: var(--muted); margin-top: 2px; }
+  .gh-tabs { display: flex; gap: 4px; padding: 0 14px; background: var(--card); border-bottom: 1px solid var(--border); overflow-x: auto; }
+  .gh-tab {
+    background: transparent; color: var(--muted); border: none; border-bottom: 2px solid transparent;
+    border-radius: 0; padding: 9px 12px; font-size: 0.82rem; font-weight: 600; white-space: nowrap;
+  }
+  .gh-tab.active { color: var(--text); border-bottom-color: #f78166; }
+
+  .gh-layout { display: grid; grid-template-columns: 270px 1fr; min-height: 460px; }
+  @media (max-width: 780px) {
+    .gh-layout { grid-template-columns: 1fr; min-height: 0; }
+    .gh-sidebar { border-right: none !important; border-bottom: 1px solid var(--border); max-height: 280px; }
+  }
+  .gh-sidebar {
+    background: var(--bg); border-right: 1px solid var(--border); display: flex; flex-direction: column;
+    max-height: 680px; overflow: hidden;
+  }
+  .gh-side-head { padding: 10px; border-bottom: 1px solid var(--border-soft); }
+  .filter-pills { display: flex; gap: 4px; flex-wrap: wrap; margin-top: 7px; }
+  .pill {
+    padding: 3px 8px; font-size: 0.71rem; border-radius: 999px; background: var(--card);
+    color: var(--muted); border: 1px solid var(--border); cursor: pointer;
+  }
+  .pill.active { background: var(--accent-bg); color: #fff; border-color: var(--accent-bg); }
+  .gh-side-list { overflow-y: auto; padding: 6px; display: grid; gap: 2px; }
+  .job-item {
+    display: flex; align-items: flex-start; gap: 8px; padding: 8px 9px; border-radius: 6px;
+    border-left: 3px solid transparent; cursor: pointer; text-align: left; width: 100%;
+    background: transparent; color: var(--text); border-top: none; border-right: none; border-bottom: none;
+  }
+  .job-item:hover { background: var(--hover); }
+  .job-item.active { background: #161b22; border-left-color: var(--accent-bg); }
+  .job-meta { min-width: 0; flex: 1; }
+  .job-name { font-size: 0.82rem; font-weight: 600; color: var(--text); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .job-sub { font-size: 0.7rem; color: var(--muted); margin-top: 2px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .side-divider { font-size: 0.69rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); padding: 8px 10px 4px; font-weight: 700; }
+
+  /* Main log pane */
+  .gh-main { background: var(--bg); display: flex; flex-direction: column; min-width: 0; }
+  .gh-main-head {
+    padding: 12px 14px; background: var(--card); border-bottom: 1px solid var(--border);
+    display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+  }
+  .gh-main-title { font-size: 0.96rem; font-weight: 600; color: var(--text); word-break: break-all; }
+  .gh-main-sub { font-size: 0.75rem; color: var(--muted); margin-top: 2px; }
+  .gh-controls { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+  .search-box {
+    width: 195px; padding: 5px 9px 5px 28px; font-size: 0.79rem; border-radius: 6px;
+    background: var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' fill='%238b949e' viewBox='0 0 16 16'%3E%3Cpath d='M10.68 11.74a6 6 0 0 1-7.922-8.982 6 6 0 0 1 8.982 7.922l3.04 3.04a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215ZM11.5 7a4.499 4.499 0 1 0-8.997 0A4.499 4.499 0 0 0 11.5 7Z'/%3E%3C/svg%3E") no-repeat 8px center;
+  }
+  .gh-body { padding: 10px; max-height: 600px; overflow-y: auto; display: grid; gap: 4px; align-content: start; }
+
+  /* Collapsible steps matching GitHub Actions screenshot */
+  .step { border-radius: 6px; overflow: hidden; border: 1px solid transparent; }
+  .step.open { border-color: var(--border-soft); background: var(--card-2); }
+  .step-head {
+    display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    padding: 8px 10px; width: 100%; background: transparent; color: var(--text);
+    border: none; border-radius: 6px; cursor: pointer; text-align: left;
+  }
+  .step-head:hover { background: var(--hover); }
+  .step.open .step-head { background: #161b22; border-bottom: 1px solid var(--border-soft); border-radius: 6px 6px 0 0; }
+  .step-left { display: flex; align-items: center; gap: 8px; min-width: 0; flex: 1; }
+  .chev { width: 14px; height: 14px; flex-shrink: 0; color: var(--muted); transition: transform .15s; }
+  .step.open .chev { transform: rotate(90deg); }
+  .step-name { font-size: 0.83rem; font-weight: 600; color: var(--text); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .step-dur { font-size: 0.74rem; color: var(--muted); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; flex-shrink: 0; }
+  .step-lines { display: none; padding: 6px 0; background: var(--card-2); overflow-x: auto; }
+  .step.open .step-lines { display: block; }
+  .log-line {
+    display: grid; grid-template-columns: 44px 1fr; gap: 10px; padding: 1px 12px 1px 0;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.74rem; line-height: 1.5;
+    color: #c9d1d9; white-space: pre-wrap; word-break: break-word;
+  }
+  .log-line:hover { background: rgba(110,118,129,0.12); }
+  .log-line.lv-error { background: rgba(248,81,73,0.12); color: #ffa198; }
+  .log-line.lv-warn { background: rgba(210,153,34,0.08); color: #e3b341; }
+  .log-line.lv-ok { color: #7ee787; }
+  .log-line.lv-dim { color: #6e7681; font-style: italic; }
+  .ln { color: #484f58; text-align: right; user-select: none; padding-right: 4px; font-variant-numeric: tabular-nums; }
+  .ts-tag { color: #6e7681; margin-right: 6px; }
+  mark.hl { background: rgba(210,153,34,0.45); color: #fff; border-radius: 2px; padding: 0 2px; }
+
+  /* Summary grid */
+  .sum-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 8px; }
+  .sum-card {
+    background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 11px;
+    cursor: pointer; transition: border-color .15s;
+  }
+  .sum-card:hover { border-color: var(--accent); }
+  .sum-card-top { display: flex; justify-content: space-between; align-items: center; gap: 6px; }
+  .sum-user { font-weight: 600; font-size: 0.85rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .sum-stats { font-size: 0.74rem; color: var(--muted); margin-top: 6px; line-height: 1.45; }
+  .sum-certs { display: flex; gap: 4px; flex-wrap: wrap; margin-top: 7px; }
+
+  /* Icons */
+  .ico { width: 16px; height: 16px; flex-shrink: 0; display: inline-flex; align-items: center; justify-content: center; }
+  .spin {
+    width: 14px; height: 14px; border: 2px solid rgba(210,153,34,0.28); border-top-color: #e3b341;
+    border-radius: 50%; animation: spin 0.9s linear infinite; display: inline-block;
+  }
+  @keyframes spin { to { transform: rotate(360deg); } }
+
+  /* Finished & Certs */
+  .cert-list, .fin-list { display: grid; gap: 8px; max-height: 280px; overflow-y: auto; }
+  .cert-item, .fin-item {
+    display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap;
+    background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 9px 12px; font-size: 0.83rem;
+  }
+  .fin-item { cursor: pointer; }
+  .fin-item:hover { border-color: var(--accent); }
+  .cert-item a { text-decoration: none; font-weight: 600; padding: 4px 10px; border-radius: 6px; font-size: 0.78rem; }
+  .dl-pdf { background: rgba(63,185,80,0.18); color: #7ee787; border: 1px solid rgba(63,185,80,0.4); }
+  .dl-img { background: rgba(163,113,247,0.18); color: #d2a8ff; border: 1px solid rgba(163,113,247,0.4); }
+  .empty { color: var(--muted); font-size: 0.83rem; padding: 18px 12px; text-align: center; }
+  .gh-run-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; padding: 9px 12px; background: var(--card); border: 1px solid var(--border); border-radius: 7px; }
+  .gh-run-row a { color: var(--accent); text-decoration: none; font-size: 0.79rem; font-weight: 600; }
 </style>
 </head>
 <body>
 <div class="wrap">
   <div class="card">
-    <h1>Ultimate Moodle Bot — Control Panel</h1>
-    <div style="font-size:0.8rem;color:var(--muted)">Multi-API + Ollama ON/OFF Switch • 1,451 Cache • Auto PDF + PNG Image Certificates</div>
+    <h1>Ultimate Moodle Bot — Control Panel <span id="botVerBadge" class="badge badge-ver">Actions Log UI</span></h1>
+    <div class="sub">Multi-API + Ollama ON/OFF Switch • Per-Account GitHub Actions Logs • Auto PDF + PNG Certificates</div>
     <div class="grid" style="margin-top:10px;">
       <div><label>GitHub Username</label><input id="owner" placeholder="bereket1643"></div>
       <div><label>Repository Name</label><input id="repo" placeholder="ORVIX-AI-DIGITAL-"></div>
@@ -56,8 +204,8 @@
     <div class="switch-box">
       <input type="checkbox" id="use_ollama">
       <div>
-        <div style="font-weight:600;font-size:0.9rem;color:#e9d5ff;">🦙 Enable Ollama AI (ON / OFF)</div>
-        <div style="font-size:0.76rem;color:var(--muted);">OFF = በ API Keys ብቻ በከፍተኛ ፍጥነት ይሠራል። ON = Ollama (qwen2.5:1.5b) አብሮ ይነሳል።</div>
+        <div style="font-weight:600;font-size:0.88rem;color:#d2a8ff;">🦙 Enable Ollama AI (ON / OFF)</div>
+        <div class="sub">OFF = በ API Keys ብቻ በከፍተኛ ፍጥነት ይሠራል። ON = Ollama (qwen2.5:1.5b) አብሮ ይነሳል።</div>
       </div>
     </div>
     <div class="grid">
@@ -77,37 +225,164 @@
     <h2>Run Bot</h2>
     <div class="grid">
       <div style="grid-column: 1 / -1;">
-        <label>Students (ቁጥር ብቻ ለምሳሌ <code>800</code> ወይም <code>email:pass</code>)</label>
-        <textarea id="students" style="min-height:95px;" placeholder="800&#10;500&#10;775"></textarea>
+        <label>Students (ቁጥር ብቻ ለምሳሌ <code>800</code> ወይም <code>email:pass</code> — በየመስመሩ አንድ)</label>
+        <textarea id="students" style="min-height:92px;" placeholder="800&#10;500&#10;775"></textarea>
       </div>
       <div><label>Courses (comma separated)</label><input id="courses" value="2,3,4"></div>
     </div>
     <div class="row">
       <button class="btn-primary" onclick="startBot()">▶ Start Bot</button>
-      <button class="btn-blue" onclick="refreshAll()">↻ Refresh Logs & Certificates</button>
+      <button class="btn-blue" onclick="refreshAll(true)">↻ Refresh Logs & Certificates</button>
       <span id="runMsg" class="msg"></span>
     </div>
   </div>
 
-  <div class="card">
-    <h2>Live Screen (status.json)</h2>
-    <div id="term" class="terminal">Waiting for status...</div>
+  <!-- ===== GITHUB ACTIONS-STYLE PER-ACCOUNT LOG VIEWER ===== -->
+  <div class="card gh-card" id="logsCard">
+    <div class="gh-top">
+      <div class="gh-title">
+        <span id="runStateIcon" class="ico"></span>
+        <div>
+          <div id="runTitle" class="gh-title-txt">Ultimate Moodle Bot</div>
+          <div id="runSub" class="gh-sub">Waiting for status.json...</div>
+        </div>
+      </div>
+      <div class="gh-controls">
+        <button class="btn-sec btn-sm" id="autoBtn" onclick="toggleAuto()">Auto: ON (10s)</button>
+        <button class="btn-sec btn-sm" onclick="refreshAll(true)">↻ Refresh</button>
+      </div>
+    </div>
+
+    <div class="gh-tabs">
+      <button class="gh-tab active" id="tabPerAcct" onclick="switchTab('accounts')">Per-Account Logs</button>
+      <button class="gh-tab" id="tabGhRuns" onclick="switchTab('ghruns')">GitHub Actions Runs</button>
+    </div>
+
+    <!-- TAB 1: PER-ACCOUNT LOGS -->
+    <div id="paneAccounts" class="gh-layout">
+      <div class="gh-sidebar">
+        <div class="gh-side-head">
+          <div style="font-size:0.78rem;font-weight:700;color:var(--text);display:flex;justify-content:space-between;">
+            <span>All accounts</span>
+            <span id="acctTotalBadge" class="badge">0</span>
+          </div>
+          <div class="filter-pills">
+            <button class="pill active" data-f="all" onclick="setFilter('all')">All</button>
+            <button class="pill" data-f="running" onclick="setFilter('running')">Running</button>
+            <button class="pill" data-f="success" onclick="setFilter('success')">Done</button>
+            <button class="pill" data-f="warning" onclick="setFilter('warning')">Locked/Warn</button>
+            <button class="pill" data-f="error" onclick="setFilter('error')">Error</button>
+          </div>
+        </div>
+        <div id="sideList" class="gh-side-list">
+          <div class="empty">Loading accounts...</div>
+        </div>
+      </div>
+
+      <div class="gh-main">
+        <div class="gh-main-head">
+          <div style="min-width:0;flex:1;">
+            <div id="mainTitle" class="gh-main-title">Summary</div>
+            <div id="mainSub" class="gh-main-sub">All accounts across current run & saved history</div>
+          </div>
+          <div class="gh-controls">
+            <select id="runHistorySel" style="width:auto;display:none;padding:4px 8px;font-size:0.76rem;" onchange="onSelectHistoryRun()"></select>
+            <input id="logSearch" class="search-box" placeholder="Search logs" oninput="renderMainPane()">
+            <button class="btn-sec btn-sm" onclick="toggleAllSteps(true)">Expand all</button>
+            <button class="btn-sec btn-sm" onclick="toggleAllSteps(false)">Collapse all</button>
+            <button class="btn-sec btn-sm" onclick="copyCurrentLog()">Copy</button>
+            <button class="btn-sec btn-sm" onclick="downloadCurrentLog()">⬇ .txt</button>
+          </div>
+        </div>
+        <div id="mainBody" class="gh-body">
+          <div class="empty">Click Refresh or Start Bot to inspect per-account logs.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB 2: ACTUAL GITHUB ACTIONS WORKFLOW RUNS -->
+    <div id="paneGhRuns" style="display:none;padding:12px;">
+      <div class="row" style="margin-top:0;margin-bottom:10px;justify-content:space-between;">
+        <div class="sub">Real workflow runs & job steps from GitHub Actions REST API</div>
+        <button class="btn-sec btn-sm" onclick="loadGhRuns()">↻ Load GitHub Runs</button>
+      </div>
+      <div id="ghRunsList" style="display:grid;gap:8px;">
+        <div class="empty">Click "Load GitHub Runs" to inspect workflow runs and step timings.</div>
+      </div>
+    </div>
   </div>
 
   <div class="card">
     <h2>Finished Accounts (የጨረሱ አካውንቶች) <span id="finCount" class="badge badge-fin">0</span></h2>
-    <div id="finishedList" class="fin-list"><div style="color:var(--muted);font-size:0.84rem;">No finished accounts yet.</div></div>
+    <div id="finishedList" class="fin-list"><div class="empty">No finished accounts yet.</div></div>
   </div>
 
   <div class="card">
     <h2>Downloaded Certificates — PDF & Images (certificates/)</h2>
-    <div id="certs" class="cert-list"><div style="color:var(--muted);font-size:0.84rem;">Click Refresh to load PDF & PNG certificates.</div></div>
+    <div id="certs" class="cert-list"><div class="empty">Click Refresh to load PDF & PNG certificates.</div></div>
   </div>
 </div>
 
 <script>
 const $ = (id) => document.getElementById(id);
 const cleanKeys = (raw) => Array.from(new Set(String(raw || "").split(/[\s,;]+/).map(s => s.trim()).filter(Boolean)));
+const escHtml = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+
+function b64DecodeUtf8(b64) {
+  const bin = atob(String(b64 || "").replace(/\s+/g, ""));
+  const bytes = Uint8Array.from(bin, (c) => c.charCodeAt(0));
+  return new TextDecoder("utf-8").decode(bytes);
+}
+
+function fmtDur(ms) {
+  const s = Math.max(0, Math.round((Number(ms) || 0) / 1000));
+  if (s < 60) return s + "s";
+  const m = Math.floor(s / 60);
+  const rem = s % 60;
+  if (m < 60) return rem > 0 ? `${m}m ${rem}s` : `${m}m`;
+  const h = Math.floor(m / 60);
+  return `${h}h ${m % 60}m`;
+}
+
+function shortUser(u) {
+  return String(u || "account").replace(/@.*$/, "");
+}
+
+function statusIcon(st) {
+  st = String(st || "").toLowerCase();
+  if (st === "success" || st === "completed" || st === "open") {
+    return `<span class="ico" title="Succeeded"><svg width="16" height="16" viewBox="0 0 16 16" fill="#3fb950"><path d="M8 16A8 8 0 1 1 8 0a8 8 0 0 1 0 16Zm3.78-9.72a.751.751 0 0 0-.018-1.042.751.751 0 0 0-1.042-.018L6.75 9.19 5.28 7.72a.751.751 0 0 0-1.042.018.751.751 0 0 0-.018 1.042l2 2a.75.75 0 0 0 1.06 0Z"/></svg></span>`;
+  }
+  if (st === "error" || st === "failure" || st === "failed" || st === "cancelled" || st === "timed_out") {
+    return `<span class="ico" title="Error"><svg width="16" height="16" viewBox="0 0 16 16" fill="#f85149"><path d="M2.343 13.657A8 8 0 1 1 13.658 2.343 8 8 0 0 1 2.343 13.657ZM6.03 4.97a.751.751 0 0 0-1.042.018.751.751 0 0 0-.018 1.042L6.94 8 4.97 9.97a.749.749 0 0 0 .326 1.275.749.749 0 0 0 .734-.215L8 9.06l1.97 1.97a.749.749 0 0 0 1.275-.326.749.749 0 0 0-.215-.734L9.06 8l1.97-1.97a.749.749 0 0 0-.326-1.275.749.749 0 0 0-.734.215L8 6.94Z"/></svg></span>`;
+  }
+  if (st === "warning" || st === "partial" || st === "locked") {
+    return `<span class="ico" title="Warning / Locked"><svg width="16" height="16" viewBox="0 0 16 16" fill="#d29922"><path d="M6.457 1.047c.659-1.234 2.427-1.234 3.086 0l6.082 11.378A1.75 1.75 0 0 1 14.082 15H1.918a1.75 1.75 0 0 1-1.543-2.575Zm1.763.707a.25.25 0 0 0-.44 0L1.698 13.132a.25.25 0 0 0 .22.368h12.164a.25.25 0 0 0 .22-.368Zm.53 3.996v2.5a.75.75 0 0 1-1.5 0v-2.5a.75.75 0 0 1 1.5 0ZM9 11a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z"/></svg></span>`;
+  }
+  if (st === "running" || st === "in_progress") {
+    return `<span class="ico" title="Running"><span class="spin"></span></span>`;
+  }
+  return `<span class="ico" title="Queued"><svg width="15" height="15" viewBox="0 0 16 16" fill="#6e7681"><path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z"/></svg></span>`;
+}
+
+function chevSvg() {
+  return `<svg class="chev" viewBox="0 0 16 16" fill="currentColor"><path d="M6.22 3.22a.75.75 0 0 1 1.06 0l4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042L9.94 8 6.22 4.28a.75.75 0 0 1 0-1.06Z"/></svg>`;
+}
+
+// ===== STATE =====
+let STATE = {
+  statusObj: null,
+  indexAccounts: [],
+  acctCache: {},         // file -> full JSON payload
+  fallbackParsed: {},    // user -> synthetic steps parsed from flat status.json.logs
+  selectedKey: "__summary__",
+  selectedHistIdx: -1,   // -1 = latest run, 0.. = history[]
+  filter: "all",
+  openSteps: new Set(),  // "acctKey::stepId"
+  autoOn: true,
+  activeTab: "accounts",
+  ghJobsCache: {}
+};
 
 function updateCounts() {
   $("c_gem").textContent = cleanKeys($("gemini_keys").value).length + " keys";
@@ -146,15 +421,12 @@ function saveCfg() {
   setTimeout(() => ($("cfgMsg").textContent = ""), 2500);
 }
 
-["gemini_keys", "groq_keys", "cerebras_keys", "openrouter_keys"].forEach(id => {
-  $(id).addEventListener("input", updateCounts);
-});
+["gemini_keys", "groq_keys", "cerebras_keys", "openrouter_keys"].forEach(id => $(id).addEventListener("input", updateCounts));
 
 async function testKeys() {
   saveCfg();
   const resLines = [];
   $("cfgMsg").textContent = "Testing keys...";
-
   const gem = cleanKeys($("gemini_keys").value);
   if (gem.length) {
     let ok = 0;
@@ -169,7 +441,6 @@ async function testKeys() {
     }
     resLines.push(`Gemini: ${ok}/${gem.length} OK`);
   }
-
   const groq = cleanKeys($("groq_keys").value);
   if (groq.length) {
     let ok = 0;
@@ -184,7 +455,6 @@ async function testKeys() {
     }
     resLines.push(`Groq: ${ok}/${groq.length} OK`);
   }
-
   const orK = cleanKeys($("openrouter_keys").value);
   if (orK.length) {
     let ok = 0;
@@ -196,11 +466,9 @@ async function testKeys() {
     }
     resLines.push(`OpenRouter: ${ok}/${orK.length} OK`);
   }
-
   const cer = cleanKeys($("cerebras_keys").value);
   if (cer.length) resLines.push(`Cerebras: ${cer.length} ready`);
   if ($("use_ollama").checked) resLines.push("Ollama: ON");
-
   $("cfgMsg").textContent = resLines.length ? resLines.join(" | ") : "No keys entered & Ollama is OFF!";
 }
 
@@ -214,11 +482,22 @@ function formatStudents(raw) {
   }).filter(Boolean).join("\n");
 }
 
-function ghHeaders() {
+function ghHeaders(withVersion = false) {
   const tok = $("token").value.trim();
   const h = { Accept: "application/vnd.github+json" };
+  if (withVersion) h["X-GitHub-Api-Version"] = "2026-03-10";
   if (tok) h.Authorization = `Bearer ${tok}`;
   return h;
+}
+
+async function ghGetJson(pathUrl) {
+  const res = await fetch(pathUrl, { headers: ghHeaders(false) });
+  if (!res.ok) return null;
+  const data = await res.json();
+  if (data && typeof data.content === "string") {
+    return JSON.parse(b64DecodeUtf8(data.content));
+  }
+  return data;
 }
 
 async function startBot() {
@@ -229,15 +508,13 @@ async function startBot() {
   const token = $("token").value.trim();
   const students = formatStudents($("students").value);
   const courses = $("courses").value.trim() || "2,3,4";
-
   if (!owner || !repo || !token) return ($("runMsg").textContent = "Fill GitHub Username, Repo, and PAT first!");
   if (!students) return ($("runMsg").textContent = "Enter at least one student!");
-
   $("runMsg").textContent = "Starting GitHub Actions...";
   try {
     const res = await fetch(`https://api.github.com/repos/${owner}/${repo}/actions/workflows/run-bot.yml/dispatches`, {
       method: "POST",
-      headers: { ...ghHeaders(), "Content-Type": "application/json" },
+      headers: { ...ghHeaders(true), "Content-Type": "application/json" },
       body: JSON.stringify({
         ref: branch,
         inputs: {
@@ -252,7 +529,7 @@ async function startBot() {
       })
     });
     if (res.status === 204) {
-      $("runMsg").textContent = "Started! Watch Live Screen below.";
+      $("runMsg").textContent = "Started! Live logs will appear in ~15–25s.";
     } else {
       const txt = await res.text();
       $("runMsg").textContent = `Error ${res.status}: ${txt.slice(0, 140)}`;
@@ -262,42 +539,506 @@ async function startBot() {
   }
 }
 
-async function loadLogs() {
+// Parse legacy flat status.json.logs into structured per-account steps as fallback
+function parseLegacyLogs(lines) {
+  const map = {};
+  let curUser = null;
+  let curStep = null;
+  const ensure = (u) => {
+    if (!map[u]) map[u] = { user: u, status: "success", steps: [], durationMs: 0, quizzesDone: 0, cacheHits: 0, aiCalls: 0, certs: {} };
+    return map[u];
+  };
+  const ensureStep = (acct, id, name) => {
+    let st = acct.steps.find(x => x.id === id);
+    if (!st) { st = { id, name, status: "success", durationMs: 0, lines: [] }; acct.steps.push(st); }
+    return st;
+  };
+  for (const raw of (lines || [])) {
+    const m = String(raw).match(/^\[(\d{2}:\d{2}:\d{2})\]\s*(.*)$/);
+    const ts = m ? m[1] : "";
+    const txt = m ? m[2] : String(raw);
+    const sm = txt.match(/>>>\s*Student:\s*(\S+)/i);
+    if (sm) {
+      curUser = sm[1].trim();
+      curStep = ensureStep(ensure(curUser), "login", "Session & Setup");
+    }
+    const level = /\[ERROR\]|FATAL:/i.test(txt) ? "error" : (/WARN|NET RETRY/i.test(txt) ? "warn" : (/SAVED|UNLOCKED|Done/i.test(txt) ? "ok" : "info"));
+    if (curUser) {
+      const acct = ensure(curUser);
+      const cm = txt.match(/\[Course\s+(\d+)\]/i);
+      if (cm) {
+        const cid = cm[1];
+        curStep = ensureStep(acct, `c${cid}`, `Course ${cid}`);
+      } else if (/\[CERT/i.test(txt)) {
+        curStep = ensureStep(acct, "cert", "Certificate");
+      } else if (/<<<\s*Done/i.test(txt)) {
+        curStep = ensureStep(acct, "summary", "Summary");
+      }
+      if (!curStep) curStep = ensureStep(acct, "main", "Execution");
+      curStep.lines.push({ ts, level, text: txt });
+      if (level === "error") { curStep.status = "error"; acct.status = "error"; }
+      else if (level === "warn" && curStep.status !== "error") curStep.status = "warning";
+    }
+  }
+  return map;
+}
+
+function getMergedAccounts() {
+  const st = STATE.statusObj || {};
+  const runAccts = Array.isArray(st.accounts) ? st.accounts : [];
+  const results = Array.isArray(st.results) ? st.results : [];
+  const idxAccts = Array.isArray(STATE.indexAccounts) ? STATE.indexAccounts : [];
+
+  const byUser = new Map();
+  // 1) Historical accounts from logs/index.json
+  for (const a of idxAccts) {
+    byUser.set(a.user, { ...a, inCurrentRun: false });
+  }
+  // 2) Legacy results fallback (if running older bot.js without accounts[])
+  for (const r of results) {
+    if (!r.user) continue;
+    const prev = byUser.get(r.user) || {};
+    const hasWarn = Object.values(r.certs || {}).some(v => v === "LOCKED" || v === "ERROR");
+    byUser.set(r.user, {
+      ...prev,
+      user: r.user,
+      file: r.file || prev.file || "",
+      fullName: r.fullName || prev.fullName || "",
+      status: r.error ? "error" : (hasWarn ? "warning" : "success"),
+      quizzesDone: r.quizzesDone ?? prev.quizzesDone ?? 0,
+      cacheHits: r.cacheHits ?? prev.cacheHits ?? 0,
+      aiCalls: r.aiCalls ?? prev.aiCalls ?? 0,
+      certs: r.certs || prev.certs || {},
+      error: r.error || "",
+      durationMs: r.durationMs ?? prev.durationMs ?? 0,
+      inCurrentRun: true
+    });
+  }
+  // 3) Current run live accounts (highest priority!)
+  for (const a of runAccts) {
+    const prev = byUser.get(a.user) || {};
+    byUser.set(a.user, { ...prev, ...a, inCurrentRun: true });
+  }
+  // 4) Legacy parsed logs fallback if still empty
+  for (const u of Object.keys(STATE.fallbackParsed || {})) {
+    if (!byUser.has(u)) {
+      byUser.set(u, { ...STATE.fallbackParsed[u], inCurrentRun: true, file: "" });
+    }
+  }
+
+  const arr = Array.from(byUser.values());
+  const order = { running: 0, queued: 1, error: 2, warning: 3, success: 4 };
+  arr.sort((a, b) => {
+    if (a.inCurrentRun !== b.inCurrentRun) return a.inCurrentRun ? -1 : 1;
+    const oa = order[a.status] ?? 5, ob = order[b.status] ?? 5;
+    if (a.status === "running" || b.status === "running") return oa - ob;
+    return String(b.updatedAt || b.startedAt || "").localeCompare(String(a.updatedAt || a.startedAt || ""));
+  });
+  return arr;
+}
+
+function classifyFilter(acct) {
+  if (STATE.filter === "all") return true;
+  if (STATE.filter === "running") return acct.status === "running" || acct.status === "queued";
+  return acct.status === STATE.filter;
+}
+
+function renderHeaderAndFinished() {
+  const st = STATE.statusObj;
+  if (!st) return;
+  if (st.version) $("botVerBadge").textContent = st.version;
+  const runSt = st.state || "idle";
+  const iconSt = runSt === "running" ? "running" : (runSt === "error" ? "error" : "success");
+  $("runStateIcon").innerHTML = statusIcon(iconSt);
+  const runLbl = st.runNumber ? `#${st.runNumber}` : "";
+  $("runTitle").textContent = `Ultimate Moodle Bot ${runLbl}`.trim();
+  const upd = st.updatedAt ? new Date(st.updatedAt).toLocaleTimeString() : "";
+  const dur = st.startedAt && st.updatedAt ? fmtDur(Date.parse(st.updatedAt) - Date.parse(st.startedAt)) : "";
+  $("runSub").textContent = `${runSt}${dur ? ` • ${dur}` : ""}${upd ? ` • updated ${upd}` : ""}${st.currentAccount ? ` • active: ${shortUser(st.currentAccount)}` : ""}`;
+
+  // Finished Accounts card (keep familiar list!)
+  const results = Array.isArray(st.results) ? st.results : [];
+  const finOnly = results.filter(r => !r.error);
+  $("finCount").textContent = `${finOnly.length} FINISHED`;
+  if (!results.length) {
+    $("finishedList").innerHTML = '<div class="empty">No finished accounts yet.</div>';
+  } else {
+    $("finishedList").innerHTML = results.map(r => {
+      const isErr = Boolean(r.error);
+      const hasLocked = !isErr && Object.values(r.certs || {}).some(v => v === "LOCKED" || v === "ERROR");
+      const certs = r.certs ? Object.entries(r.certs).map(([cid, cst]) => `C${cid}: ${cst}`).join(" | ") : "";
+      const bCls = isErr ? "badge-err" : (hasLocked ? "badge-warn" : "badge-fin");
+      const bTxt = isErr ? "❌ ERROR" : (hasLocked ? "⚠ PARTIAL / LOCKED" : "✅ FINISHED");
+      return `
+        <div class="fin-item" onclick="selectAccount('${escHtml(r.user)}')">
+          <div style="min-width:0;flex:1;">
+            <div style="font-weight:600;word-break:break-all;">${escHtml(r.user || "Unknown")}</div>
+            <div class="sub" style="margin-top:2px;">
+              ${isErr ? escHtml(r.error) : `Quizzes: ${r.quizzesDone || 0} | Cache: ${r.cacheHits || 0}${r.durationMs ? " | " + fmtDur(r.durationMs) : ""}${certs ? " | " + escHtml(certs) : ""}`}
+            </div>
+          </div>
+          <span class="badge ${bCls}">${bTxt}</span>
+        </div>
+      `;
+    }).join("");
+  }
+}
+
+function renderSidebar() {
+  const all = getMergedAccounts();
+  $("acctTotalBadge").textContent = String(all.length);
+  const filtered = all.filter(classifyFilter);
+  const curRun = filtered.filter(a => a.inCurrentRun);
+  const pastRun = filtered.filter(a => !a.inCurrentRun);
+
+  let html = "";
+  html += `
+    <button class="job-item ${STATE.selectedKey === "__summary__" ? "active" : ""}" onclick="selectAccount('__summary__')">
+      <span class="ico"><svg width="15" height="15" viewBox="0 0 16 16" fill="#8b949e"><path d="M0 1.75A.75.75 0 0 1 .75 1h4.253c1.227 0 2.317.59 3 1.501A3.743 3.743 0 0 1 11.006 1h4.245a.75.75 0 0 1 .75.75v10.5a.75.75 0 0 1-.75.75h-4.507a2.25 2.25 0 0 0-1.591.659l-.622.621a.75.75 0 0 1-1.06 0l-.622-.621A2.25 2.25 0 0 0 5.258 13H.75a.75.75 0 0 1-.75-.75Z"/></svg></span>
+      <div class="job-meta">
+        <div class="job-name">Summary (All Accounts)</div>
+        <div class="job-sub">${all.length} account(s) total</div>
+      </div>
+    </button>
+  `;
+  if (STATE.statusObj && STATE.statusObj.startup) {
+    const su = STATE.statusObj.startup;
+    html += `
+      <button class="job-item ${STATE.selectedKey === "__startup__" ? "active" : ""}" onclick="selectAccount('__startup__')">
+        ${statusIcon(su.status)}
+        <div class="job-meta">
+          <div class="job-name">Set up & AI Preflight</div>
+          <div class="job-sub">${fmtDur(su.durationMs)} • startup</div>
+        </div>
+      </button>
+    `;
+  }
+
+  const itemHtml = (a) => {
+    const certShort = a.certs ? Object.entries(a.certs).map(([c, v]) => `C${c}:${v}`).join(" ") : "";
+    const subParts = [];
+    if (a.durationMs) subParts.push(fmtDur(a.durationMs));
+    if (a.status === "queued") subParts.push("queued");
+    else if (certShort) subParts.push(certShort);
+    else if (a.quizzesDone) subParts.push(`${a.quizzesDone}q`);
+    return `
+      <button class="job-item ${STATE.selectedKey === a.user ? "active" : ""}" onclick="selectAccount('${escHtml(a.user)}')">
+        ${statusIcon(a.status)}
+        <div class="job-meta">
+          <div class="job-name" title="${escHtml(a.user)}">${escHtml(shortUser(a.user))}</div>
+          <div class="job-sub">${escHtml(subParts.join(" • ") || a.status)}</div>
+        </div>
+      </button>
+    `;
+  };
+
+  if (curRun.length) {
+    html += `<div class="side-divider">Current Run (${curRun.length})</div>`;
+    html += curRun.map(itemHtml).join("");
+  }
+  if (pastRun.length) {
+    html += `<div class="side-divider">Saved Account History (${pastRun.length})</div>`;
+    html += pastRun.map(itemHtml).join("");
+  }
+  if (!curRun.length && !pastRun.length && all.length) {
+    html += `<div class="empty">No accounts match this filter.</div>`;
+  }
+  $("sideList").innerHTML = html;
+}
+
+function highlightText(raw, query) {
+  const safe = escHtml(raw);
+  if (!query) return safe;
+  try {
+    const qEsc = query.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    return safe.replace(new RegExp(qEsc, "gi"), (m) => `<mark class="hl">${m}</mark>`);
+  } catch (_) {
+    return safe;
+  }
+}
+
+function renderStepsHtml(acctKey, steps, query) {
+  if (!steps || !steps.length) {
+    return `<div class="empty">No step logs recorded yet for this account.</div>`;
+  }
+  const qLow = String(query || "").trim().toLowerCase();
+  let html = "";
+  let anyMatch = false;
+
+  for (const st of steps) {
+    const lines = Array.isArray(st.lines) ? st.lines : [];
+    const filteredLines = qLow
+      ? lines.map((l, idx) => ({ l, num: idx + 1 })).filter(({ l }) => String(l.text || "").toLowerCase().includes(qLow))
+      : lines.map((l, idx) => ({ l, num: idx + 1 }));
+
+    if (qLow && filteredLines.length === 0 && !String(st.name || "").toLowerCase().includes(qLow)) {
+      continue;
+    }
+    anyMatch = true;
+    const sk = `${acctKey}::${st.id}`;
+    const isOpen = qLow ? true : STATE.openSteps.has(sk);
+
+    const linesHtml = filteredLines.length
+      ? filteredLines.map(({ l, num }) => {
+          const lv = l.level || "info";
+          const tsHtml = l.ts ? `<span class="ts-tag">${escHtml(l.ts)}</span>` : "";
+          return `<div class="log-line lv-${escHtml(lv)}"><span class="ln">${num}</span><span>${tsHtml}${highlightText(l.text, query)}</span></div>`;
+        }).join("")
+      : `<div class="log-line lv-dim"><span class="ln">-</span><span>(no log lines)</span></div>`;
+
+    html += `
+      <div class="step ${isOpen ? "open" : ""}" id="step_${escHtml(st.id)}">
+        <button class="step-head" onclick="toggleStep('${escHtml(sk)}')">
+          <div class="step-left">
+            ${chevSvg()}
+            ${statusIcon(st.status)}
+            <span class="step-name" title="${escHtml(st.name)}">${escHtml(st.name)}</span>
+          </div>
+          <span class="step-dur">${fmtDur(st.durationMs)}</span>
+        </button>
+        <div class="step-lines">${linesHtml}</div>
+      </div>
+    `;
+  }
+  return anyMatch ? html : `<div class="empty">No log lines matched "${escHtml(query)}".</div>`;
+}
+
+function getCurrentRecord() {
+  if (STATE.selectedKey === "__startup__") {
+    const su = STATE.statusObj?.startup;
+    return su ? { user: "Set up & AI Preflight", status: su.status, durationMs: su.durationMs, steps: [su], history: [] } : null;
+  }
+  if (STATE.selectedKey === "__summary__") return null;
+  const all = getMergedAccounts();
+  const meta = all.find(a => a.user === STATE.selectedKey);
+  const file = meta?.file || "";
+  const full = file && STATE.acctCache[file] ? STATE.acctCache[file] : null;
+  if (full) {
+    if (STATE.selectedHistIdx >= 0 && Array.isArray(full.history) && full.history[STATE.selectedHistIdx]) {
+      return { ...full.history[STATE.selectedHistIdx], user: full.user, fullName: full.fullName, history: full.history };
+    }
+    return full;
+  }
+  if (STATE.fallbackParsed[STATE.selectedKey]) {
+    return STATE.fallbackParsed[STATE.selectedKey];
+  }
+  return meta ? { ...meta, steps: [], history: [] } : null;
+}
+
+function renderMainPane() {
+  const query = $("logSearch").value.trim();
+  const histSel = $("runHistorySel");
+
+  if (STATE.selectedKey === "__summary__") {
+    histSel.style.display = "none";
+    const all = getMergedAccounts();
+    $("mainTitle").textContent = "Summary (All Accounts)";
+    $("mainSub").textContent = `${all.length} account(s) • Click any card to view its collapsible Actions logs`;
+    if (!all.length) {
+      $("mainBody").innerHTML = `<div class="empty">No accounts found yet. Run the bot or click Refresh.</div>`;
+      return;
+    }
+    const qLow = query.toLowerCase();
+    const list = qLow ? all.filter(a => String(a.user).toLowerCase().includes(qLow) || String(a.fullName || "").toLowerCase().includes(qLow)) : all;
+    $("mainBody").innerHTML = `<div class="sum-grid">${list.map(a => {
+      const certs = Object.entries(a.certs || {}).map(([c, v]) => {
+        const cls = v === "OPEN" ? "badge-fin" : (v === "LOCKED" || v === "ERROR" ? "badge-err" : "badge-warn");
+        return `<span class="badge ${cls}">C${escHtml(c)}: ${escHtml(v)}</span>`;
+      }).join("");
+      return `
+        <div class="sum-card" onclick="selectAccount('${escHtml(a.user)}')">
+          <div class="sum-card-top">
+            <div style="display:flex;align-items:center;gap:6px;min-width:0;">
+              ${statusIcon(a.status)}
+              <span class="sum-user" title="${escHtml(a.user)}">${escHtml(shortUser(a.user))}</span>
+            </div>
+            <span class="sub">${fmtDur(a.durationMs)}</span>
+          </div>
+          <div class="sum-stats">
+            ${a.fullName ? `${escHtml(a.fullName)}<br>` : ""}
+            ${a.error ? `<span style="color:var(--red);">${escHtml(a.error)}</span>` : `Quizzes: <b>${a.quizzesDone || 0}</b> • Cache: <b>${a.cacheHits || 0}</b> • AI: <b>${a.aiCalls || 0}</b>`}
+          </div>
+          ${certs ? `<div class="sum-certs">${certs}</div>` : ""}
+        </div>
+      `;
+    }).join("")}</div>`;
+    return;
+  }
+
+  const rec = getCurrentRecord();
+  if (!rec) {
+    histSel.style.display = "none";
+    $("mainTitle").textContent = STATE.selectedKey;
+    $("mainSub").textContent = "Loading log file...";
+    $("mainBody").innerHTML = `<div class="empty">Loading account logs...</div>`;
+    return;
+  }
+
+  // History run selector (when this account has multiple runs saved!)
+  const full = rec.file && STATE.acctCache[rec.file] ? STATE.acctCache[rec.file] : null;
+  const hist = full && Array.isArray(full.history) ? full.history : [];
+  if (hist.length > 0 && STATE.selectedKey !== "__startup__") {
+    histSel.style.display = "inline-block";
+    histSel.innerHTML = `<option value="-1" ${STATE.selectedHistIdx === -1 ? "selected" : ""}>Latest ${full.runNumber ? "#" + full.runNumber : ""}</option>` +
+      hist.map((h, i) => `<option value="${i}" ${STATE.selectedHistIdx === i ? "selected" : ""}>Run ${h.runNumber ? "#" + h.runNumber : h.runId.slice(-4)} (${h.status})</option>`).join("");
+  } else {
+    histSel.style.display = "none";
+  }
+
+  $("mainTitle").textContent = rec.user || STATE.selectedKey;
+  const parts = [];
+  parts.push(rec.status === "success" ? `succeeded in ${fmtDur(rec.durationMs)}` : `${rec.status} (${fmtDur(rec.durationMs)})`);
+  if (rec.fullName) parts.push(rec.fullName);
+  if (rec.quizzesDone) parts.push(`${rec.quizzesDone} quizzes`);
+  if (rec.cacheHits) parts.push(`${rec.cacheHits} cache`);
+  if (rec.aiCalls) parts.push(`${rec.aiCalls} AI`);
+  $("mainSub").textContent = parts.join(" • ");
+
+  // Auto-open the running step or last/error step on first view of an account
+  const acctKey = `${STATE.selectedKey}@${STATE.selectedHistIdx}`;
+  const hasAnyOpen = Array.from(STATE.openSteps).some(k => k.startsWith(acctKey + "::"));
+  if (!hasAnyOpen && Array.isArray(rec.steps) && rec.steps.length > 0) {
+    const pick = rec.steps.find(s => s.status === "running") || rec.steps.find(s => s.status === "error") || rec.steps[rec.steps.length - 1];
+    if (pick) STATE.openSteps.add(`${acctKey}::${pick.id}`);
+  }
+
+  $("mainBody").innerHTML = renderStepsHtml(acctKey, rec.steps || [], query);
+}
+
+function toggleStep(sk) {
+  if (STATE.openSteps.has(sk)) STATE.openSteps.delete(sk);
+  else STATE.openSteps.add(sk);
+  renderMainPane();
+}
+
+function toggleAllSteps(open) {
+  const rec = getCurrentRecord();
+  if (!rec || !Array.isArray(rec.steps)) return;
+  const acctKey = `${STATE.selectedKey}@${STATE.selectedHistIdx}`;
+  for (const st of rec.steps) {
+    const sk = `${acctKey}::${st.id}`;
+    if (open) STATE.openSteps.add(sk);
+    else STATE.openSteps.delete(sk);
+  }
+  renderMainPane();
+}
+
+function setFilter(f) {
+  STATE.filter = f;
+  document.querySelectorAll(".pill").forEach(el => el.classList.toggle("active", el.dataset.f === f));
+  renderSidebar();
+}
+
+function onSelectHistoryRun() {
+  STATE.selectedHistIdx = Number($("runHistorySel").value);
+  renderMainPane();
+}
+
+async function selectAccount(userKey) {
+  STATE.selectedKey = userKey;
+  STATE.selectedHistIdx = -1;
+  switchTab("accounts");
+  renderSidebar();
+  if (userKey !== "__summary__" && userKey !== "__startup__") {
+    const meta = getMergedAccounts().find(a => a.user === userKey);
+    if (meta && meta.file) {
+      await fetchAccountLog(meta.file, false);
+    }
+  }
+  renderMainPane();
+}
+
+function buildPlainTextLog(rec) {
+  if (!rec) return "";
+  const out = [`=== ${rec.user} | ${rec.status} | ${fmtDur(rec.durationMs)} ===`];
+  for (const st of (rec.steps || [])) {
+    out.push(`\n--- ${st.name} [${st.status}] (${fmtDur(st.durationMs)}) ---`);
+    for (const l of (st.lines || [])) {
+      out.push(`${l.ts ? `[${l.ts}] ` : ""}${l.text}`);
+    }
+  }
+  return out.join("\n");
+}
+
+function copyCurrentLog() {
+  const txt = buildPlainTextLog(getCurrentRecord());
+  if (!txt) return;
+  navigator.clipboard?.writeText(txt).then(() => {
+    $("runMsg").textContent = "Copied log to clipboard!";
+    setTimeout(() => ($("runMsg").textContent = ""), 2000);
+  }).catch(() => {});
+}
+
+function downloadCurrentLog() {
+  const rec = getCurrentRecord();
+  const txt = buildPlainTextLog(rec);
+  if (!txt) return;
+  const blob = new Blob([txt], { type: "text/plain;charset=utf-8" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = `${shortUser(rec.user)}_log.txt`;
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1500);
+}
+
+function switchTab(tab) {
+  STATE.activeTab = tab;
+  $("tabPerAcct").classList.toggle("active", tab === "accounts");
+  $("tabGhRuns").classList.toggle("active", tab === "ghruns");
+  $("paneAccounts").style.display = tab === "accounts" ? "grid" : "none";
+  $("paneGhRuns").style.display = tab === "ghruns" ? "block" : "none";
+  if (tab === "ghruns") loadGhRuns();
+}
+
+function toggleAuto() {
+  STATE.autoOn = !STATE.autoOn;
+  $("autoBtn").textContent = STATE.autoOn ? "Auto: ON (10s)" : "Auto: OFF";
+}
+
+// ===== FETCHERS =====
+async function fetchAccountLog(file, silent = true) {
+  const owner = $("owner").value.trim();
+  const repo = $("repo").value.trim();
+  const branch = $("branch").value.trim() || "main";
+  if (!owner || !repo || !file) return null;
+  try {
+    const obj = await ghGetJson(`https://api.github.com/repos/${owner}/${repo}/contents/logs/${encodeURIComponent(file)}?ref=${branch}&t=${Date.now()}`);
+    if (obj) STATE.acctCache[file] = obj;
+    return obj;
+  } catch (e) {
+    if (!silent) console.warn("fetchAccountLog err", e);
+    return null;
+  }
+}
+
+async function loadLogs(forceRefetchSelected = false) {
   const owner = $("owner").value.trim();
   const repo = $("repo").value.trim();
   const branch = $("branch").value.trim() || "main";
   if (!owner || !repo) return;
   try {
-    const res = await fetch(`https://api.github.com/repos/${owner}/${repo}/contents/status.json?ref=${branch}&t=${Date.now()}`, { headers: ghHeaders() });
-    if (!res.ok) return;
-    const data = await res.json();
-    const st = JSON.parse(atob(data.content.replace(/\n/g, "")));
-    const lines = Array.isArray(st.logs) ? st.logs : [JSON.stringify(st, null, 2)];
-    $("term").textContent = lines.join("\n");
-    $("term").scrollTop = $("term").scrollHeight;
-
-    const results = Array.isArray(st.results) ? st.results : [];
-    const finOnly = results.filter(r => !r.error);
-    $("finCount").textContent = `${finOnly.length} FINISHED`;
-    if (!results.length) {
-      $("finishedList").innerHTML = '<div style="color:var(--muted);font-size:0.84rem;">No finished accounts yet.</div>';
-    } else {
-      $("finishedList").innerHTML = results.map(r => {
-        const isErr = Boolean(r.error);
-        const certs = r.certs ? Object.entries(r.certs).map(([cid, st]) => `C${cid}: ${st}`).join(" | ") : "";
-        return `
-          <div class="fin-item">
-            <div>
-              <div style="font-weight:600;">${r.user || "Unknown"}</div>
-              <div style="font-size:0.76rem;color:var(--muted);margin-top:2px;">
-                ${isErr ? r.error : `Quizzes: ${r.quizzesDone || 0} | Cache: ${r.cacheHits || 0} ${certs ? "| " + certs : ""}`}
-              </div>
-            </div>
-            <span class="badge ${isErr ? "badge-err" : "badge-fin"}">${isErr ? "❌ ERROR" : "✅ FINISHED"}</span>
-          </div>
-        `;
-      }).join("");
+    const st = await ghGetJson(`https://api.github.com/repos/${owner}/${repo}/contents/status.json?ref=${branch}&t=${Date.now()}`);
+    if (st) {
+      STATE.statusObj = st;
+      if (!Array.isArray(st.accounts) || st.accounts.length === 0) {
+        STATE.fallbackParsed = parseLegacyLogs(st.logs || []);
+      } else {
+        STATE.fallbackParsed = {};
+      }
     }
+    const idx = await ghGetJson(`https://api.github.com/repos/${owner}/${repo}/contents/logs/index.json?ref=${branch}&t=${Date.now()}`);
+    if (idx && Array.isArray(idx.accounts)) {
+      STATE.indexAccounts = idx.accounts;
+    }
+    if (STATE.selectedKey !== "__summary__" && STATE.selectedKey !== "__startup__") {
+      const meta = getMergedAccounts().find(a => a.user === STATE.selectedKey);
+      if (meta && meta.file && (forceRefetchSelected || meta.status === "running" || !STATE.acctCache[meta.file])) {
+        await fetchAccountLog(meta.file, true);
+      }
+    }
+    renderHeaderAndFinished();
+    renderSidebar();
+    renderMainPane();
   } catch (_) {}
 }
 
@@ -307,23 +1048,23 @@ async function loadCerts() {
   const branch = $("branch").value.trim() || "main";
   if (!owner || !repo) return;
   try {
-    const res = await fetch(`https://api.github.com/repos/${owner}/${repo}/contents/certificates?ref=${branch}&t=${Date.now()}`, { headers: ghHeaders() });
+    const res = await fetch(`https://api.github.com/repos/${owner}/${repo}/contents/certificates?ref=${branch}&t=${Date.now()}`, { headers: ghHeaders(false) });
     if (!res.ok) {
-      $("certs").innerHTML = '<div style="color:var(--muted);font-size:0.84rem;">No certificates saved yet.</div>';
+      $("certs").innerHTML = '<div class="empty">No certificates saved yet.</div>';
       return;
     }
     const files = await res.json();
     const valid = (Array.isArray(files) ? files : []).filter(f => /\.(pdf|png|jpg|jpeg)$/i.test(f.name));
     if (!valid.length) {
-      $("certs").innerHTML = '<div style="color:var(--muted);font-size:0.84rem;">No certificates yet.</div>';
+      $("certs").innerHTML = '<div class="empty">No certificates yet.</div>';
       return;
     }
     $("certs").innerHTML = valid.map(f => {
       const isImg = /\.(png|jpg|jpeg)$/i.test(f.name);
       return `
         <div class="cert-item">
-          <span>${isImg ? "🖼" : "📄"} ${f.name} (${(f.size / 1024).toFixed(1)} KB)</span>
-          <a class="${isImg ? "dl-img" : "dl-pdf"}" href="${f.download_url}" target="_blank" download="${f.name}">
+          <span style="word-break:break-all;">${isImg ? "🖼" : "📄"} ${escHtml(f.name)} (${(f.size / 1024).toFixed(1)} KB)</span>
+          <a class="${isImg ? "dl-img" : "dl-pdf"}" href="${escHtml(f.download_url)}" target="_blank" download="${escHtml(f.name)}">
             ${isImg ? "⬇ Download Image" : "⬇ Download PDF"}
           </a>
         </div>
@@ -332,9 +1073,104 @@ async function loadCerts() {
   } catch (_) {}
 }
 
-function refreshAll() { loadLogs(); loadCerts(); }
+// ===== ACTUAL GITHUB ACTIONS RUNS & JOB STEPS VIEWER =====
+async function loadGhRuns() {
+  const owner = $("owner").value.trim();
+  const repo = $("repo").value.trim();
+  if (!owner || !repo) return;
+  $("ghRunsList").innerHTML = `<div class="empty">Loading GitHub Actions runs...</div>`;
+  try {
+    const res = await fetch(`https://api.github.com/repos/${owner}/${repo}/actions/runs?per_page=10&t=${Date.now()}`, { headers: ghHeaders(true) });
+    if (!res.ok) {
+      $("ghRunsList").innerHTML = `<div class="empty">GitHub API HTTP ${res.status}. Check repo name & PAT.</div>`;
+      return;
+    }
+    const data = await res.json();
+    const runs = Array.isArray(data.workflow_runs) ? data.workflow_runs : [];
+    if (!runs.length) {
+      $("ghRunsList").innerHTML = `<div class="empty">No workflow runs found yet.</div>`;
+      return;
+    }
+    $("ghRunsList").innerHTML = runs.map(r => {
+      const st = r.status === "completed" ? (r.conclusion || "completed") : r.status;
+      const dur = r.created_at && r.updated_at ? fmtDur(Date.parse(r.updated_at) - Date.parse(r.created_at)) : "";
+      const when = r.created_at ? new Date(r.created_at).toLocaleString() : "";
+      return `
+        <div>
+          <div class="gh-run-row">
+            <div style="display:flex;align-items:center;gap:8px;min-width:0;flex:1;">
+              ${statusIcon(st)}
+              <div style="min-width:0;">
+                <div style="font-weight:600;font-size:0.86rem;">${escHtml(r.name)} #${escHtml(r.run_number)} <span class="badge">${escHtml(st)}</span></div>
+                <div class="sub">${escHtml(when)}${dur ? " • " + dur : ""} • ${escHtml(r.event || "")}</div>
+              </div>
+            </div>
+            <div class="gh-controls">
+              <button class="btn-sec btn-sm" onclick="toggleGhRunJobs(${r.id})">View Steps</button>
+              <a href="${escHtml(r.html_url)}" target="_blank">Open on GitHub ↗</a>
+            </div>
+          </div>
+          <div id="ghjobs_${r.id}" style="display:none;padding:6px 0 2px 12px;"></div>
+        </div>
+      `;
+    }).join("");
+  } catch (e) {
+    $("ghRunsList").innerHTML = `<div class="empty">Failed to load runs: ${escHtml(e.message)}</div>`;
+  }
+}
+
+async function toggleGhRunJobs(runId) {
+  const box = $(`ghjobs_${runId}`);
+  if (!box) return;
+  if (box.style.display === "block") { box.style.display = "none"; return; }
+  box.style.display = "block";
+  box.innerHTML = `<div class="sub" style="padding:6px;">Loading jobs & steps...</div>`;
+  const owner = $("owner").value.trim();
+  const repo = $("repo").value.trim();
+  try {
+    const res = await fetch(`https://api.github.com/repos/${owner}/${repo}/actions/runs/${runId}/jobs?t=${Date.now()}`, { headers: ghHeaders(true) });
+    if (!res.ok) { box.innerHTML = `<div class="sub">HTTP ${res.status}</div>`; return; }
+    const data = await res.json();
+    const jobs = Array.isArray(data.jobs) ? data.jobs : [];
+    if (!jobs.length) { box.innerHTML = `<div class="sub">No jobs found.</div>`; return; }
+    box.innerHTML = jobs.map(j => {
+      const steps = Array.isArray(j.steps) ? j.steps : [];
+      const stepsHtml = steps.map(s => {
+        const st = s.status === "completed" ? (s.conclusion || "success") : s.status;
+        const dur = s.started_at && s.completed_at ? fmtDur(Date.parse(s.completed_at) - Date.parse(s.started_at)) : "";
+        return `
+          <div style="display:flex;align-items:center;justify-content:space-between;padding:5px 10px;border-bottom:1px solid var(--border-soft);font-size:0.8rem;">
+            <span style="display:flex;align-items:center;gap:7px;">${statusIcon(st)} ${escHtml(s.name)}</span>
+            <span class="step-dur">${dur}</span>
+          </div>
+        `;
+      }).join("");
+      return `
+        <div style="border:1px solid var(--border);border-radius:7px;background:var(--card-2);margin-bottom:6px;overflow:hidden;">
+          <div style="display:flex;justify-content:space-between;align-items:center;padding:7px 10px;background:var(--card);border-bottom:1px solid var(--border);font-size:0.82rem;font-weight:600;">
+            <span>${statusIcon(j.status === "completed" ? j.conclusion : j.status)} ${escHtml(j.name)}</span>
+            <a href="${escHtml(j.html_url)}" target="_blank" style="color:var(--accent);text-decoration:none;font-size:0.75rem;">Raw logs ↗</a>
+          </div>
+          ${stepsHtml || '<div class="sub" style="padding:8px;">No steps yet.</div>'}
+        </div>
+      `;
+    }).join("");
+  } catch (e) {
+    box.innerHTML = `<div class="sub">Error: ${escHtml(e.message)}</div>`;
+  }
+}
+
+function refreshAll(force = false) {
+  loadLogs(force);
+  loadCerts();
+  if (STATE.activeTab === "ghruns") loadGhRuns();
+}
+
 loadCfg();
-setInterval(loadLogs, 10000);
+refreshAll(false);
+setInterval(() => {
+  if (STATE.autoOn && STATE.activeTab === "accounts") loadLogs(false);
+}, 10000);
 </script>
 </body>
 </html>
