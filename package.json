@@ -1,0 +1,12 @@
+{
+  "name": "amhara-hybrid-bot",
+  "version": "9.0.0",
+  "description": "Turbo Hybrid Moodle Bot with Cache & Auto Certificate Download",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0"
+  }
+}

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digital Amhara Turbo Bot — Control Panel</title>
+<style>
+  :root { --bg: #0f172a; --card: #1e293b; --border: #334155; --text: #f8fafc; --muted: #94a3b8; --accent: #38bdf8; --green: #22c55e; --red: #ef4444; }
+  * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+  body { margin: 0; padding: 16px; background: var(--bg); color: var(--text); }
+  .wrap { max-width: 920px; margin: 0 auto; display: grid; gap: 16px; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
+  h1 { margin: 0 0 6px; font-size: 1.25rem; color: var(--accent); }
+  h2 { margin: 0 0 10px; font-size: 1rem; color: #e2e8f0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+  label { display: block; font-size: 0.8rem; color: var(--muted); margin-bottom: 4px; }
+  input, textarea { width: 100%; background: #0b1220; border: 1px solid var(--border); color: var(--text); border-radius: 8px; padding: 9px 10px; font-size: 0.9rem; }
+  textarea { min-height: 110px; font-family: monospace; resize: vertical; }
+  .row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; align-items: center; }
+  button { border: none; border-radius: 8px; padding: 10px 16px; font-weight: 600; cursor: pointer; font-size: 0.9rem; }
+  .btn-primary { background: var(--green); color: #052e16; }
+  .btn-sec { background: #334155; color: var(--text); }
+  .btn-blue { background: var(--accent); color: #082f49; }
+  .terminal { background: #020617; border: 1px solid var(--border); border-radius: 8px; padding: 12px; height: 280px; overflow-y: auto; font-family: monospace; font-size: 0.8rem; line-height: 1.45; white-space: pre-wrap; color: #cbd5e1; }
+  .msg { font-size: 0.85rem; color: var(--accent); }
+  .cert-list { display: grid; gap: 8px; max-height: 240px; overflow-y: auto; }
+  .cert-item { display: flex; justify-content: space-between; align-items: center; background: #0b1220; border: 1px solid var(--border); border-radius: 8px; padding: 8px 12px; font-size: 0.85rem; }
+  .cert-item a { color: var(--green); text-decoration: none; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="card">
+    <h1>Digital Amhara Turbo Bot — Control Panel</h1>
+    <div style="font-size:0.82rem;color:var(--muted)">1,451 Cache Answers + Auto Unlock + Auto PDF Certificate Download</div>
+    <div class="grid" style="margin-top:12px;">
+      <div><label>GitHub Username</label><input id="owner" placeholder="bereket1643"></div>
+      <div><label>Repository Name</label><input id="repo" placeholder="amhara-bot-v9"></div>
+      <div><label>Branch</label><input id="branch" value="main"></div>
+      <div><label>GitHub Classic PAT (repo + workflow)</label><input id="token" type="password" placeholder="ghp_..."></div>
+    </div>
+    <div class="row">
+      <button class="btn-sec" onclick="saveCfg()">Save Settings</button>
+      <span id="cfgMsg" class="msg"></span>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Run Bot</h2>
+    <div class="grid">
+      <div style="grid-column: 1 / -1;">
+        <label>Students (one per line: <code>800</code> or <code>motta_sec800_@gmail.com:motta_sec800_@gmail.com</code>)</label>
+        <textarea id="students" placeholder="800&#10;500&#10;775"></textarea>
+      </div>
+      <div><label>Courses (comma separated)</label><input id="courses" value="2,3,4"></div>
+    </div>
+    <div class="row">
+      <button class="btn-primary" onclick="startBot()">▶ Start Bot</button>
+      <button class="btn-blue" onclick="refreshAll()">↻ Refresh Logs & Certificates</button>
+      <span id="runMsg" class="msg"></span>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Live Screen (status.json)</h2>
+    <div id="term" class="terminal">Waiting for status...</div>
+  </div>
+
+  <div class="card">
+    <h2>Downloaded Certificates (certificates/)</h2>
+    <div id="certs" class="cert-list"><div style="color:var(--muted);font-size:0.85rem;">Click Refresh to load certificates.</div></div>
+  </div>
+</div>
+
+<script>
+const $ = (id) => document.getElementById(id);
+
+function loadCfg() {
+  $("owner").value = localStorage.getItem("gh_owner") || "bereket1643";
+  $("repo").value = localStorage.getItem("gh_repo") || "";
+  $("branch").value = localStorage.getItem("gh_branch") || "main";
+  $("token").value = localStorage.getItem("gh_token") || "";
+  $("courses").value = localStorage.getItem("gh_courses") || "2,3,4";
+}
+
+function saveCfg() {
+  localStorage.setItem("gh_owner", $("owner").value.trim());
+  localStorage.setItem("gh_repo", $("repo").value.trim());
+  localStorage.setItem("gh_branch", $("branch").value.trim() || "main");
+  localStorage.setItem("gh_token", $("token").value.trim());
+  localStorage.setItem("gh_courses", $("courses").value.trim() || "2,3,4");
+  $("cfgMsg").textContent = "Saved!";
+  setTimeout(() => ($("cfgMsg").textContent = ""), 2500);
+}
+
+function formatStudents(raw) {
+  return raw.split(/\r?\n/).map((line) => {
+    const s = line.trim();
+    if (!s) return "";
+    if (s.includes(":")) return s;
+    if (/^\d+$/.test(s)) return `motta_sec${s}_@gmail.com:motta_sec${s}_@gmail.com`;
+    return `${s}:${s}`;
+  }).filter(Boolean).join("\n");
+}
+
+function ghHeaders() {
+  const tok = $("token").value.trim();
+  const h = { Accept: "application/vnd.github+json" };
+  if (tok) h.Authorization = `Bearer ${tok}`;
+  return h;
+}
+
+async function startBot() {
+  saveCfg();
+  const owner = $("owner").value.trim();
+  const repo = $("repo").value.trim();
+  const branch = $("branch").value.trim() || "main";
+  const token = $("token").value.trim();
+  const students = formatStudents($("students").value);
+  const courses = $("courses").value.trim() || "2,3,4";
+
+  if (!owner || !repo || !token) return ($("runMsg").textContent = "Fill GitHub Username, Repo, and PAT first!");
+  if (!students) return ($("runMsg").textContent = "Enter at least one student!");
+
+  $("runMsg").textContent = "Triggering GitHub Actions...";
+  try {
+    const res = await fetch(`https://api.github.com/repos/${owner}/${repo}/actions/workflows/run-bot.yml/dispatches`, {
+      method: "POST",
+      headers: { ...ghHeaders(), "Content-Type": "application/json" },
+      body: JSON.stringify({ ref: branch, inputs: { students, courses } })
+    });
+    if (res.status === 204) {
+      $("runMsg").textContent = "Started! Logs will update automatically.";
+    } else {
+      const txt = await res.text();
+      $("runMsg").textContent = `Error ${res.status}: ${txt.slice(0, 120)}`;
+    }
+  } catch (e) {
+    $("runMsg").textContent = "Network error: " + e.message;
+  }
+}
+
+async function loadLogs() {
+  const owner = $("owner").value.trim();
+  const repo = $("repo").value.trim();
+  const branch = $("branch").value.trim() || "main";
+  if (!owner || !repo) return;
+  try {
+    const res = await fetch(`https://api.github.com/repos/${owner}/${repo}/contents/status.json?ref=${branch}&t=${Date.now()}`, { headers: ghHeaders() });
+    if (!res.ok) return;
+    const data = await res.json();
+    const text = atob(data.content.replace(/\n/g, ""));
+    const st = JSON.parse(text);
+    const lines = Array.isArray(st.logs) ? st.logs : [JSON.stringify(st, null, 2)];
+    $("term").textContent = lines.join("\n");
+    $("term").scrollTop = $("term").scrollHeight;
+  } catch (_) {}
+}
+
+async function loadCerts() {
+  const owner = $("owner").value.trim();
+  const repo = $("repo").value.trim();
+  const branch = $("branch").value.trim() || "main";
+  if (!owner || !repo) return;
+  try {
+    const res = await fetch(`https://api.github.com/repos/${owner}/${repo}/contents/certificates?ref=${branch}&t=${Date.now()}`, { headers: ghHeaders() });
+    if (!res.ok) {
+      $("certs").innerHTML = '<div style="color:var(--muted);font-size:0.85rem;">No certificates saved yet.</div>';
+      return;
+    }
+    const files = await res.json();
+    const pdfs = (Array.isArray(files) ? files : []).filter((f) => f.name.toLowerCase().endsWith(".pdf"));
+    if (pdfs.length === 0) {
+      $("certs").innerHTML = '<div style="color:var(--muted);font-size:0.85rem;">No PDF certificates yet.</div>';
+      return;
+    }
+    $("certs").innerHTML = pdfs.map((f) => `
+      <div class="cert-item">
+        <span>${f.name} (${(f.size / 1024).toFixed(1)} KB)</span>
+        <a href="${f.download_url}" target="_blank" download="${f.name}">⬇ Download PDF</a>
+      </div>
+    `).join("");
+  } catch (_) {}
+}
+
+function refreshAll() { loadLogs(); loadCerts(); }
+loadCfg();
+setInterval(loadLogs, 10000);
+</script>
+</body>
+</html>
