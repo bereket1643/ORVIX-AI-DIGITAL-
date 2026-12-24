@@ -1,8 +1,23 @@
 {
-  "state": "idle",
-  "updatedAt": "",
+  "mode": "LIVE",
+  "engine": "HYBRID (API + Ollama Fallback)",
+  "startedAt": "2026-12-24T11:49:36.407Z",
+  "updatedAt": "2026-12-24T11:49:36.407Z",
+  "running": true,
+  "currentStudent": "",
+  "currentStep": "Starting...",
+  "aiPreflightSec": 2.8,
+  "courses": [
+    "2"
+  ],
+  "totalStudents": 2,
+  "completedStudents": 0,
+  "cacheSize": 1451,
+  "gitWarnings": [],
   "logs": [
-    "Bot ready. Open control-panel.html and click Start Bot."
+    "[11:49:33] HYBRID FAST BOT | Mode: LIVE | Concurrency: 12 | Courses: 2 | Students: 2",
+    "[11:49:33] AI Engine Pool -> APIs: [none] | Fallback: Ollama (qwen2.5:1.5b)",
+    "[11:49:36] AI preflight OK (2.8s): { \"a\": [4] }"
   ],
   "results": []
 }
