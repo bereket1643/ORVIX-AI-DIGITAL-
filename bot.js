@@ -608,8 +608,9 @@ const safeName = (s) => String(s || "").replace(/@.*/, "").replace(/[^a-zA-Z0-9\
 const courseTag = (id) => ({ "2": "Course1", "3": "Course2", "4": "Course3" }[String(id)] || `Course${id}`);
 
 async function fetchPdf(session, url, method = "GET", body = null) {
-  const opts = { method };
-  if (body) { opts.headers = { "Content-Type": "application/x-www-form-urlencoded" }; opts.body = body; }
+  const m = String(method || "GET").toUpperCase();
+  const opts = { method: m };
+  if (body && m !== "GET" && m !== "HEAD") { opts.headers = { "Content-Type": "application/x-www-form-urlencoded" }; opts.body = body; }
   const { res, url: finalUrl } = await session.req(url, opts);
   const ct = (res.headers.get("content-type") || "").toLowerCase();
   const buf = Buffer.from(await res.arrayBuffer());
@@ -626,9 +627,16 @@ async function downloadCert(session, href, courseId) {
       const form = $("#region-main form").filter((_, f) => /cert|download|issue/i.test(($(f).attr("action") || "") + " " + $(f).text())).first();
       if (form.length) {
         const act = new URL(form.attr("action") || r.url, r.url).toString();
+        const method = String(form.attr("method") || "POST").toUpperCase();
         const p = serializeForm($, form);
         if (session.sesskey && !p.get("sesskey")) p.set("sesskey", session.sesskey);
-        r = await fetchPdf(session, act, (form.attr("method") || "POST").toUpperCase(), p.toString());
+        if (method === "GET" || method === "HEAD") {
+          const u = new URL(act);
+          for (const [k, v] of p.entries()) u.searchParams.set(k, v);
+          r = await fetchPdf(session, u.toString(), "GET", null);
+        } else {
+          r = await fetchPdf(session, act, method, p.toString());
+        }
       }
       if (!r.isPdf) {
         const a = $('#region-main a[href*="downloadown=1"], #region-main a[href*="action=get"], #region-main a[href*=".pdf"]').first();
