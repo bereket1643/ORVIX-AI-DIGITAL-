@@ -1,10 +1,10 @@
-name: run-hybrid-bot
+name: ultimate-moodle-bot
 
 on:
   workflow_dispatch:
     inputs:
       students:
-        description: "Students (username:password, one per line)"
+        description: "Students (e.g. 800 or email:pass, one per line)"
         required: true
         type: string
       courses:
@@ -12,13 +12,34 @@ on:
         required: false
         default: "2,3,4"
         type: string
+      use_ollama:
+        description: "Enable Ollama AI (true/false)"
+        required: false
+        default: "false"
+        type: string
+      gemini_keys:
+        description: "Gemini API Keys (comma separated)"
+        required: false
+        default: ""
+        type: string
+      groq_keys:
+        description: "Groq API Keys (comma separated)"
+        required: false
+        default: ""
+        type: string
+      cerebras_keys:
+        description: "Cerebras API Keys (comma separated)"
+        required: false
+        default: ""
+        type: string
+      openrouter_keys:
+        description: "OpenRouter API Keys (comma separated)"
+        required: false
+        default: ""
+        type: string
 
 permissions:
   contents: write
-
-concurrency:
-  group: hybrid-moodle-bot
-  cancel-in-progress: false
 
 jobs:
   run-bot:
@@ -35,48 +56,47 @@ jobs:
         with:
           node-version: "20"
 
-      - name: Install dependencies
-        run: npm install
-
-      - name: Prepare Ollama Fallback (Background if APIs exist)
-        env:
-          HAS_API: ${{ secrets.GROQ_KEYS != '' || secrets.GEMINI_KEYS != '' || secrets.CEREBRAS_KEYS != '' || secrets.OPENROUTER_KEYS != '' }}
+      - name: Install dependencies & PDF-to-Image tool
         run: |
-          if [ "$HAS_API" = "true" ]; then
-            echo "API keys detected -> installing Ollama in background (0s delay)..."
-            nohup bash -c 'curl -fsSL https://ollama.com/install.sh | sh && ollama serve > /tmp/ollama.log 2>&1 & sleep 4 && ollama pull qwen2.5:1.5b' > /tmp/ollama-setup.log 2>&1 &
-          else
-            echo "No API keys -> installing Ollama now..."
-            curl -fsSL https://ollama.com/install.sh | sh
-            nohup ollama serve > /tmp/ollama.log 2>&1 &
-            sleep 4
-            ollama pull qwen2.5:1.5b
-          fi
+          npm install
+          sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+
+      - name: Setup Ollama (Only if Ollama Switch is ON)
+        if: ${{ github.event.inputs.use_ollama == 'true' }}
+        run: |
+          echo "Ollama switch is ON -> Installing Ollama & pulling qwen2.5:1.5b..."
+          curl -fsSL https://ollama.com/install.sh | sh
+          nohup ollama serve > /tmp/ollama.log 2>&1 &
+          sleep 4
+          ollama pull qwen2.5:1.5b
 
       - name: Configure Git
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
 
-      - name: Run Turbo Hybrid Bot (Parallel x12 Notes / x4 Quizzes)
+      - name: Run Ultimate Moodle Bot
         env:
           NODE_TLS_REJECT_UNAUTHORIZED: "0"
           STUDENTS: ${{ github.event.inputs.students }}
           COURSES: ${{ github.event.inputs.courses }}
-          GIT_AUTO_COMMIT: "1"
-          CONCURRENCY: "12"
-          QUIZ_CONCURRENCY: "4"
+          USE_OLLAMA: ${{ github.event.inputs.use_ollama }}
           OLLAMA_MODEL: "qwen2.5:1.5b"
-          GROQ_KEYS: ${{ secrets.GROQ_KEYS }}
-          GEMINI_KEYS: ${{ secrets.GEMINI_KEYS }}
-          CEREBRAS_KEYS: ${{ secrets.CEREBRAS_KEYS }}
-          OPENROUTER_KEYS: ${{ secrets.OPENROUTER_KEYS }}
+          GIT_AUTO_COMMIT: "1"
+          CONCURRENCY: "15"
+          QUIZ_CONCURRENCY: "4"
+          GEMINI_KEYS: ${{ github.event.inputs.gemini_keys }},${{ secrets.GEMINI_KEYS }}
+          GROQ_KEYS: ${{ github.event.inputs.groq_keys }},${{ secrets.GROQ_KEYS }}
+          CEREBRAS_KEYS: ${{ github.event.inputs.cerebras_keys }},${{ secrets.CEREBRAS_KEYS }}
+          OPENROUTER_KEYS: ${{ github.event.inputs.openrouter_keys }},${{ secrets.OPENROUTER_KEYS }}
         run: node bot.js
 
-      - name: Upload Certificates ZIP Artifact
+      - name: Upload Certificates (PDF + PNG Images) ZIP
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: certificates-pdf
-          path: certificates/*.pdf
+          name: certificates-pdf-and-images
+          path: |
+            certificates/*.pdf
+            certificates/*.png
           if-no-files-found: ignore
