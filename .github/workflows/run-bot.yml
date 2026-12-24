@@ -1,0 +1,82 @@
+name: run-hybrid-bot
+
+on:
+  workflow_dispatch:
+    inputs:
+      students:
+        description: "Students (username:password, one per line)"
+        required: true
+        type: string
+      courses:
+        description: "Course IDs (e.g. 2,3,4)"
+        required: false
+        default: "2,3,4"
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hybrid-moodle-bot
+  cancel-in-progress: false
+
+jobs:
+  run-bot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Prepare Ollama Fallback (Background if APIs exist)
+        env:
+          HAS_API: ${{ secrets.GROQ_KEYS != '' || secrets.GEMINI_KEYS != '' || secrets.CEREBRAS_KEYS != '' || secrets.OPENROUTER_KEYS != '' }}
+        run: |
+          if [ "$HAS_API" = "true" ]; then
+            echo "API keys detected -> installing Ollama in background (0s delay)..."
+            nohup bash -c 'curl -fsSL https://ollama.com/install.sh | sh && ollama serve > /tmp/ollama.log 2>&1 & sleep 4 && ollama pull qwen2.5:1.5b' > /tmp/ollama-setup.log 2>&1 &
+          else
+            echo "No API keys -> installing Ollama now..."
+            curl -fsSL https://ollama.com/install.sh | sh
+            nohup ollama serve > /tmp/ollama.log 2>&1 &
+            sleep 4
+            ollama pull qwen2.5:1.5b
+          fi
+
+      - name: Configure Git
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+
+      - name: Run Turbo Hybrid Bot (Parallel x12 Notes / x4 Quizzes)
+        env:
+          NODE_TLS_REJECT_UNAUTHORIZED: "0"
+          STUDENTS: ${{ github.event.inputs.students }}
+          COURSES: ${{ github.event.inputs.courses }}
+          GIT_AUTO_COMMIT: "1"
+          CONCURRENCY: "12"
+          QUIZ_CONCURRENCY: "4"
+          OLLAMA_MODEL: "qwen2.5:1.5b"
+          GROQ_KEYS: ${{ secrets.GROQ_KEYS }}
+          GEMINI_KEYS: ${{ secrets.GEMINI_KEYS }}
+          CEREBRAS_KEYS: ${{ secrets.CEREBRAS_KEYS }}
+          OPENROUTER_KEYS: ${{ secrets.OPENROUTER_KEYS }}
+        run: node bot.js
+
+      - name: Upload Certificates ZIP Artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: certificates-pdf
+          path: certificates/*.pdf
+          if-no-files-found: ignore
