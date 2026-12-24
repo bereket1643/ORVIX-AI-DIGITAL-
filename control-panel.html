@@ -30,6 +30,10 @@
   .dl-pdf { background: #14532d; color: #86efac; }
   .dl-img { background: #3b0764; color: #d8b4fe; }
   .badge { display: inline-block; padding: 2px 7px; border-radius: 6px; font-size: 0.72rem; background: #0b1220; border: 1px solid var(--border); color: var(--muted); }
+  .badge-fin { background: #14532d; color: #86efac; border-color: #22c55e; font-weight: 700; }
+  .badge-err { background: #450a0a; color: #fca5a5; border-color: #ef4444; font-weight: 700; }
+  .fin-list { display: grid; gap: 8px; max-height: 260px; overflow-y: auto; }
+  .fin-item { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; background: #0b1220; border: 1px solid var(--border); border-radius: 8px; padding: 10px 12px; font-size: 0.85rem; }
   .switch-box { display: flex; align-items: center; gap: 10px; background: #0b1220; border: 1px solid var(--border); border-radius: 10px; padding: 10px 14px; margin-bottom: 10px; }
   .switch-box input[type="checkbox"] { width: 20px; height: 20px; accent-color: var(--purple); cursor: pointer; }
 </style>
@@ -88,6 +92,11 @@
   <div class="card">
     <h2>Live Screen (status.json)</h2>
     <div id="term" class="terminal">Waiting for status...</div>
+  </div>
+
+  <div class="card">
+    <h2>Finished Accounts (የጨረሱ አካውንቶች) <span id="finCount" class="badge badge-fin">0</span></h2>
+    <div id="finishedList" class="fin-list"><div style="color:var(--muted);font-size:0.84rem;">No finished accounts yet.</div></div>
   </div>
 
   <div class="card">
@@ -266,6 +275,29 @@ async function loadLogs() {
     const lines = Array.isArray(st.logs) ? st.logs : [JSON.stringify(st, null, 2)];
     $("term").textContent = lines.join("\n");
     $("term").scrollTop = $("term").scrollHeight;
+
+    const results = Array.isArray(st.results) ? st.results : [];
+    const finOnly = results.filter(r => !r.error);
+    $("finCount").textContent = `${finOnly.length} FINISHED`;
+    if (!results.length) {
+      $("finishedList").innerHTML = '<div style="color:var(--muted);font-size:0.84rem;">No finished accounts yet.</div>';
+    } else {
+      $("finishedList").innerHTML = results.map(r => {
+        const isErr = Boolean(r.error);
+        const certs = r.certs ? Object.entries(r.certs).map(([cid, st]) => `C${cid}: ${st}`).join(" | ") : "";
+        return `
+          <div class="fin-item">
+            <div>
+              <div style="font-weight:600;">${r.user || "Unknown"}</div>
+              <div style="font-size:0.76rem;color:var(--muted);margin-top:2px;">
+                ${isErr ? r.error : `Quizzes: ${r.quizzesDone || 0} | Cache: ${r.cacheHits || 0} ${certs ? "| " + certs : ""}`}
+              </div>
+            </div>
+            <span class="badge ${isErr ? "badge-err" : "badge-fin"}">${isErr ? "❌ ERROR" : "✅ FINISHED"}</span>
+          </div>
+        `;
+      }).join("");
+    }
   } catch (_) {}
 }
 
