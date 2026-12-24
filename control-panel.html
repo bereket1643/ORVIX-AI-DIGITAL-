@@ -3,44 +3,68 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Digital Amhara Turbo Bot — Control Panel</title>
+<title>Ultimate Moodle Bot — Control Panel</title>
 <style>
-  :root { --bg: #0f172a; --card: #1e293b; --border: #334155; --text: #f8fafc; --muted: #94a3b8; --accent: #38bdf8; --green: #22c55e; --red: #ef4444; }
+  :root { --bg: #0f172a; --card: #1e293b; --border: #334155; --text: #f8fafc; --muted: #94a3b8; --accent: #38bdf8; --green: #22c55e; --warn: #f59e0b; --purple: #a855f7; }
   * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
-  body { margin: 0; padding: 16px; background: var(--bg); color: var(--text); }
-  .wrap { max-width: 920px; margin: 0 auto; display: grid; gap: 16px; }
-  .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
-  h1 { margin: 0 0 6px; font-size: 1.25rem; color: var(--accent); }
+  body { margin: 0; padding: 14px; background: var(--bg); color: var(--text); }
+  .wrap { max-width: 940px; margin: 0 auto; display: grid; gap: 14px; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 15px; }
+  h1 { margin: 0 0 4px; font-size: 1.2rem; color: var(--accent); }
   h2 { margin: 0 0 10px; font-size: 1rem; color: #e2e8f0; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
-  label { display: block; font-size: 0.8rem; color: var(--muted); margin-bottom: 4px; }
-  input, textarea { width: 100%; background: #0b1220; border: 1px solid var(--border); color: var(--text); border-radius: 8px; padding: 9px 10px; font-size: 0.9rem; }
-  textarea { min-height: 110px; font-family: monospace; resize: vertical; }
-  .row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; align-items: center; }
-  button { border: none; border-radius: 8px; padding: 10px 16px; font-weight: 600; cursor: pointer; font-size: 0.9rem; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  label { display: block; font-size: 0.78rem; color: var(--muted); margin-bottom: 4px; }
+  input, textarea { width: 100%; background: #0b1220; border: 1px solid var(--border); color: var(--text); border-radius: 8px; padding: 8px 10px; font-size: 0.88rem; }
+  textarea { min-height: 68px; font-family: monospace; resize: vertical; }
+  .row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; align-items: center; }
+  button { border: none; border-radius: 8px; padding: 9px 14px; font-weight: 600; cursor: pointer; font-size: 0.88rem; }
   .btn-primary { background: var(--green); color: #052e16; }
   .btn-sec { background: #334155; color: var(--text); }
   .btn-blue { background: var(--accent); color: #082f49; }
-  .terminal { background: #020617; border: 1px solid var(--border); border-radius: 8px; padding: 12px; height: 280px; overflow-y: auto; font-family: monospace; font-size: 0.8rem; line-height: 1.45; white-space: pre-wrap; color: #cbd5e1; }
-  .msg { font-size: 0.85rem; color: var(--accent); }
-  .cert-list { display: grid; gap: 8px; max-height: 240px; overflow-y: auto; }
-  .cert-item { display: flex; justify-content: space-between; align-items: center; background: #0b1220; border: 1px solid var(--border); border-radius: 8px; padding: 8px 12px; font-size: 0.85rem; }
-  .cert-item a { color: var(--green); text-decoration: none; font-weight: 600; }
+  .btn-warn { background: var(--warn); color: #451a03; }
+  .terminal { background: #020617; border: 1px solid var(--border); border-radius: 8px; padding: 12px; height: 260px; overflow-y: auto; font-family: monospace; font-size: 0.78rem; line-height: 1.45; white-space: pre-wrap; color: #cbd5e1; }
+  .msg { font-size: 0.83rem; color: var(--accent); }
+  .cert-list { display: grid; gap: 8px; max-height: 260px; overflow-y: auto; }
+  .cert-item { display: flex; justify-content: space-between; align-items: center; gap: 8px; background: #0b1220; border: 1px solid var(--border); border-radius: 8px; padding: 8px 12px; font-size: 0.84rem; flex-wrap: wrap; }
+  .cert-item a { text-decoration: none; font-weight: 600; padding: 4px 10px; border-radius: 6px; font-size: 0.8rem; }
+  .dl-pdf { background: #14532d; color: #86efac; }
+  .dl-img { background: #3b0764; color: #d8b4fe; }
+  .badge { display: inline-block; padding: 2px 7px; border-radius: 6px; font-size: 0.72rem; background: #0b1220; border: 1px solid var(--border); color: var(--muted); }
+  .switch-box { display: flex; align-items: center; gap: 10px; background: #0b1220; border: 1px solid var(--border); border-radius: 10px; padding: 10px 14px; margin-bottom: 10px; }
+  .switch-box input[type="checkbox"] { width: 20px; height: 20px; accent-color: var(--purple); cursor: pointer; }
 </style>
 </head>
 <body>
 <div class="wrap">
   <div class="card">
-    <h1>Digital Amhara Turbo Bot — Control Panel</h1>
-    <div style="font-size:0.82rem;color:var(--muted)">1,451 Cache Answers + Auto Unlock + Auto PDF Certificate Download</div>
-    <div class="grid" style="margin-top:12px;">
+    <h1>Ultimate Moodle Bot — Control Panel</h1>
+    <div style="font-size:0.8rem;color:var(--muted)">Multi-API + Ollama ON/OFF Switch • 1,451 Cache • Auto PDF + PNG Image Certificates</div>
+    <div class="grid" style="margin-top:10px;">
       <div><label>GitHub Username</label><input id="owner" placeholder="bereket1643"></div>
-      <div><label>Repository Name</label><input id="repo" placeholder="amhara-bot-v9"></div>
+      <div><label>Repository Name</label><input id="repo" placeholder="ORVIX-AI-DIGITAL-"></div>
       <div><label>Branch</label><input id="branch" value="main"></div>
       <div><label>GitHub Classic PAT (repo + workflow)</label><input id="token" type="password" placeholder="ghp_..."></div>
     </div>
+  </div>
+
+  <div class="card">
+    <h2>AI Mode & API Keys</h2>
+    <div class="switch-box">
+      <input type="checkbox" id="use_ollama">
+      <div>
+        <div style="font-weight:600;font-size:0.9rem;color:#e9d5ff;">🦙 Enable Ollama AI (ON / OFF)</div>
+        <div style="font-size:0.76rem;color:var(--muted);">OFF = በ API Keys ብቻ በከፍተኛ ፍጥነት ይሠራል። ON = Ollama (qwen2.5:1.5b) አብሮ ይነሳል።</div>
+      </div>
+    </div>
+    <div class="grid">
+      <div><label>Gemini API Keys <span id="c_gem" class="badge">0</span></label><textarea id="gemini_keys" placeholder="AIzaSy..., AIzaSy..."></textarea></div>
+      <div><label>Groq API Keys <span id="c_groq" class="badge">0</span></label><textarea id="groq_keys" placeholder="gsk_..., gsk_..."></textarea></div>
+      <div><label>Cerebras API Keys <span id="c_cer" class="badge">0</span></label><textarea id="cerebras_keys" placeholder="csk-..., csk-..."></textarea></div>
+      <div><label>OpenRouter API Keys <span id="c_or" class="badge">0</span></label><textarea id="openrouter_keys" placeholder="sk-or-v1-..."></textarea></div>
+    </div>
     <div class="row">
-      <button class="btn-sec" onclick="saveCfg()">Save Settings</button>
+      <button class="btn-sec" onclick="saveCfg()">💾 Save Settings & Keys</button>
+      <button class="btn-warn" onclick="testKeys()">⚡ Test API Keys</button>
       <span id="cfgMsg" class="msg"></span>
     </div>
   </div>
@@ -49,8 +73,8 @@
     <h2>Run Bot</h2>
     <div class="grid">
       <div style="grid-column: 1 / -1;">
-        <label>Students (one per line: <code>800</code> or <code>motta_sec800_@gmail.com:motta_sec800_@gmail.com</code>)</label>
-        <textarea id="students" placeholder="800&#10;500&#10;775"></textarea>
+        <label>Students (ቁጥር ብቻ ለምሳሌ <code>800</code> ወይም <code>email:pass</code>)</label>
+        <textarea id="students" style="min-height:95px;" placeholder="800&#10;500&#10;775"></textarea>
       </div>
       <div><label>Courses (comma separated)</label><input id="courses" value="2,3,4"></div>
     </div>
@@ -67,20 +91,34 @@
   </div>
 
   <div class="card">
-    <h2>Downloaded Certificates (certificates/)</h2>
-    <div id="certs" class="cert-list"><div style="color:var(--muted);font-size:0.85rem;">Click Refresh to load certificates.</div></div>
+    <h2>Downloaded Certificates — PDF & Images (certificates/)</h2>
+    <div id="certs" class="cert-list"><div style="color:var(--muted);font-size:0.84rem;">Click Refresh to load PDF & PNG certificates.</div></div>
   </div>
 </div>
 
 <script>
 const $ = (id) => document.getElementById(id);
+const cleanKeys = (raw) => Array.from(new Set(String(raw || "").split(/[\s,;]+/).map(s => s.trim()).filter(Boolean)));
+
+function updateCounts() {
+  $("c_gem").textContent = cleanKeys($("gemini_keys").value).length + " keys";
+  $("c_groq").textContent = cleanKeys($("groq_keys").value).length + " keys";
+  $("c_cer").textContent = cleanKeys($("cerebras_keys").value).length + " keys";
+  $("c_or").textContent = cleanKeys($("openrouter_keys").value).length + " keys";
+}
 
 function loadCfg() {
   $("owner").value = localStorage.getItem("gh_owner") || "bereket1643";
-  $("repo").value = localStorage.getItem("gh_repo") || "";
+  $("repo").value = localStorage.getItem("gh_repo") || "ORVIX-AI-DIGITAL-";
   $("branch").value = localStorage.getItem("gh_branch") || "main";
   $("token").value = localStorage.getItem("gh_token") || "";
   $("courses").value = localStorage.getItem("gh_courses") || "2,3,4";
+  $("use_ollama").checked = localStorage.getItem("use_ollama") === "true";
+  $("gemini_keys").value = localStorage.getItem("k_gemini") || "";
+  $("groq_keys").value = localStorage.getItem("k_groq") || "";
+  $("cerebras_keys").value = localStorage.getItem("k_cerebras") || "";
+  $("openrouter_keys").value = localStorage.getItem("k_openrouter") || "";
+  updateCounts();
 }
 
 function saveCfg() {
@@ -89,8 +127,72 @@ function saveCfg() {
   localStorage.setItem("gh_branch", $("branch").value.trim() || "main");
   localStorage.setItem("gh_token", $("token").value.trim());
   localStorage.setItem("gh_courses", $("courses").value.trim() || "2,3,4");
+  localStorage.setItem("use_ollama", $("use_ollama").checked ? "true" : "false");
+  localStorage.setItem("k_gemini", $("gemini_keys").value.trim());
+  localStorage.setItem("k_groq", $("groq_keys").value.trim());
+  localStorage.setItem("k_cerebras", $("cerebras_keys").value.trim());
+  localStorage.setItem("k_openrouter", $("openrouter_keys").value.trim());
+  updateCounts();
   $("cfgMsg").textContent = "Saved!";
   setTimeout(() => ($("cfgMsg").textContent = ""), 2500);
+}
+
+["gemini_keys", "groq_keys", "cerebras_keys", "openrouter_keys"].forEach(id => {
+  $(id).addEventListener("input", updateCounts);
+});
+
+async function testKeys() {
+  saveCfg();
+  const resLines = [];
+  $("cfgMsg").textContent = "Testing keys...";
+
+  const gem = cleanKeys($("gemini_keys").value);
+  if (gem.length) {
+    let ok = 0;
+    for (const k of gem) {
+      try {
+        const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(k)}`, {
+          method: "POST", headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ contents: [{ parts: [{ text: "Hi" }] }] })
+        });
+        if (r.ok) ok++;
+      } catch (_) {}
+    }
+    resLines.push(`Gemini: ${ok}/${gem.length} OK`);
+  }
+
+  const groq = cleanKeys($("groq_keys").value);
+  if (groq.length) {
+    let ok = 0;
+    for (const k of groq) {
+      try {
+        const r = await fetch("https://api.groq.com/openai/v1/chat/completions", {
+          method: "POST", headers: { "Content-Type": "application/json", Authorization: `Bearer ${k}` },
+          body: JSON.stringify({ model: "llama-3.3-70b-versatile", messages: [{ role: "user", content: "Hi" }], max_tokens: 5 })
+        });
+        if (r.ok) ok++;
+      } catch (_) {}
+    }
+    resLines.push(`Groq: ${ok}/${groq.length} OK`);
+  }
+
+  const orK = cleanKeys($("openrouter_keys").value);
+  if (orK.length) {
+    let ok = 0;
+    for (const k of orK) {
+      try {
+        const r = await fetch("https://openrouter.ai/api/v1/auth/key", { headers: { Authorization: `Bearer ${k}` } });
+        if (r.ok) ok++;
+      } catch (_) {}
+    }
+    resLines.push(`OpenRouter: ${ok}/${orK.length} OK`);
+  }
+
+  const cer = cleanKeys($("cerebras_keys").value);
+  if (cer.length) resLines.push(`Cerebras: ${cer.length} ready`);
+  if ($("use_ollama").checked) resLines.push("Ollama: ON");
+
+  $("cfgMsg").textContent = resLines.length ? resLines.join(" | ") : "No keys entered & Ollama is OFF!";
 }
 
 function formatStudents(raw) {
@@ -122,18 +224,29 @@ async function startBot() {
   if (!owner || !repo || !token) return ($("runMsg").textContent = "Fill GitHub Username, Repo, and PAT first!");
   if (!students) return ($("runMsg").textContent = "Enter at least one student!");
 
-  $("runMsg").textContent = "Triggering GitHub Actions...";
+  $("runMsg").textContent = "Starting GitHub Actions...";
   try {
     const res = await fetch(`https://api.github.com/repos/${owner}/${repo}/actions/workflows/run-bot.yml/dispatches`, {
       method: "POST",
       headers: { ...ghHeaders(), "Content-Type": "application/json" },
-      body: JSON.stringify({ ref: branch, inputs: { students, courses } })
+      body: JSON.stringify({
+        ref: branch,
+        inputs: {
+          students,
+          courses,
+          use_ollama: $("use_ollama").checked ? "true" : "false",
+          gemini_keys: cleanKeys($("gemini_keys").value).join(","),
+          groq_keys: cleanKeys($("groq_keys").value).join(","),
+          cerebras_keys: cleanKeys($("cerebras_keys").value).join(","),
+          openrouter_keys: cleanKeys($("openrouter_keys").value).join(",")
+        }
+      })
     });
     if (res.status === 204) {
-      $("runMsg").textContent = "Started! Logs will update automatically.";
+      $("runMsg").textContent = "Started! Watch Live Screen below.";
     } else {
       const txt = await res.text();
-      $("runMsg").textContent = `Error ${res.status}: ${txt.slice(0, 120)}`;
+      $("runMsg").textContent = `Error ${res.status}: ${txt.slice(0, 140)}`;
     }
   } catch (e) {
     $("runMsg").textContent = "Network error: " + e.message;
@@ -149,8 +262,7 @@ async function loadLogs() {
     const res = await fetch(`https://api.github.com/repos/${owner}/${repo}/contents/status.json?ref=${branch}&t=${Date.now()}`, { headers: ghHeaders() });
     if (!res.ok) return;
     const data = await res.json();
-    const text = atob(data.content.replace(/\n/g, ""));
-    const st = JSON.parse(text);
+    const st = JSON.parse(atob(data.content.replace(/\n/g, "")));
     const lines = Array.isArray(st.logs) ? st.logs : [JSON.stringify(st, null, 2)];
     $("term").textContent = lines.join("\n");
     $("term").scrollTop = $("term").scrollHeight;
@@ -165,21 +277,26 @@ async function loadCerts() {
   try {
     const res = await fetch(`https://api.github.com/repos/${owner}/${repo}/contents/certificates?ref=${branch}&t=${Date.now()}`, { headers: ghHeaders() });
     if (!res.ok) {
-      $("certs").innerHTML = '<div style="color:var(--muted);font-size:0.85rem;">No certificates saved yet.</div>';
+      $("certs").innerHTML = '<div style="color:var(--muted);font-size:0.84rem;">No certificates saved yet.</div>';
       return;
     }
     const files = await res.json();
-    const pdfs = (Array.isArray(files) ? files : []).filter((f) => f.name.toLowerCase().endsWith(".pdf"));
-    if (pdfs.length === 0) {
-      $("certs").innerHTML = '<div style="color:var(--muted);font-size:0.85rem;">No PDF certificates yet.</div>';
+    const valid = (Array.isArray(files) ? files : []).filter(f => /\.(pdf|png|jpg|jpeg)$/i.test(f.name));
+    if (!valid.length) {
+      $("certs").innerHTML = '<div style="color:var(--muted);font-size:0.84rem;">No certificates yet.</div>';
       return;
     }
-    $("certs").innerHTML = pdfs.map((f) => `
-      <div class="cert-item">
-        <span>${f.name} (${(f.size / 1024).toFixed(1)} KB)</span>
-        <a href="${f.download_url}" target="_blank" download="${f.name}">⬇ Download PDF</a>
-      </div>
-    `).join("");
+    $("certs").innerHTML = valid.map(f => {
+      const isImg = /\.(png|jpg|jpeg)$/i.test(f.name);
+      return `
+        <div class="cert-item">
+          <span>${isImg ? "🖼" : "📄"} ${f.name} (${(f.size / 1024).toFixed(1)} KB)</span>
+          <a class="${isImg ? "dl-img" : "dl-pdf"}" href="${f.download_url}" target="_blank" download="${f.name}">
+            ${isImg ? "⬇ Download Image" : "⬇ Download PDF"}
+          </a>
+        </div>
+      `;
+    }).join("");
   } catch (_) {}
 }
 

@@ -7,10 +7,18 @@ const cheerio = require("cheerio");
 
 // ================= CONFIG =================
 const BASE_URL = (process.env.BASE_URL || "https://digitalamhara.et/dl").replace(/\/+$/, "");
-const GEMINI_KEYS = (process.env.GEMINI_KEYS || "").split(/[\s,;]+/).map(s => s.trim()).filter(Boolean);
-const GROQ_KEYS = (process.env.GROQ_KEYS || "").split(/[\s,;]+/).map(s => s.trim()).filter(Boolean);
+const parseKeys = (s) => Array.from(new Set(String(s || "").split(/[\s,;]+/).map(x => x.trim()).filter(Boolean)));
+const GEMINI_KEYS = parseKeys(process.env.GEMINI_KEYS);
+const GROQ_KEYS = parseKeys(process.env.GROQ_KEYS);
+const CEREBRAS_KEYS = parseKeys(process.env.CEREBRAS_KEYS);
+const OPENROUTER_KEYS = parseKeys(process.env.OPENROUTER_KEYS);
 const GEMINI_MODEL = (process.env.GEMINI_MODEL || "gemini-2.5-flash").trim();
 const GROQ_MODEL = (process.env.GROQ_MODEL || "llama-3.3-70b-versatile").trim();
+const CEREBRAS_MODEL = (process.env.CEREBRAS_MODEL || "llama-3.3-70b").trim();
+const OPENROUTER_MODEL = (process.env.OPENROUTER_MODEL || "meta-llama/llama-3.3-70b-instruct:free").trim();
+const USE_OLLAMA = String(process.env.USE_OLLAMA || "false").toLowerCase() === "true" || process.env.USE_OLLAMA === "1";
+const OLLAMA_URL = (process.env.OLLAMA_URL || "http://127.0.0.1:11434").replace(/\/+$/, "");
+const OLLAMA_MODEL = (process.env.OLLAMA_MODEL || "qwen2.5:1.5b").trim();
 const CONCURRENCY = Math.max(1, Number(process.env.CONCURRENCY || 15));
 const QUIZ_CONCURRENCY = Math.max(1, Number(process.env.QUIZ_CONCURRENCY || 4));
 const GIT_AUTO_COMMIT = process.env.GIT_AUTO_COMMIT === "1";
@@ -114,11 +122,11 @@ function storeCache(cache, qText, ansText) {
   }
 }
 
-// ================= GEMINI + GROQ AI =================
-let gIdx = 0, qIdx = 0;
+// ================= MULTI-PROVIDER AI (GEMINI / GROQ / CEREBRAS / OPENROUTER) =================
+let gIdx = 0, qIdx = 0, cIdx = 0, oIdx = 0;
 
 async function callGemini(prompt) {
-  if (GEMINI_KEYS.length === 0) throw new Error("No GEMINI_KEYS configured");
+  if (GEMINI_KEYS.length === 0) throw new Error("No GEMINI_KEYS");
   let lastErr = "";
   for (let tries = 0; tries < GEMINI_KEYS.length; tries++) {
     const key = GEMINI_KEYS[gIdx++ % GEMINI_KEYS.length];
@@ -135,7 +143,7 @@ async function callGemini(prompt) {
       if (res.status === 429) { lastErr = "Gemini 429 rate limit"; continue; }
       const data = await res.json();
       const txt = data?.candidates?.[0]?.content?.parts?.[0]?.text;
-      if (txt) return txt;
+      if (txt) return { provider: "Gemini", text: txt };
       lastErr = data?.error?.message || `HTTP ${res.status}`;
     } catch (e) {
       lastErr = e.message;
@@ -144,48 +152,80 @@ async function callGemini(prompt) {
   throw new Error(`Gemini failed: ${lastErr}`);
 }
 
-async function callGroq(prompt) {
-  if (GROQ_KEYS.length === 0) throw new Error("No GROQ_KEYS configured");
+async function callOpenAICompat(name, endpoint, model, keys, idxRef, prompt, extraHeaders = {}) {
+  if (keys.length === 0) throw new Error(`No ${name} keys`);
   let lastErr = "";
-  for (let tries = 0; tries < GROQ_KEYS.length; tries++) {
-    const key = GROQ_KEYS[qIdx++ % GROQ_KEYS.length];
+  for (let tries = 0; tries < keys.length; tries++) {
+    const key = keys[idxRef.v++ % keys.length];
     try {
-      const res = await fetch("https://api.groq.com/openai/v1/chat/completions", {
+      const res = await fetch(endpoint, {
         method: "POST",
-        headers: { "Content-Type": "application/json", Authorization: `Bearer ${key}` },
+        headers: { "Content-Type": "application/json", Authorization: `Bearer ${key}`, ...extraHeaders },
         body: JSON.stringify({
-          model: GROQ_MODEL,
+          model,
           temperature: 0,
           response_format: { type: "json_object" },
           messages: [{ role: "user", content: prompt }]
         })
       });
-      if (res.status === 429) { lastErr = "Groq 429"; continue; }
+      if (res.status === 429) { lastErr = `${name} 429`; continue; }
       const data = await res.json();
       const txt = data?.choices?.[0]?.message?.content;
-      if (txt) return txt;
+      if (txt) return { provider: name, text: txt };
       lastErr = data?.error?.message || `HTTP ${res.status}`;
     } catch (e) {
       lastErr = e.message;
     }
   }
-  throw new Error(`Groq failed: ${lastErr}`);
+  throw new Error(`${name} failed: ${lastErr}`);
+}
+
+const groqRef = { v: 0 }, cerebrasRef = { v: 0 }, orRef = { v: 0 };
+
+async function callOllama(prompt) {
+  const res = await fetch(`${OLLAMA_URL}/api/generate`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      model: OLLAMA_MODEL,
+      prompt,
+      format: "json",
+      stream: false,
+      options: { temperature: 0 }
+    })
+  });
+  if (!res.ok) throw new Error(`Ollama HTTP ${res.status}`);
+  const data = await res.json();
+  if (data && data.response) return { provider: `Ollama(${OLLAMA_MODEL})`, text: data.response };
+  throw new Error("Ollama empty response");
+}
+
+async function callAnyAI(prompt) {
+  const providers = [];
+  if (GEMINI_KEYS.length) providers.push(() => callGemini(prompt));
+  if (GROQ_KEYS.length) providers.push(() => callOpenAICompat("Groq", "https://api.groq.com/openai/v1/chat/completions", GROQ_MODEL, GROQ_KEYS, groqRef, prompt));
+  if (CEREBRAS_KEYS.length) providers.push(() => callOpenAICompat("Cerebras", "https://api.cerebras.ai/v1/chat/completions", CEREBRAS_MODEL, CEREBRAS_KEYS, cerebrasRef, prompt));
+  if (OPENROUTER_KEYS.length) providers.push(() => callOpenAICompat("OpenRouter", "https://openrouter.ai/api/v1/chat/completions", OPENROUTER_MODEL, OPENROUTER_KEYS, orRef, prompt, { "HTTP-Referer": "https://github.com", "X-Title": "MoodleBot" }));
+  if (USE_OLLAMA) providers.push(() => callOllama(prompt));
+
+  if (providers.length === 0) throw new Error("No API keys provided and Ollama is OFF");
+
+  const errs = [];
+  for (const fn of providers) {
+    try {
+      return await fn();
+    } catch (e) {
+      errs.push(e.message);
+    }
+  }
+  throw new Error(errs.join(" | "));
 }
 
 async function askAI(items) {
   const list = items.map((it, i) => `${i}: ${it.q}\nOptions: ${it.o.map((o, oi) => `[${oi}] ${o}`).join(" | ")}`).join("\n\n");
   const prompt = `Pick the single best 0-based option index for each question. Return ONLY valid JSON: {"a":[...]} with exactly ${items.length} integers.\n\n${list}`;
 
-  let raw = "";
-  try {
-    raw = await callGemini(prompt);
-  } catch (e1) {
-    if (GROQ_KEYS.length > 0) {
-      raw = await callGroq(prompt);
-    } else {
-      throw e1;
-    }
-  }
+  const { text: raw } = await callAnyAI(prompt);
   const m = raw.match(/\{[\s\S]*\}/);
   const parsed = JSON.parse(m ? m[0] : raw);
   const arr = Array.isArray(parsed.a) ? parsed.a : (Array.isArray(parsed) ? parsed : []);
@@ -602,10 +642,21 @@ async function downloadCert(session, href, courseId) {
     if (r.isPdf) {
       fs.mkdirSync(CERT_DIR, { recursive: true });
       const nm = session.fullName ? `${safeName(session.fullName)}_${safeName(session.username)}` : safeName(session.username);
-      const fn = `${nm}_${courseTag(courseId)}.pdf`;
-      fs.writeFileSync(path.join(CERT_DIR, fn), r.buf);
-      log(`  [CERT SAVED] certificates/${fn} (${(r.buf.length / 1024).toFixed(1)} KB)`);
-      return `certificates/${fn}`;
+      const baseFn = `${nm}_${courseTag(courseId)}`;
+      const pdfPath = path.join(CERT_DIR, `${baseFn}.pdf`);
+      const pngPrefix = path.join(CERT_DIR, baseFn);
+      fs.writeFileSync(pdfPath, r.buf);
+      log(`  [CERT PDF SAVED] certificates/${baseFn}.pdf (${(r.buf.length / 1024).toFixed(1)} KB)`);
+      try {
+        execSync(`pdftoppm -png -r 180 -singlefile "${pdfPath}" "${pngPrefix}"`, { stdio: "pipe" });
+        if (fs.existsSync(`${pngPrefix}.png`)) {
+          const imgSize = (fs.statSync(`${pngPrefix}.png`).size / 1024).toFixed(1);
+          log(`  [CERT IMAGE SAVED] certificates/${baseFn}.png (${imgSize} KB)`);
+        }
+      } catch (imgErr) {
+        log(`  [CERT IMG WARN] Could not convert PDF to PNG: ${(imgErr.message || "").slice(0, 80)}`);
+      }
+      return `certificates/${baseFn}.pdf`;
     }
   } catch (e) {
     log(`  [CERT WARN] ${e.message}`);
@@ -623,7 +674,18 @@ async function main() {
     return { u: line, p: line };
   });
 
-  log(`Gemini Turbo Bot started | Students: ${students.length} | Courses: ${courses.join(",")} | Gemini Keys: ${GEMINI_KEYS.length} | Groq Keys: ${GROQ_KEYS.length}`);
+  log(`Multi-API Turbo Bot started | Students: ${students.length} | Courses: ${courses.join(",")}`);
+  log(`AI Config -> Gemini: ${GEMINI_KEYS.length} | Groq: ${GROQ_KEYS.length} | Cerebras: ${CEREBRAS_KEYS.length} | OpenRouter: ${OPENROUTER_KEYS.length} | Ollama: ${USE_OLLAMA ? "ON (" + OLLAMA_MODEL + ")" : "OFF"}`);
+  if (GEMINI_KEYS.length + GROQ_KEYS.length + CEREBRAS_KEYS.length + OPENROUTER_KEYS.length > 0 || USE_OLLAMA) {
+    try {
+      const pf = await callAnyAI('Return ONLY JSON {"a":[1]}.');
+      log(`API Preflight OK via ${pf.provider}!`);
+    } catch (e) {
+      log(`[API PREFLIGHT WARN] ${e.message}`);
+    }
+  } else {
+    log("[WARN] No API keys loaded — running in Cache-Only mode!");
+  }
   const cache = loadCache();
   log(`Loaded ${Object.keys(cache).length} cached answers.`);
   saveStatus("running", []);
