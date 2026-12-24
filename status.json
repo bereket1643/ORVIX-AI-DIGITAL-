@@ -1,36 +1,36 @@
 {
   "state": "running",
   "version": "v2.6-actions-logs",
-  "runId": "51632164722",
-  "runNumber": "14",
-  "startedAt": "2026-12-24T17:13:56.422Z",
-  "updatedAt": "2026-12-24T17:13:57.404Z",
+  "runId": "51641925844",
+  "runNumber": "15",
+  "startedAt": "2026-12-24T18:17:01.158Z",
+  "updatedAt": "2026-12-24T18:17:02.169Z",
   "currentAccount": "",
   "startup": {
     "id": "startup",
     "name": "Set up & AI Preflight",
     "status": "success",
-    "startedAt": "2026-12-24T17:13:56.422Z",
-    "endedAt": "2026-12-24T17:13:57.404Z",
-    "durationMs": 982,
+    "startedAt": "2026-12-24T18:17:01.158Z",
+    "endedAt": "2026-12-24T18:17:02.168Z",
+    "durationMs": 1010,
     "lines": [
       {
-        "ts": "17:13:56",
+        "ts": "18:17:01",
         "level": "info",
-        "text": "Multi-API Turbo Bot v2.6-actions-logs | Students: 1 | Courses: 2 | Concurrency: 10/3 | MaxCertRetries: 4"
+        "text": "Multi-API Turbo Bot v2.6-actions-logs | Students: 1 | Courses: 2,3,4 | Concurrency: 10/3 | MaxCertRetries: 4"
       },
       {
-        "ts": "17:13:56",
+        "ts": "18:17:01",
         "level": "info",
-        "text": "AI Config -> Gemini: 6 | Groq: 0 | Cerebras: 0 | OpenRouter: 2 | Ollama: OFF"
+        "text": "AI Config -> Gemini: 6 | Groq: 0 | Cerebras: 0 | OpenRouter: 2 | Ollama: ON (qwen2.5:1.5b)"
       },
       {
-        "ts": "17:13:57",
+        "ts": "18:17:02",
         "level": "ok",
         "text": "API Preflight OK via Gemini!"
       },
       {
-        "ts": "17:13:57",
+        "ts": "18:17:02",
         "level": "info",
         "text": "Loaded 447 cached answers."
       }
@@ -54,15 +54,15 @@
       "stepCount": 0,
       "warningCount": 0,
       "errorCount": 0,
-      "runId": "51632164722",
-      "runNumber": "14"
+      "runId": "51641925844",
+      "runNumber": "15"
     }
   ],
   "logs": [
-    "[17:13:56] Multi-API Turbo Bot v2.6-actions-logs | Students: 1 | Courses: 2 | Concurrency: 10/3 | MaxCertRetries: 4",
-    "[17:13:56] AI Config -> Gemini: 6 | Groq: 0 | Cerebras: 0 | OpenRouter: 2 | Ollama: OFF",
-    "[17:13:57] API Preflight OK via Gemini!",
-    "[17:13:57] Loaded 447 cached answers."
+    "[18:17:01] Multi-API Turbo Bot v2.6-actions-logs | Students: 1 | Courses: 2,3,4 | Concurrency: 10/3 | MaxCertRetries: 4",
+    "[18:17:01] AI Config -> Gemini: 6 | Groq: 0 | Cerebras: 0 | OpenRouter: 2 | Ollama: ON (qwen2.5:1.5b)",
+    "[18:17:02] API Preflight OK via Gemini!",
+    "[18:17:02] Loaded 447 cached answers."
   ],
   "results": []
 }
