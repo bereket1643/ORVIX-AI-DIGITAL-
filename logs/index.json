@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T16:45:54.533Z",
+  "updatedAt": "2026-12-24T16:47:50.072Z",
   "accounts": [
     {
       "user": "motta_sec713_@gmail.com",
@@ -8,22 +8,23 @@
       "status": "running",
       "startedAt": "2026-12-24T15:56:31.012Z",
       "endedAt": "",
-      "durationMs": 2963519,
+      "durationMs": 3079058,
       "quizzesDone": 76,
       "cacheHits": 996,
       "aiCalls": 92,
       "certs": {
         "2": "LOCKED",
-        "3": "OPEN"
+        "3": "OPEN",
+        "4": "OPEN"
       },
       "files": [],
       "error": "",
-      "stepCount": 5,
-      "warningCount": 22,
+      "stepCount": 7,
+      "warningCount": 23,
       "errorCount": 0,
       "runId": "51619490455",
       "runNumber": "13",
-      "updatedAt": "2026-12-24T16:45:54.533Z",
+      "updatedAt": "2026-12-24T16:47:50.072Z",
       "runsCount": 1
     }
   ]
