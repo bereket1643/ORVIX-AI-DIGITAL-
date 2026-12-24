@@ -21,18 +21,24 @@ const OLLAMA_URL = (process.env.OLLAMA_URL || "http://127.0.0.1:11434").replace(
 const OLLAMA_MODEL = (process.env.OLLAMA_MODEL || "qwen2.5:1.5b").trim();
 const CONCURRENCY = Math.max(1, Number(process.env.CONCURRENCY || 15));
 const QUIZ_CONCURRENCY = Math.max(1, Number(process.env.QUIZ_CONCURRENCY || 4));
+const MAX_CERT_RETRIES = Math.max(1, Number(process.env.MAX_CERT_RETRIES || 4));
+const DEFAULT_PASS_PERCENT = Math.max(1, Math.min(100, Number(process.env.QUIZ_PASS_PERCENT || 80)));
 const GIT_AUTO_COMMIT = process.env.GIT_AUTO_COMMIT === "1";
 
 const CACHE_FILE = path.join(process.cwd(), "answers-cache.json");
 const STATUS_FILE = path.join(process.cwd(), "status.json");
 const CERT_DIR = path.join(process.cwd(), "certificates");
 
+const hasAnyAI = () => (GEMINI_KEYS.length + GROQ_KEYS.length + CEREBRAS_KEYS.length + OPENROUTER_KEYS.length > 0) || USE_OLLAMA;
+const hasCloudAPI = () => (GEMINI_KEYS.length + GROQ_KEYS.length + CEREBRAS_KEYS.length + OPENROUTER_KEYS.length) > 0;
+const sleep = (ms) => new Promise(r => setTimeout(r, ms));
+
 // ================= LOGGING =================
 const LOGS = [];
 function log(msg) {
   const line = `[${new Date().toISOString().slice(11, 19)}] ${msg}`;
   LOGS.push(line);
-  if (LOGS.length > 300) LOGS.shift();
+  if (LOGS.length > 350) LOGS.shift();
   console.log(line);
 }
 
@@ -41,7 +47,7 @@ function saveStatus(state, results = []) {
     fs.writeFileSync(STATUS_FILE, JSON.stringify({
       state,
       updatedAt: new Date().toISOString(),
-      logs: LOGS.slice(-150),
+      logs: LOGS.slice(-180),
       results
     }, null, 2));
   } catch (_) {}
@@ -63,11 +69,22 @@ function gitPush(label) {
   }
 }
 
-// ================= TEXT & CACHE =================
+// ================= TEXT & SELF-HEALING CACHE =================
 const norm = (s) => String(s || "").replace(/\s+/g, " ").trim();
 const toFlat = (s) => String(s || "").toLowerCase().replace(/[^a-z0-9]/g, "");
 const stripQ = (s) => norm(s).replace(/^(?:question\s*\d+[:.)\s-]*|q\d+[:.)\s-]*|\d+[.):]\s*)/i, "");
 const stripOpt = (s) => norm(s).replace(/^(?:[a-f][.):]\s*|\d+[.):]\s*)/i, "");
+const cacheKeyOf = (qText) => toFlat(stripQ(qText)).slice(0, 180);
+
+function cleanRightAnswerText(raw) {
+  let s = norm(raw);
+  s = s.replace(/^(?:the\s+)?correct\s+answers?\s+(?:is|are)\s*[:\-]?\s*/i, "");
+  s = s.replace(/^correct\s+answer\s*[:\-]?\s*/i, "");
+  if ((s.startsWith("'") && s.endsWith("'")) || (s.startsWith('"') && s.endsWith('"'))) {
+    s = s.slice(1, -1).trim();
+  }
+  return norm(s);
+}
 
 function loadCache() {
   try { return JSON.parse(fs.readFileSync(CACHE_FILE, "utf8")); } catch (_) { return {}; }
@@ -76,54 +93,163 @@ function saveCache(cache) {
   try { fs.writeFileSync(CACHE_FILE, JSON.stringify(cache)); } catch (_) {}
 }
 
-function lookupCache(cache, qText, opts) {
+function findCacheEntryKey(cache, qText) {
   const qClean = toFlat(stripQ(qText));
   const qRaw = toFlat(qText);
-  let entry = cache[qClean] || cache[qRaw] ||
-    (qClean.length > 180 ? cache[qClean.slice(0, 180)] : null) ||
-    (qRaw.length > 180 ? cache[qRaw.slice(0, 180)] : null);
+  const candidates = [
+    qClean.slice(0, 180),
+    qClean,
+    qRaw.slice(0, 180),
+    qRaw
+  ].filter(Boolean);
 
-  if (!entry && qClean.length >= 20) {
+  for (const ck of candidates) {
+    if (cache[ck] !== undefined) return ck;
+  }
+  if (qClean.length >= 20) {
     for (const [k, v] of Object.entries(cache)) {
       if (k.length >= 18 && v && typeof v === "object" && (qClean.startsWith(k) || k.startsWith(qClean))) {
-        entry = v;
-        break;
+        return k;
       }
     }
   }
-  if (!entry) return -1;
+  return null;
+}
 
+function matchOptIndex(flatOpts, text) {
+  const cf = toFlat(stripOpt(text));
+  if (!cf) return -1;
+  const idx = flatOpts.indexOf(cf);
+  if (idx >= 0) return idx;
+  if (cf.length >= 6) {
+    const part = flatOpts.map((o, i) => (o && (o.includes(cf) || cf.includes(o)) ? i : -1)).filter(i => i >= 0);
+    if (part.length === 1) return part[0];
+  }
+  return -1;
+}
+
+function lookupCacheInfo(cache, qText, opts) {
+  const key = findCacheEntryKey(cache, qText);
+  if (!key) return { key: null, idx: -1, idxs: [], verified: false, wrongIndices: [] };
+  const entry = cache[key];
+  const flatOpts = opts.map(o => toFlat(stripOpt(o)));
+
+  const wrongIndices = [];
+  if (entry && typeof entry === "object" && Array.isArray(entry.wrong)) {
+    for (const w of entry.wrong) {
+      const wi = matchOptIndex(flatOpts, w);
+      if (wi >= 0 && !wrongIndices.includes(wi)) wrongIndices.push(wi);
+    }
+  }
+
+  const verified = Boolean(entry && typeof entry === "object" && entry.verified === true);
   const cands = [];
-  if (typeof entry === "string") cands.push(entry);
-  else {
+  if (typeof entry === "string") {
+    cands.push(entry);
+  } else if (entry && typeof entry === "object") {
     if (entry.rightanswer) cands.push(entry.rightanswer);
     if (entry.ans) cands.push(entry.ans);
     if (Array.isArray(entry.correct)) cands.push(...entry.correct);
   }
 
-  const flatOpts = opts.map(o => toFlat(stripOpt(o)));
+  const matchedIdxs = [];
   for (const c of cands) {
-    const cf = toFlat(stripOpt(c));
-    if (!cf) continue;
-    const idx = flatOpts.indexOf(cf);
-    if (idx >= 0) return idx;
-    if (cf.length >= 6) {
-      const part = flatOpts.map((o, i) => (o && (o.includes(cf) || cf.includes(o)) ? i : -1)).filter(i => i >= 0);
-      if (part.length === 1) return part[0];
+    const idx = matchOptIndex(flatOpts, c);
+    if (idx >= 0 && !wrongIndices.includes(idx) && !matchedIdxs.includes(idx)) {
+      matchedIdxs.push(idx);
     }
   }
-  return -1;
+
+  return {
+    key,
+    idx: matchedIdxs.length > 0 ? matchedIdxs[0] : -1,
+    idxs: matchedIdxs,
+    verified,
+    wrongIndices
+  };
 }
 
-function storeCache(cache, qText, ansText) {
-  const k = toFlat(stripQ(qText));
-  if (k && ansText) {
-    cache[k] = { rightanswer: norm(ansText), correct: [norm(ansText)] };
+function storeCache(cache, qText, ansText, verified = false) {
+  const k = cacheKeyOf(qText);
+  const clean = norm(ansText);
+  if (!k || !clean) return;
+  const existing = cache[k] && typeof cache[k] === "object" ? cache[k] : null;
+
+  // Never overwrite a Moodle-verified answer with an unverified AI guess
+  if (!verified && existing && existing.verified === true) return;
+
+  const wrongArr = existing && Array.isArray(existing.wrong)
+    ? existing.wrong.filter(w => toFlat(stripOpt(w)) !== toFlat(stripOpt(clean)))
+    : [];
+
+  const next = { rightanswer: clean, correct: [clean] };
+  if (verified) next.verified = true;
+  if (wrongArr.length > 0) next.wrong = wrongArr;
+  cache[k] = next;
+}
+
+function storeMultiCache(cache, qText, ansList, verified = false) {
+  const k = cacheKeyOf(qText);
+  const cleanList = Array.from(new Set((ansList || []).map(norm).filter(Boolean)));
+  if (!k || cleanList.length === 0) return;
+  const existing = cache[k] && typeof cache[k] === "object" ? cache[k] : null;
+  if (!verified && existing && existing.verified === true) return;
+
+  const next = { rightanswer: cleanList[0], correct: cleanList };
+  if (verified) next.verified = true;
+  if (existing && Array.isArray(existing.wrong) && existing.wrong.length > 0) {
+    const cleanFlats = new Set(cleanList.map(c => toFlat(stripOpt(c))));
+    const keptWrong = existing.wrong.filter(w => !cleanFlats.has(toFlat(stripOpt(w))));
+    if (keptWrong.length > 0) next.wrong = keptWrong;
   }
+  cache[k] = next;
 }
 
-// ================= MULTI-PROVIDER AI (GEMINI / GROQ / CEREBRAS / OPENROUTER) =================
-let gIdx = 0, qIdx = 0, cIdx = 0, oIdx = 0;
+function markWrongAnswer(cache, qText, wrongText) {
+  const cleanWrong = norm(wrongText);
+  const wrongFlat = toFlat(stripOpt(cleanWrong));
+  if (!wrongFlat) return false;
+
+  let key = findCacheEntryKey(cache, qText);
+  if (!key) key = cacheKeyOf(qText);
+  if (!key) return false;
+
+  const existing = cache[key] && typeof cache[key] === "object" ? { ...cache[key] } : {};
+  const wrongList = Array.isArray(existing.wrong) ? existing.wrong.slice() : [];
+  if (!wrongList.some(w => toFlat(stripOpt(w)) === wrongFlat)) {
+    wrongList.push(cleanWrong);
+  }
+  existing.wrong = wrongList;
+
+  // Clear wrong answer from rightanswer/correct unless Moodle verified a different one
+  let cleared = false;
+  if (existing.rightanswer && toFlat(stripOpt(existing.rightanswer)) === wrongFlat && !existing.verified) {
+    delete existing.rightanswer;
+    delete existing.ans;
+    cleared = true;
+  }
+  if (Array.isArray(existing.correct) && !existing.verified) {
+    const filtered = existing.correct.filter(c => toFlat(stripOpt(c)) !== wrongFlat);
+    if (filtered.length !== existing.correct.length) {
+      cleared = true;
+      if (filtered.length > 0) existing.correct = filtered;
+      else delete existing.correct;
+    }
+  }
+  // Even if entry was marked verified earlier (e.g., ambiguous duplicate question), remove if it explicitly matched wrong
+  if (existing.verified && existing.rightanswer && toFlat(stripOpt(existing.rightanswer)) === wrongFlat) {
+    delete existing.verified;
+    delete existing.rightanswer;
+    delete existing.correct;
+    cleared = true;
+  }
+  cache[key] = existing;
+  return cleared;
+}
+
+// ================= MULTI-PROVIDER AI (GEMINI / GROQ / CEREBRAS / OPENROUTER / OLLAMA) =================
+let gIdx = 0;
+const groqRef = { v: 0 }, cerebrasRef = { v: 0 }, orRef = { v: 0 };
 
 async function callGemini(prompt) {
   if (GEMINI_KEYS.length === 0) throw new Error("No GEMINI_KEYS");
@@ -180,8 +306,6 @@ async function callOpenAICompat(name, endpoint, model, keys, idxRef, prompt, ext
   throw new Error(`${name} failed: ${lastErr}`);
 }
 
-const groqRef = { v: 0 }, cerebrasRef = { v: 0 }, orRef = { v: 0 };
-
 async function callOllama(prompt) {
   const res = await fetch(`${OLLAMA_URL}/api/generate`, {
     method: "POST",
@@ -221,18 +345,72 @@ async function callAnyAI(prompt) {
   throw new Error(errs.join(" | "));
 }
 
-async function askAI(items) {
-  const list = items.map((it, i) => `${i}: ${it.q}\nOptions: ${it.o.map((o, oi) => `[${oi}] ${o}`).join(" | ")}`).join("\n\n");
-  const prompt = `Pick the single best 0-based option index for each question. Return ONLY valid JSON: {"a":[...]} with exactly ${items.length} integers.\n\n${list}`;
+function firstValidFallback(it) {
+  const wrong = new Set(it.wrongIndices || []);
+  for (let i = 0; i < it.o.length; i++) {
+    if (!wrong.has(i)) return i;
+  }
+  return 0;
+}
 
-  const { text: raw } = await callAnyAI(prompt);
-  const m = raw.match(/\{[\s\S]*\}/);
-  const parsed = JSON.parse(m ? m[0] : raw);
-  const arr = Array.isArray(parsed.a) ? parsed.a : (Array.isArray(parsed) ? parsed : []);
-  return items.map((it, i) => {
-    const v = Number(arr[i]);
-    return Number.isInteger(v) && v >= 0 && v < it.o.length ? v : 0;
-  });
+async function askAI(items) {
+  const list = items.map((it, i) => {
+    const wrong = Array.isArray(it.wrongIndices) && it.wrongIndices.length > 0
+      ? `\nDO NOT pick previously WRONG option index(es): [${it.wrongIndices.join(", ")}]`
+      : "";
+    return `${i}: ${it.q}\nOptions: ${it.o.map((o, oi) => `[${oi}] ${o}`).join(" | ")}${wrong}`;
+  }).join("\n\n");
+
+  const prompt = `You are an expert exam solver. Carefully read each question and pick the single most accurate 0-based option index. Avoid any index explicitly marked WRONG. Return ONLY valid JSON: {"a":[...]} with exactly ${items.length} integers.\n\n${list}`;
+
+  let lastErr = null;
+  for (let attempt = 1; attempt <= 2; attempt++) {
+    try {
+      const { text: raw } = await callAnyAI(prompt);
+      const m = raw.match(/\{[\s\S]*\}/);
+      const parsed = JSON.parse(m ? m[0] : raw);
+      const arr = Array.isArray(parsed.a) ? parsed.a : (Array.isArray(parsed) ? parsed : []);
+      return items.map((it, i) => {
+        const v = Number(arr[i]);
+        const wrong = new Set(it.wrongIndices || []);
+        if (Number.isInteger(v) && v >= 0 && v < it.o.length && (!wrong.has(v) || wrong.size >= it.o.length)) {
+          return v;
+        }
+        return firstValidFallback(it);
+      });
+    } catch (e) {
+      lastErr = e;
+      if (attempt < 2) await sleep(1500);
+    }
+  }
+  throw lastErr;
+}
+
+async function askAIMulti(items) {
+  const list = items.map((it, i) => {
+    return `${i}: ${it.q}\nOptions (select ALL correct): ${it.o.map((o, oi) => `[${oi}] ${o}`).join(" | ")}`;
+  }).join("\n\n");
+
+  const prompt = `For each multi-select question, pick ALL correct 0-based option indices. Return ONLY valid JSON: {"m":[[...],[...]]} with exactly ${items.length} arrays of integers.\n\n${list}`;
+
+  let lastErr = null;
+  for (let attempt = 1; attempt <= 2; attempt++) {
+    try {
+      const { text: raw } = await callAnyAI(prompt);
+      const m = raw.match(/\{[\s\S]*\}/);
+      const parsed = JSON.parse(m ? m[0] : raw);
+      const arr = Array.isArray(parsed.m) ? parsed.m : (Array.isArray(parsed.a) ? parsed.a : []);
+      return items.map((it, i) => {
+        const sub = Array.isArray(arr[i]) ? arr[i] : [arr[i]];
+        const valid = Array.from(new Set(sub.map(Number).filter(v => Number.isInteger(v) && v >= 0 && v < it.o.length)));
+        return valid.length > 0 ? valid : [0];
+      });
+    } catch (e) {
+      lastErr = e;
+      if (attempt < 2) await sleep(1500);
+    }
+  }
+  throw lastErr;
 }
 
 // ================= MOODLE HTTP SESSION =================
@@ -269,7 +447,11 @@ class MoodleSession {
       const h = { ...headers };
       const ck = this.cookieHeader();
       if (ck) h.Cookie = ck;
-      const res = await fetch(curUrl, { method, headers: h, body, redirect: "manual" });
+      const fetchOpts = { method, headers: h, redirect: "manual" };
+      if (body !== undefined && body !== null && method !== "GET" && method !== "HEAD") {
+        fetchOpts.body = body;
+      }
+      const res = await fetch(curUrl, fetchOpts);
       this.saveCookies(res);
       const loc = res.headers.get("location");
       if (res.status >= 300 && res.status < 400 && loc) {
@@ -369,6 +551,9 @@ function serializeForm($, $form) {
 }
 
 // ================= COURSE SCANNER =================
+const isFinalQuizName = (name) => /\bfinal\b|final\s*(?:assessment|exam|quiz|test)|course\s*(?:exam|assessment|test)|comprehensive|summative/i.test(name || "");
+const isSurveyQuizName = (name) => /survey|feedback|poll|questionnaire/i.test(name || "");
+
 function isDone($, $el) {
   const btn = $el.find('button[data-action="toggle-manual-completion"]');
   if (btn.length) return btn.attr("data-toggletype") === "manual:undo";
@@ -401,12 +586,14 @@ function extractItems($, pageUrl) {
     const href = new URL(a.attr("href"), pageUrl).toString().split("#")[0];
     if (!/\/mod\/[^/]+\/view\.php/i.test(href)) return;
     const cmid = new URL(href).searchParams.get("id") || "";
+    const name = norm(a.text()) || "Activity";
     items.set(href, {
       href,
       cmid,
-      name: norm(a.text()) || "Activity",
+      name,
       done: isDone($, $li),
-      isQuiz: /\/mod\/quiz\/view\.php/i.test(href),
+      isQuiz: /\/mod\/quiz\/view\.php/i.test(href) && !isSurveyQuizName(name),
+      isFinal: /\/mod\/quiz\/view\.php/i.test(href) && isFinalQuizName(name),
       isCert: /\bcertificate\b/i.test(fullText)
     });
   });
@@ -421,13 +608,15 @@ function extractItems($, pageUrl) {
     const done = $ci.find(".completion_complete, [data-value='1']").length > 0;
     const locked = $ci.find(".fa-lock, .icon[title*='Restricted']").length > 0;
     if (locked) return;
+    const name = norm(a.text()) || "Activity";
     items.set(href, {
       href,
       cmid: new URL(href).searchParams.get("id") || "",
-      name: norm(a.text()) || "Activity",
+      name,
       done,
-      isQuiz: /\/mod\/quiz\/view\.php/i.test(href),
-      isCert: /\bcertificate\b/i.test(a.text())
+      isQuiz: /\/mod\/quiz\/view\.php/i.test(href) && !isSurveyQuizName(name),
+      isFinal: /\/mod\/quiz\/view\.php/i.test(href) && isFinalQuizName(name),
+      isCert: /\bcertificate\b/i.test(name)
     });
   });
 
@@ -498,16 +687,250 @@ async function completeNote(session, note) {
         break;
       }
     }
-    // Manual completion button or cmid fallback
     if (note.cmid) await session.markDone(note.cmid);
   } catch (_) {}
 }
 
+// ================= QUIZ GRADE & REVIEW SELF-HEALING =================
+function parseGradeInfo($) {
+  const info = { score: null, max: null, percent: null, passScore: null, passPercent: DEFAULT_PASS_PERCENT };
+  const mainText = norm($("#region-main").text());
+
+  // Pass grade from quizinfo (e.g., "Grade to pass: 56.00 out of 70.00")
+  const passM = mainText.match(/grade to pass\s*[:\-]?\s*(\d+(?:\.\d+)?)\s*(?:out of|\/)\s*(\d+(?:\.\d+)?)/i);
+  if (passM) {
+    info.passScore = parseFloat(passM[1]);
+    const pMax = parseFloat(passM[2]);
+    if (pMax > 0) info.passPercent = (info.passScore / pMax) * 100;
+  }
+
+  // Review summary table ("Grade: 52.00 out of 70.00 (74.29%)")
+  $("table.quizreviewsummary tr").each((_, tr) => {
+    const th = norm($(tr).find("th").text());
+    if (!/^grade|marks$/i.test(th)) return;
+    const td = norm($(tr).find("td").text());
+    const m = td.match(/(\d+(?:\.\d+)?)\s*(?:out of|\/)\s*(\d+(?:\.\d+)?)(?:\s*\(\s*(\d+(?:\.\d+)?)\s*%\s*\))?/i);
+    if (m) {
+      info.score = parseFloat(m[1]);
+      info.max = parseFloat(m[2]);
+      info.percent = m[3] ? parseFloat(m[3]) : (info.max > 0 ? (info.score / info.max) * 100 : null);
+    }
+  });
+
+  // View page ("Your final grade for this quiz is 52.00/70.00" or "Highest grade: 52.00 / 70.00")
+  if (info.score === null) {
+    const fgM = mainText.match(/(?:final grade|highest grade)[^0-9]{0,30}(\d+(?:\.\d+)?)\s*(?:out of|\/)\s*(\d+(?:\.\d+)?)/i);
+    if (fgM) {
+      info.score = parseFloat(fgM[1]);
+      info.max = parseFloat(fgM[2]);
+      if (info.max > 0) info.percent = (info.score / info.max) * 100;
+    }
+  }
+
+  // Attempt summary table fallback (take best attempt score)
+  if (info.score === null) {
+    $("table.quizattemptsummary tbody tr").each((_, tr) => {
+      const txt = norm($(tr).text());
+      const m = txt.match(/(\d+(?:\.\d+)?)\s*\/\s*(\d+(?:\.\d+)?)/);
+      if (m) {
+        const sc = parseFloat(m[1]);
+        const mx = parseFloat(m[2]);
+        if (mx > 0 && (info.score === null || sc > info.score)) {
+          info.score = sc;
+          info.max = mx;
+          info.percent = (sc / mx) * 100;
+        }
+      }
+    });
+  }
+
+  return info;
+}
+
+function getReviewLinks($, pageUrl) {
+  const links = [];
+  const seen = new Set();
+  $('a[href*="/mod/quiz/review.php"]').each((_, a) => {
+    const raw = $(a).attr("href");
+    if (!raw) return;
+    try {
+      const u = new URL(raw, pageUrl);
+      u.hash = "";
+      const s = u.toString();
+      if (!seen.has(s)) { seen.add(s); links.push(s); }
+    } catch (_) {}
+  });
+  return links;
+}
+
+async function learnFromReviewPage(session, reviewInput, cache) {
+  const summary = { grade: null, learnedRight: 0, verifiedSelected: 0, markedWrong: 0, sawFeedback: false };
+  try {
+    let page = typeof reviewInput === "string" ? await session.getHtml(reviewInput) : reviewInput;
+    if (!page || !page.$ || !/\/mod\/quiz\/review\.php/i.test(page.url)) return summary;
+
+    // Prefer showall=1 so we inspect ALL 70 questions on a single page
+    const showAllLink = page.$('a[href*="showall=1"]').first();
+    if (showAllLink.length && showAllLink.attr("href")) {
+      try {
+        const allUrl = new URL(showAllLink.attr("href"), page.url).toString();
+        const allPage = await session.getHtml(allUrl);
+        if (allPage && allPage.$ && allPage.$(".que").length >= page.$(".que").length) {
+          page = allPage;
+        }
+      } catch (_) {}
+    } else if (!page.url.includes("showall=1")) {
+      try {
+        const u = new URL(page.url);
+        u.searchParams.set("showall", "1");
+        u.searchParams.delete("page");
+        const allPage = await session.getHtml(u.toString());
+        if (allPage && allPage.$ && allPage.$(".que").length >= page.$(".que").length) {
+          page = allPage;
+        }
+      } catch (_) {}
+    }
+
+    summary.grade = parseGradeInfo(page.$);
+
+    const visitedUrls = new Set();
+    let cur = page;
+    for (let rp = 0; rp < 15 && cur && cur.$; rp++) {
+      if (visitedUrls.has(cur.url)) break;
+      visitedUrls.add(cur.url);
+      const $ = cur.$;
+
+      $(".que").each((_, qEl) => {
+        const $q = $(qEl);
+        const qText = norm($q.find(".qtext").text());
+        if (!qText) return;
+
+        const isCorrect = $q.hasClass("correct");
+        const isIncorrect = $q.hasClass("incorrect") || $q.hasClass("notanswered");
+        const isPartial = $q.hasClass("partiallycorrect");
+        if (isCorrect || isIncorrect || isPartial) summary.sawFeedback = true;
+
+        // Gather radio options & checked selection
+        const radios = $q.find('input[type="radio"]');
+        const checkboxes = $q.find('input[type="checkbox"]').filter((__, el) => {
+          const nm = String($(el).attr("name") || "");
+          return nm && !/flagged/i.test(nm);
+        });
+
+        let selectedRadioText = "";
+        const radioOpts = [];
+        radios.each((__, r) => {
+          const $r = $(r);
+          const id = $r.attr("id");
+          let lbl = id ? norm($q.find(`label[for="${id}"]`).text()) : "";
+          if (!lbl) lbl = norm($r.parent().text());
+          radioOpts.push(lbl);
+          if ($r.attr("checked") !== undefined || $r.is(":checked")) {
+            selectedRadioText = lbl;
+          }
+        });
+
+        const selectedChkTexts = [];
+        const chkOpts = [];
+        checkboxes.each((__, c) => {
+          const $c = $(c);
+          const id = $c.attr("id");
+          let lbl = id ? norm($q.find(`label[for="${id}"]`).text()) : "";
+          if (!lbl) lbl = norm($c.parent().text());
+          chkOpts.push(lbl);
+          if ($c.attr("checked") !== undefined || $c.is(":checked")) {
+            selectedChkTexts.push(lbl);
+          }
+        });
+
+        // 1) Moodle explicitly shows .rightanswer -> LOCK into verified cache!
+        const rightRaw = norm($q.find(".rightanswer").first().text());
+        if (rightRaw) {
+          summary.sawFeedback = true;
+          const cleaned = cleanRightAnswerText(rightRaw);
+          if (cleaned) {
+            if (radios.length > 0) {
+              const rFlats = radioOpts.map(o => toFlat(stripOpt(o)));
+              const mIdx = matchOptIndex(rFlats, cleaned);
+              storeCache(cache, qText, mIdx >= 0 ? radioOpts[mIdx] : cleaned, true);
+              summary.learnedRight++;
+              return;
+            } else if (checkboxes.length > 0) {
+              const cFlat = toFlat(cleaned);
+              const matched = chkOpts.filter(o => {
+                const of = toFlat(stripOpt(o));
+                return of && cFlat.includes(of);
+              });
+              if (matched.length > 0) {
+                storeMultiCache(cache, qText, matched, true);
+                summary.learnedRight++;
+                return;
+              }
+            }
+            storeCache(cache, qText, cleaned, true);
+            summary.learnedRight++;
+            return;
+          }
+        }
+
+        // 2) No .rightanswer text, but Moodle marked question .correct -> LOCK selected answer!
+        if (isCorrect) {
+          if (radios.length > 0 && selectedRadioText) {
+            storeCache(cache, qText, selectedRadioText, true);
+            summary.verifiedSelected++;
+          } else if (checkboxes.length > 0 && selectedChkTexts.length > 0) {
+            storeMultiCache(cache, qText, selectedChkTexts, true);
+            summary.verifiedSelected++;
+          }
+        } else if (isIncorrect) {
+          // 3) Moodle marked question .incorrect -> blacklist wrong choice so retry avoids it!
+          if (radios.length > 0 && selectedRadioText) {
+            markWrongAnswer(cache, qText, selectedRadioText);
+            summary.markedWrong++;
+          }
+        }
+      });
+
+      // If not already showall=1, follow next review page link
+      if (cur.url.includes("showall=1")) break;
+      const nextA = $('a.mod_quiz-next-nav, a[href*="review.php"][href*="page="]').filter((_, a) => /next/i.test(norm($(a).text())) || $(a).hasClass("mod_quiz-next-nav")).first();
+      if (nextA.length && nextA.attr("href")) {
+        const nu = new URL(nextA.attr("href"), cur.url).toString();
+        if (visitedUrls.has(nu)) break;
+        cur = await session.getHtml(nu).catch(() => null);
+      } else {
+        break;
+      }
+    }
+  } catch (e) {
+    log(`  [REVIEW WARN] ${e.message}`);
+  }
+  return summary;
+}
+
 // ================= SOLVE QUIZ =================
-async function solveQuiz(session, quiz, cache, stats) {
+function isNoMoreAttemptsText(txt) {
+  return /no more attempts are allowed|maximum number of attempts|quiz is closed|not allowed to attempt/i.test(txt || "");
+}
+
+async function solveQuiz(session, quiz, cache, stats, opts = {}) {
+  const { allowReattempt = false, forceAiForUnverified = false } = opts;
   const intro = await session.getHtml(quiz.href);
   let $ = intro.$;
   let url = intro.url;
+  const mainText = norm($("#region-main").text());
+
+  // Always learn from any existing review links BEFORE re-attempting!
+  const existingReviews = getReviewLinks($, url);
+  if (allowReattempt && existingReviews.length > 0) {
+    for (const rLink of existingReviews.slice(-2)) {
+      const rv = await learnFromReviewPage(session, rLink, cache);
+      if (rv.learnedRight || rv.verifiedSelected || rv.markedWrong) {
+        log(`  [LEARN] ${quiz.name}: +${rv.learnedRight} right, +${rv.verifiedSelected} verified, -${rv.markedWrong} wrong cleared`);
+      }
+    }
+    saveCache(cache);
+  }
 
   // Start or continue attempt
   let attemptPage = null;
@@ -515,28 +938,62 @@ async function solveQuiz(session, quiz, cache, stats) {
   if (contLink.length) {
     attemptPage = await session.getHtml(new URL(contLink.attr("href"), url).toString());
   } else {
+    if (isNoMoreAttemptsText(mainText)) {
+      log(`  [QUIZ BLOCKED] ${quiz.name}: No more attempts allowed.`);
+      return { attempted: false, blocked: true, grade: parseGradeInfo($), sawFeedback: false };
+    }
     const startForm = $('form[action*="startattempt.php"]').first();
-    if (!startForm.length) return;
+    if (!startForm.length) {
+      return { attempted: false, blocked: true, grade: parseGradeInfo($), sawFeedback: false };
+    }
+    if (!allowReattempt && /re-?attempt quiz/i.test(mainText)) {
+      return { attempted: false, blocked: false, grade: parseGradeInfo($), sawFeedback: false };
+    }
     const act = new URL(startForm.attr("action"), url).toString();
     const p = serializeForm($, startForm);
+    const submitBtn = startForm.find('input[name="submitbutton"], button[name="submitbutton"]').first();
+    if (submitBtn.length) p.set("submitbutton", submitBtn.val() || "Start attempt");
     if (session.sesskey && !p.get("sesskey")) p.set("sesskey", session.sesskey);
     attemptPage = await session.postForm(act, p);
+
+    // Handle optional preflight confirmation dialog after startattempt.php
+    if (attemptPage && attemptPage.$ && attemptPage.$('form[action*="startattempt.php"]').length && attemptPage.$("#responseform").length === 0) {
+      const pf = attemptPage.$('form[action*="startattempt.php"]').first();
+      const pact = new URL(pf.attr("action"), attemptPage.url).toString();
+      const pp = serializeForm(attemptPage.$, pf);
+      const pbtn = pf.find('input[name="submitbutton"], button[name="submitbutton"]').first();
+      if (pbtn.length) pp.set("submitbutton", pbtn.val() || "Start attempt");
+      if (session.sesskey && !pp.get("sesskey")) pp.set("sesskey", session.sesskey);
+      attemptPage = await session.postForm(pact, pp);
+    }
   }
 
-  for (let pageNum = 0; pageNum < 25; pageNum++) {
+  let prevSig = "";
+  const aiBatchSize = hasCloudAPI() ? 15 : 5;
+
+  // Support up to 120 quiz pages (handles 70-question 1-per-page final exams!)
+  for (let pageNum = 0; pageNum < 120; pageNum++) {
     if (!attemptPage || /summary\.php|review\.php/i.test(attemptPage.url)) break;
     $ = attemptPage.$;
     url = attemptPage.url;
     const form = $("#responseform").first();
     if (!form.length) break;
 
+    const sig = `${url}|${$('input[name="thispage"]').val() || ""}`;
+    if (sig === prevSig) break;
+    prevSig = sig;
+
     const params = serializeForm($, form);
-    const uncached = [];
-    const qs = [];
+    const radioQs = [];
+    const uncachedRadio = [];
+    const chkQs = [];
+    const uncachedChk = [];
 
     $(".que").each((_, qEl) => {
       const $q = $(qEl);
       const qText = norm($q.find(".qtext").text());
+      if (!qText) return;
+
       const radios = $q.find('input[type="radio"]');
       if (radios.length > 0) {
         const opts = [];
@@ -550,35 +1007,86 @@ async function solveQuiz(session, quiz, cache, stats) {
           opts.push(lbl);
           vals.push($r.val());
         });
-        const cachedIdx = lookupCache(cache, qText, opts);
-        const item = { q: qText, o: opts, vals, name, idx: cachedIdx };
-        qs.push(item);
-        if (cachedIdx >= 0) stats.cacheHits++;
-        else uncached.push(item);
+        const info = lookupCacheInfo(cache, qText, opts);
+        const bypassUnverified = forceAiForUnverified && hasAnyAI() && !info.verified;
+        const chosenIdx = (!bypassUnverified && info.idx >= 0) ? info.idx : -1;
+        const item = { q: qText, o: opts, vals, name, idx: chosenIdx, wrongIndices: info.wrongIndices, wasVerified: info.verified };
+        radioQs.push(item);
+        if (chosenIdx >= 0) stats.cacheHits++;
+        else uncachedRadio.push(item);
+        return;
+      }
+
+      const checkboxes = $q.find('input[type="checkbox"]').filter((__, el) => {
+        const nm = String($(el).attr("name") || "");
+        return nm && !/flagged/i.test(nm);
+      });
+      if (checkboxes.length > 0) {
+        const opts = [];
+        const names = [];
+        const vals = [];
+        checkboxes.each((__, c) => {
+          const $c = $(c);
+          const id = $c.attr("id");
+          let lbl = id ? norm($q.find(`label[for="${id}"]`).text()) : "";
+          if (!lbl) lbl = norm($c.parent().text());
+          opts.push(lbl);
+          names.push($c.attr("name"));
+          vals.push($c.val() || "1");
+        });
+        const info = lookupCacheInfo(cache, qText, opts);
+        const bypassUnverified = forceAiForUnverified && hasAnyAI() && !info.verified;
+        const chosenIdxs = (!bypassUnverified && info.idxs.length > 0) ? info.idxs : [];
+        const item = { q: qText, o: opts, names, vals, idxs: chosenIdxs };
+        chkQs.push(item);
+        if (chosenIdxs.length > 0) stats.cacheHits++;
+        else uncachedChk.push(item);
       }
     });
 
-    if (uncached.length > 0) {
-      // Batch 15 questions per Gemini call
-      for (let i = 0; i < uncached.length; i += 15) {
-        const batch = uncached.slice(i, i + 15);
+    if (uncachedRadio.length > 0) {
+      for (let i = 0; i < uncachedRadio.length; i += aiBatchSize) {
+        const batch = uncachedRadio.slice(i, i + aiBatchSize);
         try {
           const idxs = await askAI(batch);
           batch.forEach((it, bi) => {
             it.idx = idxs[bi];
-            storeCache(cache, it.q, it.o[it.idx]);
+            storeCache(cache, it.q, it.o[it.idx], false);
           });
           stats.aiCalls++;
         } catch (e) {
           log(`  [AI WARN] ${e.message}`);
-          batch.forEach(it => { it.idx = 0; });
+          batch.forEach(it => { it.idx = firstValidFallback(it); });
         }
       }
     }
 
-    for (const it of qs) {
+    if (uncachedChk.length > 0) {
+      for (let i = 0; i < uncachedChk.length; i += aiBatchSize) {
+        const batch = uncachedChk.slice(i, i + aiBatchSize);
+        try {
+          const idxsArr = await askAIMulti(batch);
+          batch.forEach((it, bi) => {
+            it.idxs = idxsArr[bi];
+            storeMultiCache(cache, it.q, it.idxs.map(idx => it.o[idx]), false);
+          });
+          stats.aiCalls++;
+        } catch (e) {
+          log(`  [AI WARN] (multi) ${e.message}`);
+          batch.forEach(it => { it.idxs = [0]; });
+        }
+      }
+    }
+
+    for (const it of radioQs) {
       if (it.name && it.idx >= 0 && it.vals[it.idx] !== undefined) {
         params.set(it.name, it.vals[it.idx]);
+      }
+    }
+    for (const it of chkQs) {
+      for (const nm of it.names) params.delete(nm);
+      for (const idx of it.idxs) {
+        if (it.names[idx]) params.set(it.names[idx], it.vals[idx]);
       }
     }
 
@@ -589,28 +1097,62 @@ async function solveQuiz(session, quiz, cache, stats) {
   }
 
   // Finish & submit on summary.php
+  let finishPage = attemptPage;
   if (attemptPage && /summary\.php/i.test(attemptPage.url)) {
     const $s = attemptPage.$;
-    const finForm = $s('form[action*="processattempt.php"]').first();
+    let finForm = $s('form[action*="processattempt.php"]').filter((_, f) => {
+      return $s(f).find('input[name="finishattempt"]').length > 0 || /submit all and finish/i.test($s(f).text());
+    }).first();
+    if (!finForm.length) finForm = $s('form[action*="processattempt.php"]').last();
     if (finForm.length) {
       const act = new URL(finForm.attr("action"), attemptPage.url).toString();
       const p = serializeForm($s, finForm);
       p.set("finishattempt", "1");
       if (session.sesskey && !p.get("sesskey")) p.set("sesskey", session.sesskey);
-      await session.postForm(act, p);
+      finishPage = await session.postForm(act, p);
       stats.quizzesDone++;
     }
   }
+
+  // Learn from review page immediately after submitting!
+  let reviewSummary = { grade: null, learnedRight: 0, verifiedSelected: 0, markedWrong: 0, sawFeedback: false };
+  if (finishPage && /\/mod\/quiz\/review\.php/i.test(finishPage.url)) {
+    reviewSummary = await learnFromReviewPage(session, finishPage, cache);
+  } else {
+    const postIntro = await session.getHtml(quiz.href).catch(() => null);
+    if (postIntro && postIntro.$) {
+      const revLinks = getReviewLinks(postIntro.$, postIntro.url);
+      if (revLinks.length > 0) {
+        reviewSummary = await learnFromReviewPage(session, revLinks[revLinks.length - 1], cache);
+      } else {
+        reviewSummary.grade = parseGradeInfo(postIntro.$);
+      }
+    }
+  }
+
+  if (reviewSummary.grade && reviewSummary.grade.score !== null) {
+    const g = reviewSummary.grade;
+    log(`  [SCORE] ${quiz.name}: ${g.score.toFixed(1)}/${g.max.toFixed(1)} (${g.percent.toFixed(1)}%) | Pass: ${g.passPercent.toFixed(0)}%`);
+  }
+  if (reviewSummary.learnedRight || reviewSummary.verifiedSelected || reviewSummary.markedWrong) {
+    log(`  [SELF-HEAL] ${quiz.name}: +${reviewSummary.learnedRight} right, +${reviewSummary.verifiedSelected} verified, -${reviewSummary.markedWrong} wrong cleared`);
+  }
+
+  saveCache(cache);
+  return { attempted: true, blocked: false, grade: reviewSummary.grade, sawFeedback: reviewSummary.sawFeedback };
 }
 
-// ================= CERTIFICATE DOWNLOADER =================
+// ================= CERTIFICATE DOWNLOADER (PDF + PNG) =================
 const safeName = (s) => String(s || "").replace(/@.*/, "").replace(/[^a-zA-Z0-9\u1200-\u137F_-]+/g, "_").replace(/^_+|_+$/g, "").slice(0, 60) || "Student";
 const courseTag = (id) => ({ "2": "Course1", "3": "Course2", "4": "Course3" }[String(id)] || `Course${id}`);
 
 async function fetchPdf(session, url, method = "GET", body = null) {
   const m = String(method || "GET").toUpperCase();
   const opts = { method: m };
-  if (body && m !== "GET" && m !== "HEAD") { opts.headers = { "Content-Type": "application/x-www-form-urlencoded" }; opts.body = body; }
+  if (body && m !== "GET" && m !== "HEAD") {
+    opts.headers = { "Content-Type": "application/x-www-form-urlencoded" };
+    opts.body = body;
+  }
   const { res, url: finalUrl } = await session.req(url, opts);
   const ct = (res.headers.get("content-type") || "").toLowerCase();
   const buf = Buffer.from(await res.arrayBuffer());
@@ -672,6 +1214,90 @@ async function downloadCert(session, href, courseId) {
   return null;
 }
 
+// ================= UNLOCK LOCKED CERTIFICATE (RETRY FINAL ASSESSMENT) =================
+async function retryLockedCertificate(session, cid, initialScan, cache, stats, results) {
+  let lastScan = initialScan;
+  let forceAiNext = false;
+
+  for (let round = 1; round <= MAX_CERT_RETRIES; round++) {
+    if (lastScan.cert.open) return lastScan.cert;
+
+    const finalQuizzes = lastScan.items.filter(it => it.isQuiz && it.isFinal);
+    const otherQuizzes = lastScan.items.filter(it => it.isQuiz && !it.isFinal && /assessment|exam|quiz/i.test(it.name));
+    const targets = finalQuizzes.length > 0 ? finalQuizzes : otherQuizzes;
+
+    if (targets.length === 0) {
+      log(`  [Course ${cid}] Cert LOCKED but no Final/Assessment quiz found to retry.`);
+      return lastScan.cert;
+    }
+
+    log(`  [Course ${cid}] Cert LOCKED -> Retry Round ${round}/${MAX_CERT_RETRIES} (${finalQuizzes.length > 0 ? "Final Assessment" : "Assessments"}: ${targets.length}${forceAiNext ? ", fresh AI mode" : ""})`);
+
+    let anyAttempted = false;
+    let sawAnyFeedback = false;
+
+    for (const q of targets) {
+      const res = await solveQuiz(session, q, cache, stats, {
+        allowReattempt: true,
+        forceAiForUnverified: forceAiNext
+      });
+      if (res.attempted) anyAttempted = true;
+      if (res.sawFeedback) sawAnyFeedback = true;
+    }
+
+    // Re-scan course to see if certificate unlocked (and finish any newly unlocked notes)
+    lastScan = await scanCourse(session, cid);
+    if (!lastScan.ok) return lastScan.cert;
+
+    if (!lastScan.cert.open) {
+      const pendingNotes = lastScan.items.filter(it => !it.done && !it.isQuiz && !it.isCert);
+      if (pendingNotes.length > 0) {
+        log(`  [Course ${cid}] Completing ${pendingNotes.length} newly unlocked note(s)...`);
+        await runPool(pendingNotes, CONCURRENCY, n => completeNote(session, n));
+        lastScan = await scanCourse(session, cid);
+      }
+    }
+
+    saveCache(cache);
+    saveStatus("running", results);
+
+    if (lastScan.cert.open) {
+      log(`  [Course ${cid}] CERTIFICATE UNLOCKED after retry round ${round}!`);
+      return lastScan.cert;
+    }
+
+    if (!anyAttempted) {
+      // If Final Assessment had no attempts left, check if a non-final graded assessment is failing
+      if (finalQuizzes.length > 0 && otherQuizzes.length > 0) {
+        log(`  [Course ${cid}] Final Assessment blocked/maxed — checking other module assessments...`);
+        for (const oq of otherQuizzes) {
+          const intro = await session.getHtml(oq.href).catch(() => null);
+          if (!intro || !intro.$) continue;
+          const g = parseGradeInfo(intro.$);
+          if (g.percent !== null && g.percent < g.passPercent) {
+            log(`  [Course ${cid}] Low score on ${oq.name} (${g.percent.toFixed(1)}%) — retrying...`);
+            await solveQuiz(session, oq, cache, stats, { allowReattempt: true, forceAiForUnverified: true });
+          }
+        }
+        lastScan = await scanCourse(session, cid);
+        if (lastScan.cert.open) {
+          log(`  [Course ${cid}] CERTIFICATE UNLOCKED after retrying module assessment!`);
+          return lastScan.cert;
+        }
+      }
+      log(`  [Course ${cid}] Stopping retry — no more quiz attempts available.`);
+      break;
+    }
+
+    // If Moodle hid per-question right/wrong feedback, use fresh AI verification on next retry
+    if (!sawAnyFeedback && hasAnyAI()) {
+      forceAiNext = true;
+    }
+  }
+
+  return lastScan.cert;
+}
+
 // ================= MAIN =================
 async function main() {
   const rawStudents = (process.env.STUDENTS || "").trim();
@@ -682,9 +1308,9 @@ async function main() {
     return { u: line, p: line };
   });
 
-  log(`Multi-API Turbo Bot started | Students: ${students.length} | Courses: ${courses.join(",")}`);
+  log(`Multi-API Turbo Bot started | Students: ${students.length} | Courses: ${courses.join(",")} | MaxCertRetries: ${MAX_CERT_RETRIES}`);
   log(`AI Config -> Gemini: ${GEMINI_KEYS.length} | Groq: ${GROQ_KEYS.length} | Cerebras: ${CEREBRAS_KEYS.length} | OpenRouter: ${OPENROUTER_KEYS.length} | Ollama: ${USE_OLLAMA ? "ON (" + OLLAMA_MODEL + ")" : "OFF"}`);
-  if (GEMINI_KEYS.length + GROQ_KEYS.length + CEREBRAS_KEYS.length + OPENROUTER_KEYS.length > 0 || USE_OLLAMA) {
+  if (hasAnyAI()) {
     try {
       const pf = await callAnyAI('Return ONLY JSON {"a":[1]}.');
       log(`API Preflight OK via ${pf.provider}!`);
@@ -712,17 +1338,17 @@ async function main() {
       for (const cid of courses) {
         const triedNotes = new Map();
         const triedQuizzes = new Set();
-        let lastCert = { found: false, open: false, href: "" };
+        let lastScan = { ok: false, items: [], cert: { found: false, open: false, href: "" } };
 
         for (let pass = 1; pass <= 6; pass++) {
           const scan = await scanCourse(session, cid);
-          if (!scan.ok) { stats.certs[cid] = "N/A"; break; }
-          lastCert = scan.cert;
+          if (!scan.ok) { stats.certs[cid] = "N/A"; lastScan = scan; break; }
+          lastScan = scan;
 
           const notes = scan.items.filter(it => !it.done && !it.isQuiz && !it.isCert && (triedNotes.get(it.href) || 0) < 2);
           const quizzes = scan.items.filter(it => !it.done && it.isQuiz && !triedQuizzes.has(it.href));
 
-          log(`  [Course ${cid}] Pass ${pass}: ${notes.length} notes | ${quizzes.length} quizzes | Cert: ${lastCert.found ? (lastCert.open ? "OPEN" : "LOCKED") : "N/A"}`);
+          log(`  [Course ${cid}] Pass ${pass}: ${notes.length} notes | ${quizzes.length} quizzes | Cert: ${lastScan.cert.found ? (lastScan.cert.open ? "OPEN" : "LOCKED") : "N/A"}`);
           if (notes.length === 0 && quizzes.length === 0) break;
 
           if (notes.length > 0) {
@@ -731,20 +1357,35 @@ async function main() {
           }
           if (quizzes.length > 0) {
             quizzes.forEach(q => triedQuizzes.add(q.href));
-            await runPool(quizzes, QUIZ_CONCURRENCY, async q => {
-              log(`  [Course ${cid}] Solving: ${q.name}`);
-              await solveQuiz(session, q, cache, stats);
-            });
+            const regularQ = quizzes.filter(q => !q.isFinal);
+            const finalQ = quizzes.filter(q => q.isFinal);
+
+            if (regularQ.length > 0) {
+              await runPool(regularQ, QUIZ_CONCURRENCY, async q => {
+                log(`  [Course ${cid}] Solving: ${q.name}`);
+                await solveQuiz(session, q, cache, stats, { allowReattempt: false });
+              });
+            }
+            for (const fq of finalQ) {
+              log(`  [Course ${cid}] Solving Final: ${fq.name}`);
+              await solveQuiz(session, fq, cache, stats, { allowReattempt: false });
+            }
           }
           saveCache(cache);
           saveStatus("running", results);
         }
 
-        if (lastCert.open) {
+        // If certificate is LOCKED, retry Final Assessment (with review learning & self-healing!)
+        let finalCert = lastScan.cert;
+        if (lastScan.ok && finalCert.found && !finalCert.open) {
+          finalCert = await retryLockedCertificate(session, cid, lastScan, cache, stats, results);
+        }
+
+        if (finalCert.open) {
           stats.certs[cid] = "OPEN";
-          await downloadCert(session, lastCert.href, cid);
-        } else {
-          stats.certs[cid] = lastCert.found ? "LOCKED" : "N/A";
+          await downloadCert(session, finalCert.href, cid);
+        } else if (lastScan.ok) {
+          stats.certs[cid] = finalCert.found ? "LOCKED" : "N/A";
         }
       }
       log(`<<< Done ${st.u} in ${((Date.now() - t0) / 1000).toFixed(1)}s | Quizzes: ${stats.quizzesDone} | CacheHits: ${stats.cacheHits} | AI Calls: ${stats.aiCalls}`);
