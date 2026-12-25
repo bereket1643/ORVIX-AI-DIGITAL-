@@ -5,7 +5,7 @@
   "runId": "51828055935",
   "runNumber": "29",
   "startedAt": "2026-12-25T18:19:56.325Z",
-  "updatedAt": "2026-12-25T18:21:29.459Z",
+  "updatedAt": "2026-12-25T18:22:14.459Z",
   "currentAccount": "motta_sec583_@gmail.com",
   "activeAccounts": [
     "motta_sec583_@gmail.com"
@@ -60,7 +60,7 @@
       "progress": 12,
       "startedAt": "2026-12-25T18:19:59.456Z",
       "endedAt": "",
-      "durationMs": 90000,
+      "durationMs": 135000,
       "quizzesDone": 0,
       "cacheHits": 0,
       "aiCalls": 0,
@@ -150,7 +150,26 @@
     "[18:21:17] [Course 2] Solving: M7 Session 2 Self-Check Quiz",
     "[18:21:18] [Course 2] Solving: Module 7 Knowledge Assessment Quiz",
     "[18:21:25]   [Module 5: Knowledge Assessment Quiz] Page 11...",
-    "[18:21:28]   [M7 Session 1 Self-check Quiz] Page 11..."
+    "[18:21:28]   [M7 Session 1 Self-check Quiz] Page 11...",
+    "[18:21:31]   [SCORE] M7 Session 1 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[18:21:31]   [SELF-HEAL] M7 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[18:21:31] [Course 2] Solving: M6 Session 1 Self Check Quiz",
+    "[18:21:32] [Course 2] Solving: M6 Session 2 Self Check Quiz",
+    "[18:21:34]   [Module 7 Knowledge Assessment Quiz] Page 11...",
+    "[18:21:39]   [Module 5: Knowledge Assessment Quiz] Page 21...",
+    "[18:21:48]   [Module 7 Knowledge Assessment Quiz] Page 21...",
+    "[18:21:49]   [SCORE] M6 Session 2 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[18:21:49]   [SELF-HEAL] M6 Session 2 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[18:21:49] [Course 2] Solving: M6 Session 3 Self Check Quiz",
+    "[18:21:52]   [Module 5: Knowledge Assessment Quiz] Page 31...",
+    "[18:21:55]   [SCORE] Module 5: Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
+    "[18:21:55]   [SELF-HEAL] Module 5: Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[18:21:55] [Course 2] Solving: Module 6 Knowledge Assessment Quiz",
+    "[18:22:00]   [SCORE] Module 7 Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
+    "[18:22:00]   [SELF-HEAL] Module 7 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[18:22:05]   [SCORE] M6 Session 3 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[18:22:05]   [SELF-HEAL] M6 Session 3 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[18:22:10]   [Module 6 Knowledge Assessment Quiz] Page 11..."
   ],
   "results": []
 }
