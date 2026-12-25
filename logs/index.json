@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T20:30:42.662Z",
+  "updatedAt": "2026-12-25T20:31:27.663Z",
   "accounts": [
     {
       "user": "motta_sec783_@gmail.com",
@@ -40,12 +40,12 @@
           "courseId": "3",
           "tag": "Course2",
           "status": "RUNNING",
-          "finalQuizName": "Module 6 Knowledge Assessment Quiz",
-          "finalScore": 14,
-          "finalMax": 30,
-          "finalPercent": 46.7,
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 16,
+          "finalMax": 70,
+          "finalPercent": 22.9,
           "passPercent": 80,
-          "retryRounds": 2,
+          "retryRounds": 3,
           "notesLeft": 0,
           "quizzesLeft": 0,
           "failReason": "",
@@ -62,11 +62,11 @@
         "2"
       ],
       "stepCount": 5,
-      "warningCount": 994,
+      "warningCount": 1003,
       "errorCount": 0,
       "runId": "51835061459",
       "runNumber": "31",
-      "updatedAt": "2026-12-25T20:30:42.662Z",
+      "updatedAt": "2026-12-25T20:31:27.663Z",
       "runsCount": 1
     },
     {
