@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T19:50:57.637Z",
+  "updatedAt": "2026-12-25T19:52:27.635Z",
   "accounts": [
     {
       "user": "motta_sec783_@gmail.com",
@@ -10,7 +10,7 @@
       "progress": 30,
       "startedAt": "2026-12-25T19:17:57.614Z",
       "endedAt": "",
-      "durationMs": 1980024,
+      "durationMs": 2070022,
       "quizzesDone": 7,
       "cacheHits": 81,
       "aiCalls": 26,
@@ -40,11 +40,11 @@
       "failReason": "",
       "failedCourses": [],
       "stepCount": 3,
-      "warningCount": 239,
+      "warningCount": 273,
       "errorCount": 0,
       "runId": "51835061459",
       "runNumber": "31",
-      "updatedAt": "2026-12-25T19:50:57.637Z",
+      "updatedAt": "2026-12-25T19:52:27.635Z",
       "runsCount": 1
     },
     {
@@ -52,8 +52,8 @@
       "file": "motta_sec1104__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 3 (Course2) • Solving 6 quiz(zes)",
-      "progress": 57,
+      "phase": "Course 4 (Course3) — Scan & Complete",
+      "progress": 67,
       "startedAt": "2026-12-25T19:17:57.609Z",
       "endedAt": "",
       "durationMs": 1537597,
@@ -61,7 +61,8 @@
       "cacheHits": 331,
       "aiCalls": 42,
       "certs": {
-        "2": "LOCKED"
+        "2": "LOCKED",
+        "3": "ERROR"
       },
       "courseDetails": {
         "2": {
@@ -85,7 +86,7 @@
         "3": {
           "courseId": "3",
           "tag": "Course2",
-          "status": "RUNNING",
+          "status": "ERROR",
           "finalQuizName": "",
           "finalScore": null,
           "finalMax": null,
@@ -94,25 +95,44 @@
           "retryRounds": 0,
           "notesLeft": 133,
           "quizzesLeft": 6,
+          "failReason": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+          "lastError": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-25T19:52:24.963Z"
+        },
+        "4": {
+          "courseId": "4",
+          "tag": "Course3",
+          "status": "RUNNING",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-25T19:43:35.208Z"
+          "updatedAt": "2026-12-25T19:52:24.966Z"
         }
       },
       "files": [],
       "error": "",
-      "failReason": "Course 2: Certificate locked and no Final Assessment quiz found to retry",
+      "failReason": "Course 2: Certificate locked and no Final Assessment quiz found to retry | Course 3: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
       "failedCourses": [
-        "2"
+        "2",
+        "3"
       ],
-      "stepCount": 4,
-      "warningCount": 333,
-      "errorCount": 0,
+      "stepCount": 5,
+      "warningCount": 337,
+      "errorCount": 1,
       "runId": "51835061459",
       "runNumber": "31",
-      "updatedAt": "2026-12-25T19:50:57.632Z",
+      "updatedAt": "2026-12-25T19:52:27.634Z",
       "runsCount": 1
     },
     {
