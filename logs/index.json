@@ -111,7 +111,7 @@
         "2": {
           "courseId": "2",
           "tag": "Course1",
-          "status": "RUNNING",
+          "status": "OPEN",
           "finalQuizName": "Final Assessment Quiz",
           "finalScore": 56,
           "finalMax": 70,
@@ -124,15 +124,18 @@
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-25T19:10:02.948Z"
+          "updatedAt": "2026-12-25T19:16:40.868Z"
         }
       },
-      "files": [],
+      "files": [
+        "certificates/motta_sec1051_Course1.pdf",
+        "certificates/motta_sec1051_Course1.png"
+      ],
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 3,
-      "warningCount": 1,
+      "stepCount": 5,
+      "warningCount": 2,
       "errorCount": 0,
       "runId": "51834075071",
       "runNumber": "30",
@@ -157,7 +160,7 @@
         "2": {
           "courseId": "2",
           "tag": "Course1",
-          "status": "RUNNING",
+          "status": "OPEN",
           "finalQuizName": "Final Assessment Quiz",
           "finalScore": 56,
           "finalMax": 70,
@@ -170,15 +173,18 @@
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-25T19:10:04.243Z"
+          "updatedAt": "2026-12-25T19:16:22.419Z"
         }
       },
-      "files": [],
+      "files": [
+        "certificates/motta_sec624_Course1.pdf",
+        "certificates/motta_sec624_Course1.png"
+      ],
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 3,
-      "warningCount": 1,
+      "stepCount": 5,
+      "warningCount": 2,
       "errorCount": 0,
       "runId": "51834075071",
       "runNumber": "30",
