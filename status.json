@@ -4,8 +4,8 @@
   "runId": "51731758169",
   "runNumber": "16",
   "startedAt": "2026-12-25T05:27:35.881Z",
-  "updatedAt": "2026-12-25T05:50:33.711Z",
-  "currentAccount": "motta_sec1042_@gmail.com",
+  "updatedAt": "2026-12-25T05:50:35.084Z",
+  "currentAccount": "",
   "startup": {
     "id": "startup",
     "name": "Set up & AI Preflight",
@@ -41,10 +41,10 @@
       "user": "motta_sec1042_@gmail.com",
       "file": "motta_sec1042__gmail_com.json",
       "fullName": "",
-      "status": "running",
+      "status": "warning",
       "startedAt": "2026-12-25T05:27:41.379Z",
-      "endedAt": "",
-      "durationMs": 1372330,
+      "endedAt": "2026-12-25T05:50:35.082Z",
+      "durationMs": 1373703,
       "quizzesDone": 0,
       "cacheHits": 0,
       "aiCalls": 0,
@@ -55,7 +55,7 @@
       },
       "files": [],
       "error": "",
-      "stepCount": 6,
+      "stepCount": 7,
       "warningCount": 130,
       "errorCount": 1,
       "runId": "51731758169",
@@ -63,8 +63,6 @@
     }
   ],
   "logs": [
-    "[05:30:14]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/4) in 1.2s...",
-    "[05:30:14]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/4) in 1.2s...",
     "[05:30:17] [Course 2] Solving: M2 Session 4 Self-check Quiz",
     "[05:30:19] [Course 2] Solving: M2 Session 5 Self-check Quiz",
     "[05:30:20] [Course 2] Solving: Module Two Knowledge Assesment Quiz",
@@ -242,7 +240,25 @@
     "[05:49:53]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/4) in 1.2s...",
     "[05:50:05]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/4) in 2.4s...",
     "[05:50:18]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (3/4) in 4.8s...",
-    "[05:50:33]   [CERT WARN] fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)"
+    "[05:50:33]   [CERT WARN] fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+    "[05:50:35] <<< Done motta_sec1042_@gmail.com in 22m 54s | Quizzes: 0 | CacheHits: 0 | AI Calls: 0",
+    "[05:50:35] Certificates: Course 2=OPEN | Course 3=ERROR | Course 4=OPEN"
   ],
-  "results": []
+  "results": [
+    {
+      "user": "motta_sec1042_@gmail.com",
+      "fullName": "",
+      "quizzesDone": 0,
+      "cacheHits": 0,
+      "aiCalls": 0,
+      "certs": {
+        "2": "OPEN",
+        "3": "ERROR",
+        "4": "OPEN"
+      },
+      "files": [],
+      "durationMs": 1373703,
+      "file": "motta_sec1042__gmail_com.json"
+    }
+  ]
 }
