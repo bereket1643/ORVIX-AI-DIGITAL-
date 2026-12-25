@@ -5,7 +5,7 @@
   "runId": "51837234361",
   "runNumber": "33",
   "startedAt": "2026-12-25T19:35:41.820Z",
-  "updatedAt": "2026-12-25T19:41:01.401Z",
+  "updatedAt": "2026-12-25T19:41:46.401Z",
   "currentAccount": "motta_sec848_@gmail.com",
   "activeAccounts": [
     "motta_sec848_@gmail.com"
@@ -65,7 +65,7 @@
       "progress": 30,
       "startedAt": "2026-12-25T19:35:46.393Z",
       "endedAt": "",
-      "durationMs": 315005,
+      "durationMs": 360005,
       "quizzesDone": 0,
       "cacheHits": 0,
       "aiCalls": 0,
@@ -80,7 +80,7 @@
           "finalMax": 10,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 3,
+          "retryRounds": 2,
           "notesLeft": 0,
           "quizzesLeft": 0,
           "failReason": "",
@@ -146,7 +146,12 @@
     "[19:40:28]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
     "[19:40:45]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
     "[19:40:45]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
-    "[19:40:57]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s..."
+    "[19:40:57]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
+    "[19:41:11]   [Course 2] Cert LOCKED -> Retry Round 2/4 (Assessments: 2)",
+    "[19:41:14]   [LEARN] M1 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared",
+    "[19:41:25]   [M1 Session 1 Self Check Quiz] Page 11...",
+    "[19:41:28]   [SCORE] M1 Session 1 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[19:41:28]   [SELF-HEAL] M1 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared"
   ],
   "results": []
 }
