@@ -8,8 +8,7 @@
   "updatedAt": "2026-12-25T19:26:12.619Z",
   "currentAccount": "motta_sec1104_@gmail.com",
   "activeAccounts": [
-    "motta_sec1104_@gmail.com",
-    "motta_sec783_@gmail.com"
+    "motta_sec285_@gmail.com"
   ],
   "startup": {
     "id": "startup",
@@ -106,9 +105,9 @@
       "file": "motta_sec783__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 2 (Course1) — Retry Final Assessment",
+      "phase": "Course 2 (Course1) • Reading 121 note(s)",
       "progress": 30,
-      "startedAt": "2026-12-25T19:17:57.614Z",
+      "startedAt": "2026-12-25T19:25:16.970Z",
       "endedAt": "",
       "durationMs": 495004,
       "quizzesDone": 7,
@@ -120,19 +119,19 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "Module 1 Knowledge Assessment Quiz",
-          "finalScore": 30,
-          "finalMax": 30,
-          "finalPercent": 100,
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 56,
+          "finalMax": 70,
+          "finalPercent": 80,
           "passPercent": 80,
-          "retryRounds": 1,
-          "notesLeft": 0,
-          "quizzesLeft": 1,
+          "retryRounds": 0,
+          "notesLeft": 121,
+          "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-25T19:18:12.628Z"
+          "updatedAt": "2026-12-25T19:25:21.530Z"
         }
       },
       "files": [],
@@ -142,8 +141,8 @@
       "stepCount": 3,
       "warningCount": 43,
       "errorCount": 0,
-      "runId": "51835061459",
-      "runNumber": "31"
+      "runId": "51835903265",
+      "runNumber": "32"
     }
   ],
   "logs": [
