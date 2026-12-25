@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-25T19:26:12.618Z",
+  "updatedAt": "2026-12-25T19:26:57.618Z",
   "accounts": [
     {
-      "user": "motta_sec285_@gmail.com",
-      "file": "motta_sec285__gmail_com.json",
+      "user": "motta_sec783_@gmail.com",
+      "file": "motta_sec783__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 2 (Course1) • Reading 121 note(s)",
+      "phase": "Course 2 (Course1) — Retry Final Assessment",
       "progress": 30,
-      "startedAt": "2026-12-25T19:25:16.970Z",
+      "startedAt": "2026-12-25T19:17:57.614Z",
       "endedAt": "",
-      "durationMs": 495004,
+      "durationMs": 540004,
       "quizzesDone": 7,
       "cacheHits": 81,
       "aiCalls": 26,
@@ -20,19 +20,19 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "Final Assessment Quiz",
-          "finalScore": 56,
-          "finalMax": 70,
-          "finalPercent": 80,
+          "finalQuizName": "Module 1 Knowledge Assessment Quiz",
+          "finalScore": 30,
+          "finalMax": 30,
+          "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 0,
-          "notesLeft": 121,
-          "quizzesLeft": 0,
+          "retryRounds": 2,
+          "notesLeft": 0,
+          "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-25T19:25:21.530Z"
+          "updatedAt": "2026-12-25T19:18:12.628Z"
         }
       },
       "files": [],
@@ -44,7 +44,7 @@
       "errorCount": 0,
       "runId": "51835061459",
       "runNumber": "31",
-      "updatedAt": "2026-12-25T19:26:12.618Z",
+      "updatedAt": "2026-12-25T19:26:57.618Z",
       "runsCount": 1
     },
     {
@@ -56,7 +56,7 @@
       "progress": 30,
       "startedAt": "2026-12-25T19:17:57.609Z",
       "endedAt": "",
-      "durationMs": 495008,
+      "durationMs": 540008,
       "quizzesDone": 7,
       "cacheHits": 72,
       "aiCalls": 35,
@@ -90,7 +90,7 @@
       "errorCount": 0,
       "runId": "51835061459",
       "runNumber": "31",
-      "updatedAt": "2026-12-25T19:26:12.616Z",
+      "updatedAt": "2026-12-25T19:26:57.616Z",
       "runsCount": 1
     },
     {
@@ -136,7 +136,7 @@
       "errorCount": 0,
       "runId": "51834075071",
       "runNumber": "30",
-      "updatedAt": "2026-12-25T19:22:43.109Z",
+      "updatedAt": "2026-12-25T19:15:13.089Z",
       "runsCount": 1
     },
     {
@@ -144,17 +144,15 @@
       "file": "motta_sec624__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 3 (Course2) • Solving 1 quiz(zes)",
-      "progress": 57,
+      "phase": "Course 2 (Course1) — Retry Final Assessment",
+      "progress": 30,
       "startedAt": "2026-12-25T19:09:58.085Z",
       "endedAt": "",
-      "durationMs": 384331,
-      "quizzesDone": 12,
-      "cacheHits": 109,
-      "aiCalls": 114,
-      "certs": {
-        "2": "OPEN"
-      },
+      "durationMs": 315003,
+      "quizzesDone": 6,
+      "cacheHits": 89,
+      "aiCalls": 32,
+      "certs": {},
       "courseDetails": {
         "2": {
           "courseId": "2",
@@ -166,24 +164,6 @@
           "finalPercent": 80,
           "passPercent": 80,
           "retryRounds": 1,
-          "notesLeft": 0,
-          "quizzesLeft": 1,
-          "failReason": "",
-          "lastError": "",
-          "pdf": "certificates/motta_sec624_Course1.pdf",
-          "png": "certificates/motta_sec624_Course1.png",
-          "updatedAt": "2026-12-25T19:16:22.416Z"
-        },
-        "3": {
-          "courseId": "3",
-          "tag": "Course2",
-          "status": "RUNNING",
-          "finalQuizName": "Final Assessment Quiz",
-          "finalScore": 68,
-          "finalMax": 70,
-          "finalPercent": 97.1,
-          "passPercent": 80,
-          "retryRounds": 0,
           "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
@@ -202,7 +182,7 @@
       "errorCount": 0,
       "runId": "51834075071",
       "runNumber": "30",
-      "updatedAt": "2026-12-25T19:22:43.107Z",
+      "updatedAt": "2026-12-25T19:15:13.087Z",
       "runsCount": 1
     },
     {
