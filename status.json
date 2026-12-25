@@ -1,10 +1,10 @@
 {
-  "state": "running",
+  "state": "completed",
   "version": "v2.6-actions-logs",
   "runId": "51765965091",
   "runNumber": "23",
   "startedAt": "2026-12-25T09:52:52.768Z",
-  "updatedAt": "2026-12-25T10:26:03.294Z",
+  "updatedAt": "2026-12-25T10:26:04.714Z",
   "currentAccount": "",
   "startup": {
     "id": "startup",
