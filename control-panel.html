@@ -49,7 +49,10 @@
   .btn-sec:hover { background: #30363d; }
   .btn-blue { background: var(--accent-bg); color: #fff; }
   .btn-warn { background: #9e6a03; color: #fff; }
-  .msg { font-size: 0.81rem; color: var(--accent); }
+  .msg { font-size: 0.81rem; color: var(--accent); word-break: break-word; }
+  .msg.ok { color: var(--green); }
+  .msg.err { color: var(--red); }
+  .msg a { color: var(--accent); text-decoration: underline; font-weight: 600; }
   .switch-box { display: flex; align-items: center; gap: 10px; background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 10px 12px; margin-bottom: 10px; }
   .switch-box input[type="checkbox"] { width: 18px; height: 18px; accent-color: var(--purple); cursor: pointer; }
   .badge { display: inline-flex; align-items: center; gap: 4px; padding: 2px 7px; border-radius: 999px; font-size: 0.71rem; font-weight: 600; background: var(--bg); border: 1px solid var(--border); color: var(--muted); }
@@ -508,9 +511,11 @@ async function startBot() {
   const token = $("token").value.trim();
   const students = formatStudents($("students").value);
   const courses = $("courses").value.trim() || "2,3,4";
-  if (!owner || !repo || !token) return ($("runMsg").textContent = "Fill GitHub Username, Repo, and PAT first!");
-  if (!students) return ($("runMsg").textContent = "Enter at least one student!");
-  $("runMsg").textContent = "Starting GitHub Actions...";
+  const msgEl = $("runMsg");
+  if (!owner || !repo || !token) { msgEl.className = "msg err"; msgEl.textContent = "Fill GitHub Username, Repo, and PAT first!"; return; }
+  if (!students) { msgEl.className = "msg err"; msgEl.textContent = "Enter at least one student!"; return; }
+  msgEl.className = "msg";
+  msgEl.textContent = "Starting GitHub Actions...";
   try {
     const res = await fetch(`https://api.github.com/repos/${owner}/${repo}/actions/workflows/run-bot.yml/dispatches`, {
       method: "POST",
@@ -528,14 +533,39 @@ async function startBot() {
         }
       })
     });
-    if (res.status === 204) {
-      $("runMsg").textContent = "Started! Live logs will appear in ~15–25s.";
+    if (res.ok) {
+      msgEl.className = "msg ok";
+      let runId = "";
+      let htmlUrl = "";
+      if (res.status !== 204) {
+        const txt = await res.text().catch(() => "");
+        try {
+          const data = txt ? JSON.parse(txt) : null;
+          if (data && data.workflow_run_id) runId = String(data.workflow_run_id);
+          if (data && typeof data.html_url === "string" && /^https:\/\//i.test(data.html_url)) {
+            htmlUrl = data.html_url;
+          }
+        } catch (_) {}
+      }
+      if (!htmlUrl && runId) {
+        htmlUrl = `https://github.com/${encodeURIComponent(owner)}/${encodeURIComponent(repo)}/actions/runs/${encodeURIComponent(runId)}`;
+      }
+      if (runId && htmlUrl) {
+        msgEl.innerHTML = `✅ Started! Run ID <b>${escHtml(runId)}</b> • Live logs in ~15–25s • <a href="${escHtml(htmlUrl)}" target="_blank" rel="noopener">Open Run ↗</a>`;
+      } else if (runId) {
+        msgEl.textContent = `✅ Started! Run ID ${runId} — Live logs will appear in ~15–25s.`;
+      } else {
+        msgEl.textContent = "✅ Started! Live logs will appear in ~15–25s.";
+      }
+      if (STATE.activeTab === "ghruns") setTimeout(loadGhRuns, 2500);
     } else {
-      const txt = await res.text();
-      $("runMsg").textContent = `Error ${res.status}: ${txt.slice(0, 140)}`;
+      const txt = await res.text().catch(() => "");
+      msgEl.className = "msg err";
+      msgEl.textContent = `Error ${res.status}: ${txt.slice(0, 180)}`;
     }
   } catch (e) {
-    $("runMsg").textContent = "Network error: " + e.message;
+    msgEl.className = "msg err";
+    msgEl.textContent = "Network error: " + e.message;
   }
 }
 
@@ -964,8 +994,9 @@ function copyCurrentLog() {
   const txt = buildPlainTextLog(getCurrentRecord());
   if (!txt) return;
   navigator.clipboard?.writeText(txt).then(() => {
+    $("runMsg").className = "msg ok";
     $("runMsg").textContent = "Copied log to clipboard!";
-    setTimeout(() => ($("runMsg").textContent = ""), 2000);
+    setTimeout(() => { $("runMsg").className = "msg"; $("runMsg").textContent = ""; }, 2000);
   }).catch(() => {});
 }
 
