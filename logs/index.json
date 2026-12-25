@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-25T20:38:57.669Z",
+  "updatedAt": "2026-12-25T20:39:42.668Z",
   "accounts": [
     {
       "user": "motta_sec783_@gmail.com",
       "file": "motta_sec783__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 4 (Course3) • Solving 6 quiz(zes)",
+      "phase": "Course 4 (Course3) • Reading 94 note(s)",
       "progress": 85,
       "startedAt": "2026-12-25T19:17:57.614Z",
       "endedAt": "",
@@ -66,7 +66,7 @@
           "passPercent": 80,
           "retryRounds": 0,
           "notesLeft": 94,
-          "quizzesLeft": 6,
+          "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
           "pdf": "",
@@ -82,11 +82,11 @@
         "3"
       ],
       "stepCount": 6,
-      "warningCount": 1119,
+      "warningCount": 1129,
       "errorCount": 0,
       "runId": "51835061459",
       "runNumber": "31",
-      "updatedAt": "2026-12-25T20:38:57.669Z",
+      "updatedAt": "2026-12-25T20:39:42.668Z",
       "runsCount": 1
     },
     {
