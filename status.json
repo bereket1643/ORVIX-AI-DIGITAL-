@@ -66,10 +66,10 @@
       "progress": 67,
       "startedAt": "2026-12-25T19:17:57.609Z",
       "endedAt": "",
-      "durationMs": 1537597,
-      "quizzesDone": 26,
-      "cacheHits": 331,
-      "aiCalls": 42,
+      "durationMs": 1080014,
+      "quizzesDone": 3,
+      "cacheHits": 34,
+      "aiCalls": 14,
       "certs": {
         "2": "LOCKED",
         "3": "ERROR"
