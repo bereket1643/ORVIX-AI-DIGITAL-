@@ -1,6 +1,52 @@
 {
-  "updatedAt": "2026-12-25T18:17:39.604Z",
+  "updatedAt": "2026-12-25T18:20:44.456Z",
   "accounts": [
+    {
+      "user": "motta_sec583_@gmail.com",
+      "file": "motta_sec583__gmail_com.json",
+      "fullName": "",
+      "status": "running",
+      "phase": "Course 2 (Course1) • Solving 29 quiz(zes)",
+      "progress": 12,
+      "startedAt": "2026-12-25T18:19:59.456Z",
+      "endedAt": "",
+      "durationMs": 45001,
+      "quizzesDone": 0,
+      "cacheHits": 0,
+      "aiCalls": 0,
+      "certs": {},
+      "courseDetails": {
+        "2": {
+          "courseId": "2",
+          "tag": "Course1",
+          "status": "RUNNING",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 121,
+          "quizzesLeft": 30,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-25T18:20:03.498Z"
+        }
+      },
+      "files": [],
+      "error": "",
+      "failReason": "",
+      "failedCourses": [],
+      "stepCount": 2,
+      "warningCount": 1,
+      "errorCount": 0,
+      "runId": "51828055935",
+      "runNumber": "29",
+      "updatedAt": "2026-12-25T18:20:44.456Z",
+      "runsCount": 1
+    },
     {
       "user": "motta_sec683_@gmail.com",
       "file": "motta_sec683__gmail_com.json",
