@@ -4,7 +4,7 @@
   "runId": "51753951453",
   "runNumber": "22",
   "startedAt": "2026-12-25T08:18:52.657Z",
-  "updatedAt": "2026-12-25T08:25:14.163Z",
+  "updatedAt": "2026-12-25T08:26:44.237Z",
   "currentAccount": "",
   "startup": {
     "id": "startup",
@@ -68,19 +68,19 @@
       "user": "motta_sec353_@gmail.com",
       "file": "motta_sec353__gmail_com.json",
       "fullName": "",
-      "status": "queued",
-      "startedAt": "",
-      "endedAt": "",
-      "durationMs": 0,
+      "status": "error",
+      "startedAt": "2026-12-25T08:25:15.418Z",
+      "endedAt": "2026-12-25T08:26:44.231Z",
+      "durationMs": 88813,
       "quizzesDone": 0,
       "cacheHits": 0,
       "aiCalls": 0,
       "certs": {},
       "files": [],
-      "error": "",
-      "stepCount": 0,
-      "warningCount": 0,
-      "errorCount": 0,
+      "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+      "stepCount": 1,
+      "warningCount": 6,
+      "errorCount": 1,
       "runId": "51753951453",
       "runNumber": "22"
     },
@@ -246,7 +246,15 @@
     "[08:25:14] [COURSE 4 ERROR] fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
     "[08:25:14] <<< Done motta_sec361_@gmail.com in 6m 15s | Quizzes: 0 | CacheHits: 0 | AI Calls: 0",
     "[08:25:14] Certificates: Course 2=OPEN | Course 3=OPEN | Course 4=ERROR",
-    "[08:25:14] Saved files: certificates/motta_sec361_Course1.pdf, certificates/motta_sec361_Course1.png"
+    "[08:25:14] Saved files: certificates/motta_sec361_Course1.pdf, certificates/motta_sec361_Course1.png",
+    "[08:25:15] Starting student: motta_sec353_@gmail.com",
+    "[08:25:25]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/4) in 1.2s...",
+    "[08:25:38]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/4) in 1.2s...",
+    "[08:25:50]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/4) in 2.4s...",
+    "[08:26:04]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/4) in 1.2s...",
+    "[08:26:16]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/4) in 2.4s...",
+    "[08:26:28]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (3/4) in 4.8s...",
+    "[08:26:44] [ERROR] motta_sec353_@gmail.com: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)"
   ],
   "results": [
     {
@@ -266,6 +274,18 @@
       ],
       "durationMs": 375416,
       "file": "motta_sec361__gmail_com.json"
+    },
+    {
+      "user": "motta_sec353_@gmail.com",
+      "fullName": "",
+      "quizzesDone": 0,
+      "cacheHits": 0,
+      "aiCalls": 0,
+      "certs": {},
+      "files": [],
+      "durationMs": 88813,
+      "file": "motta_sec353__gmail_com.json",
+      "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)"
     }
   ]
 }
