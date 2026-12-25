@@ -5,7 +5,7 @@
   "runId": "51834075071",
   "runNumber": "30",
   "startedAt": "2026-12-25T19:09:54.106Z",
-  "updatedAt": "2026-12-25T19:43:43.119Z",
+  "updatedAt": "2026-12-25T19:44:28.120Z",
   "currentAccount": "motta_sec1051_@gmail.com",
   "activeAccounts": [
     "motta_sec1051_@gmail.com"
@@ -237,20 +237,6 @@
     }
   ],
   "logs": [
-    "[19:29:20] [motta_sec1051_]   [SELF-HEAL] M1 Session 2 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[19:29:21] [motta_sec1051_]   [LEARN] M1-Session 3 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[19:29:31] [motta_sec1051_]   [M1-Session 3 Self Check 1 Quiz] Page 11...",
-    "[19:29:33] [motta_sec1051_]   [SCORE] M1-Session 3 Self Check 1 Quiz: 9.0/10.0 (90.0%) | Pass: 80%",
-    "[19:29:33] [motta_sec1051_]   [SELF-HEAL] M1-Session 3 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[19:29:34] [motta_sec1051_]   [LEARN] Module 1 Knowledge Assessment Question Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[19:29:45] [motta_sec1051_]   [Module 1 Knowledge Assessment Question Quiz] Page 11...",
-    "[19:29:54] [motta_sec1051_]   [Module 1 Knowledge Assessment Question Quiz] Page 21...",
-    "[19:30:03] [motta_sec1051_]   [Module 1 Knowledge Assessment Question Quiz] Page 31...",
-    "[19:30:05] [motta_sec1051_]   [SCORE] Module 1 Knowledge Assessment Question Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
-    "[19:30:05] [motta_sec1051_]   [SELF-HEAL] Module 1 Knowledge Assessment Question Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[19:30:07] [motta_sec1051_]   [LEARN] M2-Session 1 Self Check1 Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[19:30:07] [motta_sec1051_]   [LEARN] M2-Session 1 Self Check1 Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[19:30:19] [motta_sec1051_]   [M2-Session 1 Self Check1 Quiz] Page 11...",
     "[19:30:21] [motta_sec1051_]   [SCORE] M2-Session 1 Self Check1 Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
     "[19:30:21] [motta_sec1051_]   [SELF-HEAL] M2-Session 1 Self Check1 Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[19:30:22] [motta_sec1051_]   [LEARN] M2-Session 2 Self check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
@@ -436,7 +422,21 @@
     "[19:43:38] [motta_sec1051_]   [SCORE] Module 4 Knowledge Assessment Questions Quiz: 25.0/30.0 (83.3%) | Pass: 80%",
     "[19:43:38] [motta_sec1051_]   [SELF-HEAL] Module 4 Knowledge Assessment Questions Quiz: +25 right, +0 verified, -5 wrong cleared",
     "[19:43:39] [motta_sec1051_]   [LEARN] M5-Session 1 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[19:43:40] [motta_sec1051_]   [LEARN] M5-Session 1 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared"
+    "[19:43:40] [motta_sec1051_]   [LEARN] M5-Session 1 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[19:43:52] [motta_sec1051_]   [M5-Session 1 Self Check 1 Quiz] Page 11...",
+    "[19:43:53] [motta_sec1051_]   [SCORE] M5-Session 1 Self Check 1 Quiz: 8.0/10.0 (80.0%) | Pass: 80%",
+    "[19:43:53] [motta_sec1051_]   [SELF-HEAL] M5-Session 1 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[19:43:54] [motta_sec1051_]   [LEARN] M5-Session 2 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[19:43:55] [motta_sec1051_]   [LEARN] M5-Session 2 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[19:44:05] [motta_sec1051_]   [M5-Session 2 Self Check 1 Quiz] Page 11...",
+    "[19:44:07] [motta_sec1051_]   [SCORE] M5-Session 2 Self Check 1 Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[19:44:07] [motta_sec1051_]   [SELF-HEAL] M5-Session 2 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[19:44:08] [motta_sec1051_]   [LEARN] M5-Session 3 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[19:44:21] [motta_sec1051_]   [M5-Session 3 Self Check 1 Quiz] Page 11...",
+    "[19:44:23] [motta_sec1051_]   [SCORE] M5-Session 3 Self Check 1 Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[19:44:23] [motta_sec1051_]   [SELF-HEAL] M5-Session 3 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[19:44:24] [motta_sec1051_]   [LEARN] Module 5 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[19:44:26] [motta_sec1051_]   [LEARN] Module 5 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared"
   ],
   "results": [
     {
