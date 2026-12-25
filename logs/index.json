@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T19:42:31.399Z",
+  "updatedAt": "2026-12-25T19:43:16.399Z",
   "accounts": [
     {
       "user": "motta_sec848_@gmail.com",
@@ -10,7 +10,7 @@
       "progress": 30,
       "startedAt": "2026-12-25T19:35:46.393Z",
       "endedAt": "",
-      "durationMs": 405006,
+      "durationMs": 450006,
       "quizzesDone": 0,
       "cacheHits": 0,
       "aiCalls": 0,
@@ -33,7 +33,7 @@
           "notesLeft": 0,
           "quizzesLeft": 0,
           "failReason": "",
-          "lastError": "",
+          "lastError": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
           "pdf": "",
           "png": "",
           "updatedAt": "2026-12-25T19:36:15.420Z"
@@ -84,11 +84,11 @@
         "4"
       ],
       "stepCount": 3,
-      "warningCount": 30,
+      "warningCount": 34,
       "errorCount": 0,
       "runId": "51837234361",
       "runNumber": "33",
-      "updatedAt": "2026-12-25T19:42:31.399Z",
+      "updatedAt": "2026-12-25T19:43:16.399Z",
       "runsCount": 2
     },
     {
@@ -134,7 +134,7 @@
       "errorCount": 0,
       "runId": "51834075071",
       "runNumber": "30",
-      "updatedAt": "2026-12-25T19:15:13.089Z",
+      "updatedAt": "2026-12-25T19:33:58.111Z",
       "runsCount": 1
     },
     {
