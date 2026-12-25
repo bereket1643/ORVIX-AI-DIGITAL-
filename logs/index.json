@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T19:11:28.088Z",
+  "updatedAt": "2026-12-25T19:12:13.088Z",
   "accounts": [
     {
       "user": "motta_sec1051_@gmail.com",
@@ -10,9 +10,9 @@
       "progress": 30,
       "startedAt": "2026-12-25T19:09:58.089Z",
       "endedAt": "",
-      "durationMs": 90000,
-      "quizzesDone": 1,
-      "cacheHits": 10,
+      "durationMs": 134999,
+      "quizzesDone": 3,
+      "cacheHits": 50,
       "aiCalls": 0,
       "certs": {},
       "courseDetails": {
@@ -26,7 +26,7 @@
           "finalPercent": null,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 121,
+          "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
@@ -44,7 +44,7 @@
       "errorCount": 0,
       "runId": "51834075071",
       "runNumber": "30",
-      "updatedAt": "2026-12-25T19:11:28.088Z",
+      "updatedAt": "2026-12-25T19:12:13.088Z",
       "runsCount": 1
     },
     {
@@ -56,9 +56,9 @@
       "progress": 30,
       "startedAt": "2026-12-25T19:09:58.085Z",
       "endedAt": "",
-      "durationMs": 90003,
-      "quizzesDone": 1,
-      "cacheHits": 10,
+      "durationMs": 135002,
+      "quizzesDone": 3,
+      "cacheHits": 50,
       "aiCalls": 0,
       "certs": {},
       "courseDetails": {
@@ -72,7 +72,7 @@
           "finalPercent": null,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 121,
+          "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
@@ -90,7 +90,7 @@
       "errorCount": 0,
       "runId": "51834075071",
       "runNumber": "30",
-      "updatedAt": "2026-12-25T19:11:28.087Z",
+      "updatedAt": "2026-12-25T19:12:13.086Z",
       "runsCount": 1
     },
     {
