@@ -99,16 +99,12 @@
       "phase": "Send to Telegram",
       "progress": 100,
       "startedAt": "2026-12-25T19:09:58.085Z",
-      "endedAt": "2026-12-25T19:24:04.377Z",
-      "durationMs": 846292,
-      "quizzesDone": 13,
-      "cacheHits": 109,
-      "aiCalls": 124,
-      "certs": {
-        "2": "OPEN",
-        "3": "OPEN",
-        "4": "OPEN"
-      },
+      "endedAt": "",
+      "durationMs": 315003,
+      "quizzesDone": 6,
+      "cacheHits": 89,
+      "aiCalls": 32,
+      "certs": {},
       "courseDetails": {
         "2": {
           "courseId": "2",
@@ -181,7 +177,7 @@
       "errorCount": 0,
       "runId": "51834075071",
       "runNumber": "30",
-      "updatedAt": "2026-12-25T19:24:04.377Z",
+      "updatedAt": "2026-12-25T19:15:13.087Z",
       "runsCount": 1
     },
     {
