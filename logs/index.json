@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T19:59:46.459Z",
+  "updatedAt": "2026-12-25T20:00:31.459Z",
   "accounts": [
     {
       "user": "motta_sec848_@gmail.com",
@@ -10,14 +10,14 @@
       "progress": 85,
       "startedAt": "2026-12-25T19:35:46.393Z",
       "endedAt": "",
-      "durationMs": 1440067,
+      "durationMs": 1485067,
       "quizzesDone": 3,
       "cacheHits": 35,
       "aiCalls": 14,
       "certs": {
-        "2": "LOCKED",
+        "2": "ERROR",
         "3": "ERROR",
-        "4": "ERROR"
+        "4": "LOCKED"
       },
       "courseDetails": {
         "2": {
@@ -54,12 +54,12 @@
           "lastError": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-25T19:52:24.963Z"
+          "updatedAt": "2026-12-25T19:52:52.143Z"
         },
         "4": {
           "courseId": "4",
           "tag": "Course3",
-          "status": "ERROR",
+          "status": "RUNNING",
           "finalQuizName": "",
           "finalScore": null,
           "finalMax": null,
@@ -72,23 +72,23 @@
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-25T19:54:19.083Z"
+          "updatedAt": "2026-12-25T19:52:52.147Z"
         }
       },
       "files": [],
       "error": "",
-      "failReason": "Course 2: Certificate locked and no Final Assessment quiz found to retry | Course 3: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed) | Course 4: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+      "failReason": "Course 2: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed) | Course 3: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
       "failedCourses": [
         "2",
         "3",
         "4"
       ],
       "stepCount": 5,
-      "warningCount": 163,
+      "warningCount": 166,
       "errorCount": 2,
       "runId": "51837234361",
       "runNumber": "33",
-      "updatedAt": "2026-12-25T19:59:46.459Z",
+      "updatedAt": "2026-12-25T20:00:31.459Z",
       "runsCount": 2
     },
     {
@@ -134,7 +134,7 @@
       "errorCount": 0,
       "runId": "51834075071",
       "runNumber": "30",
-      "updatedAt": "2026-12-25T19:15:13.089Z",
+      "updatedAt": "2026-12-25T19:33:58.111Z",
       "runsCount": 1
     },
     {
