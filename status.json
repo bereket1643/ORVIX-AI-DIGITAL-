@@ -1,71 +1,72 @@
 {
-  "state": "completed",
+  "state": "running",
   "version": "v3.1-fast-nofreeze",
   "parallel": 2,
   "runId": "51835061459",
   "runNumber": "31",
   "startedAt": "2026-12-25T19:17:54.716Z",
-  "updatedAt": "2026-12-25T19:29:12.621Z",
+  "updatedAt": "2026-12-25T19:30:42.622Z",
   "currentAccount": "motta_sec1104_@gmail.com",
   "activeAccounts": [
-    "motta_sec1051_@gmail.com"
+    "motta_sec1104_@gmail.com",
+    "motta_sec783_@gmail.com"
   ],
   "startup": {
     "id": "startup",
     "name": "Set up & AI Preflight",
-    "status": "success",
-    "startedAt": "2026-12-25T19:09:54.106Z",
-    "endedAt": "2026-12-25T19:09:56.546Z",
-    "durationMs": 2440,
+    "status": "warning",
+    "startedAt": "2026-12-25T19:17:54.716Z",
+    "endedAt": "2026-12-25T19:17:55.041Z",
+    "durationMs": 325,
     "lines": [
       {
-        "ts": "19:09:54",
+        "ts": "19:17:54",
         "level": "info",
         "text": "Multi-API Turbo Bot v3.1-fast-nofreeze | Students: 2 | Parallel Accounts: x2 | Courses: 2,3,4"
       },
       {
-        "ts": "19:09:54",
+        "ts": "19:17:54",
         "level": "info",
         "text": "Per-Account Concurrency: 7 notes / 3 quizzes | MaxCertRetries: 4"
       },
       {
-        "ts": "19:09:54",
+        "ts": "19:17:54",
         "level": "info",
         "text": "AI Config -> Gemini: 1 | Groq: 0 | Cerebras: 0 | OpenRouter: 0 | Ollama: ON (qwen2.5:1.5b)"
       },
       {
-        "ts": "19:09:54",
+        "ts": "19:17:54",
         "level": "info",
         "text": "Telegram Notifier: ON"
       },
       {
-        "ts": "19:09:54",
+        "ts": "19:17:54",
         "level": "ok",
         "text": "Ollama online at http://127.0.0.1:11434 | Models: qwen2.5:1.5b"
       },
       {
-        "ts": "19:09:56",
-        "level": "ok",
-        "text": "AI Preflight OK via Ollama(qwen2.5:1.5b)!"
+        "ts": "19:17:55",
+        "level": "warn",
+        "text": "[AI PREFLIGHT WARN] Gemini failed: Gemini gemini-2.0-flash 404 | Ollama HTTP 404"
       },
       {
-        "ts": "19:09:56",
+        "ts": "19:17:55",
         "level": "info",
-        "text": "Loaded 308 cached answers."
+        "text": "Loaded 378 cached answers."
       }
     ]
   },
   "accounts": [
     {
-      "user": "motta_sec624_@gmail.com",
-      "file": "motta_sec624__gmail_com.json",
+      "user": "motta_sec1104_@gmail.com",
+      "file": "motta_sec1104__gmail_com.json",
       "fullName": "",
       "status": "running",
       "phase": "Course 2 (Course1) — Retry Final Assessment",
       "progress": 30,
       "startedAt": "2026-12-25T19:17:57.609Z",
       "endedAt": "",
-      "durationMs": 675008,
+      "durationMs": 765009,
       "quizzesDone": 7,
       "cacheHits": 72,
       "aiCalls": 35,
@@ -80,43 +81,36 @@
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 2,
+          "retryRounds": 3,
           "notesLeft": 0,
-          "quizzesLeft": 0,
+          "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
-          "pdf": "certificates/motta_sec624_Course3.pdf",
-          "png": "certificates/motta_sec624_Course3.png",
-          "updatedAt": "2026-12-25T19:23:57.495Z"
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-25T19:18:06.212Z"
         }
       },
-      "files": [
-        "certificates/motta_sec624_Course1.pdf",
-        "certificates/motta_sec624_Course1.png",
-        "certificates/motta_sec624_Course2.pdf",
-        "certificates/motta_sec624_Course2.png",
-        "certificates/motta_sec624_Course3.pdf",
-        "certificates/motta_sec624_Course3.png"
-      ],
+      "files": [],
       "error": "",
       "failReason": "",
       "failedCourses": [],
       "stepCount": 3,
-      "warningCount": 50,
+      "warningCount": 57,
       "errorCount": 0,
-      "runId": "51834075071",
-      "runNumber": "30"
+      "runId": "51835061459",
+      "runNumber": "31"
     },
     {
-      "user": "motta_sec1051_@gmail.com",
-      "file": "motta_sec1051__gmail_com.json",
+      "user": "motta_sec783_@gmail.com",
+      "file": "motta_sec783__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 4 (Course3) • Solving 2 quiz(zes)",
-      "progress": 85,
-      "startedAt": "2026-12-25T19:09:58.089Z",
+      "phase": "Course 2 (Course1) — Retry Final Assessment",
+      "progress": 30,
+      "startedAt": "2026-12-25T19:17:57.614Z",
       "endedAt": "",
-      "durationMs": 675004,
+      "durationMs": 765006,
       "quizzesDone": 7,
       "cacheHits": 81,
       "aiCalls": 26,
@@ -146,29 +140,13 @@
       "failReason": "",
       "failedCourses": [],
       "stepCount": 3,
-      "warningCount": 47,
+      "warningCount": 55,
       "errorCount": 0,
       "runId": "51835061459",
       "runNumber": "31"
     }
   ],
   "logs": [
-    "[19:21:31] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[19:21:34] [motta_sec1104_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[19:21:35] [motta_sec783_]   [Module 1 Knowledge Assessment Quiz] Page 21...",
-    "[19:21:37] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[19:21:37] [motta_sec1104_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[19:21:38] [motta_sec1104_]   [Module 1 Knowledge Assessment Quiz] Page 21...",
-    "[19:21:41] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[19:21:42] [motta_sec1104_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[19:21:44] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[19:21:46] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[19:21:47] [motta_sec1104_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[19:21:49] [motta_sec1104_]   [Module 1 Knowledge Assessment Quiz] Page 31...",
-    "[19:21:50] [motta_sec783_]   [Module 1 Knowledge Assessment Quiz] Page 31...",
-    "[19:21:51] [motta_sec1104_]   [SCORE] Module 1 Knowledge Assessment Quiz: 5.0/30.0 (16.7%) | Pass: 80%",
-    "[19:21:51] [motta_sec1104_]   [SELF-HEAL] Module 1 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[19:21:53] [motta_sec783_]   [SCORE] Module 1 Knowledge Assessment Quiz: 5.0/30.0 (16.7%) | Pass: 80%",
     "[19:21:53] [motta_sec783_]   [SELF-HEAL] Module 1 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
     "[19:21:55] [motta_sec1104_] [Course 2] Pass 6: 0 notes | 1 quizzes | Cert: LOCKED",
     "[19:21:55] [motta_sec1104_] [Course 2] Solving: M2 Session 2 Self-check Quiz",
@@ -352,7 +330,23 @@
     "[19:28:53] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
     "[19:28:56] [motta_sec1104_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
     "[19:29:06] [motta_sec783_]   [RETRY QUIZ WARN] M2 Session 1 Self-check Quiz: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
-    "[19:29:08] [motta_sec1104_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s..."
+    "[19:29:08] [motta_sec1104_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
+    "[19:29:18] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[19:29:32] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[19:29:33] [motta_sec1104_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[19:29:44] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
+    "[19:29:44] [motta_sec1104_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
+    "[19:29:57] [motta_sec783_]   [REVIEW WARN] fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+    "[19:30:07] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[19:30:09] [motta_sec1104_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[19:30:09] [motta_sec1104_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[19:30:09] [motta_sec1104_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[19:30:19] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
+    "[19:30:21] [motta_sec1104_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
+    "[19:30:21] [motta_sec1104_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
+    "[19:30:31] [motta_sec783_]   [REVIEW WARN] fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+    "[19:30:33] [motta_sec1104_]   [Course 2] Cert LOCKED -> Retry Round 3/4 (Assessments: 9)",
+    "[19:30:42] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s..."
   ],
   "results": []
 }

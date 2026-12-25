@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T19:29:12.618Z",
+  "updatedAt": "2026-12-25T19:30:42.620Z",
   "accounts": [
     {
       "user": "motta_sec783_@gmail.com",
@@ -10,7 +10,7 @@
       "progress": 30,
       "startedAt": "2026-12-25T19:17:57.614Z",
       "endedAt": "",
-      "durationMs": 675006,
+      "durationMs": 765006,
       "quizzesDone": 7,
       "cacheHits": 81,
       "aiCalls": 26,
@@ -40,11 +40,11 @@
       "failReason": "",
       "failedCourses": [],
       "stepCount": 3,
-      "warningCount": 47,
+      "warningCount": 55,
       "errorCount": 0,
       "runId": "51835061459",
       "runNumber": "31",
-      "updatedAt": "2026-12-25T19:29:12.618Z",
+      "updatedAt": "2026-12-25T19:30:42.620Z",
       "runsCount": 1
     },
     {
@@ -56,7 +56,7 @@
       "progress": 30,
       "startedAt": "2026-12-25T19:17:57.609Z",
       "endedAt": "",
-      "durationMs": 675009,
+      "durationMs": 765010,
       "quizzesDone": 7,
       "cacheHits": 72,
       "aiCalls": 35,
@@ -71,7 +71,7 @@
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 2,
+          "retryRounds": 3,
           "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
@@ -86,11 +86,11 @@
       "failReason": "",
       "failedCourses": [],
       "stepCount": 3,
-      "warningCount": 50,
+      "warningCount": 57,
       "errorCount": 0,
       "runId": "51835061459",
       "runNumber": "31",
-      "updatedAt": "2026-12-25T19:29:12.617Z",
+      "updatedAt": "2026-12-25T19:30:42.618Z",
       "runsCount": 1
     },
     {
@@ -136,7 +136,7 @@
       "errorCount": 0,
       "runId": "51834075071",
       "runNumber": "30",
-      "updatedAt": "2026-12-25T19:28:43.109Z",
+      "updatedAt": "2026-12-25T19:15:13.089Z",
       "runsCount": 1
     },
     {
@@ -148,13 +148,11 @@
       "progress": 30,
       "startedAt": "2026-12-25T19:09:58.085Z",
       "endedAt": "",
-      "durationMs": 384331,
-      "quizzesDone": 12,
-      "cacheHits": 109,
-      "aiCalls": 114,
-      "certs": {
-        "2": "OPEN"
-      },
+      "durationMs": 315003,
+      "quizzesDone": 6,
+      "cacheHits": 89,
+      "aiCalls": 32,
+      "certs": {},
       "courseDetails": {
         "2": {
           "courseId": "2",
@@ -184,7 +182,7 @@
       "errorCount": 0,
       "runId": "51834075071",
       "runNumber": "30",
-      "updatedAt": "2026-12-25T19:22:43.107Z",
+      "updatedAt": "2026-12-25T19:15:13.087Z",
       "runsCount": 1
     },
     {
