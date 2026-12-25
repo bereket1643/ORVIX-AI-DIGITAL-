@@ -5,7 +5,7 @@
   "runId": "51835061459",
   "runNumber": "31",
   "startedAt": "2026-12-25T19:17:54.716Z",
-  "updatedAt": "2026-12-25T20:42:42.679Z",
+  "updatedAt": "2026-12-25T20:44:12.676Z",
   "currentAccount": "motta_sec783_@gmail.com",
   "activeAccounts": [
     "motta_sec783_@gmail.com"
@@ -211,7 +211,7 @@
           "notesLeft": 0,
           "quizzesLeft": 0,
           "failReason": "",
-          "lastError": "",
+          "lastError": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
           "pdf": "",
           "png": "",
           "updatedAt": "2026-12-25T20:35:16.206Z"
@@ -225,26 +225,13 @@
         "3"
       ],
       "stepCount": 7,
-      "warningCount": 1167,
+      "warningCount": 1180,
       "errorCount": 0,
       "runId": "51835061459",
       "runNumber": "31"
     }
   ],
   "logs": [
-    "[20:30:53] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[20:30:55] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[20:30:58] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[20:31:00] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[20:31:02] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[20:31:05] [motta_sec783_]   [SCORE] Final Assessment Quiz: 16.0/70.0 (22.9%) | Pass: 80%",
-    "[20:31:05] [motta_sec783_]   [SELF-HEAL] Final Assessment Quiz: +35 right, +0 verified, -0 wrong cleared",
-    "[20:31:06] [motta_sec783_]   [Course 3] Completing 133 newly unlocked note(s)...",
-    "[20:31:26] [motta_sec783_]   [Course 3] Cert LOCKED -> Retry Round 3/4 (Final Assessment: 1)",
-    "[20:31:29] [motta_sec783_]   [LEARN] Final Assessment Quiz: +35 right, +0 verified, -0 wrong cleared",
-    "[20:31:34] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[20:31:36] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[20:31:38] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
     "[20:31:40] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
     "[20:31:42] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
     "[20:31:45] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
@@ -431,7 +418,20 @@
     "[20:41:54] [motta_sec783_]   [Course 4] Cert LOCKED -> Retry Round 1/4 (Assessments: 6)",
     "[20:42:06] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
     "[20:42:20] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
-    "[20:42:32] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s..."
+    "[20:42:32] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
+    "[20:42:45] [motta_sec783_]   [RETRY QUIZ WARN] M1-Session1 Self Check 1 Quiz: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+    "[20:42:56] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[20:43:07] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
+    "[20:43:20] [motta_sec783_]   [RETRY QUIZ WARN] Module 1 Knowledge Assessment Question Quiz: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+    "[20:43:31] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[20:43:43] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
+    "[20:43:55] [motta_sec783_]   [RETRY QUIZ WARN] Module 2 Knowledge Assesment Quiz: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+    "[20:44:00] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
+    "[20:44:02] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
+    "[20:44:05] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
+    "[20:44:07] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
+    "[20:44:09] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
+    "[20:44:11] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404"
   ],
   "results": [
     {

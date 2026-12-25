@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T20:42:42.671Z",
+  "updatedAt": "2026-12-25T20:44:12.672Z",
   "accounts": [
     {
       "user": "motta_sec783_@gmail.com",
@@ -68,7 +68,7 @@
           "notesLeft": 0,
           "quizzesLeft": 0,
           "failReason": "",
-          "lastError": "",
+          "lastError": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
           "pdf": "",
           "png": "",
           "updatedAt": "2026-12-25T20:35:16.206Z"
@@ -82,11 +82,11 @@
         "3"
       ],
       "stepCount": 7,
-      "warningCount": 1167,
+      "warningCount": 1180,
       "errorCount": 0,
       "runId": "51835061459",
       "runNumber": "31",
-      "updatedAt": "2026-12-25T20:42:42.671Z",
+      "updatedAt": "2026-12-25T20:44:12.672Z",
       "runsCount": 1
     },
     {
