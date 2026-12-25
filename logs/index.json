@@ -1,22 +1,23 @@
 {
-  "updatedAt": "2026-12-25T11:28:00.397Z",
+  "updatedAt": "2026-12-25T11:55:57.716Z",
   "accounts": [
     {
       "user": "motta_sec848_@gmail.com",
       "file": "motta_sec848__gmail_com.json",
       "fullName": "",
-      "status": "running",
-      "phase": "Course 3 (Course2) — Retry Final Assessment",
-      "progress": 67,
+      "status": "error",
+      "phase": "Summary",
+      "progress": 100,
       "startedAt": "2026-12-25T10:55:54.644Z",
-      "endedAt": "",
-      "durationMs": 1925751,
-      "quizzesDone": 0,
-      "cacheHits": 23,
-      "aiCalls": 2,
+      "endedAt": "2026-12-25T11:55:57.715Z",
+      "durationMs": 3603071,
+      "quizzesDone": 1,
+      "cacheHits": 24,
+      "aiCalls": 47,
       "certs": {
         "2": "ERROR",
-        "3": "LOCKED"
+        "3": "LOCKED",
+        "4": "LOCKED"
       },
       "courseDetails": {
         "2": {
@@ -54,21 +55,40 @@
           "pdf": "",
           "png": "",
           "updatedAt": "2026-12-25T11:28:00.395Z"
+        },
+        "4": {
+          "courseId": "4",
+          "tag": "Course3",
+          "status": "LOCKED",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 1,
+          "notesLeft": 94,
+          "quizzesLeft": 7,
+          "failReason": "no more attempts allowed • 94 note(s) incomplete • 7 quiz(zes) incomplete • fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+          "lastError": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-25T11:55:57.712Z"
         }
       },
       "files": [],
       "error": "",
-      "failReason": "Course 2: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed) | Course 3: no more attempts allowed • 133 note(s) incomplete • 6 quiz(zes) incomplete • fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+      "failReason": "Course 2: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed) | Course 3: no more attempts allowed • 133 note(s) incomplete • 6 quiz(zes) incomplete • fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed) | Course 4: no more attempts allowed • 94 note(s) incomplete • 7 quiz(zes) incomplete • fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
       "failedCourses": [
         "2",
-        "3"
+        "3",
+        "4"
       ],
-      "stepCount": 4,
-      "warningCount": 189,
+      "stepCount": 7,
+      "warningCount": 335,
       "errorCount": 1,
       "runId": "51773684462",
       "runNumber": "25",
-      "updatedAt": "2026-12-25T11:28:00.397Z",
+      "updatedAt": "2026-12-25T11:55:57.716Z",
       "runsCount": 1
     },
     {
