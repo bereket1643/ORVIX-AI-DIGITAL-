@@ -20,7 +20,7 @@ const OPENROUTER_MODEL = (process.env.OPENROUTER_MODEL || "meta-llama/llama-3.3-
 const USE_OLLAMA = String(process.env.USE_OLLAMA || "false").toLowerCase() === "true" || process.env.USE_OLLAMA === "1";
 const OLLAMA_URL = (process.env.OLLAMA_URL || "http://127.0.0.1:11434").replace(/\/+$/, "");
 const OLLAMA_MODEL = (process.env.OLLAMA_MODEL || "qwen2.5:1.5b").trim();
-const BOT_VERSION = "v3.0-parallel-pro";
+const BOT_VERSION = "v3.1-fast-nofreeze";
 
 const ACCOUNT_CONCURRENCY = Math.max(1, Math.min(5, Number(process.env.ACCOUNT_CONCURRENCY || 3)));
 const CONCURRENCY = Math.max(1, Math.min(10, Number(process.env.CONCURRENCY || 8)));
@@ -29,8 +29,10 @@ let EFFECTIVE_PARALLEL = 1;
 let EFFECTIVE_NOTE_CONC = CONCURRENCY;
 let EFFECTIVE_QUIZ_CONC = QUIZ_CONCURRENCY;
 
-const FETCH_TIMEOUT_MS = Math.max(10000, Number(process.env.FETCH_TIMEOUT_MS || 45000));
-const FETCH_RETRIES = Math.max(1, Number(process.env.FETCH_RETRIES || 4));
+const FETCH_TIMEOUT_MS = Math.max(8000, Number(process.env.FETCH_TIMEOUT_MS || 25000));
+const FETCH_RETRIES = Math.max(1, Number(process.env.FETCH_RETRIES || 3));
+const AI_TIMEOUT_MS = Math.max(10000, Number(process.env.AI_TIMEOUT_MS || 25000));
+const OLLAMA_TIMEOUT_MS = Math.max(15000, Number(process.env.OLLAMA_TIMEOUT_MS || 40000));
 const MAX_CERT_RETRIES = Math.max(1, Number(process.env.MAX_CERT_RETRIES || 4));
 const DEFAULT_PASS_PERCENT = Math.max(1, Math.min(100, Number(process.env.QUIZ_PASS_PERCENT || 80)));
 const GIT_AUTO_COMMIT = process.env.GIT_AUTO_COMMIT === "1";
@@ -444,23 +446,47 @@ function saveStatus(state, results = []) {
   } catch (_) {}
 }
 
-function gitPushSync(label, force = true, minIntervalMs = 60000) {
+function gitExec(cmd, timeoutMs = 30000) {
+  return execSync(cmd, {
+    stdio: "pipe",
+    timeout: timeoutMs,
+    env: { ...process.env, GIT_TERMINAL_PROMPT: "0" }
+  });
+}
+
+function gitPushSync(label, force = true, minIntervalMs = 45000) {
   if (!GIT_AUTO_COMMIT) return;
   if (!force && (Date.now() - lastGitPushAt) < minIntervalMs) return;
   lastGitPushAt = Date.now();
   const branch = process.env.GITHUB_REF_NAME || "main";
   try {
+    // Clean up any stuck rebase/merge from prior runs
+    try { gitExec("git rebase --abort", 10000); } catch (_) {}
+    try { gitExec("git merge --abort", 10000); } catch (_) {}
+
     const targets = ["answers-cache.json", "status.json"];
     if (fs.existsSync(CERT_DIR)) targets.push("certificates");
     if (fs.existsSync(LOG_DIR)) targets.push("logs");
-    execSync(`git add ${targets.join(" ")}`, { stdio: "pipe" });
-    try { execSync("git diff --cached --quiet", { stdio: "pipe" }); return; } catch (_) {}
+    gitExec(`git add ${targets.join(" ")}`, 20000);
+    try { gitExec("git diff --cached --quiet", 10000); return; } catch (_) {}
     const safeLabel = String(label || "").replace(/[^a-zA-Z0-9._:@ -]+/g, "").slice(0, 60);
-    execSync(`git commit -m "bot: ${safeLabel} [skip ci]"`, { stdio: "pipe" });
-    try { execSync(`git pull --rebase --autostash origin ${branch}`, { stdio: "pipe" }); } catch (_) {}
-    execSync(`git push origin HEAD:${branch}`, { stdio: "pipe" });
+    gitExec(`git commit -m "bot: ${safeLabel} [skip ci]"`, 20000);
+
+    try {
+      gitExec(`git push origin HEAD:${branch}`, 30000);
+      return;
+    } catch (_) {
+      // Remote moved ahead — fetch & rebase cleanly, aborting on conflict
+      try {
+        gitExec(`git pull --rebase --autostash origin ${branch}`, 30000);
+      } catch (_) {
+        try { gitExec("git rebase --abort", 10000); } catch (__) {}
+        try { gitExec(`git pull --no-rebase -X ours --no-edit origin ${branch}`, 30000); } catch (__) {}
+      }
+      gitExec(`git push origin HEAD:${branch}`, 30000);
+    }
   } catch (e) {
-    console.warn("Git push skipped:", (e.message || "").slice(0, 120));
+    console.warn("Git push skipped:", (e.message || "").slice(0, 140));
   }
 }
 
@@ -476,7 +502,7 @@ function gitPush(label, force = true, minIntervalMs = 60000) {
 const norm = (s) => String(s || "").replace(/\s+/g, " ").trim();
 const toFlat = (s) => String(s || "").toLowerCase().replace(/[^a-z0-9]/g, "");
 const stripQ = (s) => norm(s).replace(/^(?:question\s*\d+[:.)\s-]*|q\d+[:.)\s-]*|\d+[.):]\s*)/i, "");
-const stripOpt = (s) => norm(s).replace(/^(?:[a-f][.):]\s*|\d+[.):]\s*)/i, "");
+const stripOpt = (s) => norm(s).replace(/^(?:[a-f][.):]\s*|\d+[.):]\s*)/i, "").replace(/\s*this\s+correct\s+answer\s*$/i, "").trim();
 const cacheKeyOf = (qText) => toFlat(stripQ(qText)).slice(0, 180);
 
 function cleanRightAnswerText(raw) {
@@ -653,31 +679,96 @@ function markWrongAnswer(cache, qText, wrongText) {
 // ================= MULTI-PROVIDER AI (GEMINI / GROQ / CEREBRAS / OPENROUTER / OLLAMA) =================
 let gIdx = 0;
 const groqRef = { v: 0 }, cerebrasRef = { v: 0 }, orRef = { v: 0 };
+const keyCooldownUntil = new Map(); // key -> timestamp ms
+let ollamaQueue = Promise.resolve();
+let ollamaAlive = null; // null = unchecked, true/false = probed
+
+function isKeyCooling(k) {
+  const until = keyCooldownUntil.get(k) || 0;
+  return Date.now() < until;
+}
+function coolKey(k, ms = 60000) {
+  keyCooldownUntil.set(k, Date.now() + ms);
+}
+
+async function checkOllamaHealth() {
+  if (!USE_OLLAMA) return false;
+  try {
+    const res = await fetch(`${OLLAMA_URL}/api/tags`, {
+      ...(typeof AbortSignal !== "undefined" && AbortSignal.timeout ? { signal: AbortSignal.timeout(5000) } : {})
+    });
+    if (!res.ok) { ollamaAlive = false; return false; }
+    const data = await res.json().catch(() => ({}));
+    const models = Array.isArray(data.models) ? data.models.map(m => m.name || m.model || "") : [];
+    ollamaAlive = true;
+    log(`Ollama online at ${OLLAMA_URL} | Models: ${models.join(", ") || OLLAMA_MODEL}`, { level: "ok" });
+    return true;
+  } catch (e) {
+    ollamaAlive = false;
+    log(`[OLLAMA WARN] Cannot reach Ollama at ${OLLAMA_URL}: ${formatErr(e)}`, { level: "warn" });
+    return false;
+  }
+}
+
+async function callGeminiOnce(key, model, prompt, useThinkingZero = true) {
+  const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(key)}`;
+  const genCfg = { temperature: 0, responseMimeType: "application/json" };
+  if (useThinkingZero && /2\.5/i.test(model)) {
+    genCfg.thinkingConfig = { thinkingBudget: 0 };
+  }
+  const res = await fetch(url, {
+    method: "POST",
+    ...(typeof AbortSignal !== "undefined" && AbortSignal.timeout ? { signal: AbortSignal.timeout(AI_TIMEOUT_MS) } : {}),
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      contents: [{ parts: [{ text: prompt }] }],
+      generationConfig: genCfg
+    })
+  });
+  return res;
+}
 
 async function callGemini(prompt) {
   if (GEMINI_KEYS.length === 0) throw new Error("No GEMINI_KEYS");
+  const models = Array.from(new Set([GEMINI_MODEL, "gemini-2.5-flash-lite", "gemini-2.0-flash"].filter(Boolean)));
   let lastErr = "";
+
   for (let tries = 0; tries < GEMINI_KEYS.length; tries++) {
     const key = GEMINI_KEYS[gIdx++ % GEMINI_KEYS.length];
-    const url = `https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent?key=${encodeURIComponent(key)}`;
-    try {
-      const res = await fetch(url, {
-        method: "POST",
-        ...(typeof AbortSignal !== "undefined" && AbortSignal.timeout ? { signal: AbortSignal.timeout(45000) } : {}),
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          contents: [{ parts: [{ text: prompt }] }],
-          generationConfig: { temperature: 0, responseMimeType: "application/json" }
-        })
-      });
-      if (res.status === 429) { lastErr = "Gemini 429 rate limit"; continue; }
-      const data = await res.json();
-      const txt = data?.candidates?.[0]?.content?.parts?.[0]?.text;
-      if (txt) return { provider: "Gemini", text: txt };
-      lastErr = data?.error?.message || `HTTP ${res.status}`;
-    } catch (e) {
-      lastErr = e.message;
+    if (GEMINI_KEYS.length > 1 && isKeyCooling(key)) {
+      lastErr = "Gemini key cooling (429)";
+      continue;
     }
+    for (const model of models) {
+      try {
+        let res = await callGeminiOnce(key, model, prompt, true);
+        // If API rejects thinkingConfig field on a specific model, retry once without it
+        if (res.status === 400) {
+          const errTxt = await res.text().catch(() => "");
+          if (/thinking/i.test(errTxt)) {
+            res = await callGeminiOnce(key, model, prompt, false);
+          } else {
+            lastErr = errTxt.slice(0, 120) || "HTTP 400";
+            break;
+          }
+        }
+        if (res.status === 429) {
+          lastErr = `Gemini ${model} 429`;
+          continue; // Try next fallback model or next key
+        }
+        if (res.status === 404) {
+          lastErr = `Gemini ${model} 404`;
+          continue;
+        }
+        const data = await res.json().catch(() => ({}));
+        const txt = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+        if (txt) return { provider: `Gemini(${model})`, text: txt };
+        lastErr = data?.error?.message || `HTTP ${res.status}`;
+      } catch (e) {
+        lastErr = formatErr(e);
+      }
+    }
+    if (/429/.test(lastErr)) coolKey(key, 45000);
   }
   throw new Error(`Gemini failed: ${lastErr}`);
 }
@@ -687,10 +778,14 @@ async function callOpenAICompat(name, endpoint, model, keys, idxRef, prompt, ext
   let lastErr = "";
   for (let tries = 0; tries < keys.length; tries++) {
     const key = keys[idxRef.v++ % keys.length];
+    if (keys.length > 1 && isKeyCooling(key)) {
+      lastErr = `${name} key cooling (429)`;
+      continue;
+    }
     try {
       const res = await fetch(endpoint, {
         method: "POST",
-        ...(typeof AbortSignal !== "undefined" && AbortSignal.timeout ? { signal: AbortSignal.timeout(45000) } : {}),
+        ...(typeof AbortSignal !== "undefined" && AbortSignal.timeout ? { signal: AbortSignal.timeout(AI_TIMEOUT_MS) } : {}),
         headers: { "Content-Type": "application/json", Authorization: `Bearer ${key}`, ...extraHeaders },
         body: JSON.stringify({
           model,
@@ -699,54 +794,76 @@ async function callOpenAICompat(name, endpoint, model, keys, idxRef, prompt, ext
           messages: [{ role: "user", content: prompt }]
         })
       });
-      if (res.status === 429) { lastErr = `${name} 429`; continue; }
-      const data = await res.json();
+      if (res.status === 429) {
+        lastErr = `${name} 429`;
+        coolKey(key, 45000);
+        continue;
+      }
+      const data = await res.json().catch(() => ({}));
       const txt = data?.choices?.[0]?.message?.content;
       if (txt) return { provider: name, text: txt };
       lastErr = data?.error?.message || `HTTP ${res.status}`;
     } catch (e) {
-      lastErr = e.message;
+      lastErr = formatErr(e);
     }
   }
   throw new Error(`${name} failed: ${lastErr}`);
 }
 
-async function callOllama(prompt) {
-  const res = await fetch(`${OLLAMA_URL}/api/generate`, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({
-      model: OLLAMA_MODEL,
-      prompt,
-      format: "json",
-      stream: false,
-      options: { temperature: 0 }
-    })
-  });
-  if (!res.ok) throw new Error(`Ollama HTTP ${res.status}`);
-  const data = await res.json();
-  if (data && data.response) return { provider: `Ollama(${OLLAMA_MODEL})`, text: data.response };
-  throw new Error("Ollama empty response");
+function callOllama(prompt) {
+  if (!USE_OLLAMA) return Promise.reject(new Error("Ollama is OFF"));
+  // Serialize Ollama calls on CPU so parallel accounts/quizzes NEVER deadlock or OOM!
+  const run = async () => {
+    const res = await fetch(`${OLLAMA_URL}/api/generate`, {
+      method: "POST",
+      ...(typeof AbortSignal !== "undefined" && AbortSignal.timeout ? { signal: AbortSignal.timeout(OLLAMA_TIMEOUT_MS) } : {}),
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        model: OLLAMA_MODEL,
+        prompt,
+        format: "json",
+        stream: false,
+        keep_alive: "30m",
+        options: { temperature: 0, num_ctx: 2048, num_predict: 160 }
+      })
+    });
+    if (!res.ok) throw new Error(`Ollama HTTP ${res.status}`);
+    const data = await res.json();
+    if (data && data.response) {
+      ollamaAlive = true;
+      return { provider: `Ollama(${OLLAMA_MODEL})`, text: data.response };
+    }
+    throw new Error("Ollama empty response");
+  };
+  const next = ollamaQueue.then(run, run);
+  ollamaQueue = next.catch(() => {});
+  return next;
 }
 
-async function callAnyAI(prompt) {
+async function callCloudAI(prompt) {
   const providers = [];
   if (GEMINI_KEYS.length) providers.push(() => callGemini(prompt));
   if (GROQ_KEYS.length) providers.push(() => callOpenAICompat("Groq", "https://api.groq.com/openai/v1/chat/completions", GROQ_MODEL, GROQ_KEYS, groqRef, prompt));
   if (CEREBRAS_KEYS.length) providers.push(() => callOpenAICompat("Cerebras", "https://api.cerebras.ai/v1/chat/completions", CEREBRAS_MODEL, CEREBRAS_KEYS, cerebrasRef, prompt));
   if (OPENROUTER_KEYS.length) providers.push(() => callOpenAICompat("OpenRouter", "https://openrouter.ai/api/v1/chat/completions", OPENROUTER_MODEL, OPENROUTER_KEYS, orRef, prompt, { "HTTP-Referer": "https://github.com", "X-Title": "MoodleBot" }));
-  if (USE_OLLAMA) providers.push(() => callOllama(prompt));
-
-  if (providers.length === 0) throw new Error("No API keys provided and Ollama is OFF");
+  if (providers.length === 0) throw new Error("No cloud API keys");
 
   const errs = [];
   for (const fn of providers) {
-    try {
-      return await fn();
-    } catch (e) {
-      errs.push(e.message);
-    }
+    try { return await fn(); } catch (e) { errs.push(e.message); }
   }
+  throw new Error(errs.join(" | "));
+}
+
+async function callAnyAI(prompt) {
+  const errs = [];
+  if (hasCloudAPI()) {
+    try { return await callCloudAI(prompt); } catch (e) { errs.push(e.message); }
+  }
+  if (USE_OLLAMA) {
+    try { return await callOllama(prompt); } catch (e) { errs.push(e.message); }
+  }
+  if (!errs.length) throw new Error("No API keys provided and Ollama is OFF");
   throw new Error(errs.join(" | "));
 }
 
@@ -758,64 +875,112 @@ function firstValidFallback(it) {
   return 0;
 }
 
-async function askAI(items) {
+function buildSinglePrompt(items) {
   const list = items.map((it, i) => {
     const wrong = Array.isArray(it.wrongIndices) && it.wrongIndices.length > 0
-      ? `\nDO NOT pick previously WRONG option index(es): [${it.wrongIndices.join(", ")}]`
+      ? `\nDO NOT pick WRONG index(es): [${it.wrongIndices.join(", ")}]`
       : "";
     return `${i}: ${it.q}\nOptions: ${it.o.map((o, oi) => `[${oi}] ${o}`).join(" | ")}${wrong}`;
   }).join("\n\n");
-
-  const prompt = `You are an expert exam solver. Carefully read each question and pick the single most accurate 0-based option index. Avoid any index explicitly marked WRONG. Return ONLY valid JSON: {"a":[...]} with exactly ${items.length} integers.\n\n${list}`;
-
-  let lastErr = null;
-  for (let attempt = 1; attempt <= 2; attempt++) {
-    try {
-      const { text: raw } = await callAnyAI(prompt);
-      const m = raw.match(/\{[\s\S]*\}/);
-      const parsed = JSON.parse(m ? m[0] : raw);
-      const arr = Array.isArray(parsed.a) ? parsed.a : (Array.isArray(parsed) ? parsed : []);
-      return items.map((it, i) => {
-        const v = Number(arr[i]);
-        const wrong = new Set(it.wrongIndices || []);
-        if (Number.isInteger(v) && v >= 0 && v < it.o.length && (!wrong.has(v) || wrong.size >= it.o.length)) {
-          return v;
-        }
-        return firstValidFallback(it);
-      });
-    } catch (e) {
-      lastErr = e;
-      if (attempt < 2) await sleep(1500);
-    }
-  }
-  throw lastErr;
+  return `Pick the single best 0-based option index for each question. Avoid any index marked WRONG. Return ONLY valid JSON: {"a":[...]} with exactly ${items.length} integers.\n\n${list}`;
 }
 
-async function askAIMulti(items) {
+function parseSingleIndices(raw, items) {
+  const m = String(raw || "").match(/\{[\s\S]*\}/);
+  const parsed = JSON.parse(m ? m[0] : raw);
+  const arr = Array.isArray(parsed.a) ? parsed.a : (Array.isArray(parsed) ? parsed : []);
+  return items.map((it, i) => {
+    const v = Number(arr[i]);
+    const wrong = new Set(it.wrongIndices || []);
+    if (Number.isInteger(v) && v >= 0 && v < it.o.length && (!wrong.has(v) || wrong.size >= it.o.length)) {
+      return v;
+    }
+    return firstValidFallback(it);
+  });
+}
+
+async function askAI(items) {
+  // 1) Try Cloud APIs first with full batch (fast!)
+  let cloudErr = null;
+  if (hasCloudAPI()) {
+    const prompt = buildSinglePrompt(items);
+    for (let attempt = 1; attempt <= 2; attempt++) {
+      try {
+        const { text: raw } = await callCloudAI(prompt);
+        return parseSingleIndices(raw, items);
+      } catch (e) {
+        cloudErr = e;
+        if (attempt < 2) await sleep(1000);
+      }
+    }
+  }
+
+  // 2) Fallback to Ollama (or Ollama-only mode) in fast 3-question chunks so CPU NEVER hangs!
+  if (USE_OLLAMA) {
+    const out = [];
+    for (let i = 0; i < items.length; i += 3) {
+      const sub = items.slice(i, i + 3);
+      try {
+        const { text: raw } = await callOllama(buildSinglePrompt(sub));
+        out.push(...parseSingleIndices(raw, sub));
+      } catch (oe) {
+        log(`  [OLLAMA WARN] ${oe.message}`);
+        sub.forEach(it => out.push(firstValidFallback(it)));
+      }
+    }
+    return out;
+  }
+
+  throw cloudErr || new Error("No AI provider available");
+}
+
+function buildMultiPrompt(items) {
   const list = items.map((it, i) => {
     return `${i}: ${it.q}\nOptions (select ALL correct): ${it.o.map((o, oi) => `[${oi}] ${o}`).join(" | ")}`;
   }).join("\n\n");
+  return `For each multi-select question, pick ALL correct 0-based option indices. Return ONLY valid JSON: {"m":[[...],[...]]} with exactly ${items.length} arrays of integers.\n\n${list}`;
+}
 
-  const prompt = `For each multi-select question, pick ALL correct 0-based option indices. Return ONLY valid JSON: {"m":[[...],[...]]} with exactly ${items.length} arrays of integers.\n\n${list}`;
+function parseMultiIndices(raw, items) {
+  const m = String(raw || "").match(/\{[\s\S]*\}/);
+  const parsed = JSON.parse(m ? m[0] : raw);
+  const arr = Array.isArray(parsed.m) ? parsed.m : (Array.isArray(parsed.a) ? parsed.a : []);
+  return items.map((it, i) => {
+    const sub = Array.isArray(arr[i]) ? arr[i] : [arr[i]];
+    const valid = Array.from(new Set(sub.map(Number).filter(v => Number.isInteger(v) && v >= 0 && v < it.o.length)));
+    return valid.length > 0 ? valid : [0];
+  });
+}
 
-  let lastErr = null;
-  for (let attempt = 1; attempt <= 2; attempt++) {
-    try {
-      const { text: raw } = await callAnyAI(prompt);
-      const m = raw.match(/\{[\s\S]*\}/);
-      const parsed = JSON.parse(m ? m[0] : raw);
-      const arr = Array.isArray(parsed.m) ? parsed.m : (Array.isArray(parsed.a) ? parsed.a : []);
-      return items.map((it, i) => {
-        const sub = Array.isArray(arr[i]) ? arr[i] : [arr[i]];
-        const valid = Array.from(new Set(sub.map(Number).filter(v => Number.isInteger(v) && v >= 0 && v < it.o.length)));
-        return valid.length > 0 ? valid : [0];
-      });
-    } catch (e) {
-      lastErr = e;
-      if (attempt < 2) await sleep(1500);
+async function askAIMulti(items) {
+  let cloudErr = null;
+  if (hasCloudAPI()) {
+    const prompt = buildMultiPrompt(items);
+    for (let attempt = 1; attempt <= 2; attempt++) {
+      try {
+        const { text: raw } = await callCloudAI(prompt);
+        return parseMultiIndices(raw, items);
+      } catch (e) {
+        cloudErr = e;
+        if (attempt < 2) await sleep(1000);
+      }
     }
   }
-  throw lastErr;
+  if (USE_OLLAMA) {
+    const out = [];
+    for (let i = 0; i < items.length; i += 2) {
+      const sub = items.slice(i, i + 2);
+      try {
+        const { text: raw } = await callOllama(buildMultiPrompt(sub));
+        out.push(...parseMultiIndices(raw, sub));
+      } catch (oe) {
+        log(`  [OLLAMA WARN] (multi) ${oe.message}`);
+        sub.forEach(() => out.push([0]));
+      }
+    }
+    return out;
+  }
+  throw cloudErr || new Error("No AI provider available");
 }
 
 // ================= MOODLE HTTP SESSION =================
@@ -1127,6 +1292,7 @@ async function scanCourse(session, courseId) {
 
 // ================= COMPLETE NOTES =================
 async function completeNote(session, note) {
+  const deadline = Date.now() + 45000;
   try {
     const res = await session.getHtml(note.href);
     // Book chapters
@@ -1140,7 +1306,7 @@ async function completeNote(session, note) {
     // Lesson Next/Continue
     if (res.url.includes("/mod/lesson/view.php")) {
       let cur = res;
-      for (let s = 0; s < 12 && cur; s++) {
+      for (let s = 0; s < 12 && cur && Date.now() < deadline; s++) {
         const $l = cur.$;
         const nf = $l("#region-main form").filter((_, f) => /next|continue|finish|end/i.test($l(f).text() + " " + $l(f).find("input[type=submit]").val())).first();
         if (nf.length) {
@@ -1440,10 +1606,11 @@ async function solveQuiz(session, quiz, cache, stats, opts = {}) {
   }
 
   let prevSig = "";
-  const aiBatchSize = hasCloudAPI() ? 15 : 5;
+  const aiBatchSize = hasCloudAPI() ? 15 : 3;
 
   // Support up to 120 quiz pages (handles 70-question 1-per-page final exams!)
   for (let pageNum = 0; pageNum < 120; pageNum++) {
+    if (pageNum > 0 && pageNum % 10 === 0) log(`  [${quiz.name}] Page ${pageNum + 1}...`);
     if (!attemptPage || /summary\.php|review\.php/i.test(attemptPage.url)) break;
     $ = attemptPage.$;
     url = attemptPage.url;
@@ -2155,15 +2322,18 @@ async function main() {
   log(`Multi-API Turbo Bot ${BOT_VERSION} | Students: ${students.length} | Parallel Accounts: x${EFFECTIVE_PARALLEL} | Courses: ${courses.join(",")}`);
   log(`Per-Account Concurrency: ${EFFECTIVE_NOTE_CONC} notes / ${EFFECTIVE_QUIZ_CONC} quizzes | MaxCertRetries: ${MAX_CERT_RETRIES}`);
   log(`AI Config -> Gemini: ${GEMINI_KEYS.length} | Groq: ${GROQ_KEYS.length} | Cerebras: ${CEREBRAS_KEYS.length} | OpenRouter: ${OPENROUTER_KEYS.length} | Ollama: ${USE_OLLAMA ? "ON (" + OLLAMA_MODEL + ")" : "OFF"}`);
+  if (USE_OLLAMA) {
+    await checkOllamaHealth();
+  }
   if (hasAnyAI()) {
     try {
       const pf = await callAnyAI('Return ONLY JSON {"a":[1]}.');
-      log(`API Preflight OK via ${pf.provider}!`);
+      log(`AI Preflight OK via ${pf.provider}!`, { level: "ok" });
     } catch (e) {
-      log(`[API PREFLIGHT WARN] ${e.message}`);
+      log(`[AI PREFLIGHT WARN] ${e.message}`);
     }
   } else {
-    log("[WARN] No API keys loaded — running in Cache-Only mode!");
+    log("[WARN] No API keys loaded and Ollama is OFF — running in Cache-Only mode!");
   }
   const cache = loadCache();
   log(`Loaded ${Object.keys(cache).length} cached answers.`);
@@ -2173,10 +2343,28 @@ async function main() {
   saveStatus("running", results);
   await gitPush("start run", true);
 
-  // Run up to EFFECTIVE_PARALLEL accounts AT THE SAME TIME!
-  await runPool(students, EFFECTIVE_PARALLEL, async (st) => {
-    await processStudent(st, courses, cache, results);
-  });
+  // Periodic 45s heartbeat so control-panel.html ALWAYS sees live progress during long courses!
+  const heartbeat = setInterval(() => {
+    try {
+      for (const acct of ACTIVE_ACCTS.values()) {
+        syncRunAccountSummary(acct);
+        saveAccountLog(acct);
+      }
+      saveCache(cache);
+      saveStatus("running", results);
+      gitPush("live progress", false, 45000);
+    } catch (_) {}
+  }, 45000);
+  if (typeof heartbeat.unref === "function") heartbeat.unref();
+
+  try {
+    // Run up to EFFECTIVE_PARALLEL accounts AT THE SAME TIME!
+    await runPool(students, EFFECTIVE_PARALLEL, async (st) => {
+      await processStudent(st, courses, cache, results);
+    });
+  } finally {
+    clearInterval(heartbeat);
+  }
 
   writeGhStepSummary(results);
   saveStatus("completed", results);

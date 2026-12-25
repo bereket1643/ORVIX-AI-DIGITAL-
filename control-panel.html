@@ -883,6 +883,7 @@ html[data-theme="light"] .fail-box.warn { color: #b45309; }
             <div class="card-title">📡 Live Parallel Workers</div>
             <button class="btn btn-sec btn-sm" onclick="switchView('logs')">Logs →</button>
           </div>
+          <div id="ghLiveRunBox" style="margin-bottom:10px;"></div>
           <div id="runPeekStatus" style="font-size:0.84rem;color:var(--muted);">Waiting for status.json...</div>
           <div id="activeWorkersList" class="worker-list" style="margin-top:10px;"></div>
           <div class="btn-row" style="margin-top:10px;">
@@ -1525,7 +1526,7 @@ async function testKeys() {
       try {
         const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(k)}`, {
           method: "POST", headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ contents: [{ parts: [{ text: "Hi" }] }] })
+          body: JSON.stringify({ contents: [{ parts: [{ text: "Hi" }] }], generationConfig: { thinkingConfig: { thinkingBudget: 0 }, maxOutputTokens: 8 } })
         });
         if (r.ok) ok++;
       } catch (_) {}
@@ -2726,7 +2727,80 @@ async function loadLogs(forceRefetchSelected = false) {
     renderHeaderAndKpis();
     renderSidebar();
     renderMainPane();
+    loadLiveGhRunBanner();
   } catch (_) {}
+}
+
+async function loadLiveGhRunBanner() {
+  const owner = $("owner").value.trim();
+  const repo = $("repo").value.trim();
+  const box = $("ghLiveRunBox");
+  if (!owner || !repo || !box) return;
+  try {
+    const res = await fetch(`https://api.github.com/repos/${owner}/${repo}/actions/workflows/run-bot.yml/runs?per_page=1&t=${Date.now()}`, { headers: ghHeaders(true) });
+    if (!res.ok) return;
+    const data = await res.json();
+    const run = Array.isArray(data.workflow_runs) ? data.workflow_runs[0] : null;
+    if (!run) { box.innerHTML = ""; return; }
+
+    const isLive = run.status === "in_progress" || run.status === "queued" || run.status === "waiting";
+    const st = run.status === "completed" ? (run.conclusion || "completed") : run.status;
+    let activeStepTxt = "";
+    if (isLive || st === "failure") {
+      try {
+        const jr = await fetch(`https://api.github.com/repos/${owner}/${repo}/actions/runs/${run.id}/jobs?t=${Date.now()}`, { headers: ghHeaders(true) });
+        if (jr.ok) {
+          const jd = await jr.json();
+          const job = Array.isArray(jd.jobs) ? jd.jobs[0] : null;
+          if (job && Array.isArray(job.steps)) {
+            const curStep = job.steps.find(s => s.status === "in_progress") || job.steps.find(s => s.conclusion === "failure") || job.steps[job.steps.length - 1];
+            if (curStep) activeStepTxt = curStep.name;
+          }
+        }
+      } catch (_) {}
+    }
+    const elapsed = run.created_at ? fmtDur((isLive ? Date.now() : Date.parse(run.updated_at || run.created_at)) - Date.parse(run.created_at)) : "";
+    const runUrl = safeHttpsUrl(run.html_url);
+    const borderClr = isLive ? "rgba(56,189,248,0.45)" : (st === "failure" || st === "cancelled" ? "var(--rose-line)" : "var(--green-line)");
+    const bgClr = isLive ? "rgba(56,189,248,0.09)" : (st === "failure" || st === "cancelled" ? "var(--rose-soft)" : "var(--green-soft)");
+
+    box.innerHTML = `
+      <div style="padding:9px 11px;border-radius:11px;border:1px solid ${borderClr};background:${bgClr};font-size:0.77rem;display:grid;gap:5px;">
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap;">
+          <span style="display:flex;align-items:center;gap:6px;font-weight:700;">
+            ${statusIcon(st)}
+            <span>GH Actions #${escHtml(run.run_number)} • ${escHtml(st)}</span>
+          </span>
+          <span class="badge">${escHtml(elapsed)}</span>
+        </div>
+        ${activeStepTxt ? `<div style="color:var(--text-2);">Step: <b>${escHtml(activeStepTxt)}</b></div>` : ""}
+        <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:2px;">
+          ${runUrl ? `<a class="btn btn-sec btn-sm" style="padding:3px 9px;font-size:0.71rem;" href="${escHtml(runUrl)}" target="_blank" rel="noopener">Open Run ↗</a>` : ""}
+          ${isLive ? `<button class="btn btn-warn btn-sm" style="padding:3px 9px;font-size:0.71rem;" onclick="cancelGhRun(${Number(run.id)})">⛔ Cancel Run</button>` : ""}
+        </div>
+      </div>
+    `;
+  } catch (_) {}
+}
+
+async function cancelGhRun(runId) {
+  const owner = $("owner").value.trim();
+  const repo = $("repo").value.trim();
+  if (!owner || !repo || !runId) return;
+  try {
+    const res = await fetch(`https://api.github.com/repos/${owner}/${repo}/actions/runs/${encodeURIComponent(runId)}/cancel`, {
+      method: "POST",
+      headers: ghHeaders(true)
+    });
+    if (res.ok || res.status === 202) {
+      toast("Run cancelled! You can start a fresh run now.", "ok");
+      setTimeout(loadLiveGhRunBanner, 2500);
+    } else {
+      toast(`Cancel failed (HTTP ${res.status})`, "err");
+    }
+  } catch (e) {
+    toast("Cancel error: " + e.message, "err");
+  }
 }
 
 async function loadCerts() {
