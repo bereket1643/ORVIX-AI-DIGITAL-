@@ -1,63 +1,30 @@
 {
-  "updatedAt": "2026-12-25T05:33:57.710Z",
+  "updatedAt": "2026-12-25T05:50:33.710Z",
   "accounts": [
     {
       "user": "motta_sec1042_@gmail.com",
       "file": "motta_sec1042__gmail_com.json",
       "fullName": "",
-      "status": "success",
-      "startedAt": "2026-12-25T05:31:17.069Z",
-      "endedAt": "2026-12-25T05:33:57.709Z",
-      "durationMs": 160640,
+      "status": "running",
+      "startedAt": "2026-12-25T05:27:41.379Z",
+      "endedAt": "",
+      "durationMs": 1372330,
       "quizzesDone": 0,
       "cacheHits": 0,
       "aiCalls": 0,
       "certs": {
         "2": "OPEN",
-        "3": "OPEN",
-        "4": "OPEN"
-      },
-      "files": [
-        "certificates/motta_sec1042_Course1.pdf",
-        "certificates/motta_sec1042_Course1.png",
-        "certificates/motta_sec1042_Course2.pdf",
-        "certificates/motta_sec1042_Course2.png",
-        "certificates/motta_sec1042_Course3.pdf",
-        "certificates/motta_sec1042_Course3.png"
-      ],
-      "error": "",
-      "stepCount": 8,
-      "warningCount": 3,
-      "errorCount": 0,
-      "runId": "51732093205",
-      "runNumber": "17",
-      "updatedAt": "2026-12-25T05:33:57.710Z",
-      "runsCount": 1
-    },
-    {
-      "user": "motta_sec713_@gmail.com",
-      "file": "motta_sec713__gmail_com.json",
-      "fullName": "",
-      "status": "warning",
-      "startedAt": "2026-12-24T15:56:31.012Z",
-      "endedAt": "2026-12-24T16:47:51.438Z",
-      "durationMs": 3080426,
-      "quizzesDone": 76,
-      "cacheHits": 996,
-      "aiCalls": 92,
-      "certs": {
-        "2": "LOCKED",
-        "3": "OPEN",
+        "3": "ERROR",
         "4": "OPEN"
       },
       "files": [],
       "error": "",
-      "stepCount": 8,
-      "warningCount": 23,
-      "errorCount": 0,
-      "runId": "51619490455",
-      "runNumber": "13",
-      "updatedAt": "2026-12-24T16:47:51.439Z",
+      "stepCount": 6,
+      "warningCount": 130,
+      "errorCount": 1,
+      "runId": "51731758169",
+      "runNumber": "16",
+      "updatedAt": "2026-12-25T05:50:33.710Z",
       "runsCount": 1
     }
   ]
