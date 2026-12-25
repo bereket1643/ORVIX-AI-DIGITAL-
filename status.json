@@ -5,7 +5,7 @@
   "runId": "51834075071",
   "runNumber": "30",
   "startedAt": "2026-12-25T19:09:54.106Z",
-  "updatedAt": "2026-12-25T19:32:28.112Z",
+  "updatedAt": "2026-12-25T19:33:13.113Z",
   "currentAccount": "motta_sec1051_@gmail.com",
   "activeAccounts": [
     "motta_sec1051_@gmail.com"
@@ -205,7 +205,7 @@
           "courseId": "4",
           "tag": "Course3",
           "status": "RUNNING",
-          "finalQuizName": "Module 1 Knowledge Assessment Question Quiz",
+          "finalQuizName": "Module 3 Knowldge Assesment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
@@ -237,13 +237,6 @@
     }
   ],
   "logs": [
-    "[19:19:51] [motta_sec1051_]   [SCORE] Module 5 - Session 4 Self-check Quiz: 8.0/10.0 (80.0%) | Pass: 80%",
-    "[19:19:51] [motta_sec1051_]   [SELF-HEAL] Module 5 - Session 4 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[19:19:52] [motta_sec1051_] [Course 3] Pass 4: 0 notes | 3 quizzes | Cert: LOCKED",
-    "[19:19:52] [motta_sec1051_] [Course 3] Solving: Module 2 - Session 1 Self-check Quiz",
-    "[19:19:52] [motta_sec1051_] [Course 3] Solving: Module2 - Session 2 Self-check Quiz",
-    "[19:19:52] [motta_sec1051_] [Course 3] Solving: Module 7 - Session 3 Self-check Quiz",
-    "[19:19:56] [motta_sec624_]   [Module 3 Knowledge Assessment Quiz] Page 11...",
     "[19:20:26] [motta_sec624_]   [Module 3 Knowledge Assessment Quiz] Page 21...",
     "[19:20:29] [motta_sec1051_]   [Module 7 - Session 3 Self-check Quiz] Page 11...",
     "[19:20:30] [motta_sec1051_]   [SCORE] Module 7 - Session 3 Self-check Quiz: 7.0/10.0 (70.0%) | Pass: 80%",
@@ -436,7 +429,14 @@
     "[19:32:21] [motta_sec1051_]   [M3-Session 6 Self Check 1 Quiz] Page 11...",
     "[19:32:23] [motta_sec1051_]   [SCORE] M3-Session 6 Self Check 1 Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
     "[19:32:23] [motta_sec1051_]   [SELF-HEAL] M3-Session 6 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[19:32:25] [motta_sec1051_]   [LEARN] Module 3 Knowldge Assesment Quiz: +30 right, +0 verified, -0 wrong cleared"
+    "[19:32:25] [motta_sec1051_]   [LEARN] Module 3 Knowldge Assesment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[19:32:36] [motta_sec1051_]   [Module 3 Knowldge Assesment Quiz] Page 11...",
+    "[19:32:45] [motta_sec1051_]   [Module 3 Knowldge Assesment Quiz] Page 21...",
+    "[19:32:55] [motta_sec1051_]   [Module 3 Knowldge Assesment Quiz] Page 31...",
+    "[19:32:56] [motta_sec1051_]   [SCORE] Module 3 Knowldge Assesment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
+    "[19:32:56] [motta_sec1051_]   [SELF-HEAL] Module 3 Knowldge Assesment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[19:32:58] [motta_sec1051_]   [LEARN] M4-Session 1 Self check Quiz: +9 right, +0 verified, -0 wrong cleared",
+    "[19:33:12] [motta_sec1051_]   [M4-Session 1 Self check Quiz] Page 11..."
   ],
   "results": [
     {
