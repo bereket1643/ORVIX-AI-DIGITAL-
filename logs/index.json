@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T06:49:17.196Z",
+  "updatedAt": "2026-12-25T06:53:28.151Z",
   "accounts": [
     {
       "user": "motta_sec703_@gmail.com",
@@ -8,22 +8,26 @@
       "status": "running",
       "startedAt": "2026-12-25T06:35:17.162Z",
       "endedAt": "",
-      "durationMs": 840033,
+      "durationMs": 1090988,
       "quizzesDone": 0,
       "cacheHits": 0,
       "aiCalls": 0,
       "certs": {
         "2": "ERROR",
-        "3": "OPEN"
+        "3": "OPEN",
+        "4": "OPEN"
       },
-      "files": [],
+      "files": [
+        "certificates/motta_sec703_Course3.pdf",
+        "certificates/motta_sec703_Course3.png"
+      ],
       "error": "",
-      "stepCount": 4,
-      "warningCount": 75,
+      "stepCount": 6,
+      "warningCount": 108,
       "errorCount": 1,
       "runId": "51740375765",
       "runNumber": "20",
-      "updatedAt": "2026-12-25T06:49:17.196Z",
+      "updatedAt": "2026-12-25T06:53:28.151Z",
       "runsCount": 1
     },
     {
