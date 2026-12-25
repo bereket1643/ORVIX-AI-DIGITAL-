@@ -5,7 +5,7 @@
   "runId": "51826977268",
   "runNumber": "28",
   "startedAt": "2026-12-25T18:11:51.909Z",
-  "updatedAt": "2026-12-25T18:14:08.309Z",
+  "updatedAt": "2026-12-25T18:14:53.309Z",
   "currentAccount": "motta_sec683_@gmail.com",
   "activeAccounts": [
     "motta_sec683_@gmail.com"
@@ -56,13 +56,13 @@
       "file": "motta_sec683__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 3 (Course2) • Solving 26 quiz(zes)",
-      "progress": 39,
+      "phase": "Course 3 (Course2) • Reading 133 note(s)",
+      "progress": 57,
       "startedAt": "2026-12-25T18:11:53.305Z",
       "endedAt": "",
       "durationMs": 85424,
-      "quizzesDone": 0,
-      "cacheHits": 0,
+      "quizzesDone": 1,
+      "cacheHits": 30,
       "aiCalls": 0,
       "certs": {
         "2": "OPEN"
@@ -90,14 +90,14 @@
           "courseId": "3",
           "tag": "Course2",
           "status": "RUNNING",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 68,
+          "finalMax": 70,
+          "finalPercent": 97.1,
           "passPercent": 80,
           "retryRounds": 0,
           "notesLeft": 133,
-          "quizzesLeft": 27,
+          "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
           "pdf": "",
@@ -187,7 +187,13 @@
     "[18:13:54] [Course 3] Solving: Module 7 - Session 2 Self-check Quiz",
     "[18:13:54] [Course 3] Solving: Module 7 - Session 3 Self-check Quiz",
     "[18:13:54] [Course 3] Solving: Module 7 Knowledge Assessment Quiz",
-    "[18:14:02]   [Module 3 Knowledge Assessment Quiz] Page 11..."
+    "[18:14:02]   [Module 3 Knowledge Assessment Quiz] Page 11...",
+    "[18:14:15]   [Module 3 Knowledge Assessment Quiz] Page 21...",
+    "[18:14:27]   [Module 3 Knowledge Assessment Quiz] Page 31...",
+    "[18:14:30]   [SCORE] Module 3 Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
+    "[18:14:30]   [SELF-HEAL] Module 3 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[18:14:30] [Course 3] Solving Final: Final Assessment Quiz",
+    "[18:14:33] [Course 3] Pass 2: 133 notes | 1 quizzes | Cert: OPEN"
   ],
   "results": []
 }
