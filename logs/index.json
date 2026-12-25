@@ -1,21 +1,22 @@
 {
-  "updatedAt": "2026-12-25T19:26:46.972Z",
+  "updatedAt": "2026-12-25T19:28:16.973Z",
   "accounts": [
     {
       "user": "motta_sec285_@gmail.com",
       "file": "motta_sec285__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 3 (Course2) • Reading 133 note(s)",
-      "progress": 39,
+      "phase": "Course 4 (Course3) • Reading 94 note(s)",
+      "progress": 85,
       "startedAt": "2026-12-25T19:25:16.970Z",
       "endedAt": "",
-      "durationMs": 63057,
+      "durationMs": 141375,
       "quizzesDone": 0,
       "cacheHits": 0,
       "aiCalls": 0,
       "certs": {
-        "2": "OPEN"
+        "2": "OPEN",
+        "3": "OPEN"
       },
       "courseDetails": {
         "2": {
@@ -39,35 +40,55 @@
         "3": {
           "courseId": "3",
           "tag": "Course2",
-          "status": "RUNNING",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 70,
+          "finalMax": 70,
+          "finalPercent": 100,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 133,
-          "quizzesLeft": 30,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec285_Course2.pdf",
+          "png": "certificates/motta_sec285_Course2.png",
+          "updatedAt": "2026-12-25T19:27:38.345Z"
+        },
+        "4": {
+          "courseId": "4",
+          "tag": "Course3",
+          "status": "RUNNING",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 64,
+          "finalMax": 70,
+          "finalPercent": 91.4,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 94,
+          "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-25T19:26:20.029Z"
+          "updatedAt": "2026-12-25T19:27:38.347Z"
         }
       },
       "files": [
         "certificates/motta_sec285_Course1.pdf",
-        "certificates/motta_sec285_Course1.png"
+        "certificates/motta_sec285_Course1.png",
+        "certificates/motta_sec285_Course2.pdf",
+        "certificates/motta_sec285_Course2.png"
       ],
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 4,
-      "warningCount": 0,
+      "stepCount": 6,
+      "warningCount": 6,
       "errorCount": 0,
       "runId": "51835903265",
       "runNumber": "32",
-      "updatedAt": "2026-12-25T19:26:46.972Z",
+      "updatedAt": "2026-12-25T19:28:16.973Z",
       "runsCount": 1
     },
     {
@@ -152,16 +173,16 @@
       "errorCount": 0,
       "runId": "51834075071",
       "runNumber": "30",
-      "updatedAt": "2026-12-25T19:26:28.108Z",
+      "updatedAt": "2026-12-25T19:22:43.109Z",
       "runsCount": 1
     },
     {
       "user": "motta_sec624_@gmail.com",
       "file": "motta_sec624__gmail_com.json",
       "fullName": "",
-      "status": "success",
-      "phase": "Send to Telegram",
-      "progress": 100,
+      "status": "running",
+      "phase": "Course 3 (Course2) • Solving 1 quiz(zes)",
+      "progress": 57,
       "startedAt": "2026-12-25T19:09:58.085Z",
       "endedAt": "",
       "durationMs": 384331,
@@ -193,7 +214,7 @@
         "3": {
           "courseId": "3",
           "tag": "Course2",
-          "status": "OPEN",
+          "status": "RUNNING",
           "finalQuizName": "Final Assessment Quiz",
           "finalScore": 68,
           "finalMax": 70,
@@ -204,27 +225,9 @@
           "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
-          "pdf": "certificates/motta_sec624_Course2.pdf",
-          "png": "certificates/motta_sec624_Course2.png",
-          "updatedAt": "2026-12-25T19:23:08.964Z"
-        },
-        "4": {
-          "courseId": "4",
-          "tag": "Course3",
-          "status": "OPEN",
-          "finalQuizName": "Final Assessment Quiz",
-          "finalScore": 60,
-          "finalMax": 70,
-          "finalPercent": 85.7,
-          "passPercent": 80,
-          "retryRounds": 0,
-          "notesLeft": 0,
-          "quizzesLeft": 0,
-          "failReason": "",
-          "lastError": "",
-          "pdf": "certificates/motta_sec624_Course3.pdf",
-          "png": "certificates/motta_sec624_Course3.png",
-          "updatedAt": "2026-12-25T19:23:57.495Z"
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-25T19:10:04.243Z"
         }
       },
       "files": [],
