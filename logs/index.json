@@ -136,7 +136,7 @@
       "errorCount": 0,
       "runId": "51834075071",
       "runNumber": "30",
-      "updatedAt": "2026-12-25T19:15:13.089Z",
+      "updatedAt": "2026-12-25T19:28:43.109Z",
       "runsCount": 1
     },
     {
@@ -148,11 +148,13 @@
       "progress": 30,
       "startedAt": "2026-12-25T19:09:58.085Z",
       "endedAt": "",
-      "durationMs": 315003,
-      "quizzesDone": 6,
-      "cacheHits": 89,
-      "aiCalls": 32,
-      "certs": {},
+      "durationMs": 384331,
+      "quizzesDone": 12,
+      "cacheHits": 109,
+      "aiCalls": 114,
+      "certs": {
+        "2": "OPEN"
+      },
       "courseDetails": {
         "2": {
           "courseId": "2",
@@ -182,7 +184,7 @@
       "errorCount": 0,
       "runId": "51834075071",
       "runNumber": "30",
-      "updatedAt": "2026-12-25T19:15:13.087Z",
+      "updatedAt": "2026-12-25T19:22:43.107Z",
       "runsCount": 1
     },
     {
