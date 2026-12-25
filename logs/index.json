@@ -1,21 +1,22 @@
 {
-  "updatedAt": "2026-12-25T19:20:28.110Z",
+  "updatedAt": "2026-12-25T19:21:58.109Z",
   "accounts": [
     {
       "user": "motta_sec1051_@gmail.com",
       "file": "motta_sec1051__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 3 (Course2) • Solving 3 quiz(zes)",
-      "progress": 57,
+      "phase": "Course 4 (Course3) • Solving 6 quiz(zes)",
+      "progress": 67,
       "startedAt": "2026-12-25T19:09:58.089Z",
       "endedAt": "",
-      "durationMs": 402777,
-      "quizzesDone": 14,
+      "durationMs": 638442,
+      "quizzesDone": 15,
       "cacheHits": 111,
-      "aiCalls": 118,
+      "aiCalls": 129,
       "certs": {
-        "2": "OPEN"
+        "2": "OPEN",
+        "3": "OPEN"
       },
       "courseDetails": {
         "2": {
@@ -39,7 +40,7 @@
         "3": {
           "courseId": "3",
           "tag": "Course2",
-          "status": "RUNNING",
+          "status": "OPEN",
           "finalQuizName": "Final Assessment Quiz",
           "finalScore": 68,
           "finalMax": 70,
@@ -47,27 +48,47 @@
           "passPercent": 80,
           "retryRounds": 0,
           "notesLeft": 0,
-          "quizzesLeft": 3,
+          "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec1051_Course2.pdf",
+          "png": "certificates/motta_sec1051_Course2.png",
+          "updatedAt": "2026-12-25T19:20:36.531Z"
+        },
+        "4": {
+          "courseId": "4",
+          "tag": "Course3",
+          "status": "RUNNING",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 94,
+          "quizzesLeft": 6,
           "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-25T19:16:40.868Z"
+          "updatedAt": "2026-12-25T19:20:36.535Z"
         }
       },
       "files": [
         "certificates/motta_sec1051_Course1.pdf",
-        "certificates/motta_sec1051_Course1.png"
+        "certificates/motta_sec1051_Course1.png",
+        "certificates/motta_sec1051_Course2.pdf",
+        "certificates/motta_sec1051_Course2.png"
       ],
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 5,
+      "stepCount": 7,
       "warningCount": 2,
       "errorCount": 0,
       "runId": "51834075071",
       "runNumber": "30",
-      "updatedAt": "2026-12-25T19:20:28.110Z",
+      "updatedAt": "2026-12-25T19:21:58.109Z",
       "runsCount": 1
     },
     {
@@ -80,9 +101,9 @@
       "startedAt": "2026-12-25T19:09:58.085Z",
       "endedAt": "",
       "durationMs": 384331,
-      "quizzesDone": 10,
-      "cacheHits": 104,
-      "aiCalls": 79,
+      "quizzesDone": 11,
+      "cacheHits": 108,
+      "aiCalls": 105,
       "certs": {
         "2": "OPEN"
       },
@@ -136,7 +157,7 @@
       "errorCount": 0,
       "runId": "51834075071",
       "runNumber": "30",
-      "updatedAt": "2026-12-25T19:20:28.108Z",
+      "updatedAt": "2026-12-25T19:21:58.107Z",
       "runsCount": 1
     },
     {
