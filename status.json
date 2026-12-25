@@ -5,7 +5,7 @@
   "runId": "51835061459",
   "runNumber": "31",
   "startedAt": "2026-12-25T19:17:54.716Z",
-  "updatedAt": "2026-12-25T19:26:57.620Z",
+  "updatedAt": "2026-12-25T19:27:42.620Z",
   "currentAccount": "motta_sec1104_@gmail.com",
   "activeAccounts": [
     "motta_sec1104_@gmail.com",
@@ -14,59 +14,59 @@
   "startup": {
     "id": "startup",
     "name": "Set up & AI Preflight",
-    "status": "success",
-    "startedAt": "2026-12-25T19:25:10.572Z",
-    "endedAt": "2026-12-25T19:25:13.351Z",
-    "durationMs": 2779,
+    "status": "warning",
+    "startedAt": "2026-12-25T19:17:54.716Z",
+    "endedAt": "2026-12-25T19:17:55.041Z",
+    "durationMs": 325,
     "lines": [
       {
-        "ts": "19:25:10",
+        "ts": "19:17:54",
         "level": "info",
         "text": "Multi-API Turbo Bot v3.1-fast-nofreeze | Students: 2 | Parallel Accounts: x2 | Courses: 2,3,4"
       },
       {
-        "ts": "19:25:10",
+        "ts": "19:17:54",
         "level": "info",
         "text": "Per-Account Concurrency: 7 notes / 3 quizzes | MaxCertRetries: 4"
       },
       {
-        "ts": "19:25:10",
+        "ts": "19:17:54",
         "level": "info",
         "text": "AI Config -> Gemini: 1 | Groq: 0 | Cerebras: 0 | OpenRouter: 0 | Ollama: ON (qwen2.5:1.5b)"
       },
       {
-        "ts": "19:25:10",
+        "ts": "19:17:54",
         "level": "info",
         "text": "Telegram Notifier: ON"
       },
       {
-        "ts": "19:25:10",
+        "ts": "19:17:54",
         "level": "ok",
         "text": "Ollama online at http://127.0.0.1:11434 | Models: qwen2.5:1.5b"
       },
       {
-        "ts": "19:25:13",
-        "level": "ok",
-        "text": "AI Preflight OK via Ollama(qwen2.5:1.5b)!"
+        "ts": "19:17:55",
+        "level": "warn",
+        "text": "[AI PREFLIGHT WARN] Gemini failed: Gemini gemini-2.0-flash 404 | Ollama HTTP 404"
       },
       {
-        "ts": "19:25:13",
+        "ts": "19:17:55",
         "level": "info",
-        "text": "Loaded 644 cached answers."
+        "text": "Loaded 378 cached answers."
       }
     ]
   },
   "accounts": [
     {
-      "user": "motta_sec285_@gmail.com",
-      "file": "motta_sec285__gmail_com.json",
+      "user": "motta_sec1104_@gmail.com",
+      "file": "motta_sec1104__gmail_com.json",
       "fullName": "",
       "status": "running",
       "phase": "Course 2 (Course1) — Retry Final Assessment",
       "progress": 30,
       "startedAt": "2026-12-25T19:17:57.609Z",
       "endedAt": "",
-      "durationMs": 540007,
+      "durationMs": 585007,
       "quizzesDone": 7,
       "cacheHits": 72,
       "aiCalls": 35,
@@ -96,7 +96,7 @@
       "failReason": "",
       "failedCourses": [],
       "stepCount": 3,
-      "warningCount": 38,
+      "warningCount": 39,
       "errorCount": 0,
       "runId": "51835061459",
       "runNumber": "31"
@@ -110,7 +110,7 @@
       "progress": 30,
       "startedAt": "2026-12-25T19:17:57.614Z",
       "endedAt": "",
-      "durationMs": 540003,
+      "durationMs": 585004,
       "quizzesDone": 7,
       "cacheHits": 81,
       "aiCalls": 26,
@@ -130,68 +130,23 @@
           "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
-          "pdf": "certificates/motta_sec285_Course1.pdf",
-          "png": "certificates/motta_sec285_Course1.png",
-          "updatedAt": "2026-12-25T19:26:20.027Z"
-        },
-        "3": {
-          "courseId": "3",
-          "tag": "Course2",
-          "status": "RUNNING",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
-          "passPercent": 80,
-          "retryRounds": 0,
-          "notesLeft": 133,
-          "quizzesLeft": 30,
-          "failReason": "",
-          "lastError": "",
           "pdf": "",
           "png": "",
           "updatedAt": "2026-12-25T19:18:12.628Z"
         }
       },
-      "files": [
-        "certificates/motta_sec285_Course1.pdf",
-        "certificates/motta_sec285_Course1.png"
-      ],
+      "files": [],
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 4,
-      "warningCount": 0,
+      "stepCount": 3,
+      "warningCount": 43,
       "errorCount": 0,
       "runId": "51835061459",
       "runNumber": "31"
     }
   ],
   "logs": [
-    "[19:20:28] [motta_sec1104_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[19:20:30] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[19:20:31] [motta_sec1104_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[19:20:33] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[19:20:35] [motta_sec1104_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[19:20:37] [motta_sec1104_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[19:20:39] [motta_sec783_]   [M1 Session 4 Self Check Quiz] Page 11...",
-    "[19:20:40] [motta_sec1104_]   [M1 Session 4 Self Check Quiz] Page 11...",
-    "[19:20:41] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[19:20:42] [motta_sec1104_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[19:20:49] [motta_sec783_]   [SCORE] M1 Session 4 Self Check Quiz: 4.1/10.0 (41.2%) | Pass: 80%",
-    "[19:20:49] [motta_sec783_]   [SELF-HEAL] M1 Session 4 Self Check Quiz: +17 right, +0 verified, -0 wrong cleared",
-    "[19:20:49] [motta_sec1104_]   [SCORE] M1 Session 4 Self Check Quiz: 4.1/10.0 (41.2%) | Pass: 80%",
-    "[19:20:49] [motta_sec1104_]   [SELF-HEAL] M1 Session 4 Self Check Quiz: +17 right, +0 verified, -0 wrong cleared",
-    "[19:20:52] [motta_sec783_] [Course 2] Pass 5: 0 notes | 2 quizzes | Cert: LOCKED",
-    "[19:20:52] [motta_sec783_] [Course 2] Solving: M2 Session 1 Self-check Quiz",
-    "[19:20:52] [motta_sec783_] [Course 2] Solving: Module 1 Knowledge Assessment Quiz",
-    "[19:20:55] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[19:20:57] [motta_sec1104_] [Course 2] Pass 5: 0 notes | 2 quizzes | Cert: LOCKED",
-    "[19:20:57] [motta_sec1104_] [Course 2] Solving: Module 1 Knowledge Assessment Quiz",
-    "[19:20:57] [motta_sec1104_] [Course 2] Solving: M2 Session 1 Self-check Quiz",
-    "[19:20:59] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[19:21:01] [motta_sec1104_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[19:21:04] [motta_sec1104_]   [OLLAMA WARN] Ollama HTTP 404",
     "[19:21:06] [motta_sec1104_]   [OLLAMA WARN] Ollama HTTP 404",
     "[19:21:08] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
     "[19:21:08] [motta_sec1104_]   [OLLAMA WARN] Ollama HTTP 404",
@@ -367,7 +322,31 @@
     "[19:26:48] [motta_sec783_]   [SELF-HEAL] M1 Session 2 Self Check Quiz: +15 right, +0 verified, -0 wrong cleared",
     "[19:26:50] [motta_sec783_]   [LEARN] M1 Session 3 Self Check Quiz: +14 right, +0 verified, -0 wrong cleared",
     "[19:26:51] [motta_sec783_]   [LEARN] M1 Session 3 Self Check Quiz: +14 right, +0 verified, -0 wrong cleared",
-    "[19:26:54] [motta_sec1104_]   [Module 1 Knowledge Assessment Quiz] Page 21..."
+    "[19:26:54] [motta_sec1104_]   [Module 1 Knowledge Assessment Quiz] Page 21...",
+    "[19:27:04] [motta_sec783_]   [M1 Session 3 Self Check Quiz] Page 11...",
+    "[19:27:06] [motta_sec1104_]   [Module 1 Knowledge Assessment Quiz] Page 31...",
+    "[19:27:08] [motta_sec1104_]   [SCORE] Module 1 Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
+    "[19:27:08] [motta_sec1104_]   [SELF-HEAL] Module 1 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[19:27:09] [motta_sec1104_]   [LEARN] M2 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[19:27:09] [motta_sec783_]   [SCORE] M1 Session 3 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[19:27:09] [motta_sec783_]   [SELF-HEAL] M1 Session 3 Self Check Quiz: +14 right, +0 verified, -0 wrong cleared",
+    "[19:27:10] [motta_sec1104_]   [LEARN] M2 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[19:27:11] [motta_sec783_]   [LEARN] M1 Session 4 Self Check Quiz: +17 right, +0 verified, -0 wrong cleared",
+    "[19:27:12] [motta_sec783_]   [LEARN] M1 Session 4 Self Check Quiz: +17 right, +0 verified, -0 wrong cleared",
+    "[19:27:20] [motta_sec1104_]   [M2 Session 1 Self-check Quiz] Page 11...",
+    "[19:27:22] [motta_sec1104_]   [SCORE] M2 Session 1 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[19:27:22] [motta_sec1104_]   [SELF-HEAL] M2 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[19:27:23] [motta_sec783_]   [M1 Session 4 Self Check Quiz] Page 11...",
+    "[19:27:23] [motta_sec1104_]   [LEARN] M2 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[19:27:24] [motta_sec1104_]   [LEARN] M2 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[19:27:30] [motta_sec1104_]   [OLLAMA WARN] Ollama HTTP 404",
+    "[19:27:30] [motta_sec783_]   [SCORE] M1 Session 4 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[19:27:30] [motta_sec783_]   [SELF-HEAL] M1 Session 4 Self Check Quiz: +17 right, +0 verified, -0 wrong cleared",
+    "[19:27:32] [motta_sec783_]   [LEARN] Module 1 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[19:27:34] [motta_sec783_]   [LEARN] Module 1 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[19:27:35] [motta_sec1104_]   [M2 Session 2 Self-check Quiz] Page 11...",
+    "[19:27:36] [motta_sec1104_]   [SCORE] M2 Session 2 Self-check Quiz: 9.0/10.0 (90.0%) | Pass: 80%",
+    "[19:27:36] [motta_sec1104_]   [SELF-HEAL] M2 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared"
   ],
   "results": []
 }
