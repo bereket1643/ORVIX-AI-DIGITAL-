@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-25T20:01:16.461Z",
+  "updatedAt": "2026-12-25T20:01:53.534Z",
   "accounts": [
     {
       "user": "motta_sec848_@gmail.com",
       "file": "motta_sec848__gmail_com.json",
       "fullName": "",
-      "status": "running",
-      "phase": "Course 4 (Course3) • Solving 1 quiz(zes)",
-      "progress": 85,
+      "status": "error",
+      "phase": "Send to Telegram",
+      "progress": 100,
       "startedAt": "2026-12-25T19:35:46.393Z",
-      "endedAt": "",
-      "durationMs": 1530068,
+      "endedAt": "2026-12-25T20:01:53.534Z",
+      "durationMs": 1567141,
       "quizzesDone": 3,
       "cacheHits": 35,
       "aiCalls": 14,
       "certs": {
         "2": "ERROR",
         "3": "ERROR",
-        "4": "LOCKED"
+        "4": "ERROR"
       },
       "courseDetails": {
         "2": {
@@ -59,7 +59,7 @@
         "4": {
           "courseId": "4",
           "tag": "Course3",
-          "status": "RUNNING",
+          "status": "ERROR",
           "finalQuizName": "",
           "finalScore": null,
           "finalMax": null,
@@ -68,27 +68,27 @@
           "retryRounds": 0,
           "notesLeft": 94,
           "quizzesLeft": 1,
-          "failReason": "",
-          "lastError": "",
+          "failReason": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+          "lastError": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-25T19:52:52.147Z"
+          "updatedAt": "2026-12-25T20:01:52.680Z"
         }
       },
       "files": [],
       "error": "",
-      "failReason": "Course 2: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed) | Course 3: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+      "failReason": "Course 2: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed) | Course 3: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed) | Course 4: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
       "failedCourses": [
         "2",
         "3",
         "4"
       ],
-      "stepCount": 5,
-      "warningCount": 168,
-      "errorCount": 2,
+      "stepCount": 7,
+      "warningCount": 171,
+      "errorCount": 3,
       "runId": "51837234361",
       "runNumber": "33",
-      "updatedAt": "2026-12-25T20:01:16.461Z",
+      "updatedAt": "2026-12-25T20:01:53.534Z",
       "runsCount": 2
     },
     {
