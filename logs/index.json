@@ -1,21 +1,22 @@
 {
-  "updatedAt": "2026-12-25T18:25:14.459Z",
+  "updatedAt": "2026-12-25T18:25:59.460Z",
   "accounts": [
     {
       "user": "motta_sec583_@gmail.com",
       "file": "motta_sec583__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 3 (Course2) • Reading 133 note(s)",
-      "progress": 57,
+      "phase": "Course 4 (Course3) • Reading 94 note(s)",
+      "progress": 67,
       "startedAt": "2026-12-25T18:19:59.456Z",
       "endedAt": "",
-      "durationMs": 229223,
+      "durationMs": 352761,
       "quizzesDone": 13,
       "cacheHits": 198,
       "aiCalls": 3,
       "certs": {
-        "2": "OPEN"
+        "2": "OPEN",
+        "3": "OPEN"
       },
       "courseDetails": {
         "2": {
@@ -39,32 +40,50 @@
         "3": {
           "courseId": "3",
           "tag": "Course2",
-          "status": "RUNNING",
+          "status": "OPEN",
           "finalQuizName": "Final Assessment Quiz",
           "finalScore": 66,
           "finalMax": 70,
           "finalPercent": 94.3,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 133,
+          "notesLeft": 0,
           "quizzesLeft": 0,
+          "failReason": "The operation was aborted due to timeout",
+          "lastError": "",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-25T18:25:52.217Z"
+        },
+        "4": {
+          "courseId": "4",
+          "tag": "Course3",
+          "status": "RUNNING",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 94,
+          "quizzesLeft": 26,
           "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-25T18:23:48.682Z"
+          "updatedAt": "2026-12-25T18:25:52.220Z"
         }
       },
       "files": [],
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 4,
-      "warningCount": 9,
+      "stepCount": 6,
+      "warningCount": 10,
       "errorCount": 0,
       "runId": "51828055935",
       "runNumber": "29",
-      "updatedAt": "2026-12-25T18:25:14.459Z",
+      "updatedAt": "2026-12-25T18:25:59.460Z",
       "runsCount": 1
     },
     {
