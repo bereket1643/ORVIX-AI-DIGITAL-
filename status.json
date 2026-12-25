@@ -21,12 +21,12 @@
       {
         "ts": "19:25:10",
         "level": "info",
-        "text": "Multi-API Turbo Bot v3.1-fast-nofreeze | Students: 1 | Parallel Accounts: x1 | Courses: 2,3,4"
+        "text": "Multi-API Turbo Bot v3.1-fast-nofreeze | Students: 2 | Parallel Accounts: x2 | Courses: 2,3,4"
       },
       {
         "ts": "19:25:10",
         "level": "info",
-        "text": "Per-Account Concurrency: 8 notes / 3 quizzes | MaxCertRetries: 4"
+        "text": "Per-Account Concurrency: 7 notes / 3 quizzes | MaxCertRetries: 4"
       },
       {
         "ts": "19:25:10",
