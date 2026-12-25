@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T20:53:57.675Z",
+  "updatedAt": "2026-12-25T20:54:42.676Z",
   "accounts": [
     {
       "user": "motta_sec783_@gmail.com",
@@ -59,7 +59,7 @@
           "courseId": "4",
           "tag": "Course3",
           "status": "RUNNING",
-          "finalQuizName": "Module 3 Knowldge Assesment Quiz",
+          "finalQuizName": "Module 1 Knowledge Assessment Question Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
@@ -86,7 +86,7 @@
       "errorCount": 0,
       "runId": "51835061459",
       "runNumber": "31",
-      "updatedAt": "2026-12-25T20:53:57.675Z",
+      "updatedAt": "2026-12-25T20:54:42.676Z",
       "runsCount": 1
     },
     {

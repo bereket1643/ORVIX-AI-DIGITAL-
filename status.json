@@ -5,7 +5,7 @@
   "runId": "51835061459",
   "runNumber": "31",
   "startedAt": "2026-12-25T19:17:54.716Z",
-  "updatedAt": "2026-12-25T20:53:57.679Z",
+  "updatedAt": "2026-12-25T20:54:42.679Z",
   "currentAccount": "motta_sec783_@gmail.com",
   "activeAccounts": [
     "motta_sec783_@gmail.com"
@@ -202,7 +202,7 @@
           "courseId": "4",
           "tag": "Course3",
           "status": "RUNNING",
-          "finalQuizName": "Module 3 Knowldge Assesment Quiz",
+          "finalQuizName": "Module 1 Knowledge Assessment Question Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
@@ -232,14 +232,6 @@
     }
   ],
   "logs": [
-    "[20:46:00] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[20:46:02] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[20:46:04] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[20:46:07] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[20:46:09] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[20:46:11] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[20:46:13] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[20:46:15] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
     "[20:46:16] [motta_sec783_]   [Module 4 Knowledge Assessment Questions Quiz] Page 31...",
     "[20:46:18] [motta_sec783_]   [SCORE] Module 4 Knowledge Assessment Questions Quiz: 7.0/30.0 (23.3%) | Pass: 80%",
     "[20:46:18] [motta_sec783_]   [SELF-HEAL] Module 4 Knowledge Assessment Questions Quiz: +27 right, +0 verified, -3 wrong cleared",
@@ -431,7 +423,15 @@
     "[20:53:45] [motta_sec783_]   [M1 Session 2 Self Check 1 Quiz] Page 11...",
     "[20:53:47] [motta_sec783_]   [SCORE] M1 Session 2 Self Check 1 Quiz: 4.0/10.0 (40.0%) | Pass: 80%",
     "[20:53:47] [motta_sec783_]   [SELF-HEAL] M1 Session 2 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[20:53:48] [motta_sec783_]   [LEARN] Module 1 Knowledge Assessment Question Quiz: +30 right, +0 verified, -0 wrong cleared"
+    "[20:53:48] [motta_sec783_]   [LEARN] Module 1 Knowledge Assessment Question Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[20:54:00] [motta_sec783_]   [Module 1 Knowledge Assessment Question Quiz] Page 11...",
+    "[20:54:09] [motta_sec783_]   [Module 1 Knowledge Assessment Question Quiz] Page 21...",
+    "[20:54:18] [motta_sec783_]   [Module 1 Knowledge Assessment Question Quiz] Page 31...",
+    "[20:54:20] [motta_sec783_]   [SCORE] Module 1 Knowledge Assessment Question Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
+    "[20:54:20] [motta_sec783_]   [SELF-HEAL] Module 1 Knowledge Assessment Question Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[20:54:22] [motta_sec783_]   [LEARN] Module 2 Knowledge Assesment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[20:54:32] [motta_sec783_]   [Module 2 Knowledge Assesment Quiz] Page 11...",
+    "[20:54:41] [motta_sec783_]   [Module 2 Knowledge Assesment Quiz] Page 21..."
   ],
   "results": [
     {
