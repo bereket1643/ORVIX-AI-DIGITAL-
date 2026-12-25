@@ -1,11 +1,11 @@
 {
-  "state": "running",
+  "state": "completed",
   "version": "v3.0-parallel-pro",
   "parallel": 1,
   "runId": "51773684462",
   "runNumber": "25",
   "startedAt": "2026-12-25T10:55:50.450Z",
-  "updatedAt": "2026-12-25T11:55:57.718Z",
+  "updatedAt": "2026-12-25T11:55:59.146Z",
   "currentAccount": "",
   "activeAccounts": [],
   "startup": {
