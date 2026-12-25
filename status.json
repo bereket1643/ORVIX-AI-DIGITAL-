@@ -8,8 +8,7 @@
   "updatedAt": "2026-12-25T19:36:42.626Z",
   "currentAccount": "motta_sec1104_@gmail.com",
   "activeAccounts": [
-    "motta_sec1104_@gmail.com",
-    "motta_sec783_@gmail.com"
+    "motta_sec848_@gmail.com"
   ],
   "startup": {
     "id": "startup",
@@ -93,7 +92,7 @@
       },
       "files": [],
       "error": "",
-      "failReason": "",
+      "failReason": "Course 2: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed) | Course 3: no more attempts allowed • 133 note(s) incomplete • 6 quiz(zes) incomplete • fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed) | Course 4: no more attempts allowed • 94 note(s) incomplete • 7 quiz(zes) incomplete • fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
       "failedCourses": [],
       "stepCount": 3,
       "warningCount": 84,
