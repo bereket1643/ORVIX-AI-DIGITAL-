@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-25T19:59:12.638Z",
+  "updatedAt": "2026-12-25T19:59:57.638Z",
   "accounts": [
     {
-      "user": "motta_sec848_@gmail.com",
-      "file": "motta_sec848__gmail_com.json",
+      "user": "motta_sec783_@gmail.com",
+      "file": "motta_sec783__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 4 (Course3) • Reading 94 note(s)",
-      "progress": 85,
-      "startedAt": "2026-12-25T19:35:46.393Z",
+      "phase": "Course 2 (Course1) — Retry Final Assessment",
+      "progress": 30,
+      "startedAt": "2026-12-25T19:17:57.614Z",
       "endedAt": "",
-      "durationMs": 2475025,
+      "durationMs": 2520025,
       "quizzesDone": 7,
       "cacheHits": 81,
       "aiCalls": 26,
@@ -40,11 +40,11 @@
       "failReason": "",
       "failedCourses": [],
       "stepCount": 3,
-      "warningCount": 340,
+      "warningCount": 347,
       "errorCount": 0,
       "runId": "51835061459",
       "runNumber": "31",
-      "updatedAt": "2026-12-25T19:59:12.638Z",
+      "updatedAt": "2026-12-25T19:59:57.638Z",
       "runsCount": 1
     },
     {
@@ -132,10 +132,10 @@
       "stepCount": 7,
       "warningCount": 344,
       "errorCount": 2,
-      "runId": "51837234361",
-      "runNumber": "33",
-      "updatedAt": "2026-12-25T19:59:01.457Z",
-      "runsCount": 2
+      "runId": "51835061459",
+      "runNumber": "31",
+      "updatedAt": "2026-12-25T19:54:19.841Z",
+      "runsCount": 1
     },
     {
       "user": "motta_sec1051_@gmail.com",
