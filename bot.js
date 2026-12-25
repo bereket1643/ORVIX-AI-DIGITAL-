@@ -3,6 +3,7 @@
 const fs = require("fs");
 const path = require("path");
 const { execSync } = require("child_process");
+const { AsyncLocalStorage } = require("async_hooks");
 const cheerio = require("cheerio");
 
 // ================= CONFIG =================
@@ -19,9 +20,15 @@ const OPENROUTER_MODEL = (process.env.OPENROUTER_MODEL || "meta-llama/llama-3.3-
 const USE_OLLAMA = String(process.env.USE_OLLAMA || "false").toLowerCase() === "true" || process.env.USE_OLLAMA === "1";
 const OLLAMA_URL = (process.env.OLLAMA_URL || "http://127.0.0.1:11434").replace(/\/+$/, "");
 const OLLAMA_MODEL = (process.env.OLLAMA_MODEL || "qwen2.5:1.5b").trim();
-const BOT_VERSION = "v2.6-actions-logs";
+const BOT_VERSION = "v3.0-parallel-pro";
+
+const ACCOUNT_CONCURRENCY = Math.max(1, Math.min(5, Number(process.env.ACCOUNT_CONCURRENCY || 3)));
 const CONCURRENCY = Math.max(1, Math.min(10, Number(process.env.CONCURRENCY || 8)));
 const QUIZ_CONCURRENCY = Math.max(1, Math.min(3, Number(process.env.QUIZ_CONCURRENCY || 3)));
+let EFFECTIVE_PARALLEL = 1;
+let EFFECTIVE_NOTE_CONC = CONCURRENCY;
+let EFFECTIVE_QUIZ_CONC = QUIZ_CONCURRENCY;
+
 const FETCH_TIMEOUT_MS = Math.max(10000, Number(process.env.FETCH_TIMEOUT_MS || 45000));
 const FETCH_RETRIES = Math.max(1, Number(process.env.FETCH_RETRIES || 4));
 const MAX_CERT_RETRIES = Math.max(1, Number(process.env.MAX_CERT_RETRIES || 4));
@@ -33,12 +40,15 @@ const STATUS_FILE = path.join(process.cwd(), "status.json");
 const CERT_DIR = path.join(process.cwd(), "certificates");
 const LOG_DIR = path.join(process.cwd(), "logs");
 const LOG_INDEX_FILE = path.join(LOG_DIR, "index.json");
-const MAX_STEP_LINES = 250;
-const MAX_HISTORY_RUNS = 5;
+const MAX_STEP_LINES = 260;
+const MAX_HISTORY_RUNS = 8;
 const RUN_ID = String(process.env.GITHUB_RUN_ID || Date.now());
 const RUN_NUMBER = String(process.env.GITHUB_RUN_NUMBER || "");
 const RUN_STARTED_AT = new Date().toISOString();
 const IN_GH_ACTIONS = process.env.GITHUB_ACTIONS === "true";
+
+const acctStore = new AsyncLocalStorage();
+const getCurrentAcct = () => acctStore.getStore() || null;
 
 const hasAnyAI = () => (GEMINI_KEYS.length + GROQ_KEYS.length + CEREBRAS_KEYS.length + OPENROUTER_KEYS.length > 0) || USE_OLLAMA;
 const hasCloudAPI = () => (GEMINI_KEYS.length + GROQ_KEYS.length + CEREBRAS_KEYS.length + OPENROUTER_KEYS.length) > 0;
@@ -55,7 +65,7 @@ function isTransientNetErr(e) {
   return /fetch failed|ECONNRESET|ETIMEDOUT|EAI_AGAIN|ENOTFOUND|ECONNREFUSED|EPIPE|UND_ERR|socket|network|timeout|aborted|TimeoutError|AbortError/i.test(txt);
 }
 
-// ================= LOGGING (PER-ACCOUNT + GITHUB ACTIONS GROUPS) =================
+// ================= LOGGING (PARALLEL-SAFE PER-ACCOUNT + PERSISTENT HISTORY) =================
 const LOGS = [];
 const STARTUP_STEP = {
   id: "startup",
@@ -66,10 +76,24 @@ const STARTUP_STEP = {
   durationMs: 0,
   lines: []
 };
-let ACTIVE_ACCT = null;
 let RUN_ACCOUNTS = [];
+const ACTIVE_ACCTS = new Map();
+const PERSISTENT_INDEX = new Map();
 let ghGroupOpen = false;
 let lastGitPushAt = 0;
+let gitQueue = Promise.resolve();
+
+function loadPersistentIndex() {
+  if (!fs.existsSync(LOG_INDEX_FILE)) return;
+  try {
+    const parsed = JSON.parse(fs.readFileSync(LOG_INDEX_FILE, "utf8"));
+    if (parsed && Array.isArray(parsed.accounts)) {
+      for (const a of parsed.accounts) {
+        if (a && a.user) PERSISTENT_INDEX.set(a.user, a);
+      }
+    }
+  } catch (_) {}
+}
 
 function safeLogSlug(user) {
   return String(user || "")
@@ -77,6 +101,10 @@ function safeLogSlug(user) {
     .replace(/[^a-z0-9_-]+/g, "_")
     .replace(/^_+|_+$/g, "")
     .slice(0, 80) || "account";
+}
+
+function shortTag(user) {
+  return String(user || "").replace(/@.*$/, "").slice(0, 22);
 }
 
 function formatDur(ms) {
@@ -112,7 +140,7 @@ function pushStepLine(step, entry) {
 }
 
 function startGhGroup(title) {
-  if (!IN_GH_ACTIONS) return;
+  if (!IN_GH_ACTIONS || EFFECTIVE_PARALLEL > 1) return;
   if (ghGroupOpen) console.log("::endgroup::");
   const clean = String(title || "Step").replace(/[\r\n]+/g, " ").trim();
   console.log(`::group::${clean}`);
@@ -128,17 +156,19 @@ function endGhGroup() {
 function log(msg, opts = {}) {
   const text = String(msg ?? "").replace(/^\n+/, "");
   const ts = new Date().toISOString().slice(11, 19);
-  const line = `[${ts}] ${text}`;
+  const acct = opts.acct !== undefined ? opts.acct : getCurrentAcct();
+  const prefix = (acct && EFFECTIVE_PARALLEL > 1) ? `[${shortTag(acct.user)}] ` : "";
+  const line = `[${ts}] ${prefix}${text}`;
   const level = opts.level || classifyLogLevel(text);
 
   LOGS.push(line);
-  if (LOGS.length > 350) LOGS.shift();
+  if (LOGS.length > 400) LOGS.shift();
 
   const entry = { ts, level, text };
-  if (ACTIVE_ACCT && ACTIVE_ACCT.currentStep) {
-    pushStepLine(ACTIVE_ACCT.currentStep, entry);
-    if (level === "warn") ACTIVE_ACCT.warningCount++;
-    if (level === "error") ACTIVE_ACCT.errorCount++;
+  if (acct && acct.currentStep) {
+    pushStepLine(acct.currentStep, entry);
+    if (level === "warn") acct.warningCount++;
+    if (level === "error") acct.errorCount++;
   } else {
     pushStepLine(STARTUP_STEP, entry);
   }
@@ -161,6 +191,7 @@ function beginStep(acct, id, name) {
   };
   acct.steps.push(step);
   acct.currentStep = step;
+  acct.phase = name;
   startGhGroup(`${acct.user} — ${name}`);
   return step;
 }
@@ -194,22 +225,51 @@ function finalizeStartup(status = "success") {
   endGhGroup();
 }
 
+function buildFailSummary(acct) {
+  const reasons = [];
+  if (acct.error) reasons.push(acct.error);
+  const cd = acct.courseDetails || {};
+  for (const [cid, det] of Object.entries(cd)) {
+    if (!det) continue;
+    if (det.status === "LOCKED" || det.status === "ERROR") {
+      const r = det.failReason || (det.status === "LOCKED" ? "Certificate still locked" : "Course error");
+      reasons.push(`Course ${cid}: ${r}`);
+    }
+  }
+  return reasons.join(" | ");
+}
+
+function getFailedCourses(acct) {
+  const out = [];
+  for (const [cid, st] of Object.entries(acct.certs || {})) {
+    if (st === "LOCKED" || st === "ERROR") out.push(String(cid));
+  }
+  return out;
+}
+
 function acctSummaryObj(acct) {
   const stepCount = Array.isArray(acct.steps) ? acct.steps.length : 0;
+  const failReason = acct.failReason || buildFailSummary(acct);
+  const failedCourses = getFailedCourses(acct);
   return {
     user: acct.user,
     file: acct.file || `${safeLogSlug(acct.user)}.json`,
     fullName: acct.fullName || "",
     status: acct.status || "queued",
+    phase: acct.phase || "",
+    progress: Number(acct.progress || 0),
     startedAt: acct.startedAt || "",
     endedAt: acct.endedAt || "",
-    durationMs: Number(acct.durationMs || 0),
+    durationMs: Number(acct.durationMs || (acct.startedAt && !acct.endedAt ? Date.now() - Date.parse(acct.startedAt) : 0)),
     quizzesDone: Number(acct.quizzesDone || 0),
     cacheHits: Number(acct.cacheHits || 0),
     aiCalls: Number(acct.aiCalls || 0),
     certs: acct.certs || {},
+    courseDetails: acct.courseDetails || {},
     files: Array.isArray(acct.files) ? acct.files : [],
     error: acct.error || "",
+    failReason,
+    failedCourses,
     stepCount,
     warningCount: Number(acct.warningCount || 0),
     errorCount: Number(acct.errorCount || 0),
@@ -233,11 +293,17 @@ function saveAccountLog(acct) {
     acct.file = file;
     const fp = path.join(LOG_DIR, file);
 
-    // Load previous history for this exact account (if any)
+    // Preserve previous history, previous cert files, and prior course details not overwritten in partial course runs
     let prevHistory = [];
+    let prevFiles = [];
+    let prevCerts = {};
+    let prevCourseDetails = {};
     if (fs.existsSync(fp)) {
       try {
         const old = JSON.parse(fs.readFileSync(fp, "utf8"));
+        if (Array.isArray(old.files)) prevFiles = old.files;
+        if (old.certs && typeof old.certs === "object") prevCerts = old.certs;
+        if (old.courseDetails && typeof old.courseDetails === "object") prevCourseDetails = old.courseDetails;
         if (Array.isArray(old.history)) prevHistory = old.history.slice(0, MAX_HISTORY_RUNS);
         if (old.runId && old.runId !== acct.runId && Array.isArray(old.steps) && old.steps.length > 0) {
           prevHistory.unshift({
@@ -252,6 +318,8 @@ function saveAccountLog(acct) {
             cacheHits: old.cacheHits || 0,
             aiCalls: old.aiCalls || 0,
             certs: old.certs || {},
+            courseDetails: old.courseDetails || {},
+            failReason: old.failReason || "",
             error: old.error || "",
             steps: old.steps.map(st => ({
               id: st.id,
@@ -268,34 +336,48 @@ function saveAccountLog(acct) {
       } catch (_) {}
     }
 
+    // Merge saved cert files & preserve previously OPEN courses if user only re-ran one course
+    const mergedFiles = Array.from(new Set([...prevFiles, ...(acct.files || [])]));
+    acct.files = mergedFiles;
+    const mergedCerts = { ...prevCerts, ...(acct.certs || {}) };
+    const mergedCourseDetails = { ...prevCourseDetails, ...(acct.courseDetails || {}) };
+    const failReason = buildFailSummary({ ...acct, certs: mergedCerts, courseDetails: mergedCourseDetails });
+    acct.failReason = failReason;
+    const failedCourses = getFailedCourses({ certs: mergedCerts });
+
+    const nowIso = new Date().toISOString();
     const payload = {
       user: acct.user,
       file,
       fullName: acct.fullName || "",
       status: acct.status || "running",
+      phase: acct.phase || "",
+      progress: Number(acct.progress || 0),
       startedAt: acct.startedAt || "",
       endedAt: acct.endedAt || "",
       durationMs: Number(acct.durationMs || (acct.startedAt ? Date.now() - Date.parse(acct.startedAt) : 0)),
       quizzesDone: Number(acct.quizzesDone || 0),
       cacheHits: Number(acct.cacheHits || 0),
       aiCalls: Number(acct.aiCalls || 0),
-      certs: acct.certs || {},
-      files: Array.isArray(acct.files) ? acct.files : [],
+      certs: mergedCerts,
+      courseDetails: mergedCourseDetails,
+      files: mergedFiles,
       error: acct.error || "",
+      failReason,
+      failedCourses,
       warningCount: Number(acct.warningCount || 0),
       errorCount: Number(acct.errorCount || 0),
       runId: acct.runId || RUN_ID,
       runNumber: acct.runNumber || RUN_NUMBER,
       botVersion: BOT_VERSION,
-      updatedAt: new Date().toISOString(),
+      updatedAt: nowIso,
       steps: acct.steps.map(st => ({
         ...st,
-        durationMs: st.endedAt ? st.durationMs : Math.max(0, Date.now() - Date.parse(st.startedAt || new Date().toISOString()))
+        durationMs: st.endedAt ? st.durationMs : Math.max(0, Date.now() - Date.parse(st.startedAt || nowIso))
       })),
       history: prevHistory
     };
 
-    // Keep JSON file well below GitHub REST API 1MB contents limit
     let serialized = JSON.stringify(payload);
     while (serialized.length > 360000 && payload.history.length > 0) {
       payload.history.pop();
@@ -303,26 +385,16 @@ function saveAccountLog(acct) {
     }
     fs.writeFileSync(fp, serialized);
 
-    // Update logs/index.json manifest across ALL runs & accounts
-    let idxObj = { updatedAt: "", accounts: [] };
-    if (fs.existsSync(LOG_INDEX_FILE)) {
-      try {
-        const parsed = JSON.parse(fs.readFileSync(LOG_INDEX_FILE, "utf8"));
-        if (parsed && Array.isArray(parsed.accounts)) idxObj = parsed;
-      } catch (_) {}
-    }
+    // Update persistent in-memory map + logs/index.json (NEVER removes older failed/finished accounts!)
     const entry = {
-      ...acctSummaryObj(acct),
-      updatedAt: payload.updatedAt,
+      ...acctSummaryObj({ ...acct, certs: mergedCerts, courseDetails: mergedCourseDetails, files: mergedFiles, failReason }),
+      updatedAt: nowIso,
       runsCount: 1 + payload.history.length
     };
-    const existingIdx = idxObj.accounts.findIndex(a => a.file === file || a.user === acct.user);
-    if (existingIdx >= 0) idxObj.accounts[existingIdx] = entry;
-    else idxObj.accounts.push(entry);
-
-    idxObj.accounts.sort((a, b) => String(b.updatedAt || b.startedAt || "").localeCompare(String(a.updatedAt || a.startedAt || "")));
-    idxObj.updatedAt = payload.updatedAt;
-    fs.writeFileSync(LOG_INDEX_FILE, JSON.stringify(idxObj, null, 2));
+    PERSISTENT_INDEX.set(acct.user, entry);
+    const allSorted = Array.from(PERSISTENT_INDEX.values())
+      .sort((a, b) => String(b.updatedAt || b.startedAt || "").localeCompare(String(a.updatedAt || a.startedAt || "")));
+    fs.writeFileSync(LOG_INDEX_FILE, JSON.stringify({ updatedAt: nowIso, accounts: allSorted }, null, 2));
   } catch (e) {
     console.warn("saveAccountLog warning:", (e.message || "").slice(0, 120));
   }
@@ -333,15 +405,16 @@ function writeGhStepSummary(results) {
   if (!summaryPath) return;
   try {
     const lines = [
-      `## Ultimate Moodle Bot (${BOT_VERSION})`,
+      `## Ultimate Moodle Bot (${BOT_VERSION} • Parallel x${EFFECTIVE_PARALLEL})`,
       "",
-      "| Account | Status | Time | Quizzes | Cache | AI | Certs |",
-      "| :--- | :--- | :--- | ---: | ---: | ---: | :--- |"
+      "| Account | Status | Time | Quizzes | Cache | AI | Certs | Fail Reason |",
+      "| :--- | :--- | :--- | ---: | ---: | ---: | :--- | :--- |"
     ];
     for (const r of results) {
-      const stIcon = r.error ? "❌ Error" : (Object.values(r.certs || {}).some(v => v === "LOCKED" || v === "ERROR") ? "⚠️ Partial" : "✅ Done");
+      const stIcon = r.error ? "❌ Error" : (Object.values(r.certs || {}).some(v => v === "LOCKED" || v === "ERROR") ? "⚠️ Locked" : "✅ Done");
       const certsTxt = Object.entries(r.certs || {}).map(([c, v]) => `C${c}: ${v}`).join(", ") || "-";
-      lines.push(`| \`${r.user}\` | ${stIcon} | ${formatDur(r.durationMs)} | ${r.quizzesDone || 0} | ${r.cacheHits || 0} | ${r.aiCalls || 0} | ${certsTxt} |`);
+      const reason = String(r.failReason || r.error || "-").replace(/\|/g, "/").slice(0, 110);
+      lines.push(`| \`${r.user}\` | ${stIcon} | ${formatDur(r.durationMs)} | ${r.quizzesDone || 0} | ${r.cacheHits || 0} | ${r.aiCalls || 0} | ${certsTxt} | ${reason} |`);
     }
     fs.appendFileSync(summaryPath, lines.join("\n") + "\n");
   } catch (_) {}
@@ -349,26 +422,29 @@ function writeGhStepSummary(results) {
 
 function saveStatus(state, results = []) {
   try {
+    const activeList = Array.from(ACTIVE_ACCTS.keys());
     fs.writeFileSync(STATUS_FILE, JSON.stringify({
       state,
       version: BOT_VERSION,
+      parallel: EFFECTIVE_PARALLEL,
       runId: RUN_ID,
       runNumber: RUN_NUMBER,
       startedAt: RUN_STARTED_AT,
       updatedAt: new Date().toISOString(),
-      currentAccount: ACTIVE_ACCT ? ACTIVE_ACCT.user : "",
+      currentAccount: activeList[0] || "",
+      activeAccounts: activeList,
       startup: {
         ...STARTUP_STEP,
         durationMs: STARTUP_STEP.endedAt ? STARTUP_STEP.durationMs : Math.max(0, Date.now() - Date.parse(STARTUP_STEP.startedAt))
       },
       accounts: RUN_ACCOUNTS,
-      logs: LOGS.slice(-180),
+      logs: LOGS.slice(-200),
       results
     }, null, 2));
   } catch (_) {}
 }
 
-function gitPush(label, force = true, minIntervalMs = 60000) {
+function gitPushSync(label, force = true, minIntervalMs = 60000) {
   if (!GIT_AUTO_COMMIT) return;
   if (!force && (Date.now() - lastGitPushAt) < minIntervalMs) return;
   lastGitPushAt = Date.now();
@@ -386,6 +462,14 @@ function gitPush(label, force = true, minIntervalMs = 60000) {
   } catch (e) {
     console.warn("Git push skipped:", (e.message || "").slice(0, 120));
   }
+}
+
+function gitPush(label, force = true, minIntervalMs = 60000) {
+  if (!GIT_AUTO_COMMIT) return Promise.resolve();
+  gitQueue = gitQueue.then(() => {
+    gitPushSync(label, force, minIntervalMs);
+  }).catch(() => {});
+  return gitQueue;
 }
 
 // ================= TEXT & SELF-HEALING CACHE =================
@@ -1029,7 +1113,7 @@ async function scanCourse(session, courseId) {
     } catch (_) {}
   });
 
-  await runPool(Array.from(secUrls).slice(0, 30), CONCURRENCY, async (su) => {
+  await runPool(Array.from(secUrls).slice(0, 30), EFFECTIVE_NOTE_CONC, async (su) => {
     try {
       const sp = await session.getHtml(su);
       const res = extractItems(sp.$, sp.url);
@@ -1051,7 +1135,7 @@ async function completeNote(session, note) {
       res.$('a[href*="chapterid="]').each((_, a) => {
         try { chs.add(new URL(res.$(a).attr("href"), res.url).toString().split("#")[0]); } catch (_) {}
       });
-      await runPool(Array.from(chs).slice(0, 20), CONCURRENCY, async (cu) => { await session.getHtml(cu).catch(() => {}); });
+      await runPool(Array.from(chs).slice(0, 20), EFFECTIVE_NOTE_CONC, async (cu) => { await session.getHtml(cu).catch(() => {}); });
     }
     // Lesson Next/Continue
     if (res.url.includes("/mod/lesson/view.php")) {
@@ -1548,7 +1632,7 @@ async function fetchPdf(session, url, method = "GET", body = null) {
 }
 
 async function downloadCert(session, href, courseId) {
-  if (!href) return null;
+  if (!href) return { pdf: null, png: null, warn: "Missing certificate URL" };
   try {
     let r = await fetchPdf(session, href);
     if (!r.isPdf && r.html) {
@@ -1580,39 +1664,51 @@ async function downloadCert(session, href, courseId) {
       fs.mkdirSync(CERT_DIR, { recursive: true });
       const nm = session.fullName ? `${safeName(session.fullName)}_${safeName(session.username)}` : safeName(session.username);
       const baseFn = `${nm}_${courseTag(courseId)}`;
+      const pdfRel = `certificates/${baseFn}.pdf`;
+      const pngRel = `certificates/${baseFn}.png`;
       const pdfPath = path.join(CERT_DIR, `${baseFn}.pdf`);
       const pngPrefix = path.join(CERT_DIR, baseFn);
       fs.writeFileSync(pdfPath, r.buf);
-      log(`  [CERT PDF SAVED] certificates/${baseFn}.pdf (${(r.buf.length / 1024).toFixed(1)} KB)`);
-      if (ACTIVE_ACCT && !ACTIVE_ACCT.files.includes(`certificates/${baseFn}.pdf`)) ACTIVE_ACCT.files.push(`certificates/${baseFn}.pdf`);
+      log(`  [CERT PDF SAVED] ${pdfRel} (${(r.buf.length / 1024).toFixed(1)} KB)`);
+
+      const curAcct = getCurrentAcct();
+      if (curAcct && !curAcct.files.includes(pdfRel)) curAcct.files.push(pdfRel);
+
+      let savedPng = null;
       try {
         execSync(`pdftoppm -png -r 180 -singlefile "${pdfPath}" "${pngPrefix}"`, { stdio: "pipe" });
         if (fs.existsSync(`${pngPrefix}.png`)) {
           const imgSize = (fs.statSync(`${pngPrefix}.png`).size / 1024).toFixed(1);
-          log(`  [CERT IMAGE SAVED] certificates/${baseFn}.png (${imgSize} KB)`);
-          if (ACTIVE_ACCT && !ACTIVE_ACCT.files.includes(`certificates/${baseFn}.png`)) ACTIVE_ACCT.files.push(`certificates/${baseFn}.png`);
+          log(`  [CERT IMAGE SAVED] ${pngRel} (${imgSize} KB)`);
+          savedPng = pngRel;
+          if (curAcct && !curAcct.files.includes(pngRel)) curAcct.files.push(pngRel);
         }
       } catch (imgErr) {
         log(`  [CERT IMG WARN] Could not convert PDF to PNG: ${(imgErr.message || "").slice(0, 80)}`);
       }
-      return `certificates/${baseFn}.pdf`;
+      return { pdf: pdfRel, png: savedPng, warn: "" };
     } else {
       const title = r.html ? norm(cheerio.load(r.html)("title").text()).slice(0, 60) : "";
-      log(`  [CERT WARN] Course ${courseId}: response was not a PDF (${r.url.slice(0, 60)}${title ? " | " + title : ""})`);
+      const warn = `Certificate response was not PDF (${title || r.url.slice(0, 50)})`;
+      log(`  [CERT WARN] Course ${courseId}: ${warn}`);
+      return { pdf: null, png: null, warn };
     }
   } catch (e) {
-    log(`  [CERT WARN] ${formatErr(e)}`);
+    const warn = formatErr(e);
+    log(`  [CERT WARN] ${warn}`);
+    return { pdf: null, png: null, warn };
   }
-  return null;
 }
 
-// ================= UNLOCK LOCKED CERTIFICATE (RETRY FINAL ASSESSMENT) =================
-async function retryLockedCertificate(session, cid, initialScan, cache, stats, results) {
+// ================= UNLOCK LOCKED CERTIFICATE (RETRY FINAL ASSESSMENT + DIAGNOSTICS) =================
+async function retryLockedCertificate(session, cid, initialScan, cache, stats, results, courseDet) {
   let lastScan = initialScan;
   let forceAiNext = false;
+  let roundsRun = 0;
+  let noMoreAttempts = false;
 
   for (let round = 1; round <= MAX_CERT_RETRIES; round++) {
-    if (lastScan.cert.open) return lastScan.cert;
+    if (lastScan.cert.open) return { cert: lastScan.cert, scan: lastScan, roundsRun, noMoreAttempts };
 
     const finalQuizzes = lastScan.items.filter(it => it.isQuiz && it.isFinal);
     const otherQuizzes = lastScan.items.filter(it => it.isQuiz && !it.isFinal && /assessment|exam|quiz/i.test(it.name));
@@ -1620,9 +1716,12 @@ async function retryLockedCertificate(session, cid, initialScan, cache, stats, r
 
     if (targets.length === 0) {
       log(`  [Course ${cid}] Cert LOCKED but no Final/Assessment quiz found to retry.`);
-      return lastScan.cert;
+      courseDet.failReason = "Certificate locked and no Final Assessment quiz found to retry";
+      return { cert: lastScan.cert, scan: lastScan, roundsRun, noMoreAttempts };
     }
 
+    roundsRun = round;
+    courseDet.retryRounds = round;
     log(`  [Course ${cid}] Cert LOCKED -> Retry Round ${round}/${MAX_CERT_RETRIES} (${finalQuizzes.length > 0 ? "Final Assessment" : "Assessments"}: ${targets.length}${forceAiNext ? ", fresh AI mode" : ""})`);
 
     let anyAttempted = false;
@@ -1636,7 +1735,17 @@ async function retryLockedCertificate(session, cid, initialScan, cache, stats, r
           forceAiForUnverified: forceAiNext
         });
         if (res.attempted) anyAttempted = true;
+        if (res.blocked) noMoreAttempts = true;
         if (res.sawFeedback) sawAnyFeedback = true;
+        if (res.grade && res.grade.score !== null) {
+          if (courseDet.finalScore === null || res.grade.score >= courseDet.finalScore) {
+            courseDet.finalQuizName = q.name;
+            courseDet.finalScore = res.grade.score;
+            courseDet.finalMax = res.grade.max;
+            courseDet.finalPercent = Number(res.grade.percent.toFixed(1));
+            courseDet.passPercent = Number(res.grade.passPercent.toFixed(0));
+          }
+        }
         if (finalQuizzes.length > 0) {
           if (!res.grade || res.grade.percent === null || res.grade.percent < res.grade.passPercent) {
             allFinalsPassed = false;
@@ -1644,19 +1753,19 @@ async function retryLockedCertificate(session, cid, initialScan, cache, stats, r
         }
       } catch (qErr) {
         allFinalsPassed = false;
+        courseDet.lastError = formatErr(qErr);
         log(`  [RETRY QUIZ WARN] ${q.name}: ${formatErr(qErr)}`);
       }
     }
 
-    // Re-scan course to see if certificate unlocked (and finish any newly unlocked notes)
     lastScan = await scanCourse(session, cid);
-    if (!lastScan.ok) return lastScan.cert;
+    if (!lastScan.ok) return { cert: lastScan.cert, scan: lastScan, roundsRun, noMoreAttempts };
 
     if (!lastScan.cert.open) {
       const pendingNotes = lastScan.items.filter(it => !it.done && !it.isQuiz && !it.isCert);
       if (pendingNotes.length > 0) {
         log(`  [Course ${cid}] Completing ${pendingNotes.length} newly unlocked note(s)...`);
-        await runPool(pendingNotes, CONCURRENCY, n => completeNote(session, n));
+        await runPool(pendingNotes, EFFECTIVE_NOTE_CONC, n => completeNote(session, n));
         lastScan = await scanCourse(session, cid);
       }
     }
@@ -1666,11 +1775,11 @@ async function retryLockedCertificate(session, cid, initialScan, cache, stats, r
 
     if (lastScan.cert.open) {
       log(`  [Course ${cid}] CERTIFICATE UNLOCKED after retry round ${round}!`);
-      return lastScan.cert;
+      courseDet.failReason = "";
+      return { cert: lastScan.cert, scan: lastScan, roundsRun, noMoreAttempts };
     }
 
     if (!anyAttempted || allFinalsPassed) {
-      // If Final Assessment had no attempts left OR already passed, check if a module assessment is failing
       if (finalQuizzes.length > 0 && otherQuizzes.length > 0) {
         log(`  [Course ${cid}] ${allFinalsPassed ? "Final Assessment passed" : "Final Assessment blocked/maxed"} — checking other module assessments...`);
         for (const oq of otherQuizzes) {
@@ -1685,27 +1794,323 @@ async function retryLockedCertificate(session, cid, initialScan, cache, stats, r
         lastScan = await scanCourse(session, cid);
         if (lastScan.cert.open) {
           log(`  [Course ${cid}] CERTIFICATE UNLOCKED after retrying module assessment!`);
-          return lastScan.cert;
+          courseDet.failReason = "";
+          return { cert: lastScan.cert, scan: lastScan, roundsRun, noMoreAttempts };
         }
       }
       if (!anyAttempted) {
         log(`  [Course ${cid}] Stopping retry — no more quiz attempts available.`);
+        noMoreAttempts = true;
         break;
       }
     }
 
-    // If Moodle hid per-question right/wrong feedback, use fresh AI verification on next retry
     if (!sawAnyFeedback && hasAnyAI()) {
       forceAiNext = true;
     }
   }
 
-  return lastScan.cert;
+  // Build exact human-readable lock diagnosis
+  const notesLeft = lastScan.items.filter(it => !it.done && !it.isQuiz && !it.isCert).length;
+  const quizzesLeft = lastScan.items.filter(it => !it.done && it.isQuiz).length;
+  courseDet.notesLeft = notesLeft;
+  courseDet.quizzesLeft = quizzesLeft;
+  const parts = [];
+  if (courseDet.finalScore !== null && courseDet.finalMax) {
+    parts.push(`Final score ${courseDet.finalScore}/${courseDet.finalMax} (${courseDet.finalPercent}%) — needs ${courseDet.passPercent}%`);
+  }
+  if (noMoreAttempts) parts.push("no more attempts allowed");
+  if (notesLeft > 0) parts.push(`${notesLeft} note(s) incomplete`);
+  if (quizzesLeft > 0) parts.push(`${quizzesLeft} quiz(zes) incomplete`);
+  if (courseDet.lastError) parts.push(courseDet.lastError);
+  if (!parts.length) parts.push(`Certificate remained LOCKED after ${roundsRun} retry round(s)`);
+  courseDet.failReason = parts.join(" • ");
+
+  return { cert: lastScan.cert, scan: lastScan, roundsRun, noMoreAttempts };
+}
+
+// ================= PER-STUDENT WORKER (RUNS IN PARALLEL!) =================
+async function processStudent(st, courses, cache, results) {
+  const t0 = Date.now();
+  const acct = {
+    user: st.u,
+    file: `${safeLogSlug(st.u)}.json`,
+    fullName: "",
+    status: "running",
+    phase: "Logging in...",
+    progress: 5,
+    startedAt: new Date(t0).toISOString(),
+    endedAt: "",
+    durationMs: 0,
+    quizzesDone: 0,
+    cacheHits: 0,
+    aiCalls: 0,
+    certs: {},
+    courseDetails: {},
+    files: [],
+    error: "",
+    failReason: "",
+    warningCount: 0,
+    errorCount: 0,
+    runId: RUN_ID,
+    runNumber: RUN_NUMBER,
+    steps: [],
+    currentStep: null
+  };
+  const stats = {
+    user: st.u,
+    fullName: "",
+    quizzesDone: 0,
+    cacheHits: 0,
+    aiCalls: 0,
+    certs: {},
+    courseDetails: {},
+    files: [],
+    durationMs: 0,
+    file: acct.file,
+    failReason: "",
+    error: ""
+  };
+
+  ACTIVE_ACCTS.set(st.u, acct);
+  syncRunAccountSummary(acct);
+  saveStatus("running", results);
+
+  await acctStore.run(acct, async () => {
+    beginStep(acct, "login", "Login & Session");
+    log(`Starting student: ${st.u}`);
+    const session = new MoodleSession();
+    try {
+      await session.login(st.u, st.p);
+      acct.fullName = session.fullName || "";
+      stats.fullName = acct.fullName;
+      acct.progress = 12;
+      log(`Logged in successfully (${session.fullName || st.u})`, { level: "ok" });
+      endStep(acct, "success");
+      syncRunAccountSummary(acct);
+      saveAccountLog(acct);
+      saveStatus("running", results);
+      gitPush(`login ${st.u}`, false, 60000);
+
+      for (let cIdx = 0; cIdx < courses.length; cIdx++) {
+        const cid = courses[cIdx];
+        const cLabel = `Course ${cid} (${courseTag(cid)})`;
+        const baseProg = 12 + Math.round((cIdx / Math.max(1, courses.length)) * 82);
+        const endProg = 12 + Math.round(((cIdx + 1) / Math.max(1, courses.length)) * 82);
+        acct.progress = baseProg;
+
+        const courseDet = {
+          courseId: String(cid),
+          tag: courseTag(cid),
+          status: "RUNNING",
+          finalQuizName: "",
+          finalScore: null,
+          finalMax: null,
+          finalPercent: null,
+          passPercent: DEFAULT_PASS_PERCENT,
+          retryRounds: 0,
+          notesLeft: 0,
+          quizzesLeft: 0,
+          failReason: "",
+          lastError: "",
+          pdf: "",
+          png: "",
+          updatedAt: new Date().toISOString()
+        };
+        acct.courseDetails[cid] = courseDet;
+        stats.courseDetails[cid] = courseDet;
+
+        beginStep(acct, `c${cid}-main`, `${cLabel} — Scan & Complete`);
+        try {
+          const triedNotes = new Map();
+          const triedQuizzes = new Set();
+          let lastScan = { ok: false, items: [], cert: { found: false, open: false, href: "" } };
+
+          for (let pass = 1; pass <= 6; pass++) {
+            const scan = await scanCourse(session, cid);
+            if (!scan.ok) {
+              stats.certs[cid] = "N/A";
+              acct.certs[cid] = "N/A";
+              courseDet.status = "N/A";
+              courseDet.failReason = "Not enrolled or course page inaccessible";
+              lastScan = scan;
+              log(`[Course ${cid}] Not enrolled or inaccessible.`, { level: "warn" });
+              break;
+            }
+            lastScan = scan;
+
+            const notes = scan.items.filter(it => !it.done && !it.isQuiz && !it.isCert && (triedNotes.get(it.href) || 0) < 2);
+            const quizzes = scan.items.filter(it => !it.done && it.isQuiz && !triedQuizzes.has(it.href));
+            courseDet.notesLeft = notes.length;
+            courseDet.quizzesLeft = quizzes.length;
+
+            log(`[Course ${cid}] Pass ${pass}: ${notes.length} notes | ${quizzes.length} quizzes | Cert: ${lastScan.cert.found ? (lastScan.cert.open ? "OPEN" : "LOCKED") : "N/A"}`);
+            if (notes.length === 0 && quizzes.length === 0) break;
+
+            if (notes.length > 0) {
+              acct.phase = `${cLabel} • Reading ${notes.length} note(s)`;
+              notes.forEach(n => triedNotes.set(n.href, (triedNotes.get(n.href) || 0) + 1));
+              await runPool(notes, EFFECTIVE_NOTE_CONC, n => completeNote(session, n));
+            }
+            if (quizzes.length > 0) {
+              quizzes.forEach(q => triedQuizzes.add(q.href));
+              const regularQ = quizzes.filter(q => !q.isFinal);
+              const finalQ = quizzes.filter(q => q.isFinal);
+
+              if (regularQ.length > 0) {
+                acct.phase = `${cLabel} • Solving ${regularQ.length} quiz(zes)`;
+                await runPool(regularQ, EFFECTIVE_QUIZ_CONC, async q => {
+                  try {
+                    log(`[Course ${cid}] Solving: ${q.name}`);
+                    await solveQuiz(session, q, cache, stats, { allowReattempt: false });
+                  } catch (qErr) {
+                    log(`[QUIZ WARN] ${q.name}: ${formatErr(qErr)}`);
+                  }
+                });
+              }
+              for (const fq of finalQ) {
+                try {
+                  acct.phase = `${cLabel} • Solving Final Assessment`;
+                  log(`[Course ${cid}] Solving Final: ${fq.name}`);
+                  const fRes = await solveQuiz(session, fq, cache, stats, { allowReattempt: false });
+                  if (fRes && fRes.grade && fRes.grade.score !== null) {
+                    courseDet.finalQuizName = fq.name;
+                    courseDet.finalScore = fRes.grade.score;
+                    courseDet.finalMax = fRes.grade.max;
+                    courseDet.finalPercent = Number(fRes.grade.percent.toFixed(1));
+                    courseDet.passPercent = Number(fRes.grade.passPercent.toFixed(0));
+                  }
+                } catch (qErr) {
+                  courseDet.lastError = formatErr(qErr);
+                  log(`[QUIZ WARN] ${fq.name}: ${formatErr(qErr)}`);
+                }
+              }
+            }
+            acct.quizzesDone = stats.quizzesDone;
+            acct.cacheHits = stats.cacheHits;
+            acct.aiCalls = stats.aiCalls;
+            acct.progress = Math.min(endProg - 4, baseProg + Math.round((endProg - baseProg) * 0.65));
+            saveCache(cache);
+            syncRunAccountSummary(acct);
+            saveAccountLog(acct);
+            saveStatus("running", results);
+          }
+          endStep(acct);
+
+          // If certificate is LOCKED, retry Final Assessment (with review learning & self-healing!)
+          let finalCert = lastScan.cert;
+          if (lastScan.ok && finalCert.found && !finalCert.open) {
+            beginStep(acct, `c${cid}-retry`, `${cLabel} — Retry Final Assessment`);
+            const retryRes = await retryLockedCertificate(session, cid, lastScan, cache, stats, results, courseDet);
+            finalCert = retryRes.cert;
+            acct.quizzesDone = stats.quizzesDone;
+            acct.cacheHits = stats.cacheHits;
+            acct.aiCalls = stats.aiCalls;
+            endStep(acct, finalCert.open ? "success" : "warning");
+          }
+
+          if (finalCert.open) {
+            stats.certs[cid] = "OPEN";
+            acct.certs[cid] = "OPEN";
+            courseDet.status = "OPEN";
+            courseDet.failReason = "";
+            beginStep(acct, `c${cid}-cert`, `${cLabel} — Certificate (PDF + PNG)`);
+            const dl = await downloadCert(session, finalCert.href, cid);
+            if (dl.pdf) courseDet.pdf = dl.pdf;
+            if (dl.png) courseDet.png = dl.png;
+            if (!dl.pdf && dl.warn) courseDet.failReason = dl.warn;
+            endStep(acct, dl.pdf ? "success" : "warning");
+          } else if (lastScan.ok) {
+            const cStat = finalCert.found ? "LOCKED" : "N/A";
+            stats.certs[cid] = cStat;
+            acct.certs[cid] = cStat;
+            courseDet.status = cStat;
+            if (cStat === "LOCKED" && !courseDet.failReason) {
+              courseDet.failReason = "Certificate remained locked after completion";
+            }
+          }
+
+          courseDet.updatedAt = new Date().toISOString();
+          acct.progress = endProg;
+          stats.files = acct.files.slice();
+          acct.durationMs = Date.now() - t0;
+          saveCache(cache);
+          syncRunAccountSummary(acct);
+          saveAccountLog(acct);
+          saveStatus("running", results);
+          gitPush(`course ${cid} ${st.u}`, false, 60000);
+        } catch (cErr) {
+          const msg = formatErr(cErr);
+          log(`[COURSE ${cid} ERROR] ${msg}`);
+          stats.certs[cid] = stats.certs[cid] || "ERROR";
+          acct.certs[cid] = stats.certs[cid];
+          courseDet.status = "ERROR";
+          courseDet.failReason = msg;
+          courseDet.lastError = msg;
+          courseDet.updatedAt = new Date().toISOString();
+          endStep(acct, "error");
+          saveCache(cache);
+          syncRunAccountSummary(acct);
+          saveAccountLog(acct);
+          saveStatus("running", results);
+        }
+      }
+
+      acct.durationMs = Date.now() - t0;
+      acct.progress = 100;
+      stats.durationMs = acct.durationMs;
+      stats.files = acct.files.slice();
+      const hasErrCourse = Object.values(acct.certs).some(v => v === "ERROR");
+      const hasLockedCourse = Object.values(acct.certs).some(v => v === "LOCKED");
+      acct.status = hasErrCourse ? "error" : (hasLockedCourse ? "warning" : "success");
+      acct.phase = acct.status === "success" ? "Completed" : (hasLockedCourse ? "Completed with Locked Cert" : "Completed with Course Error");
+      acct.failReason = buildFailSummary(acct);
+      stats.failReason = acct.failReason;
+
+      beginStep(acct, "summary", "Summary");
+      log(`<<< Done ${st.u} in ${formatDur(acct.durationMs)} | Quizzes: ${stats.quizzesDone} | CacheHits: ${stats.cacheHits} | AI Calls: ${stats.aiCalls}`);
+      log(`Certificates: ${Object.entries(acct.certs).map(([c, v]) => `Course ${c}=${v}`).join(" | ") || "none"}`);
+      if (acct.failReason) log(`Diagnostics: ${acct.failReason}`, { level: "warn" });
+      if (acct.files.length > 0) log(`Saved files: ${acct.files.join(", ")}`, { level: "ok" });
+      endStep(acct, acct.status);
+    } catch (err) {
+      const msg = formatErr(err);
+      log(`[ERROR] ${st.u}: ${msg}`);
+      stats.error = msg;
+      stats.failReason = msg;
+      acct.error = msg;
+      acct.failReason = msg;
+      acct.status = "error";
+      acct.phase = `Failed: ${msg.slice(0, 60)}`;
+      acct.durationMs = Date.now() - t0;
+      stats.durationMs = acct.durationMs;
+      endStep(acct, "error");
+    }
+
+    acct.endedAt = new Date().toISOString();
+    acct.durationMs = Date.now() - t0;
+    stats.durationMs = acct.durationMs;
+    stats.quizzesDone = acct.quizzesDone;
+    stats.cacheHits = acct.cacheHits;
+    stats.aiCalls = acct.aiCalls;
+    stats.files = acct.files.slice();
+    stats.failReason = acct.failReason || buildFailSummary(acct);
+
+    ACTIVE_ACCTS.delete(st.u);
+    syncRunAccountSummary(acct);
+    saveAccountLog(acct);
+
+    results.push(stats);
+    saveCache(cache);
+    saveStatus("running", results);
+    await gitPush(`done ${st.u}`, true);
+  });
 }
 
 // ================= MAIN =================
 async function main() {
-  startGhGroup("Set up & AI Preflight");
+  loadPersistentIndex();
+
   const rawStudents = (process.env.STUDENTS || "").trim();
   const courses = (process.env.COURSES || "2,3,4").split(",").map(s => s.trim()).filter(Boolean);
   const students = rawStudents.split(/\r?\n/).map(s => s.trim()).filter(Boolean).map(line => {
@@ -1714,12 +2119,20 @@ async function main() {
     return { u: line, p: line };
   });
 
+  EFFECTIVE_PARALLEL = Math.max(1, Math.min(ACCOUNT_CONCURRENCY, students.length || 1));
+  EFFECTIVE_NOTE_CONC = Math.max(3, Math.min(CONCURRENCY, Math.floor(15 / EFFECTIVE_PARALLEL)));
+  EFFECTIVE_QUIZ_CONC = Math.max(1, Math.min(QUIZ_CONCURRENCY, EFFECTIVE_PARALLEL >= 3 ? 2 : 3));
+
+  startGhGroup("Set up & AI Preflight");
+
   // Pre-seed ALL queued accounts so the UI immediately lists every account in this run
   RUN_ACCOUNTS = students.map(st => ({
     user: st.u,
     file: `${safeLogSlug(st.u)}.json`,
     fullName: "",
     status: "queued",
+    phase: "Queued...",
+    progress: 0,
     startedAt: "",
     endedAt: "",
     durationMs: 0,
@@ -1727,8 +2140,11 @@ async function main() {
     cacheHits: 0,
     aiCalls: 0,
     certs: {},
+    courseDetails: {},
     files: [],
     error: "",
+    failReason: "",
+    failedCourses: [],
     stepCount: 0,
     warningCount: 0,
     errorCount: 0,
@@ -1736,7 +2152,8 @@ async function main() {
     runNumber: RUN_NUMBER
   }));
 
-  log(`Multi-API Turbo Bot ${BOT_VERSION} | Students: ${students.length} | Courses: ${courses.join(",")} | Concurrency: ${CONCURRENCY}/${QUIZ_CONCURRENCY} | MaxCertRetries: ${MAX_CERT_RETRIES}`);
+  log(`Multi-API Turbo Bot ${BOT_VERSION} | Students: ${students.length} | Parallel Accounts: x${EFFECTIVE_PARALLEL} | Courses: ${courses.join(",")}`);
+  log(`Per-Account Concurrency: ${EFFECTIVE_NOTE_CONC} notes / ${EFFECTIVE_QUIZ_CONC} quizzes | MaxCertRetries: ${MAX_CERT_RETRIES}`);
   log(`AI Config -> Gemini: ${GEMINI_KEYS.length} | Groq: ${GROQ_KEYS.length} | Cerebras: ${CEREBRAS_KEYS.length} | OpenRouter: ${OPENROUTER_KEYS.length} | Ollama: ${USE_OLLAMA ? "ON (" + OLLAMA_MODEL + ")" : "OFF"}`);
   if (hasAnyAI()) {
     try {
@@ -1754,208 +2171,29 @@ async function main() {
 
   const results = [];
   saveStatus("running", results);
-  gitPush("start run", true);
+  await gitPush("start run", true);
 
-  for (const st of students) {
-    const t0 = Date.now();
-    const acct = {
-      user: st.u,
-      file: `${safeLogSlug(st.u)}.json`,
-      fullName: "",
-      status: "running",
-      startedAt: new Date(t0).toISOString(),
-      endedAt: "",
-      durationMs: 0,
-      quizzesDone: 0,
-      cacheHits: 0,
-      aiCalls: 0,
-      certs: {},
-      files: [],
-      error: "",
-      warningCount: 0,
-      errorCount: 0,
-      runId: RUN_ID,
-      runNumber: RUN_NUMBER,
-      steps: [],
-      currentStep: null
-    };
-    const stats = { user: st.u, fullName: "", quizzesDone: 0, cacheHits: 0, aiCalls: 0, certs: {}, files: [], durationMs: 0, file: acct.file };
-    ACTIVE_ACCT = acct;
-    syncRunAccountSummary(acct);
-
-    beginStep(acct, "login", "Login & Session");
-    log(`Starting student: ${st.u}`);
-    const session = new MoodleSession();
-    try {
-      await session.login(st.u, st.p);
-      acct.fullName = session.fullName || "";
-      stats.fullName = acct.fullName;
-      log(`Logged in successfully (${session.fullName || st.u})`, { level: "ok" });
-      endStep(acct, "success");
-      syncRunAccountSummary(acct);
-      saveAccountLog(acct);
-      saveStatus("running", results);
-      gitPush(`login ${st.u}`, false, 75000);
-
-      for (const cid of courses) {
-        const cLabel = `Course ${cid} (${courseTag(cid)})`;
-        beginStep(acct, `c${cid}-main`, `${cLabel} — Scan & Complete`);
-        try {
-          const triedNotes = new Map();
-          const triedQuizzes = new Set();
-          let lastScan = { ok: false, items: [], cert: { found: false, open: false, href: "" } };
-
-          for (let pass = 1; pass <= 6; pass++) {
-            const scan = await scanCourse(session, cid);
-            if (!scan.ok) {
-              stats.certs[cid] = "N/A";
-              acct.certs[cid] = "N/A";
-              lastScan = scan;
-              log(`[Course ${cid}] Not enrolled or inaccessible.`, { level: "warn" });
-              break;
-            }
-            lastScan = scan;
-
-            const notes = scan.items.filter(it => !it.done && !it.isQuiz && !it.isCert && (triedNotes.get(it.href) || 0) < 2);
-            const quizzes = scan.items.filter(it => !it.done && it.isQuiz && !triedQuizzes.has(it.href));
-
-            log(`[Course ${cid}] Pass ${pass}: ${notes.length} notes | ${quizzes.length} quizzes | Cert: ${lastScan.cert.found ? (lastScan.cert.open ? "OPEN" : "LOCKED") : "N/A"}`);
-            if (notes.length === 0 && quizzes.length === 0) break;
-
-            if (notes.length > 0) {
-              notes.forEach(n => triedNotes.set(n.href, (triedNotes.get(n.href) || 0) + 1));
-              await runPool(notes, CONCURRENCY, n => completeNote(session, n));
-            }
-            if (quizzes.length > 0) {
-              quizzes.forEach(q => triedQuizzes.add(q.href));
-              const regularQ = quizzes.filter(q => !q.isFinal);
-              const finalQ = quizzes.filter(q => q.isFinal);
-
-              if (regularQ.length > 0) {
-                await runPool(regularQ, QUIZ_CONCURRENCY, async q => {
-                  try {
-                    log(`[Course ${cid}] Solving: ${q.name}`);
-                    await solveQuiz(session, q, cache, stats, { allowReattempt: false });
-                  } catch (qErr) {
-                    log(`[QUIZ WARN] ${q.name}: ${formatErr(qErr)}`);
-                  }
-                });
-              }
-              for (const fq of finalQ) {
-                try {
-                  log(`[Course ${cid}] Solving Final: ${fq.name}`);
-                  await solveQuiz(session, fq, cache, stats, { allowReattempt: false });
-                } catch (qErr) {
-                  log(`[QUIZ WARN] ${fq.name}: ${formatErr(qErr)}`);
-                }
-              }
-            }
-            acct.quizzesDone = stats.quizzesDone;
-            acct.cacheHits = stats.cacheHits;
-            acct.aiCalls = stats.aiCalls;
-            saveCache(cache);
-            syncRunAccountSummary(acct);
-            saveAccountLog(acct);
-            saveStatus("running", results);
-          }
-          endStep(acct);
-
-          // If certificate is LOCKED, retry Final Assessment (with review learning & self-healing!)
-          let finalCert = lastScan.cert;
-          if (lastScan.ok && finalCert.found && !finalCert.open) {
-            beginStep(acct, `c${cid}-retry`, `${cLabel} — Retry Final Assessment`);
-            finalCert = await retryLockedCertificate(session, cid, lastScan, cache, stats, results);
-            acct.quizzesDone = stats.quizzesDone;
-            acct.cacheHits = stats.cacheHits;
-            acct.aiCalls = stats.aiCalls;
-            endStep(acct, finalCert.open ? "success" : "warning");
-          }
-
-          if (finalCert.open) {
-            stats.certs[cid] = "OPEN";
-            acct.certs[cid] = "OPEN";
-            beginStep(acct, `c${cid}-cert`, `${cLabel} — Certificate (PDF + PNG)`);
-            const savedPdf = await downloadCert(session, finalCert.href, cid);
-            endStep(acct, savedPdf ? "success" : "warning");
-          } else if (lastScan.ok) {
-            const cStat = finalCert.found ? "LOCKED" : "N/A";
-            stats.certs[cid] = cStat;
-            acct.certs[cid] = cStat;
-          }
-
-          stats.files = acct.files.slice();
-          acct.durationMs = Date.now() - t0;
-          saveCache(cache);
-          syncRunAccountSummary(acct);
-          saveAccountLog(acct);
-          saveStatus("running", results);
-          gitPush(`course ${cid} ${st.u}`, false, 75000);
-        } catch (cErr) {
-          log(`[COURSE ${cid} ERROR] ${formatErr(cErr)}`);
-          stats.certs[cid] = stats.certs[cid] || "ERROR";
-          acct.certs[cid] = stats.certs[cid];
-          endStep(acct, "error");
-          saveCache(cache);
-          syncRunAccountSummary(acct);
-          saveAccountLog(acct);
-          saveStatus("running", results);
-        }
-      }
-
-      acct.durationMs = Date.now() - t0;
-      stats.durationMs = acct.durationMs;
-      stats.files = acct.files.slice();
-      const hasIssue = Object.values(acct.certs).some(v => v === "LOCKED" || v === "ERROR");
-      acct.status = hasIssue ? "warning" : "success";
-
-      beginStep(acct, "summary", "Summary");
-      log(`<<< Done ${st.u} in ${formatDur(acct.durationMs)} | Quizzes: ${stats.quizzesDone} | CacheHits: ${stats.cacheHits} | AI Calls: ${stats.aiCalls}`);
-      log(`Certificates: ${Object.entries(acct.certs).map(([c, v]) => `Course ${c}=${v}`).join(" | ") || "none"}`);
-      if (acct.files.length > 0) log(`Saved files: ${acct.files.join(", ")}`, { level: "ok" });
-      endStep(acct, acct.status);
-    } catch (err) {
-      const msg = formatErr(err);
-      log(`[ERROR] ${st.u}: ${msg}`);
-      stats.error = msg;
-      acct.error = msg;
-      acct.status = "error";
-      acct.durationMs = Date.now() - t0;
-      stats.durationMs = acct.durationMs;
-      endStep(acct, "error");
-    }
-
-    acct.endedAt = new Date().toISOString();
-    acct.durationMs = Date.now() - t0;
-    stats.durationMs = acct.durationMs;
-    stats.quizzesDone = acct.quizzesDone;
-    stats.cacheHits = acct.cacheHits;
-    stats.aiCalls = acct.aiCalls;
-    stats.files = acct.files.slice();
-    syncRunAccountSummary(acct);
-    saveAccountLog(acct);
-    ACTIVE_ACCT = null;
-
-    results.push(stats);
-    saveCache(cache);
-    saveStatus("running", results);
-    gitPush(`done ${st.u}`, true);
-  }
+  // Run up to EFFECTIVE_PARALLEL accounts AT THE SAME TIME!
+  await runPool(students, EFFECTIVE_PARALLEL, async (st) => {
+    await processStudent(st, courses, cache, results);
+  });
 
   writeGhStepSummary(results);
   saveStatus("completed", results);
-  gitPush("all done", true);
-  log("ALL STUDENTS COMPLETED!");
+  await gitPush("all done", true);
+  log(`ALL ${students.length} STUDENT(S) COMPLETED!`);
 }
 
 main().catch(e => {
   finalizeStartup("error");
-  if (ACTIVE_ACCT) {
-    ACTIVE_ACCT.error = formatErr(e);
-    ACTIVE_ACCT.status = "error";
-    endStep(ACTIVE_ACCT, "error");
-    saveAccountLog(ACTIVE_ACCT);
+  for (const acct of ACTIVE_ACCTS.values()) {
+    acct.error = formatErr(e);
+    acct.failReason = formatErr(e);
+    acct.status = "error";
+    endStep(acct, "error");
+    saveAccountLog(acct);
   }
-  log(`FATAL: ${formatErr(e)}`);
+  log(`FATAL: ${formatErr(e)}`, { acct: null });
   saveStatus("error");
   process.exit(1);
 });
