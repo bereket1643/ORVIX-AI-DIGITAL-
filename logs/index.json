@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-25T08:28:27.951Z",
+  "updatedAt": "2026-12-25T08:29:19.601Z",
   "accounts": [
+    {
+      "user": "motta_sec356_@gmail.com",
+      "file": "motta_sec356__gmail_com.json",
+      "fullName": "",
+      "status": "error",
+      "startedAt": "2026-12-25T08:28:29.219Z",
+      "endedAt": "2026-12-25T08:29:19.601Z",
+      "durationMs": 50382,
+      "quizzesDone": 0,
+      "cacheHits": 0,
+      "aiCalls": 0,
+      "certs": {},
+      "files": [],
+      "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+      "stepCount": 1,
+      "warningCount": 3,
+      "errorCount": 1,
+      "runId": "51753951453",
+      "runNumber": "22",
+      "updatedAt": "2026-12-25T08:29:19.601Z",
+      "runsCount": 1
+    },
     {
       "user": "motta_sec332_@gmail.com",
       "file": "motta_sec332__gmail_com.json",
