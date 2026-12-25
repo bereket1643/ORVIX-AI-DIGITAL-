@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T19:52:27.635Z",
+  "updatedAt": "2026-12-25T19:53:12.636Z",
   "accounts": [
     {
       "user": "motta_sec783_@gmail.com",
@@ -10,7 +10,7 @@
       "progress": 30,
       "startedAt": "2026-12-25T19:17:57.614Z",
       "endedAt": "",
-      "durationMs": 2070022,
+      "durationMs": 2115022,
       "quizzesDone": 7,
       "cacheHits": 81,
       "aiCalls": 26,
@@ -40,11 +40,11 @@
       "failReason": "",
       "failedCourses": [],
       "stepCount": 3,
-      "warningCount": 273,
+      "warningCount": 293,
       "errorCount": 0,
       "runId": "51835061459",
       "runNumber": "31",
-      "updatedAt": "2026-12-25T19:52:27.635Z",
+      "updatedAt": "2026-12-25T19:53:12.636Z",
       "runsCount": 1
     },
     {
@@ -56,10 +56,10 @@
       "progress": 67,
       "startedAt": "2026-12-25T19:17:57.609Z",
       "endedAt": "",
-      "durationMs": 945016,
-      "quizzesDone": 3,
-      "cacheHits": 34,
-      "aiCalls": 14,
+      "durationMs": 1537597,
+      "quizzesDone": 26,
+      "cacheHits": 331,
+      "aiCalls": 42,
       "certs": {
         "2": "LOCKED",
         "3": "ERROR"
@@ -68,20 +68,20 @@
         "2": {
           "courseId": "2",
           "tag": "Course1",
-          "status": "ERROR",
-          "finalQuizName": "M1 Session 1 Self Check Quiz",
-          "finalScore": 10,
-          "finalMax": 10,
+          "status": "LOCKED",
+          "finalQuizName": "Module 1 Knowledge Assessment Quiz",
+          "finalScore": 30,
+          "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
           "retryRounds": 3,
           "notesLeft": 0,
-          "quizzesLeft": 0,
-          "failReason": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+          "quizzesLeft": 1,
+          "failReason": "Certificate locked and no Final Assessment quiz found to retry",
           "lastError": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-25T19:48:05.493Z"
+          "updatedAt": "2026-12-25T19:43:35.206Z"
         },
         "3": {
           "courseId": "3",
@@ -128,11 +128,11 @@
         "3"
       ],
       "stepCount": 5,
-      "warningCount": 337,
+      "warningCount": 339,
       "errorCount": 1,
       "runId": "51835061459",
       "runNumber": "31",
-      "updatedAt": "2026-12-25T19:52:27.634Z",
+      "updatedAt": "2026-12-25T19:53:12.634Z",
       "runsCount": 1
     },
     {
