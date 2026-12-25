@@ -5,7 +5,7 @@
   "runId": "51835061459",
   "runNumber": "31",
   "startedAt": "2026-12-25T19:17:54.716Z",
-  "updatedAt": "2026-12-25T20:19:27.655Z",
+  "updatedAt": "2026-12-25T20:20:12.656Z",
   "currentAccount": "motta_sec783_@gmail.com",
   "activeAccounts": [
     "motta_sec783_@gmail.com"
@@ -205,30 +205,13 @@
         "2"
       ],
       "stepCount": 4,
-      "warningCount": 729,
+      "warningCount": 746,
       "errorCount": 0,
       "runId": "51835061459",
       "runNumber": "31"
     }
   ],
   "logs": [
-    "[20:10:03] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
-    "[20:10:16] [motta_sec783_] [Course 3] Solving: Module1 Session 1 Self-check Quiz",
-    "[20:10:16] [motta_sec783_] [Course 3] Solving: Module 2 Knowledge Assessment Quiz",
-    "[20:10:16] [motta_sec783_] [Course 3] Solving: Module 4 Knowledge Assessment Quiz",
-    "[20:10:26] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
-    "[20:10:26] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
-    "[20:10:28] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
-    "[20:10:38] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
-    "[20:10:40] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
-    "[20:10:41] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
-    "[20:10:50] [motta_sec783_] [QUIZ WARN] Module1 Session 1 Self-check Quiz: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
-    "[20:10:50] [motta_sec783_] [Course 3] Solving: Module 5 Knowledge Assessment Quiz",
-    "[20:10:52] [motta_sec783_] [QUIZ WARN] Module 2 Knowledge Assessment Quiz: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
-    "[20:10:52] [motta_sec783_] [Course 3] Solving: Module 6 Knowledge Assessment Quiz",
-    "[20:10:52] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
-    "[20:11:01] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
-    "[20:11:03] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
     "[20:11:05] [motta_sec783_] [QUIZ WARN] Module 4 Knowledge Assessment Quiz: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
     "[20:11:05] [motta_sec783_] [Course 3] Solving: Module 7 Knowledge Assessment Quiz",
     "[20:11:13] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
@@ -411,7 +394,24 @@
     "[20:19:17] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
     "[20:19:23] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
     "[20:19:23] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
-    "[20:19:27] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s..."
+    "[20:19:27] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
+    "[20:19:29] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
+    "[20:19:35] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[20:19:41] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[20:19:42] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[20:19:47] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
+    "[20:19:48] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[20:19:49] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[20:19:50] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[20:19:52] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[20:19:52] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
+    "[20:19:54] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
+    "[20:20:00] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[20:20:01] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
+    "[20:20:02] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[20:20:05] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[20:20:10] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[20:20:12] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s..."
   ],
   "results": [
     {
