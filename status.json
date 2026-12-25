@@ -14,52 +14,52 @@
   "startup": {
     "id": "startup",
     "name": "Set up & AI Preflight",
-    "status": "warning",
-    "startedAt": "2026-12-25T19:17:54.716Z",
-    "endedAt": "2026-12-25T19:17:55.041Z",
-    "durationMs": 325,
+    "status": "success",
+    "startedAt": "2026-12-25T19:25:10.572Z",
+    "endedAt": "2026-12-25T19:25:13.351Z",
+    "durationMs": 2779,
     "lines": [
       {
-        "ts": "19:17:54",
+        "ts": "19:25:10",
         "level": "info",
         "text": "Multi-API Turbo Bot v3.1-fast-nofreeze | Students: 2 | Parallel Accounts: x2 | Courses: 2,3,4"
       },
       {
-        "ts": "19:17:54",
+        "ts": "19:25:10",
         "level": "info",
         "text": "Per-Account Concurrency: 7 notes / 3 quizzes | MaxCertRetries: 4"
       },
       {
-        "ts": "19:17:54",
+        "ts": "19:25:10",
         "level": "info",
         "text": "AI Config -> Gemini: 1 | Groq: 0 | Cerebras: 0 | OpenRouter: 0 | Ollama: ON (qwen2.5:1.5b)"
       },
       {
-        "ts": "19:17:54",
+        "ts": "19:25:10",
         "level": "info",
         "text": "Telegram Notifier: ON"
       },
       {
-        "ts": "19:17:54",
+        "ts": "19:25:10",
         "level": "ok",
         "text": "Ollama online at http://127.0.0.1:11434 | Models: qwen2.5:1.5b"
       },
       {
-        "ts": "19:17:55",
-        "level": "warn",
-        "text": "[AI PREFLIGHT WARN] Gemini failed: Gemini gemini-2.0-flash 404 | Ollama HTTP 404"
+        "ts": "19:25:13",
+        "level": "ok",
+        "text": "AI Preflight OK via Ollama(qwen2.5:1.5b)!"
       },
       {
-        "ts": "19:17:55",
+        "ts": "19:25:13",
         "level": "info",
-        "text": "Loaded 378 cached answers."
+        "text": "Loaded 644 cached answers."
       }
     ]
   },
   "accounts": [
     {
-      "user": "motta_sec1104_@gmail.com",
-      "file": "motta_sec1104__gmail_com.json",
+      "user": "motta_sec285_@gmail.com",
+      "file": "motta_sec285__gmail_com.json",
       "fullName": "",
       "status": "running",
       "phase": "Course 2 (Course1) — Retry Final Assessment",
@@ -130,17 +130,38 @@
           "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
+          "pdf": "certificates/motta_sec285_Course1.pdf",
+          "png": "certificates/motta_sec285_Course1.png",
+          "updatedAt": "2026-12-25T19:26:20.027Z"
+        },
+        "3": {
+          "courseId": "3",
+          "tag": "Course2",
+          "status": "RUNNING",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 133,
+          "quizzesLeft": 30,
+          "failReason": "",
+          "lastError": "",
           "pdf": "",
           "png": "",
           "updatedAt": "2026-12-25T19:18:12.628Z"
         }
       },
-      "files": [],
+      "files": [
+        "certificates/motta_sec285_Course1.pdf",
+        "certificates/motta_sec285_Course1.png"
+      ],
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 3,
-      "warningCount": 43,
+      "stepCount": 4,
+      "warningCount": 0,
       "errorCount": 0,
       "runId": "51835061459",
       "runNumber": "31"
