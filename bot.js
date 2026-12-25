@@ -20,6 +20,9 @@ const OPENROUTER_MODEL = (process.env.OPENROUTER_MODEL || "meta-llama/llama-3.3-
 const USE_OLLAMA = String(process.env.USE_OLLAMA || "false").toLowerCase() === "true" || process.env.USE_OLLAMA === "1";
 const OLLAMA_URL = (process.env.OLLAMA_URL || "http://127.0.0.1:11434").replace(/\/+$/, "");
 const OLLAMA_MODEL = (process.env.OLLAMA_MODEL || "qwen2.5:1.5b").trim();
+const TELEGRAM_BOT_TOKEN = (process.env.TELEGRAM_BOT_TOKEN || "").trim();
+const TELEGRAM_CHAT_ID = (process.env.TELEGRAM_CHAT_ID || "").trim();
+const TELEGRAM_ENABLED = Boolean(TELEGRAM_BOT_TOKEN && TELEGRAM_CHAT_ID);
 const BOT_VERSION = "v3.1-fast-nofreeze";
 
 const ACCOUNT_CONCURRENCY = Math.max(1, Math.min(5, Number(process.env.ACCOUNT_CONCURRENCY || 3)));
@@ -123,7 +126,7 @@ function classifyLogLevel(msg) {
   const s = String(msg || "");
   if (/\[(?:ERROR|FATAL|COURSE\s+\d+\s+ERROR)\]|\bFATAL:/i.test(s)) return "error";
   if (/\[(?:.*WARN|NET RETRY|QUIZ BLOCKED)\]|\bAPI PREFLIGHT WARN\b/i.test(s)) return "warn";
-  if (/\[(?:CERT PDF SAVED|CERT IMAGE SAVED|SCORE|SELF-HEAL|LEARN)\]|CERTIFICATE UNLOCKED|ALL STUDENTS COMPLETED|Preflight OK|<<< Done|✅/i.test(s)) return "ok";
+  if (/\[(?:CERT PDF SAVED|CERT IMAGE SAVED|SCORE|SELF-HEAL|LEARN|TELEGRAM)\]|CERTIFICATE UNLOCKED|ALL STUDENTS COMPLETED|Preflight OK|<<< Done|✅/i.test(s)) return "ok";
   return "info";
 }
 
@@ -1867,6 +1870,118 @@ async function downloadCert(session, href, courseId) {
   }
 }
 
+// ================= TELEGRAM NOTIFIER (PER-USERNAME QUEUED, SAFE) =================
+let telegramQueue = Promise.resolve();
+
+async function tgApiCall(method, makeBody, isJson = false) {
+  const url = `https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/${method}`;
+  for (let attempt = 1; attempt <= 2; attempt++) {
+    const res = await fetch(url, {
+      method: "POST",
+      ...(isJson ? { headers: { "Content-Type": "application/json" } } : {}),
+      body: makeBody(),
+      ...(typeof AbortSignal !== "undefined" && AbortSignal.timeout ? { signal: AbortSignal.timeout(30000) } : {})
+    });
+    const data = await res.json().catch(() => ({}));
+    if (res.ok && data.ok !== false) return data;
+    if (res.status === 429 && attempt < 2) {
+      const waitSec = Math.min(15, Number(data?.parameters?.retry_after || 3));
+      await sleep((waitSec + 1) * 1000);
+      continue;
+    }
+    throw new Error(data.description || `Telegram HTTP ${res.status}`);
+  }
+}
+
+async function tgSendMessage(text) {
+  return tgApiCall("sendMessage", () => JSON.stringify({
+    chat_id: TELEGRAM_CHAT_ID,
+    text: String(text || "").slice(0, 4000)
+  }), true);
+}
+
+async function tgSendPhoto(absPath, caption = "") {
+  const buf = fs.readFileSync(absPath);
+  const fileName = path.basename(absPath);
+  return tgApiCall("sendPhoto", () => {
+    const form = new FormData();
+    form.append("chat_id", TELEGRAM_CHAT_ID);
+    if (caption) form.append("caption", String(caption).slice(0, 1000));
+    form.append("photo", new Blob([buf], { type: "image/png" }), fileName);
+    return form;
+  }, false);
+}
+
+async function tgSendDocument(absPath, caption = "") {
+  const buf = fs.readFileSync(absPath);
+  const fileName = path.basename(absPath);
+  return tgApiCall("sendDocument", () => {
+    const form = new FormData();
+    form.append("chat_id", TELEGRAM_CHAT_ID);
+    if (caption) form.append("caption", String(caption).slice(0, 1000));
+    form.append("document", new Blob([buf]), fileName);
+    return form;
+  }, false);
+}
+
+function sendStudentToTelegram(acct, courses) {
+  if (!TELEGRAM_ENABLED || !acct) return Promise.resolve();
+  const task = async () => {
+    try {
+      const statusIcon = acct.status === "success" ? "✅" : (acct.status === "warning" ? "⚠️" : "❌");
+      const certLines = courses.map(cid => {
+        const st = acct.certs?.[cid] || "N/A";
+        const det = acct.courseDetails?.[cid];
+        const scoreTxt = det && det.finalScore !== null && det.finalMax
+          ? ` (${det.finalScore}/${det.finalMax} - ${det.finalPercent}%)`
+          : "";
+        return `• ${courseTag(cid)} (ID ${cid}): ${st}${scoreTxt}`;
+      });
+
+      const msgLines = [
+        `${statusIcon} ${acct.user}`,
+        acct.fullName ? `👤 Name: ${acct.fullName}` : "",
+        `⏱ Time: ${formatDur(acct.durationMs)} | 📝 Quizzes: ${acct.quizzesDone || 0}`,
+        ...certLines,
+        acct.failReason ? `⚠️ Note: ${acct.failReason}` : ""
+      ].filter(Boolean);
+
+      await tgSendMessage(msgLines.join("\n"));
+      await sleep(350);
+
+      let sentPhotos = 0;
+      for (const cid of courses) {
+        const det = acct.courseDetails?.[cid];
+        if (!det) continue;
+        const caption = [
+          `🎓 ${courseTag(cid)} (Course ${cid})`,
+          `👤 Username: ${acct.user}`,
+          acct.fullName ? `📛 Name: ${acct.fullName}` : ""
+        ].filter(Boolean).join("\n");
+
+        const pngAbs = det.png ? path.join(process.cwd(), det.png) : "";
+        const pdfAbs = det.pdf ? path.join(process.cwd(), det.pdf) : "";
+
+        if (pngAbs && fs.existsSync(pngAbs)) {
+          await tgSendPhoto(pngAbs, caption);
+          sentPhotos++;
+          await sleep(450);
+        } else if (pdfAbs && fs.existsSync(pdfAbs)) {
+          await tgSendDocument(pdfAbs, caption);
+          sentPhotos++;
+          await sleep(450);
+        }
+      }
+      log(`  [TELEGRAM] Sent summary + ${sentPhotos} certificate(s) for ${acct.user}`, { acct, level: "ok" });
+    } catch (err) {
+      log(`  [TELEGRAM WARN] ${acct.user}: ${formatErr(err)}`, { acct, level: "warn" });
+    }
+  };
+  const next = telegramQueue.then(task, task);
+  telegramQueue = next.catch(() => {});
+  return next;
+}
+
 // ================= UNLOCK LOCKED CERTIFICATE (RETRY FINAL ASSESSMENT + DIAGNOSTICS) =================
 async function retryLockedCertificate(session, cid, initialScan, cache, stats, results, courseDet) {
   let lastScan = initialScan;
@@ -2254,6 +2369,12 @@ async function processStudent(st, courses, cache, results) {
       endStep(acct, "error");
     }
 
+    if (TELEGRAM_ENABLED) {
+      beginStep(acct, "telegram", "Send to Telegram");
+      await sendStudentToTelegram(acct, courses);
+      endStep(acct);
+    }
+
     acct.endedAt = new Date().toISOString();
     acct.durationMs = Date.now() - t0;
     stats.durationMs = acct.durationMs;
@@ -2322,6 +2443,7 @@ async function main() {
   log(`Multi-API Turbo Bot ${BOT_VERSION} | Students: ${students.length} | Parallel Accounts: x${EFFECTIVE_PARALLEL} | Courses: ${courses.join(",")}`);
   log(`Per-Account Concurrency: ${EFFECTIVE_NOTE_CONC} notes / ${EFFECTIVE_QUIZ_CONC} quizzes | MaxCertRetries: ${MAX_CERT_RETRIES}`);
   log(`AI Config -> Gemini: ${GEMINI_KEYS.length} | Groq: ${GROQ_KEYS.length} | Cerebras: ${CEREBRAS_KEYS.length} | OpenRouter: ${OPENROUTER_KEYS.length} | Ollama: ${USE_OLLAMA ? "ON (" + OLLAMA_MODEL + ")" : "OFF"}`);
+  log(`Telegram Notifier: ${TELEGRAM_ENABLED ? "ON" : "OFF (add TELEGRAM_BOT_TOKEN & TELEGRAM_CHAT_ID secrets to enable)"}`);
   if (USE_OLLAMA) {
     await checkOllamaHealth();
   }
