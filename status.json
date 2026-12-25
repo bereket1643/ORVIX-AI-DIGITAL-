@@ -21,12 +21,12 @@
       {
         "ts": "19:35:41",
         "level": "info",
-        "text": "Multi-API Turbo Bot v3.1-fast-nofreeze | Students: 1 | Parallel Accounts: x1 | Courses: 2,3,4"
+        "text": "Multi-API Turbo Bot v3.1-fast-nofreeze | Students: 2 | Parallel Accounts: x2 | Courses: 2,3,4"
       },
       {
         "ts": "19:35:41",
         "level": "info",
-        "text": "Per-Account Concurrency: 8 notes / 3 quizzes | MaxCertRetries: 4"
+        "text": "Per-Account Concurrency: 7 notes / 3 quizzes | MaxCertRetries: 4"
       },
       {
         "ts": "19:35:41",
@@ -74,23 +74,66 @@
         "2": {
           "courseId": "2",
           "tag": "Course1",
-          "status": "RUNNING",
-          "finalQuizName": "M1 Session 1 Self Check Quiz",
-          "finalScore": 10,
-          "finalMax": 10,
-          "finalPercent": 100,
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 56,
+          "finalMax": 70,
+          "finalPercent": 80,
           "passPercent": 80,
           "retryRounds": 2,
           "notesLeft": 0,
           "quizzesLeft": 0,
           "failReason": "",
-          "lastError": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-25T19:36:15.420Z"
+          "lastError": "",
+          "pdf": "certificates/motta_sec624_Course1.pdf",
+          "png": "certificates/motta_sec624_Course1.png",
+          "updatedAt": "2026-12-25T19:16:22.416Z"
+        },
+        "3": {
+          "courseId": "3",
+          "tag": "Course2",
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 68,
+          "finalMax": 70,
+          "finalPercent": 97.1,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 1,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec624_Course2.pdf",
+          "png": "certificates/motta_sec624_Course2.png",
+          "updatedAt": "2026-12-25T19:23:08.964Z"
+        },
+        "4": {
+          "courseId": "4",
+          "tag": "Course3",
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 60,
+          "finalMax": 70,
+          "finalPercent": 85.7,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec624_Course3.pdf",
+          "png": "certificates/motta_sec624_Course3.png",
+          "updatedAt": "2026-12-25T19:23:57.495Z"
         }
       },
-      "files": [],
+      "files": [
+        "certificates/motta_sec624_Course1.pdf",
+        "certificates/motta_sec624_Course1.png",
+        "certificates/motta_sec624_Course2.pdf",
+        "certificates/motta_sec624_Course2.png",
+        "certificates/motta_sec624_Course3.pdf",
+        "certificates/motta_sec624_Course3.png"
+      ],
       "error": "",
       "failReason": "Course 3: no more attempts allowed • 133 note(s) incomplete • 6 quiz(zes) incomplete • fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed) | Course 4: no more attempts allowed • 94 note(s) incomplete • 7 quiz(zes) incomplete • fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
       "failedCourses": [],
