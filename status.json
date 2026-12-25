@@ -22,12 +22,12 @@
       {
         "ts": "19:17:54",
         "level": "info",
-        "text": "Multi-API Turbo Bot v3.1-fast-nofreeze | Students: 2 | Parallel Accounts: x2 | Courses: 2,3,4"
+        "text": "Multi-API Turbo Bot v3.1-fast-nofreeze | Students: 1 | Parallel Accounts: x1 | Courses: 2,3,4"
       },
       {
         "ts": "19:17:54",
         "level": "info",
-        "text": "Per-Account Concurrency: 7 notes / 3 quizzes | MaxCertRetries: 4"
+        "text": "Per-Account Concurrency: 8 notes / 3 quizzes | MaxCertRetries: 4"
       },
       {
         "ts": "19:17:54",
@@ -62,16 +62,16 @@
       "file": "motta_sec1104__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 4 (Course3) — Scan & Complete",
+      "phase": "Course 4 (Course3) • Reading 94 note(s)",
       "progress": 67,
-      "startedAt": "2026-12-25T19:17:57.609Z",
+      "startedAt": "2026-12-25T19:35:46.393Z",
       "endedAt": "",
       "durationMs": 1537597,
       "quizzesDone": 26,
       "cacheHits": 331,
       "aiCalls": 42,
       "certs": {
-        "2": "LOCKED",
+        "2": "ERROR",
         "3": "ERROR"
       },
       "courseDetails": {
@@ -109,7 +109,7 @@
           "lastError": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-25T19:52:24.963Z"
+          "updatedAt": "2026-12-25T19:52:52.143Z"
         },
         "4": {
           "courseId": "4",
@@ -121,18 +121,18 @@
           "finalPercent": null,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 0,
-          "quizzesLeft": 0,
+          "notesLeft": 94,
+          "quizzesLeft": 7,
           "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-25T19:52:24.966Z"
+          "updatedAt": "2026-12-25T19:52:52.147Z"
         }
       },
       "files": [],
       "error": "",
-      "failReason": "Course 2: Certificate locked and no Final Assessment quiz found to retry | Course 3: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+      "failReason": "Course 2: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed) | Course 3: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed) | Course 4: no more attempts allowed • 94 note(s) incomplete • 7 quiz(zes) incomplete • fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
       "failedCourses": [
         "2",
         "3"

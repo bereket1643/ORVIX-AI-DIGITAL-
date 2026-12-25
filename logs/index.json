@@ -54,15 +54,16 @@
       "status": "running",
       "phase": "Course 4 (Course3) — Scan & Complete",
       "progress": 67,
-      "startedAt": "2026-12-25T19:17:57.609Z",
+      "startedAt": "2026-12-25T19:35:46.393Z",
       "endedAt": "",
       "durationMs": 1537597,
       "quizzesDone": 26,
       "cacheHits": 331,
       "aiCalls": 42,
       "certs": {
-        "2": "LOCKED",
-        "3": "ERROR"
+        "2": "ERROR",
+        "3": "ERROR",
+        "4": "LOCKED"
       },
       "courseDetails": {
         "2": {
@@ -99,7 +100,7 @@
           "lastError": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-25T19:52:24.963Z"
+          "updatedAt": "2026-12-25T19:52:52.143Z"
         },
         "4": {
           "courseId": "4",
@@ -111,18 +112,18 @@
           "finalPercent": null,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 0,
-          "quizzesLeft": 0,
+          "notesLeft": 94,
+          "quizzesLeft": 7,
           "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-25T19:52:24.966Z"
+          "updatedAt": "2026-12-25T19:52:52.147Z"
         }
       },
       "files": [],
       "error": "",
-      "failReason": "Course 2: Certificate locked and no Final Assessment quiz found to retry | Course 3: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+      "failReason": "Course 2: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed) | Course 3: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
       "failedCourses": [
         "2",
         "3"
@@ -178,7 +179,7 @@
       "errorCount": 0,
       "runId": "51834075071",
       "runNumber": "30",
-      "updatedAt": "2026-12-25T19:15:13.089Z",
+      "updatedAt": "2026-12-25T19:33:58.111Z",
       "runsCount": 1
     },
     {
