@@ -5,7 +5,7 @@
   "runId": "51826977268",
   "runNumber": "28",
   "startedAt": "2026-12-25T18:11:51.909Z",
-  "updatedAt": "2026-12-25T18:15:38.309Z",
+  "updatedAt": "2026-12-25T18:16:23.309Z",
   "currentAccount": "motta_sec683_@gmail.com",
   "activeAccounts": [
     "motta_sec683_@gmail.com"
@@ -56,16 +56,17 @@
       "file": "motta_sec683__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 3 (Course2) • Solving 1 quiz(zes)",
-      "progress": 57,
+      "phase": "Course 4 (Course3) — Scan & Complete",
+      "progress": 67,
       "startedAt": "2026-12-25T18:11:53.305Z",
       "endedAt": "",
-      "durationMs": 85424,
-      "quizzesDone": 3,
-      "cacheHits": 50,
+      "durationMs": 267808,
+      "quizzesDone": 4,
+      "cacheHits": 60,
       "aiCalls": 0,
       "certs": {
-        "2": "OPEN"
+        "2": "OPEN",
+        "3": "OPEN"
       },
       "courseDetails": {
         "2": {
@@ -89,7 +90,7 @@
         "3": {
           "courseId": "3",
           "tag": "Course2",
-          "status": "RUNNING",
+          "status": "OPEN",
           "finalQuizName": "Final Assessment Quiz",
           "finalScore": 68,
           "finalMax": 70,
@@ -97,20 +98,38 @@
           "passPercent": 80,
           "retryRounds": 0,
           "notesLeft": 0,
-          "quizzesLeft": 1,
+          "quizzesLeft": 0,
+          "failReason": "The operation was aborted due to timeout",
+          "lastError": "",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-25T18:16:21.113Z"
+        },
+        "4": {
+          "courseId": "4",
+          "tag": "Course3",
+          "status": "RUNNING",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-25T18:13:18.732Z"
+          "updatedAt": "2026-12-25T18:16:21.116Z"
         }
       },
       "files": [],
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 4,
-      "warningCount": 2,
+      "stepCount": 6,
+      "warningCount": 3,
       "errorCount": 0,
       "runId": "51826977268",
       "runNumber": "28"
@@ -204,7 +223,12 @@
     "[18:15:34]   [SCORE] Module 4 - Session 2 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
     "[18:15:34]   [SELF-HEAL] Module 4 - Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[18:15:36] [Course 3] Pass 4: 0 notes | 1 quizzes | Cert: OPEN",
-    "[18:15:36] [Course 3] Solving: Module 4 - Session 3 Self-check Quiz"
+    "[18:15:36] [Course 3] Solving: Module 4 - Session 3 Self-check Quiz",
+    "[18:15:50]   [Module 4 - Session 3 Self-check Quiz] Page 11...",
+    "[18:15:52]   [SCORE] Module 4 - Session 3 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[18:15:52]   [SELF-HEAL] Module 4 - Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[18:15:55] [Course 3] Pass 5: 0 notes | 0 quizzes | Cert: OPEN",
+    "[18:16:21]   [CERT WARN] The operation was aborted due to timeout"
   ],
   "results": []
 }
