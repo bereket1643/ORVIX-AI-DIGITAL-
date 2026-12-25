@@ -69,20 +69,20 @@
         "2": {
           "courseId": "2",
           "tag": "Course1",
-          "status": "LOCKED",
-          "finalQuizName": "Module 1 Knowledge Assessment Quiz",
-          "finalScore": 30,
-          "finalMax": 30,
+          "status": "ERROR",
+          "finalQuizName": "M1 Session 1 Self Check Quiz",
+          "finalScore": 10,
+          "finalMax": 10,
           "finalPercent": 100,
           "passPercent": 80,
           "retryRounds": 3,
           "notesLeft": 0,
-          "quizzesLeft": 1,
-          "failReason": "Certificate locked and no Final Assessment quiz found to retry",
+          "quizzesLeft": 0,
+          "failReason": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
           "lastError": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-25T19:43:35.206Z"
+          "updatedAt": "2026-12-25T19:48:05.493Z"
         },
         "3": {
           "courseId": "3",
@@ -112,10 +112,10 @@
           "finalPercent": null,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 0,
-          "quizzesLeft": 0,
-          "failReason": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
-          "lastError": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+          "notesLeft": 94,
+          "quizzesLeft": 1,
+          "failReason": "",
+          "lastError": "",
           "pdf": "",
           "png": "",
           "updatedAt": "2026-12-25T19:54:19.083Z"
@@ -132,10 +132,10 @@
       "stepCount": 7,
       "warningCount": 344,
       "errorCount": 2,
-      "runId": "51835061459",
-      "runNumber": "31",
-      "updatedAt": "2026-12-25T19:54:19.841Z",
-      "runsCount": 1
+      "runId": "51837234361",
+      "runNumber": "33",
+      "updatedAt": "2026-12-25T19:57:31.456Z",
+      "runsCount": 2
     },
     {
       "user": "motta_sec1051_@gmail.com",
