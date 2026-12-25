@@ -89,5 +89,86 @@
     "[19:25:13] AI Preflight OK via Ollama(qwen2.5:1.5b)!",
     "[19:25:13] Loaded 644 cached answers."
   ],
-  "results": []
+  "results": [
+    {
+      "user": "motta_sec624_@gmail.com",
+      "fullName": "",
+      "quizzesDone": 13,
+      "cacheHits": 109,
+      "aiCalls": 124,
+      "certs": {
+        "2": "OPEN",
+        "3": "OPEN",
+        "4": "OPEN"
+      },
+      "courseDetails": {
+        "2": {
+          "courseId": "2",
+          "tag": "Course1",
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 56,
+          "finalMax": 70,
+          "finalPercent": 80,
+          "passPercent": 80,
+          "retryRounds": 1,
+          "notesLeft": 0,
+          "quizzesLeft": 1,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec624_Course1.pdf",
+          "png": "certificates/motta_sec624_Course1.png",
+          "updatedAt": "2026-12-25T19:16:22.416Z"
+        },
+        "3": {
+          "courseId": "3",
+          "tag": "Course2",
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 68,
+          "finalMax": 70,
+          "finalPercent": 97.1,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 1,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec624_Course2.pdf",
+          "png": "certificates/motta_sec624_Course2.png",
+          "updatedAt": "2026-12-25T19:23:08.964Z"
+        },
+        "4": {
+          "courseId": "4",
+          "tag": "Course3",
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 60,
+          "finalMax": 70,
+          "finalPercent": 85.7,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec624_Course3.pdf",
+          "png": "certificates/motta_sec624_Course3.png",
+          "updatedAt": "2026-12-25T19:23:57.495Z"
+        }
+      },
+      "files": [
+        "certificates/motta_sec624_Course1.pdf",
+        "certificates/motta_sec624_Course1.png",
+        "certificates/motta_sec624_Course2.pdf",
+        "certificates/motta_sec624_Course2.png",
+        "certificates/motta_sec624_Course3.pdf",
+        "certificates/motta_sec624_Course3.png"
+      ],
+      "durationMs": 846292,
+      "file": "motta_sec624__gmail_com.json",
+      "failReason": "",
+      "error": ""
+    }
+  ]
 }
