@@ -5,7 +5,7 @@
   "runId": "51835061459",
   "runNumber": "31",
   "startedAt": "2026-12-25T19:17:54.716Z",
-  "updatedAt": "2026-12-25T19:43:27.632Z",
+  "updatedAt": "2026-12-25T19:44:12.633Z",
   "currentAccount": "motta_sec1104_@gmail.com",
   "activeAccounts": [
     "motta_sec1104_@gmail.com",
@@ -62,20 +62,22 @@
       "file": "motta_sec1104__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 2 (Course1) — Retry Final Assessment",
-      "progress": 30,
-      "startedAt": "2026-12-25T19:35:46.393Z",
+      "phase": "Course 3 (Course2) — Scan & Complete",
+      "progress": 39,
+      "startedAt": "2026-12-25T19:17:57.609Z",
       "endedAt": "",
-      "durationMs": 1530019,
-      "quizzesDone": 7,
-      "cacheHits": 72,
-      "aiCalls": 35,
-      "certs": {},
+      "durationMs": 1537597,
+      "quizzesDone": 26,
+      "cacheHits": 331,
+      "aiCalls": 39,
+      "certs": {
+        "2": "LOCKED"
+      },
       "courseDetails": {
         "2": {
           "courseId": "2",
           "tag": "Course1",
-          "status": "RUNNING",
+          "status": "LOCKED",
           "finalQuizName": "Module 1 Knowledge Assessment Quiz",
           "finalScore": 30,
           "finalMax": 30,
@@ -84,19 +86,39 @@
           "retryRounds": 3,
           "notesLeft": 0,
           "quizzesLeft": 1,
-          "failReason": "",
+          "failReason": "Certificate locked and no Final Assessment quiz found to retry",
           "lastError": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-25T19:18:06.212Z"
+          "updatedAt": "2026-12-25T19:43:35.206Z"
+        },
+        "3": {
+          "courseId": "3",
+          "tag": "Course2",
+          "status": "RUNNING",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-25T19:43:35.208Z"
         }
       },
       "files": [],
       "error": "",
-      "failReason": "",
-      "failedCourses": [],
-      "stepCount": 3,
-      "warningCount": 215,
+      "failReason": "Course 2: Certificate locked and no Final Assessment quiz found to retry",
+      "failedCourses": [
+        "2"
+      ],
+      "stepCount": 4,
+      "warningCount": 217,
       "errorCount": 0,
       "runId": "51835061459",
       "runNumber": "31"
@@ -110,7 +132,7 @@
       "progress": 30,
       "startedAt": "2026-12-25T19:17:57.614Z",
       "endedAt": "",
-      "durationMs": 1530016,
+      "durationMs": 1575016,
       "quizzesDone": 7,
       "cacheHits": 81,
       "aiCalls": 26,
@@ -140,20 +162,13 @@
       "failReason": "",
       "failedCourses": [],
       "stepCount": 3,
-      "warningCount": 124,
+      "warningCount": 127,
       "errorCount": 0,
       "runId": "51835061459",
       "runNumber": "31"
     }
   ],
   "logs": [
-    "[19:35:35] [motta_sec1104_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
-    "[19:35:46] [motta_sec1104_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
-    "[19:35:46] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
-    "[19:35:49] [motta_sec783_]   [LEARN] M1 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared",
-    "[19:36:00] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
-    "[19:36:11] [motta_sec1104_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
-    "[19:36:12] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
     "[19:36:14] [motta_sec1104_]   [LEARN] M2 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[19:36:14] [motta_sec1104_]   [QUIZ BLOCKED] M2 Session 1 Self-check Quiz: No more attempts allowed.",
     "[19:36:24] [motta_sec1104_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
@@ -346,88 +361,14 @@
     "[19:43:20] [motta_sec1104_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
     "[19:43:20] [motta_sec1104_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
     "[19:43:20] [motta_sec1104_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
-    "[19:43:25] [motta_sec783_]   [LEARN] M2 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared"
+    "[19:43:25] [motta_sec783_]   [LEARN] M2 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[19:43:35] [motta_sec1104_]   [Course 2] Cert LOCKED but no Final/Assessment quiz found to retry.",
+    "[19:43:38] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[19:43:45] [motta_sec1104_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[19:43:50] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
+    "[19:43:57] [motta_sec1104_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
+    "[19:44:02] [motta_sec783_]   [RETRY QUIZ WARN] M2 Session 1 Self-check Quiz: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+    "[19:44:09] [motta_sec1104_]   [Course 3] Scan retry (1/3): fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)"
   ],
-  "results": [
-    {
-      "user": "motta_sec624_@gmail.com",
-      "fullName": "",
-      "quizzesDone": 13,
-      "cacheHits": 109,
-      "aiCalls": 124,
-      "certs": {
-        "2": "OPEN",
-        "3": "OPEN",
-        "4": "OPEN"
-      },
-      "courseDetails": {
-        "2": {
-          "courseId": "2",
-          "tag": "Course1",
-          "status": "OPEN",
-          "finalQuizName": "Final Assessment Quiz",
-          "finalScore": 56,
-          "finalMax": 70,
-          "finalPercent": 80,
-          "passPercent": 80,
-          "retryRounds": 1,
-          "notesLeft": 0,
-          "quizzesLeft": 1,
-          "failReason": "",
-          "lastError": "",
-          "pdf": "certificates/motta_sec624_Course1.pdf",
-          "png": "certificates/motta_sec624_Course1.png",
-          "updatedAt": "2026-12-25T19:16:22.416Z"
-        },
-        "3": {
-          "courseId": "3",
-          "tag": "Course2",
-          "status": "OPEN",
-          "finalQuizName": "Final Assessment Quiz",
-          "finalScore": 68,
-          "finalMax": 70,
-          "finalPercent": 97.1,
-          "passPercent": 80,
-          "retryRounds": 0,
-          "notesLeft": 0,
-          "quizzesLeft": 1,
-          "failReason": "",
-          "lastError": "",
-          "pdf": "certificates/motta_sec624_Course2.pdf",
-          "png": "certificates/motta_sec624_Course2.png",
-          "updatedAt": "2026-12-25T19:23:08.964Z"
-        },
-        "4": {
-          "courseId": "4",
-          "tag": "Course3",
-          "status": "OPEN",
-          "finalQuizName": "Final Assessment Quiz",
-          "finalScore": 60,
-          "finalMax": 70,
-          "finalPercent": 85.7,
-          "passPercent": 80,
-          "retryRounds": 0,
-          "notesLeft": 0,
-          "quizzesLeft": 0,
-          "failReason": "",
-          "lastError": "",
-          "pdf": "certificates/motta_sec624_Course3.pdf",
-          "png": "certificates/motta_sec624_Course3.png",
-          "updatedAt": "2026-12-25T19:23:57.495Z"
-        }
-      },
-      "files": [
-        "certificates/motta_sec624_Course1.pdf",
-        "certificates/motta_sec624_Course1.png",
-        "certificates/motta_sec624_Course2.pdf",
-        "certificates/motta_sec624_Course2.png",
-        "certificates/motta_sec624_Course3.pdf",
-        "certificates/motta_sec624_Course3.png"
-      ],
-      "durationMs": 846292,
-      "file": "motta_sec624__gmail_com.json",
-      "failReason": "",
-      "error": ""
-    }
-  ]
+  "results": []
 }
