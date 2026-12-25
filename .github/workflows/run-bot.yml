@@ -66,14 +66,25 @@ jobs:
           npm install
           sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
 
-      - name: Setup Ollama (Only if Ollama Switch is ON)
+      - name: Install & Pull Ollama Model (Only if Ollama Switch is ON)
         if: ${{ github.event.inputs.use_ollama == 'true' }}
         run: |
           echo "Ollama switch is ON -> Installing Ollama & pulling qwen2.5:1.5b..."
           curl -fsSL https://ollama.com/install.sh | sh
-          nohup ollama serve > /tmp/ollama.log 2>&1 &
-          sleep 4
+          if ! curl -sf http://127.0.0.1:11434/api/tags >/dev/null 2>&1; then
+            ollama serve </dev/null >/tmp/ollama-setup.log 2>&1 &
+            OLLAMA_PID=$!
+            for i in $(seq 1 30); do
+              if curl -sf http://127.0.0.1:11434/api/tags >/dev/null 2>&1; then break; fi
+              sleep 1
+            done
+          fi
           ollama pull qwen2.5:1.5b
+          if [ -n "${OLLAMA_PID:-}" ]; then
+            kill "$OLLAMA_PID" >/dev/null 2>&1 || true
+            sleep 1
+          fi
+          echo "Ollama model qwen2.5:1.5b is ready!"
 
       - name: Configure Git
         run: |
@@ -95,7 +106,31 @@ jobs:
           GROQ_KEYS: ${{ github.event.inputs.groq_keys }},${{ secrets.GROQ_KEYS }}
           CEREBRAS_KEYS: ${{ github.event.inputs.cerebras_keys }},${{ secrets.CEREBRAS_KEYS }}
           OPENROUTER_KEYS: ${{ github.event.inputs.openrouter_keys }},${{ secrets.OPENROUTER_KEYS }}
-        run: node bot.js
+        run: |
+          OLLAMA_PID=""
+          cleanup() {
+            if [ -n "$OLLAMA_PID" ]; then
+              kill "$OLLAMA_PID" >/dev/null 2>&1 || true
+            fi
+          }
+          trap cleanup EXIT
+          if [ "$USE_OLLAMA" = "true" ]; then
+            if ! curl -sf http://127.0.0.1:11434/api/tags >/dev/null 2>&1; then
+              echo "Starting Ollama server for bot..."
+              ollama serve </dev/null >/tmp/ollama-run.log 2>&1 &
+              OLLAMA_PID=$!
+              for i in $(seq 1 30); do
+                if curl -sf http://127.0.0.1:11434/api/tags >/dev/null 2>&1; then
+                  echo "Ollama server ready!"
+                  break
+                fi
+                sleep 1
+              done
+            else
+              echo "Ollama server already running!"
+            fi
+          fi
+          node bot.js
 
       - name: Upload Certificates (PDF + PNG Images) ZIP
         if: always()
