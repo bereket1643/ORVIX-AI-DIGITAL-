@@ -12,6 +12,11 @@ on:
         required: false
         default: "2,3,4"
         type: string
+      parallel_accounts:
+        description: "Accounts to run in parallel at once (1 to 5)"
+        required: false
+        default: "3"
+        type: string
       use_ollama:
         description: "Enable Ollama AI (true/false)"
         required: false
@@ -75,16 +80,17 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
 
-      - name: Run Ultimate Moodle Bot
+      - name: Run Parallel Pro Moodle Bot
         env:
           NODE_TLS_REJECT_UNAUTHORIZED: "0"
           STUDENTS: ${{ github.event.inputs.students }}
           COURSES: ${{ github.event.inputs.courses }}
+          ACCOUNT_CONCURRENCY: ${{ github.event.inputs.parallel_accounts || '3' }}
           USE_OLLAMA: ${{ github.event.inputs.use_ollama }}
           OLLAMA_MODEL: "qwen2.5:1.5b"
           GIT_AUTO_COMMIT: "1"
-          CONCURRENCY: "15"
-          QUIZ_CONCURRENCY: "4"
+          CONCURRENCY: "8"
+          QUIZ_CONCURRENCY: "3"
           GEMINI_KEYS: ${{ github.event.inputs.gemini_keys }},${{ secrets.GEMINI_KEYS }}
           GROQ_KEYS: ${{ github.event.inputs.groq_keys }},${{ secrets.GROQ_KEYS }}
           CEREBRAS_KEYS: ${{ github.event.inputs.cerebras_keys }},${{ secrets.CEREBRAS_KEYS }}
