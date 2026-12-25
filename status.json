@@ -5,7 +5,7 @@
   "runId": "51835061459",
   "runNumber": "31",
   "startedAt": "2026-12-25T19:17:54.716Z",
-  "updatedAt": "2026-12-25T20:56:12.679Z",
+  "updatedAt": "2026-12-25T20:56:57.680Z",
   "currentAccount": "motta_sec783_@gmail.com",
   "activeAccounts": [
     "motta_sec783_@gmail.com"
@@ -225,23 +225,13 @@
         "3"
       ],
       "stepCount": 7,
-      "warningCount": 1387,
+      "warningCount": 1389,
       "errorCount": 0,
       "runId": "51835061459",
       "runNumber": "31"
     }
   ],
   "logs": [
-    "[20:47:18] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[20:47:20] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[20:47:22] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[20:47:24] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[20:47:25] [motta_sec783_]   [Module 5 Knowledge Assessment Quiz] Page 31...",
-    "[20:47:27] [motta_sec783_]   [SCORE] Module 5 Knowledge Assessment Quiz: 6.0/30.0 (20.0%) | Pass: 80%",
-    "[20:47:27] [motta_sec783_]   [SELF-HEAL] Module 5 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[20:47:28] [motta_sec783_]   [Course 4] Completing 94 newly unlocked note(s)...",
-    "[20:47:43] [motta_sec783_]   [Course 4] Cert LOCKED -> Retry Round 2/4 (Assessments: 7)",
-    "[20:47:47] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
     "[20:47:49] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
     "[20:47:51] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
     "[20:47:53] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
@@ -431,7 +421,17 @@
     "[20:56:09] [motta_sec783_]   [M4-Session 2 Self check 1 Quiz] Page 11...",
     "[20:56:10] [motta_sec783_]   [SCORE] M4-Session 2 Self check 1 Quiz: 1.0/10.0 (10.0%) | Pass: 80%",
     "[20:56:10] [motta_sec783_]   [SELF-HEAL] M4-Session 2 Self check 1 Quiz: +8 right, +0 verified, -2 wrong cleared",
-    "[20:56:12] [motta_sec783_]   [LEARN] Module 4 Knowledge Assessment Questions Quiz: +28 right, +0 verified, -2 wrong cleared"
+    "[20:56:12] [motta_sec783_]   [LEARN] Module 4 Knowledge Assessment Questions Quiz: +28 right, +0 verified, -2 wrong cleared",
+    "[20:56:13] [motta_sec783_]   [LEARN] Module 4 Knowledge Assessment Questions Quiz: +27 right, +0 verified, -3 wrong cleared",
+    "[20:56:25] [motta_sec783_]   [Module 4 Knowledge Assessment Questions Quiz] Page 11...",
+    "[20:56:34] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
+    "[20:56:36] [motta_sec783_]   [Module 4 Knowledge Assessment Questions Quiz] Page 21...",
+    "[20:56:42] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
+    "[20:56:46] [motta_sec783_]   [Module 4 Knowledge Assessment Questions Quiz] Page 31...",
+    "[20:56:48] [motta_sec783_]   [SCORE] Module 4 Knowledge Assessment Questions Quiz: 28.0/30.0 (93.3%) | Pass: 80%",
+    "[20:56:48] [motta_sec783_]   [SELF-HEAL] Module 4 Knowledge Assessment Questions Quiz: +28 right, +0 verified, -2 wrong cleared",
+    "[20:56:49] [motta_sec783_]   [LEARN] Module 5 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[20:56:50] [motta_sec783_]   [LEARN] Module 5 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared"
   ],
   "results": [
     {
