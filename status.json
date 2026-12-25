@@ -5,7 +5,7 @@
   "runId": "51835061459",
   "runNumber": "31",
   "startedAt": "2026-12-25T19:17:54.716Z",
-  "updatedAt": "2026-12-25T19:35:12.624Z",
+  "updatedAt": "2026-12-25T19:35:57.625Z",
   "currentAccount": "motta_sec1104_@gmail.com",
   "activeAccounts": [
     "motta_sec1104_@gmail.com",
@@ -66,7 +66,7 @@
       "progress": 30,
       "startedAt": "2026-12-25T19:17:57.609Z",
       "endedAt": "",
-      "durationMs": 1035011,
+      "durationMs": 1080013,
       "quizzesDone": 7,
       "cacheHits": 72,
       "aiCalls": 35,
@@ -96,7 +96,7 @@
       "failReason": "",
       "failedCourses": [],
       "stepCount": 3,
-      "warningCount": 77,
+      "warningCount": 80,
       "errorCount": 0,
       "runId": "51835061459",
       "runNumber": "31"
@@ -110,7 +110,7 @@
       "progress": 30,
       "startedAt": "2026-12-25T19:17:57.614Z",
       "endedAt": "",
-      "durationMs": 1035008,
+      "durationMs": 1080010,
       "quizzesDone": 7,
       "cacheHits": 81,
       "aiCalls": 26,
@@ -140,20 +140,13 @@
       "failReason": "",
       "failedCourses": [],
       "stepCount": 3,
-      "warningCount": 93,
+      "warningCount": 96,
       "errorCount": 0,
       "runId": "51835061459",
       "runNumber": "31"
     }
   ],
   "logs": [
-    "[19:23:58] [motta_sec1104_]   [Module 1 Knowledge Assessment Quiz] Page 11...",
-    "[19:24:07] [motta_sec783_]   [Module 1 Knowledge Assessment Quiz] Page 11...",
-    "[19:24:08] [motta_sec1104_]   [Module 1 Knowledge Assessment Quiz] Page 21...",
-    "[19:24:17] [motta_sec783_]   [Module 1 Knowledge Assessment Quiz] Page 21...",
-    "[19:24:17] [motta_sec1104_]   [Module 1 Knowledge Assessment Quiz] Page 31...",
-    "[19:24:19] [motta_sec1104_]   [SCORE] Module 1 Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
-    "[19:24:19] [motta_sec1104_]   [SELF-HEAL] Module 1 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
     "[19:24:22] [motta_sec1104_]   [Course 2] Completing 121 newly unlocked note(s)...",
     "[19:24:33] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
     "[19:24:42] [motta_sec1104_]   [Course 2] Cert LOCKED -> Retry Round 2/4 (Assessments: 8)",
@@ -346,7 +339,14 @@
     "[19:34:56] [motta_sec1104_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
     "[19:34:56] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
     "[19:35:07] [motta_sec1104_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
-    "[19:35:09] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s..."
+    "[19:35:09] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[19:35:21] [motta_sec1104_]   [REVIEW WARN] fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+    "[19:35:22] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
+    "[19:35:34] [motta_sec783_]   [REVIEW WARN] fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+    "[19:35:35] [motta_sec1104_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[19:35:46] [motta_sec1104_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
+    "[19:35:46] [motta_sec783_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[19:35:49] [motta_sec783_]   [LEARN] M1 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared"
   ],
   "results": []
 }
