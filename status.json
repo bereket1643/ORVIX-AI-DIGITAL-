@@ -5,7 +5,7 @@
   "runId": "51835061459",
   "runNumber": "31",
   "startedAt": "2026-12-25T19:17:54.716Z",
-  "updatedAt": "2026-12-25T20:57:42.680Z",
+  "updatedAt": "2026-12-25T20:58:27.680Z",
   "currentAccount": "motta_sec783_@gmail.com",
   "activeAccounts": [
     "motta_sec783_@gmail.com"
@@ -225,29 +225,13 @@
         "3"
       ],
       "stepCount": 7,
-      "warningCount": 1389,
+      "warningCount": 1398,
       "errorCount": 0,
       "runId": "51835061459",
       "runNumber": "31"
     }
   ],
   "logs": [
-    "[20:48:07] [motta_sec783_]   [SCORE] M1-Session1 Self Check 1 Quiz: 1.0/10.0 (10.0%) | Pass: 80%",
-    "[20:48:07] [motta_sec783_]   [SELF-HEAL] M1-Session1 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[20:48:10] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[20:48:13] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[20:48:15] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[20:48:17] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[20:48:19] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[20:48:21] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[20:48:23] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[20:48:25] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[20:48:28] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[20:48:29] [motta_sec783_]   [Module 1 Knowledge Assessment Question Quiz] Page 11...",
-    "[20:48:30] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[20:48:32] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[20:48:34] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[20:48:36] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
     "[20:48:38] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
     "[20:48:40] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
     "[20:48:43] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
@@ -431,7 +415,23 @@
     "[20:57:23] [motta_sec783_]   [Course 4] Completing 94 newly unlocked note(s)...",
     "[20:57:37] [motta_sec783_]   [Course 4] Cert LOCKED -> Retry Round 4/4 (Assessments: 13)",
     "[20:57:39] [motta_sec783_]   [LEARN] M1-Session1 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[20:57:40] [motta_sec783_]   [LEARN] M1-Session1 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared"
+    "[20:57:40] [motta_sec783_]   [LEARN] M1-Session1 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[20:57:51] [motta_sec783_]   [M1-Session1 Self Check 1 Quiz] Page 11...",
+    "[20:57:52] [motta_sec783_]   [SCORE] M1-Session1 Self Check 1 Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[20:57:52] [motta_sec783_]   [SELF-HEAL] M1-Session1 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[20:57:54] [motta_sec783_]   [LEARN] M1 Session 2 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[20:58:04] [motta_sec783_]   [M1 Session 2 Self Check 1 Quiz] Page 11...",
+    "[20:58:05] [motta_sec783_]   [SCORE] M1 Session 2 Self Check 1 Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[20:58:05] [motta_sec783_]   [SELF-HEAL] M1 Session 2 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[20:58:08] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
+    "[20:58:10] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
+    "[20:58:12] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
+    "[20:58:14] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
+    "[20:58:17] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
+    "[20:58:19] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
+    "[20:58:21] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
+    "[20:58:24] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
+    "[20:58:26] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404"
   ],
   "results": [
     {
