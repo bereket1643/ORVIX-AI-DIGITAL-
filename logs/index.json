@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T20:11:12.648Z",
+  "updatedAt": "2026-12-25T20:12:42.648Z",
   "accounts": [
     {
       "user": "motta_sec783_@gmail.com",
@@ -7,13 +7,13 @@
       "fullName": "",
       "status": "running",
       "phase": "Course 3 (Course2) • Solving 6 quiz(zes)",
-      "progress": 39,
+      "progress": 57,
       "startedAt": "2026-12-25T19:17:57.614Z",
       "endedAt": "",
       "durationMs": 2891996,
       "quizzesDone": 25,
       "cacheHits": 396,
-      "aiCalls": 28,
+      "aiCalls": 30,
       "certs": {
         "2": "LOCKED"
       },
@@ -62,11 +62,11 @@
         "2"
       ],
       "stepCount": 4,
-      "warningCount": 549,
+      "warningCount": 562,
       "errorCount": 0,
       "runId": "51835061459",
       "runNumber": "31",
-      "updatedAt": "2026-12-25T20:11:12.648Z",
+      "updatedAt": "2026-12-25T20:12:42.648Z",
       "runsCount": 1
     },
     {
