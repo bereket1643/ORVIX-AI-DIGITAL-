@@ -1,52 +1,57 @@
 {
   "state": "running",
-  "version": "v3.0-parallel-pro",
+  "version": "v3.1-fast-nofreeze",
   "parallel": 1,
-  "runId": "51821171756",
-  "runNumber": "27",
-  "startedAt": "2026-12-25T17:23:28.460Z",
-  "updatedAt": "2026-12-25T17:23:31.724Z",
+  "runId": "51826977268",
+  "runNumber": "28",
+  "startedAt": "2026-12-25T18:11:51.909Z",
+  "updatedAt": "2026-12-25T18:11:51.937Z",
   "currentAccount": "",
   "activeAccounts": [],
   "startup": {
     "id": "startup",
     "name": "Set up & AI Preflight",
-    "status": "success",
-    "startedAt": "2026-12-25T17:23:28.460Z",
-    "endedAt": "2026-12-25T17:23:31.723Z",
-    "durationMs": 3263,
+    "status": "warning",
+    "startedAt": "2026-12-25T18:11:51.909Z",
+    "endedAt": "2026-12-25T18:11:51.937Z",
+    "durationMs": 28,
     "lines": [
       {
-        "ts": "17:23:28",
+        "ts": "18:11:51",
         "level": "info",
-        "text": "Multi-API Turbo Bot v3.0-parallel-pro | Students: 1 | Parallel Accounts: x1 | Courses: 2,3,4"
+        "text": "Multi-API Turbo Bot v3.1-fast-nofreeze | Students: 1 | Parallel Accounts: x1 | Courses: 2,3,4"
       },
       {
-        "ts": "17:23:28",
+        "ts": "18:11:51",
         "level": "info",
         "text": "Per-Account Concurrency: 8 notes / 3 quizzes | MaxCertRetries: 4"
       },
       {
-        "ts": "17:23:28",
+        "ts": "18:11:51",
         "level": "info",
-        "text": "AI Config -> Gemini: 6 | Groq: 0 | Cerebras: 0 | OpenRouter: 2 | Ollama: ON (qwen2.5:1.5b)"
+        "text": "AI Config -> Gemini: 0 | Groq: 0 | Cerebras: 0 | OpenRouter: 0 | Ollama: ON (qwen2.5:1.5b)"
       },
       {
-        "ts": "17:23:31",
+        "ts": "18:11:51",
         "level": "ok",
-        "text": "API Preflight OK via Gemini!"
+        "text": "Ollama online at http://127.0.0.1:11434 | Models: qwen2.5:1.5b"
       },
       {
-        "ts": "17:23:31",
+        "ts": "18:11:51",
+        "level": "warn",
+        "text": "[AI PREFLIGHT WARN] Ollama HTTP 404"
+      },
+      {
+        "ts": "18:11:51",
         "level": "info",
-        "text": "Loaded 0 cached answers."
+        "text": "Loaded 1677 cached answers."
       }
     ]
   },
   "accounts": [
     {
-      "user": "motta_sec583_@gmail.com",
-      "file": "motta_sec583__gmail_com.json",
+      "user": "motta_sec683_@gmail.com",
+      "file": "motta_sec683__gmail_com.json",
       "fullName": "",
       "status": "queued",
       "phase": "Queued...",
@@ -66,16 +71,17 @@
       "stepCount": 0,
       "warningCount": 0,
       "errorCount": 0,
-      "runId": "51821171756",
-      "runNumber": "27"
+      "runId": "51826977268",
+      "runNumber": "28"
     }
   ],
   "logs": [
-    "[17:23:28] Multi-API Turbo Bot v3.0-parallel-pro | Students: 1 | Parallel Accounts: x1 | Courses: 2,3,4",
-    "[17:23:28] Per-Account Concurrency: 8 notes / 3 quizzes | MaxCertRetries: 4",
-    "[17:23:28] AI Config -> Gemini: 6 | Groq: 0 | Cerebras: 0 | OpenRouter: 2 | Ollama: ON (qwen2.5:1.5b)",
-    "[17:23:31] API Preflight OK via Gemini!",
-    "[17:23:31] Loaded 0 cached answers."
+    "[18:11:51] Multi-API Turbo Bot v3.1-fast-nofreeze | Students: 1 | Parallel Accounts: x1 | Courses: 2,3,4",
+    "[18:11:51] Per-Account Concurrency: 8 notes / 3 quizzes | MaxCertRetries: 4",
+    "[18:11:51] AI Config -> Gemini: 0 | Groq: 0 | Cerebras: 0 | OpenRouter: 0 | Ollama: ON (qwen2.5:1.5b)",
+    "[18:11:51] Ollama online at http://127.0.0.1:11434 | Models: qwen2.5:1.5b",
+    "[18:11:51] [AI PREFLIGHT WARN] Ollama HTTP 404",
+    "[18:11:51] Loaded 1677 cached answers."
   ],
   "results": []
 }
