@@ -5,11 +5,9 @@
   "runId": "51834075071",
   "runNumber": "30",
   "startedAt": "2026-12-25T19:09:54.106Z",
-  "updatedAt": "2026-12-25T19:45:13.120Z",
-  "currentAccount": "motta_sec1051_@gmail.com",
-  "activeAccounts": [
-    "motta_sec1051_@gmail.com"
-  ],
+  "updatedAt": "2026-12-25T19:45:21.558Z",
+  "currentAccount": "",
+  "activeAccounts": [],
   "startup": {
     "id": "startup",
     "name": "Set up & AI Preflight",
@@ -21,12 +19,12 @@
       {
         "ts": "19:09:54",
         "level": "info",
-        "text": "Multi-API Turbo Bot v3.1-fast-nofreeze | Students: 1 | Parallel Accounts: x1 | Courses: 2,3,4"
+        "text": "Multi-API Turbo Bot v3.1-fast-nofreeze | Students: 2 | Parallel Accounts: x2 | Courses: 2,3,4"
       },
       {
         "ts": "19:09:54",
         "level": "info",
-        "text": "Per-Account Concurrency: 8 notes / 3 quizzes | MaxCertRetries: 4"
+        "text": "Per-Account Concurrency: 7 notes / 3 quizzes | MaxCertRetries: 4"
       },
       {
         "ts": "19:09:54",
@@ -151,12 +149,12 @@
       "user": "motta_sec1051_@gmail.com",
       "file": "motta_sec1051__gmail_com.json",
       "fullName": "",
-      "status": "running",
-      "phase": "Course 4 (Course3) — Certificate (PDF + PNG)",
-      "progress": 85,
+      "status": "success",
+      "phase": "Send to Telegram",
+      "progress": 100,
       "startedAt": "2026-12-25T19:09:58.089Z",
-      "endedAt": "",
-      "durationMs": 638442,
+      "endedAt": "2026-12-25T19:45:21.555Z",
+      "durationMs": 2123466,
       "quizzesDone": 69,
       "cacheHits": 696,
       "aiCalls": 386,
@@ -211,26 +209,28 @@
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 3,
+          "retryRounds": 2,
           "notesLeft": 0,
-          "quizzesLeft": 0,
+          "quizzesLeft": 2,
           "failReason": "",
           "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-25T19:20:36.535Z"
+          "pdf": "certificates/motta_sec1051_Course3.pdf",
+          "png": "certificates/motta_sec1051_Course3.png",
+          "updatedAt": "2026-12-25T19:45:17.043Z"
         }
       },
       "files": [
         "certificates/motta_sec1051_Course1.pdf",
         "certificates/motta_sec1051_Course1.png",
         "certificates/motta_sec1051_Course2.pdf",
-        "certificates/motta_sec1051_Course2.png"
+        "certificates/motta_sec1051_Course2.png",
+        "certificates/motta_sec1051_Course3.pdf",
+        "certificates/motta_sec1051_Course3.png"
       ],
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 9,
+      "stepCount": 11,
       "warningCount": 2,
       "errorCount": 0,
       "runId": "51834075071",
@@ -238,12 +238,6 @@
     }
   ],
   "logs": [
-    "[19:30:32] [motta_sec1051_]   [SCORE] M2-Session 3 Self Check 1 Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
-    "[19:30:32] [motta_sec1051_]   [SELF-HEAL] M2-Session 3 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[19:30:33] [motta_sec1051_]   [LEARN] Module 2 Knowledge Assesment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[19:30:47] [motta_sec1051_]   [Module 2 Knowledge Assesment Quiz] Page 11...",
-    "[19:30:56] [motta_sec1051_]   [Module 2 Knowledge Assesment Quiz] Page 21...",
-    "[19:31:07] [motta_sec1051_]   [Module 2 Knowledge Assesment Quiz] Page 31...",
     "[19:31:09] [motta_sec1051_]   [SCORE] Module 2 Knowledge Assesment Quiz: 29.0/30.0 (96.7%) | Pass: 80%",
     "[19:31:09] [motta_sec1051_]   [SELF-HEAL] Module 2 Knowledge Assesment Quiz: +30 right, +0 verified, -0 wrong cleared",
     "[19:31:10] [motta_sec1051_]   [LEARN] M3-Session 1 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
@@ -437,7 +431,13 @@
     "[19:45:07] [motta_sec1051_]   [Module 5 Knowledge Assessment Quiz] Page 31...",
     "[19:45:09] [motta_sec1051_]   [SCORE] Module 5 Knowledge Assessment Quiz: 29.0/30.0 (96.7%) | Pass: 80%",
     "[19:45:09] [motta_sec1051_]   [SELF-HEAL] Module 5 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[19:45:10] [motta_sec1051_]   [Course 4] CERTIFICATE UNLOCKED after retry round 2!"
+    "[19:45:10] [motta_sec1051_]   [Course 4] CERTIFICATE UNLOCKED after retry round 2!",
+    "[19:45:15] [motta_sec1051_]   [CERT PDF SAVED] certificates/motta_sec1051_Course3.pdf (5802.3 KB)",
+    "[19:45:17] [motta_sec1051_]   [CERT IMAGE SAVED] certificates/motta_sec1051_Course3.png (1117.2 KB)",
+    "[19:45:17] [motta_sec1051_] <<< Done motta_sec1051_@gmail.com in 35m 19s | Quizzes: 69 | CacheHits: 696 | AI Calls: 386",
+    "[19:45:17] [motta_sec1051_] Certificates: Course 2=OPEN | Course 3=OPEN | Course 4=OPEN",
+    "[19:45:17] [motta_sec1051_] Saved files: certificates/motta_sec1051_Course1.pdf, certificates/motta_sec1051_Course1.png, certificates/motta_sec1051_Course2.pdf, certificates/motta_sec1051_Course2.png, certificates/motta_sec1051_Course3.pdf, certificates/motta_sec1051_Course3.png",
+    "[19:45:21] [motta_sec1051_]   [TELEGRAM] Sent summary + 3 certificate(s) for motta_sec1051_@gmail.com"
   ],
   "results": [
     {
@@ -498,8 +498,8 @@
           "finalPercent": 85.7,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 133,
-          "quizzesLeft": 6,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
           "pdf": "certificates/motta_sec624_Course3.pdf",
@@ -517,6 +517,86 @@
       ],
       "durationMs": 846292,
       "file": "motta_sec624__gmail_com.json",
+      "failReason": "",
+      "error": ""
+    },
+    {
+      "user": "motta_sec1051_@gmail.com",
+      "fullName": "",
+      "quizzesDone": 69,
+      "cacheHits": 696,
+      "aiCalls": 386,
+      "certs": {
+        "2": "OPEN",
+        "3": "OPEN",
+        "4": "OPEN"
+      },
+      "courseDetails": {
+        "2": {
+          "courseId": "2",
+          "tag": "Course1",
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 56,
+          "finalMax": 70,
+          "finalPercent": 80,
+          "passPercent": 80,
+          "retryRounds": 1,
+          "notesLeft": 0,
+          "quizzesLeft": 1,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec1051_Course1.pdf",
+          "png": "certificates/motta_sec1051_Course1.png",
+          "updatedAt": "2026-12-25T19:16:40.866Z"
+        },
+        "3": {
+          "courseId": "3",
+          "tag": "Course2",
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 68,
+          "finalMax": 70,
+          "finalPercent": 97.1,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec1051_Course2.pdf",
+          "png": "certificates/motta_sec1051_Course2.png",
+          "updatedAt": "2026-12-25T19:20:36.531Z"
+        },
+        "4": {
+          "courseId": "4",
+          "tag": "Course3",
+          "status": "OPEN",
+          "finalQuizName": "Module 2 Knowledge Assesment Quiz",
+          "finalScore": 30,
+          "finalMax": 30,
+          "finalPercent": 100,
+          "passPercent": 80,
+          "retryRounds": 2,
+          "notesLeft": 0,
+          "quizzesLeft": 2,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec1051_Course3.pdf",
+          "png": "certificates/motta_sec1051_Course3.png",
+          "updatedAt": "2026-12-25T19:45:17.043Z"
+        }
+      },
+      "files": [
+        "certificates/motta_sec1051_Course1.pdf",
+        "certificates/motta_sec1051_Course1.png",
+        "certificates/motta_sec1051_Course2.pdf",
+        "certificates/motta_sec1051_Course2.png",
+        "certificates/motta_sec1051_Course3.pdf",
+        "certificates/motta_sec1051_Course3.png"
+      ],
+      "durationMs": 2123466,
+      "file": "motta_sec1051__gmail_com.json",
       "failReason": "",
       "error": ""
     }

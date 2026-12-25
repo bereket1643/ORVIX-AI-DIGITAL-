@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-25T19:45:13.117Z",
+  "updatedAt": "2026-12-25T19:45:21.555Z",
   "accounts": [
     {
       "user": "motta_sec1051_@gmail.com",
       "file": "motta_sec1051__gmail_com.json",
       "fullName": "",
-      "status": "running",
-      "phase": "Course 4 (Course3) — Certificate (PDF + PNG)",
-      "progress": 85,
+      "status": "success",
+      "phase": "Send to Telegram",
+      "progress": 100,
       "startedAt": "2026-12-25T19:09:58.089Z",
-      "endedAt": "",
-      "durationMs": 638442,
+      "endedAt": "2026-12-25T19:45:21.555Z",
+      "durationMs": 2123466,
       "quizzesDone": 69,
       "cacheHits": 696,
       "aiCalls": 386,
@@ -48,8 +48,8 @@
           "finalPercent": 97.1,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 133,
-          "quizzesLeft": 6,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
           "pdf": "certificates/motta_sec1051_Course2.pdf",
@@ -70,26 +70,28 @@
           "quizzesLeft": 2,
           "failReason": "",
           "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-25T19:20:36.535Z"
+          "pdf": "certificates/motta_sec1051_Course3.pdf",
+          "png": "certificates/motta_sec1051_Course3.png",
+          "updatedAt": "2026-12-25T19:45:17.043Z"
         }
       },
       "files": [
         "certificates/motta_sec1051_Course1.pdf",
         "certificates/motta_sec1051_Course1.png",
         "certificates/motta_sec1051_Course2.pdf",
-        "certificates/motta_sec1051_Course2.png"
+        "certificates/motta_sec1051_Course2.png",
+        "certificates/motta_sec1051_Course3.pdf",
+        "certificates/motta_sec1051_Course3.png"
       ],
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 9,
+      "stepCount": 11,
       "warningCount": 2,
       "errorCount": 0,
       "runId": "51834075071",
       "runNumber": "30",
-      "updatedAt": "2026-12-25T19:45:13.117Z",
+      "updatedAt": "2026-12-25T19:45:21.555Z",
       "runsCount": 1
     },
     {
