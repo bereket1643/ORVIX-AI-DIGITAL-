@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-25T19:53:01.408Z",
+  "updatedAt": "2026-12-25T19:53:46.408Z",
   "accounts": [
     {
-      "user": "motta_sec783_@gmail.com",
-      "file": "motta_sec783__gmail_com.json",
+      "user": "motta_sec848_@gmail.com",
+      "file": "motta_sec848__gmail_com.json",
       "fullName": "",
       "status": "running",
       "phase": "Course 4 (Course3) • Reading 94 note(s)",
       "progress": 67,
       "startedAt": "2026-12-25T19:35:46.393Z",
       "endedAt": "",
-      "durationMs": 1035015,
+      "durationMs": 1080016,
       "quizzesDone": 3,
       "cacheHits": 34,
       "aiCalls": 14,
@@ -80,14 +80,15 @@
       "failReason": "Course 2: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed) | Course 3: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
       "failedCourses": [
         "2",
-        "3"
+        "3",
+        "4"
       ],
       "stepCount": 5,
-      "warningCount": 96,
+      "warningCount": 109,
       "errorCount": 2,
       "runId": "51837234361",
       "runNumber": "33",
-      "updatedAt": "2026-12-25T19:53:01.408Z",
+      "updatedAt": "2026-12-25T19:53:46.408Z",
       "runsCount": 2
     },
     {
