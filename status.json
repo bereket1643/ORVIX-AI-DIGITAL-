@@ -21,12 +21,12 @@
       {
         "ts": "19:35:41",
         "level": "info",
-        "text": "Multi-API Turbo Bot v3.1-fast-nofreeze | Students: 1 | Parallel Accounts: x1 | Courses: 2,3,4"
+        "text": "Multi-API Turbo Bot v3.1-fast-nofreeze | Students: 2 | Parallel Accounts: x2 | Courses: 2,3,4"
       },
       {
         "ts": "19:35:41",
         "level": "info",
-        "text": "Per-Account Concurrency: 8 notes / 3 quizzes | MaxCertRetries: 4"
+        "text": "Per-Account Concurrency: 7 notes / 3 quizzes | MaxCertRetries: 4"
       },
       {
         "ts": "19:35:41",
@@ -70,8 +70,9 @@
       "cacheHits": 35,
       "aiCalls": 14,
       "certs": {
-        "2": "ERROR",
-        "3": "ERROR"
+        "2": "LOCKED",
+        "3": "ERROR",
+        "4": "ERROR"
       },
       "courseDetails": {
         "2": {
@@ -108,12 +109,12 @@
           "lastError": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-25T19:52:52.143Z"
+          "updatedAt": "2026-12-25T19:52:24.963Z"
         },
         "4": {
           "courseId": "4",
           "tag": "Course3",
-          "status": "RUNNING",
+          "status": "ERROR",
           "finalQuizName": "",
           "finalScore": null,
           "finalMax": null,
@@ -126,15 +127,16 @@
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-25T19:52:52.147Z"
+          "updatedAt": "2026-12-25T19:54:19.083Z"
         }
       },
       "files": [],
       "error": "",
-      "failReason": "Course 2: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed) | Course 3: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+      "failReason": "Course 2: Certificate locked and no Final Assessment quiz found to retry | Course 3: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed) | Course 4: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
       "failedCourses": [
         "2",
-        "3"
+        "3",
+        "4"
       ],
       "stepCount": 5,
       "warningCount": 136,
@@ -335,5 +337,79 @@
     "[19:57:27]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
     "[19:57:31] [Course 4] Pass 2: 94 notes | 1 quizzes | Cert: LOCKED"
   ],
-  "results": []
+  "results": [
+    {
+      "user": "motta_sec1104_@gmail.com",
+      "fullName": "",
+      "quizzesDone": 26,
+      "cacheHits": 331,
+      "aiCalls": 42,
+      "certs": {
+        "2": "LOCKED",
+        "3": "ERROR",
+        "4": "ERROR"
+      },
+      "courseDetails": {
+        "2": {
+          "courseId": "2",
+          "tag": "Course1",
+          "status": "LOCKED",
+          "finalQuizName": "Module 1 Knowledge Assessment Quiz",
+          "finalScore": 30,
+          "finalMax": 30,
+          "finalPercent": 100,
+          "passPercent": 80,
+          "retryRounds": 3,
+          "notesLeft": 0,
+          "quizzesLeft": 1,
+          "failReason": "Certificate locked and no Final Assessment quiz found to retry",
+          "lastError": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-25T19:43:35.206Z"
+        },
+        "3": {
+          "courseId": "3",
+          "tag": "Course2",
+          "status": "ERROR",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 133,
+          "quizzesLeft": 6,
+          "failReason": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+          "lastError": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-25T19:52:24.963Z"
+        },
+        "4": {
+          "courseId": "4",
+          "tag": "Course3",
+          "status": "ERROR",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+          "lastError": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-25T19:54:19.083Z"
+        }
+      },
+      "files": [],
+      "durationMs": 2182232,
+      "file": "motta_sec1104__gmail_com.json",
+      "failReason": "Course 2: Certificate locked and no Final Assessment quiz found to retry | Course 3: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed) | Course 4: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+      "error": ""
+    }
+  ]
 }
