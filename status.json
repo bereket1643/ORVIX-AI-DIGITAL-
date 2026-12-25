@@ -5,7 +5,7 @@
   "runId": "51835061459",
   "runNumber": "31",
   "startedAt": "2026-12-25T19:17:54.716Z",
-  "updatedAt": "2026-12-25T20:54:42.679Z",
+  "updatedAt": "2026-12-25T20:55:27.679Z",
   "currentAccount": "motta_sec783_@gmail.com",
   "activeAccounts": [
     "motta_sec783_@gmail.com"
@@ -202,7 +202,7 @@
           "courseId": "4",
           "tag": "Course3",
           "status": "RUNNING",
-          "finalQuizName": "Module 1 Knowledge Assessment Question Quiz",
+          "finalQuizName": "Module 2 Knowledge Assesment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
@@ -232,16 +232,6 @@
     }
   ],
   "logs": [
-    "[20:46:16] [motta_sec783_]   [Module 4 Knowledge Assessment Questions Quiz] Page 31...",
-    "[20:46:18] [motta_sec783_]   [SCORE] Module 4 Knowledge Assessment Questions Quiz: 7.0/30.0 (23.3%) | Pass: 80%",
-    "[20:46:18] [motta_sec783_]   [SELF-HEAL] Module 4 Knowledge Assessment Questions Quiz: +27 right, +0 verified, -3 wrong cleared",
-    "[20:46:20] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[20:46:23] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[20:46:25] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[20:46:27] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[20:46:29] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[20:46:32] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
-    "[20:46:34] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
     "[20:46:36] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
     "[20:46:38] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
     "[20:46:40] [motta_sec783_]   [OLLAMA WARN] Ollama HTTP 404",
@@ -431,7 +421,17 @@
     "[20:54:20] [motta_sec783_]   [SELF-HEAL] Module 1 Knowledge Assessment Question Quiz: +30 right, +0 verified, -0 wrong cleared",
     "[20:54:22] [motta_sec783_]   [LEARN] Module 2 Knowledge Assesment Quiz: +30 right, +0 verified, -0 wrong cleared",
     "[20:54:32] [motta_sec783_]   [Module 2 Knowledge Assesment Quiz] Page 11...",
-    "[20:54:41] [motta_sec783_]   [Module 2 Knowledge Assesment Quiz] Page 21..."
+    "[20:54:41] [motta_sec783_]   [Module 2 Knowledge Assesment Quiz] Page 21...",
+    "[20:54:51] [motta_sec783_]   [Module 2 Knowledge Assesment Quiz] Page 31...",
+    "[20:54:53] [motta_sec783_]   [SCORE] Module 2 Knowledge Assesment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
+    "[20:54:53] [motta_sec783_]   [SELF-HEAL] Module 2 Knowledge Assesment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[20:54:54] [motta_sec783_]   [LEARN] Module 3 Knowldge Assesment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[20:54:55] [motta_sec783_]   [LEARN] Module 3 Knowldge Assesment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[20:55:06] [motta_sec783_]   [Module 3 Knowldge Assesment Quiz] Page 11...",
+    "[20:55:15] [motta_sec783_]   [Module 3 Knowldge Assesment Quiz] Page 21...",
+    "[20:55:24] [motta_sec783_]   [Module 3 Knowldge Assesment Quiz] Page 31...",
+    "[20:55:26] [motta_sec783_]   [SCORE] Module 3 Knowldge Assesment Quiz: 29.0/30.0 (96.7%) | Pass: 80%",
+    "[20:55:26] [motta_sec783_]   [SELF-HEAL] Module 3 Knowldge Assesment Quiz: +30 right, +0 verified, -0 wrong cleared"
   ],
   "results": [
     {
