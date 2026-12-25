@@ -1,22 +1,23 @@
 {
-  "updatedAt": "2026-12-25T18:26:44.459Z",
+  "updatedAt": "2026-12-25T18:27:28.250Z",
   "accounts": [
     {
       "user": "motta_sec583_@gmail.com",
       "file": "motta_sec583__gmail_com.json",
       "fullName": "",
-      "status": "running",
-      "phase": "Course 4 (Course3) • Reading 94 note(s)",
-      "progress": 85,
+      "status": "success",
+      "phase": "Summary",
+      "progress": 100,
       "startedAt": "2026-12-25T18:19:59.456Z",
-      "endedAt": "",
-      "durationMs": 352761,
+      "endedAt": "2026-12-25T18:27:28.249Z",
+      "durationMs": 448793,
       "quizzesDone": 13,
       "cacheHits": 198,
       "aiCalls": 3,
       "certs": {
         "2": "OPEN",
-        "3": "OPEN"
+        "3": "OPEN",
+        "4": "OPEN"
       },
       "courseDetails": {
         "2": {
@@ -58,32 +59,32 @@
         "4": {
           "courseId": "4",
           "tag": "Course3",
-          "status": "RUNNING",
+          "status": "OPEN",
           "finalQuizName": "Final Assessment Quiz",
           "finalScore": 68,
           "finalMax": 70,
           "finalPercent": 97.1,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 94,
+          "notesLeft": 0,
           "quizzesLeft": 0,
-          "failReason": "",
+          "failReason": "The operation was aborted due to timeout",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-25T18:25:52.220Z"
+          "updatedAt": "2026-12-25T18:27:28.246Z"
         }
       },
       "files": [],
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 6,
-      "warningCount": 14,
+      "stepCount": 8,
+      "warningCount": 16,
       "errorCount": 0,
       "runId": "51828055935",
       "runNumber": "29",
-      "updatedAt": "2026-12-25T18:26:44.459Z",
+      "updatedAt": "2026-12-25T18:27:28.250Z",
       "runsCount": 1
     },
     {
