@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-26T13:49:20.521Z",
+  "updatedAt": "2026-12-26T13:50:05.520Z",
   "accounts": [
     {
       "user": "motta_sec817_@gmail.com",
       "file": "motta_sec817__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 3 (Course2) — Certificate (PDF + PNG)",
-      "progress": 67,
-      "startedAt": "2026-12-26T13:43:32.954Z",
+      "phase": "Course 3 (Course2) • Solving 23 quiz(zes)",
+      "progress": 39,
+      "startedAt": "2026-12-26T13:43:20.516Z",
       "endedAt": "",
       "durationMs": 192125,
       "quizzesDone": 1,
@@ -63,11 +63,11 @@
       "failReason": "",
       "failedCourses": [],
       "stepCount": 5,
-      "warningCount": 39,
+      "warningCount": 43,
       "errorCount": 0,
       "runId": "51955993349",
       "runNumber": "41",
-      "updatedAt": "2026-12-26T13:49:20.521Z",
+      "updatedAt": "2026-12-26T13:50:05.520Z",
       "runsCount": 1
     },
     {
