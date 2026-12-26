@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-26T13:51:35.521Z",
+  "updatedAt": "2026-12-26T13:52:20.522Z",
   "accounts": [
     {
       "user": "motta_sec817_@gmail.com",
       "file": "motta_sec817__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 3 (Course2) • Solving Final Assessment",
+      "phase": "Course 3 (Course2) • Reading 133 note(s)",
       "progress": 57,
       "startedAt": "2026-12-26T13:43:20.516Z",
       "endedAt": "",
@@ -47,7 +47,7 @@
           "passPercent": 80,
           "retryRounds": 0,
           "notesLeft": 133,
-          "quizzesLeft": 24,
+          "quizzesLeft": 0,
           "failReason": "",
           "lastError": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
           "pdf": "",
@@ -63,11 +63,11 @@
       "failReason": "",
       "failedCourses": [],
       "stepCount": 5,
-      "warningCount": 50,
+      "warningCount": 59,
       "errorCount": 0,
       "runId": "51955993349",
       "runNumber": "41",
-      "updatedAt": "2026-12-26T13:51:35.521Z",
+      "updatedAt": "2026-12-26T13:52:20.522Z",
       "runsCount": 1
     },
     {
