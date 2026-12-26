@@ -5,7 +5,7 @@
   "runId": "51926942477",
   "runNumber": "38",
   "startedAt": "2026-12-26T09:17:21.162Z",
-  "updatedAt": "2026-12-26T09:25:41.031Z",
+  "updatedAt": "2026-12-26T09:26:26.032Z",
   "currentAccount": "motta_sec848_@gmail.com",
   "activeAccounts": [
     "motta_sec848_@gmail.com"
@@ -65,7 +65,7 @@
       "progress": 30,
       "startedAt": "2026-12-26T09:17:26.019Z",
       "endedAt": "",
-      "durationMs": 495006,
+      "durationMs": 540007,
       "quizzesDone": 1,
       "cacheHits": 9,
       "aiCalls": 0,
@@ -242,7 +242,18 @@
     "[09:25:30]   [SCORE] M4 Session 1 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
     "[09:25:30]   [SELF-HEAL] M4 Session 1 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[09:25:32]   [LEARN] M4 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[09:25:33]   [LEARN] M4 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared"
+    "[09:25:33]   [LEARN] M4 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[09:25:46]   [M4 Session 2 Self-check Quiz] Page 11...",
+    "[09:25:48]   [SCORE] M4 Session 2 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[09:25:48]   [SELF-HEAL] M4 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[09:25:49]   [LEARN] M4 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[09:25:50]   [LEARN] M4 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[09:26:01]   [M4 Session 3 Self-check Quiz] Page 11...",
+    "[09:26:03]   [SCORE] M4 Session 3 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[09:26:03]   [SELF-HEAL] M4 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[09:26:06]   [LEARN] Module 4 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[09:26:07]   [LEARN] Module 4 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[09:26:19]   [Module 4 Knowledge Assessment Quiz] Page 11..."
   ],
   "results": []
 }
