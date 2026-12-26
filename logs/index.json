@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T09:55:41.049Z",
+  "updatedAt": "2026-12-26T09:56:26.051Z",
   "accounts": [
     {
       "user": "motta_sec848_@gmail.com",
@@ -11,9 +11,9 @@
       "startedAt": "2026-12-26T09:17:26.019Z",
       "endedAt": "",
       "durationMs": 2202971,
-      "quizzesDone": 96,
-      "cacheHits": 1413,
-      "aiCalls": 4,
+      "quizzesDone": 97,
+      "cacheHits": 1415,
+      "aiCalls": 12,
       "certs": {
         "2": "LOCKED",
         "3": "OPEN",
@@ -48,7 +48,7 @@
           "finalPercent": 100,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 133,
+          "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
@@ -90,7 +90,7 @@
       "errorCount": 0,
       "runId": "51926942477",
       "runNumber": "38",
-      "updatedAt": "2026-12-26T09:55:41.049Z",
+      "updatedAt": "2026-12-26T09:56:26.051Z",
       "runsCount": 5
     },
     {
