@@ -5,11 +5,9 @@
   "runId": "51920150592",
   "runNumber": "37",
   "startedAt": "2026-12-26T08:13:56.736Z",
-  "updatedAt": "2026-12-26T09:02:01.216Z",
-  "currentAccount": "motta_sec848_@gmail.com",
-  "activeAccounts": [
-    "motta_sec848_@gmail.com"
-  ],
+  "updatedAt": "2026-12-26T09:02:17.411Z",
+  "currentAccount": "",
+  "activeAccounts": [],
   "startup": {
     "id": "startup",
     "name": "Set up & AI Preflight",
@@ -151,18 +149,19 @@
       "user": "motta_sec848_@gmail.com",
       "file": "motta_sec848__gmail_com.json",
       "fullName": "",
-      "status": "running",
-      "phase": "Course 4 (Course3) — Retry Final Assessment",
-      "progress": 85,
+      "status": "warning",
+      "phase": "Send to Telegram",
+      "progress": 100,
       "startedAt": "2026-12-26T08:14:01.159Z",
-      "endedAt": "",
-      "durationMs": 1994022,
-      "quizzesDone": 88,
-      "cacheHits": 1253,
-      "aiCalls": 10,
+      "endedAt": "2026-12-26T09:02:17.406Z",
+      "durationMs": 2896247,
+      "quizzesDone": 105,
+      "cacheHits": 1595,
+      "aiCalls": 17,
       "certs": {
         "2": "LOCKED",
-        "3": "OPEN"
+        "3": "OPEN",
+        "4": "LOCKED"
       },
       "courseDetails": {
         "2": {
@@ -204,20 +203,20 @@
         "4": {
           "courseId": "4",
           "tag": "Course3",
-          "status": "RUNNING",
+          "status": "LOCKED",
           "finalQuizName": "Final Assessment Quiz",
           "finalScore": 70,
           "finalMax": 70,
           "finalPercent": 100,
           "passPercent": 80,
           "retryRounds": 3,
-          "notesLeft": 0,
-          "quizzesLeft": 1,
-          "failReason": "",
+          "notesLeft": 94,
+          "quizzesLeft": 26,
+          "failReason": "Final score 70/70 (100%) — needs 80% • no more attempts allowed • 94 note(s) incomplete • 26 quiz(zes) incomplete • fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
           "lastError": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-26T08:47:15.187Z"
+          "updatedAt": "2026-12-26T09:02:15.347Z"
         }
       },
       "files": [
@@ -225,27 +224,19 @@
         "certificates/motta_sec848_Course2.png"
       ],
       "error": "",
-      "failReason": "Course 2: Final score 30/30 (100%) — needs 80% • no more attempts allowed • 121 note(s) incomplete • 20 quiz(zes) incomplete",
+      "failReason": "Course 2: Final score 30/30 (100%) — needs 80% • no more attempts allowed • 121 note(s) incomplete • 20 quiz(zes) incomplete | Course 4: Final score 70/70 (100%) — needs 80% • no more attempts allowed • 94 note(s) incomplete • 26 quiz(zes) incomplete • fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
       "failedCourses": [
-        "2"
+        "2",
+        "4"
       ],
-      "stepCount": 7,
-      "warningCount": 19,
+      "stepCount": 9,
+      "warningCount": 20,
       "errorCount": 0,
       "runId": "51920150592",
       "runNumber": "37"
     }
   ],
   "logs": [
-    "[08:52:23] [motta_sec848_]   [SELF-HEAL] M3-Session 5 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[08:52:26] [motta_sec848_]   [Course 4] Low score on Module 3 Knowldge Assesment Quiz (16.7%) — retrying...",
-    "[08:52:28] [motta_sec848_]   [LEARN] Module 3 Knowldge Assesment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[08:52:30] [motta_sec848_]   [LEARN] Module 3 Knowldge Assesment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[08:52:34] [motta_sec783_] [Course 3] Solving: Module1 Session 1 Self-check Quiz",
-    "[08:52:34] [motta_sec783_] [Course 3] Solving: Module1 Session 2 Self-check Quiz",
-    "[08:52:34] [motta_sec783_] [Course 3] Solving: Module One Session 3 Self check Quiz",
-    "[08:52:35] [motta_sec783_] [Course 3] Solving: Module 1 Knowledge Assessment Quiz",
-    "[08:52:35] [motta_sec783_] [Course 3] Solving: Module 2 - Session 1 Self-check Quiz",
     "[08:52:35] [motta_sec783_] [Course 3] Solving: Module2 - Session 2 Self-check Quiz",
     "[08:52:35] [motta_sec783_] [Course 3] Solving: Module 2 - Session 3 Self-check Quiz",
     "[08:52:36] [motta_sec783_] [Course 3] Solving: Module 2 Knowledge Assessment Quiz",
@@ -436,7 +427,16 @@
     "[09:01:33] [motta_sec848_]   [LEARN] Module 3 Knowldge Assesment Quiz: +30 right, +0 verified, -0 wrong cleared",
     "[09:01:35] [motta_sec848_]   [LEARN] Module 3 Knowldge Assesment Quiz: +30 right, +0 verified, -0 wrong cleared",
     "[09:01:47] [motta_sec848_]   [Module 3 Knowldge Assesment Quiz] Page 11...",
-    "[09:01:57] [motta_sec848_]   [Module 3 Knowldge Assesment Quiz] Page 21..."
+    "[09:01:57] [motta_sec848_]   [Module 3 Knowldge Assesment Quiz] Page 21...",
+    "[09:02:08] [motta_sec848_]   [Module 3 Knowldge Assesment Quiz] Page 31...",
+    "[09:02:10] [motta_sec848_]   [SCORE] Module 3 Knowldge Assesment Quiz: 29.0/30.0 (96.7%) | Pass: 80%",
+    "[09:02:10] [motta_sec848_]   [SELF-HEAL] Module 3 Knowldge Assesment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[09:02:15] [motta_sec848_]   [Course 4] Stopping retry — no more quiz attempts available.",
+    "[09:02:15] [motta_sec848_] <<< Done motta_sec848_@gmail.com in 48m 14s | Quizzes: 105 | CacheHits: 1595 | AI Calls: 17",
+    "[09:02:15] [motta_sec848_] Certificates: Course 2=LOCKED | Course 3=OPEN | Course 4=LOCKED",
+    "[09:02:15] [motta_sec848_] Diagnostics: Course 2: Final score 30/30 (100%) — needs 80% • no more attempts allowed • 121 note(s) incomplete • 20 quiz(zes) incomplete | Course 4: Final score 70/70 (100%) — needs 80% • no more attempts allowed • 94 note(s) incomplete • 26 quiz(zes) incomplete • fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+    "[09:02:15] [motta_sec848_] Saved files: certificates/motta_sec848_Course2.pdf, certificates/motta_sec848_Course2.png",
+    "[09:02:17] [motta_sec848_]   [TELEGRAM] Sent summary + 1 certificate(s) for motta_sec848_@gmail.com"
   ],
   "results": [
     {
@@ -515,6 +515,82 @@
       "durationMs": 2588601,
       "file": "motta_sec783__gmail_com.json",
       "failReason": "Course 2: Final score 30/30 (100%) — needs 80% • no more attempts allowed • 121 note(s) incomplete • 25 quiz(zes) incomplete",
+      "error": ""
+    },
+    {
+      "user": "motta_sec848_@gmail.com",
+      "fullName": "",
+      "quizzesDone": 105,
+      "cacheHits": 1595,
+      "aiCalls": 17,
+      "certs": {
+        "2": "LOCKED",
+        "3": "OPEN",
+        "4": "LOCKED"
+      },
+      "courseDetails": {
+        "2": {
+          "courseId": "2",
+          "tag": "Course1",
+          "status": "LOCKED",
+          "finalQuizName": "Module Two Knowledge Assesment Quiz",
+          "finalScore": 30,
+          "finalMax": 30,
+          "finalPercent": 100,
+          "passPercent": 80,
+          "retryRounds": 4,
+          "notesLeft": 121,
+          "quizzesLeft": 20,
+          "failReason": "Final score 30/30 (100%) — needs 80% • no more attempts allowed • 121 note(s) incomplete • 20 quiz(zes) incomplete",
+          "lastError": "",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-26T08:44:15.982Z"
+        },
+        "3": {
+          "courseId": "3",
+          "tag": "Course2",
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 70,
+          "finalMax": 70,
+          "finalPercent": 100,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 1,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec848_Course2.pdf",
+          "png": "certificates/motta_sec848_Course2.png",
+          "updatedAt": "2026-12-26T08:47:15.181Z"
+        },
+        "4": {
+          "courseId": "4",
+          "tag": "Course3",
+          "status": "LOCKED",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 70,
+          "finalMax": 70,
+          "finalPercent": 100,
+          "passPercent": 80,
+          "retryRounds": 3,
+          "notesLeft": 94,
+          "quizzesLeft": 26,
+          "failReason": "Final score 70/70 (100%) — needs 80% • no more attempts allowed • 94 note(s) incomplete • 26 quiz(zes) incomplete • fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+          "lastError": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-26T09:02:15.347Z"
+        }
+      },
+      "files": [
+        "certificates/motta_sec848_Course2.pdf",
+        "certificates/motta_sec848_Course2.png"
+      ],
+      "durationMs": 2896247,
+      "file": "motta_sec848__gmail_com.json",
+      "failReason": "Course 2: Final score 30/30 (100%) — needs 80% • no more attempts allowed • 121 note(s) incomplete • 20 quiz(zes) incomplete | Course 4: Final score 70/70 (100%) — needs 80% • no more attempts allowed • 94 note(s) incomplete • 26 quiz(zes) incomplete • fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
       "error": ""
     }
   ]
