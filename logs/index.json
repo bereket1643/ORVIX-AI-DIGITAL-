@@ -16,7 +16,8 @@
       "aiCalls": 0,
       "certs": {
         "2": "OPEN",
-        "3": "OPEN"
+        "3": "OPEN",
+        "4": "OPEN"
       },
       "courseDetails": {
         "2": {
@@ -33,14 +34,14 @@
           "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
-          "pdf": "certificates/motta_sec947_Course1.pdf",
-          "png": "certificates/motta_sec947_Course1.png",
-          "updatedAt": "2026-12-26T19:02:08.847Z"
+          "pdf": "certificates/motta_sec689_Course1.pdf",
+          "png": "certificates/motta_sec689_Course1.png",
+          "updatedAt": "2026-12-26T19:07:23.434Z"
         },
         "3": {
           "courseId": "3",
           "tag": "Course2",
-          "status": "OPEN",
+          "status": "RUNNING",
           "finalQuizName": "",
           "finalScore": null,
           "finalMax": null,
@@ -50,35 +51,19 @@
           "notesLeft": 0,
           "quizzesLeft": 0,
           "failReason": "",
-          "lastError": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
-          "pdf": "certificates/motta_sec947_Course2.pdf",
-          "png": "certificates/motta_sec947_Course2.png",
-          "updatedAt": "2026-12-26T19:06:45.070Z"
-        },
-        "4": {
-          "courseId": "4",
-          "tag": "Course3",
-          "status": "RUNNING",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
-          "passPercent": 80,
-          "retryRounds": 0,
-          "notesLeft": 94,
-          "quizzesLeft": 26,
-          "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-26T19:06:45.075Z"
+          "updatedAt": "2026-12-26T19:07:23.442Z"
         }
       },
       "files": [
-        "certificates/motta_sec947_Course1.pdf",
-        "certificates/motta_sec947_Course1.png",
-        "certificates/motta_sec947_Course2.pdf",
-        "certificates/motta_sec947_Course2.png"
+        "certificates/motta_sec689_Course2.pdf",
+        "certificates/motta_sec689_Course2.png",
+        "certificates/motta_sec689_Course3.pdf",
+        "certificates/motta_sec689_Course3.png",
+        "certificates/motta_sec689_Course1.pdf",
+        "certificates/motta_sec689_Course1.png"
       ],
       "error": "",
       "failReason": "",
@@ -96,11 +81,11 @@
       "file": "motta_sec469__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 4 (Course3) • Reading 94 note(s)",
-      "progress": 85,
+      "phase": "Course 2 (Course1) — Certificate (PDF + PNG)",
+      "progress": 30,
       "startedAt": "2026-12-26T18:59:31.604Z",
       "endedAt": "",
-      "durationMs": 366444,
+      "durationMs": 90017,
       "quizzesDone": 0,
       "cacheHits": 0,
       "aiCalls": 0,
@@ -123,53 +108,12 @@
           "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
-          "pdf": "certificates/motta_sec469_Course1.pdf",
-          "png": "certificates/motta_sec469_Course1.png",
-          "updatedAt": "2026-12-26T19:01:25.323Z"
-        },
-        "3": {
-          "courseId": "3",
-          "tag": "Course2",
-          "status": "OPEN",
-          "finalQuizName": "Final Assessment Quiz",
-          "finalScore": 64,
-          "finalMax": 70,
-          "finalPercent": 91.4,
-          "passPercent": 80,
-          "retryRounds": 0,
-          "notesLeft": 0,
-          "quizzesLeft": 0,
-          "failReason": "",
-          "lastError": "",
-          "pdf": "certificates/motta_sec469_Course2.pdf",
-          "png": "certificates/motta_sec469_Course2.png",
-          "updatedAt": "2026-12-26T19:05:38.048Z"
-        },
-        "4": {
-          "courseId": "4",
-          "tag": "Course3",
-          "status": "RUNNING",
-          "finalQuizName": "Final Assessment Quiz",
-          "finalScore": 58,
-          "finalMax": 70,
-          "finalPercent": 82.9,
-          "passPercent": 80,
-          "retryRounds": 0,
-          "notesLeft": 94,
-          "quizzesLeft": 0,
-          "failReason": "",
-          "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-26T19:05:38.052Z"
+          "updatedAt": "2026-12-26T18:59:42.101Z"
         }
       },
-      "files": [
-        "certificates/motta_sec469_Course1.pdf",
-        "certificates/motta_sec469_Course1.png",
-        "certificates/motta_sec469_Course2.pdf",
-        "certificates/motta_sec469_Course2.png"
-      ],
+      "files": [],
       "error": "",
       "failReason": "",
       "failedCourses": [],
