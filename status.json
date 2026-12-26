@@ -5,7 +5,7 @@
   "runId": "51955993349",
   "runNumber": "41",
   "startedAt": "2026-12-26T13:43:16.788Z",
-  "updatedAt": "2026-12-26T13:53:05.525Z",
+  "updatedAt": "2026-12-26T13:53:50.526Z",
   "currentAccount": "motta_sec817_@gmail.com",
   "activeAccounts": [
     "motta_sec817_@gmail.com"
@@ -61,16 +61,17 @@
       "file": "motta_sec817__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 3 (Course2) • Reading 133 note(s)",
-      "progress": 57,
+      "phase": "Course 4 (Course3) — Scan & Complete",
+      "progress": 67,
       "startedAt": "2026-12-26T13:43:20.516Z",
       "endedAt": "",
-      "durationMs": 192125,
+      "durationMs": 620402,
       "quizzesDone": 1,
       "cacheHits": 29,
       "aiCalls": 4,
       "certs": {
-        "2": "OPEN"
+        "2": "OPEN",
+        "3": "OPEN"
       },
       "courseDetails": {
         "2": {
@@ -94,6 +95,24 @@
         "3": {
           "courseId": "3",
           "tag": "Course2",
+          "status": "OPEN",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+          "pdf": "certificates/motta_sec817_Course2.pdf",
+          "png": "certificates/motta_sec817_Course2.png",
+          "updatedAt": "2026-12-26T13:53:40.918Z"
+        },
+        "4": {
+          "courseId": "4",
+          "tag": "Course3",
           "status": "RUNNING",
           "finalQuizName": "",
           "finalScore": null,
@@ -101,24 +120,26 @@
           "finalPercent": null,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 133,
+          "notesLeft": 0,
           "quizzesLeft": 0,
           "failReason": "",
-          "lastError": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+          "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-26T13:46:32.644Z"
+          "updatedAt": "2026-12-26T13:53:40.921Z"
         }
       },
       "files": [
         "certificates/motta_sec817_Course1.pdf",
-        "certificates/motta_sec817_Course1.png"
+        "certificates/motta_sec817_Course1.png",
+        "certificates/motta_sec817_Course2.pdf",
+        "certificates/motta_sec817_Course2.png"
       ],
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 5,
-      "warningCount": 61,
+      "stepCount": 7,
+      "warningCount": 63,
       "errorCount": 0,
       "runId": "51955993349",
       "runNumber": "41"
@@ -263,7 +284,13 @@
     "[13:52:16]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
     "[13:52:16]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
     "[13:52:31]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
-    "[13:52:43]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s..."
+    "[13:52:43]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
+    "[13:53:07]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[13:53:19]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
+    "[13:53:32]   [Course 3] Scan retry (1/3): fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+    "[13:53:36] [Course 3] Pass 3: 0 notes | 0 quizzes | Cert: OPEN",
+    "[13:53:39]   [CERT PDF SAVED] certificates/motta_sec817_Course2.pdf (5802.2 KB)",
+    "[13:53:40]   [CERT IMAGE SAVED] certificates/motta_sec817_Course2.png (1115.8 KB)"
   ],
   "results": []
 }
