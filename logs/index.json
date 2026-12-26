@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-26T19:04:01.619Z",
+  "updatedAt": "2026-12-26T19:04:46.621Z",
   "accounts": [
     {
       "user": "motta_sec947_@gmail.com",
       "file": "motta_sec947__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 3 (Course2) • Solving 23 quiz(zes)",
-      "progress": 39,
+      "phase": "Course 3 (Course2) • Solving Final Assessment",
+      "progress": 57,
       "startedAt": "2026-12-26T18:59:31.609Z",
       "endedAt": "",
       "durationMs": 157238,
       "quizzesDone": 0,
-      "cacheHits": 0,
+      "cacheHits": 6,
       "aiCalls": 0,
       "certs": {
         "2": "OPEN"
@@ -49,7 +49,7 @@
           "notesLeft": 133,
           "quizzesLeft": 24,
           "failReason": "",
-          "lastError": "",
+          "lastError": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
           "pdf": "",
           "png": "",
           "updatedAt": "2026-12-26T19:02:08.852Z"
@@ -63,11 +63,11 @@
       "failReason": "",
       "failedCourses": [],
       "stepCount": 4,
-      "warningCount": 27,
+      "warningCount": 32,
       "errorCount": 0,
       "runId": "51993448336",
       "runNumber": "42",
-      "updatedAt": "2026-12-26T19:04:01.619Z",
+      "updatedAt": "2026-12-26T19:04:46.621Z",
       "runsCount": 1
     },
     {
@@ -132,11 +132,11 @@
       "failReason": "",
       "failedCourses": [],
       "stepCount": 4,
-      "warningCount": 25,
+      "warningCount": 27,
       "errorCount": 0,
       "runId": "51993448336",
       "runNumber": "42",
-      "updatedAt": "2026-12-26T19:04:01.618Z",
+      "updatedAt": "2026-12-26T19:04:46.618Z",
       "runsCount": 1
     },
     {
