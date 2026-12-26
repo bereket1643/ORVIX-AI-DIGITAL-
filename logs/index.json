@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T08:15:31.160Z",
+  "updatedAt": "2026-12-26T08:16:16.161Z",
   "accounts": [
     {
       "user": "motta_sec848_@gmail.com",
@@ -10,10 +10,10 @@
       "progress": 30,
       "startedAt": "2026-12-26T08:14:01.159Z",
       "endedAt": "",
-      "durationMs": 90002,
-      "quizzesDone": 1,
-      "cacheHits": 10,
-      "aiCalls": 0,
+      "durationMs": 135003,
+      "quizzesDone": 3,
+      "cacheHits": 28,
+      "aiCalls": 1,
       "certs": {
         "2": "LOCKED",
         "3": "OPEN",
@@ -30,7 +30,7 @@
           "finalPercent": null,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 121,
+          "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
@@ -90,7 +90,7 @@
       "errorCount": 0,
       "runId": "51920150592",
       "runNumber": "37",
-      "updatedAt": "2026-12-26T08:15:31.160Z",
+      "updatedAt": "2026-12-26T08:16:16.161Z",
       "runsCount": 4
     },
     {
@@ -102,9 +102,9 @@
       "progress": 30,
       "startedAt": "2026-12-26T08:14:01.155Z",
       "endedAt": "",
-      "durationMs": 90004,
-      "quizzesDone": 1,
-      "cacheHits": 10,
+      "durationMs": 135004,
+      "quizzesDone": 2,
+      "cacheHits": 20,
       "aiCalls": 0,
       "certs": {
         "2": "LOCKED",
@@ -122,7 +122,7 @@
           "finalPercent": null,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 121,
+          "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
@@ -183,7 +183,7 @@
       "errorCount": 0,
       "runId": "51920150592",
       "runNumber": "37",
-      "updatedAt": "2026-12-26T08:15:31.158Z",
+      "updatedAt": "2026-12-26T08:16:16.158Z",
       "runsCount": 3
     },
     {
