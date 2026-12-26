@@ -5,10 +5,10 @@
   "runId": "51955963314",
   "runNumber": "40",
   "startedAt": "2026-12-26T13:43:28.578Z",
-  "updatedAt": "2026-12-26T13:46:32.968Z",
+  "updatedAt": "2026-12-26T13:47:17.969Z",
   "currentAccount": "motta_sec848_@gmail.com",
   "activeAccounts": [
-    "motta_sec817_@gmail.com"
+    "motta_sec848_@gmail.com"
   ],
   "startup": {
     "id": "startup",
@@ -63,9 +63,9 @@
       "status": "running",
       "phase": "Course 2 (Course1) • Solving Final Assessment",
       "progress": 30,
-      "startedAt": "2026-12-26T13:43:20.516Z",
+      "startedAt": "2026-12-26T13:43:32.954Z",
       "endedAt": "",
-      "durationMs": 180009,
+      "durationMs": 225010,
       "quizzesDone": 4,
       "cacheHits": 80,
       "aiCalls": 0,
@@ -87,10 +87,15 @@
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-26T13:43:26.627Z"
+          "updatedAt": "2026-12-26T13:43:37.039Z"
         }
       },
-      "files": [],
+      "files": [
+        "certificates/motta_sec848_Course2.pdf",
+        "certificates/motta_sec848_Course2.png",
+        "certificates/motta_sec848_Course3.pdf",
+        "certificates/motta_sec848_Course3.png"
+      ],
       "error": "",
       "failReason": "",
       "failedCourses": [],
@@ -162,7 +167,10 @@
     "[13:46:29]   [SCORE] Module 7 Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
     "[13:46:29]   [SELF-HEAL] Module 7 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
     "[13:46:31] [Course 2] Pass 5: 0 notes | 1 quizzes | Cert: LOCKED",
-    "[13:46:31] [Course 2] Solving Final: Final Assessment Quiz"
+    "[13:46:31] [Course 2] Solving Final: Final Assessment Quiz",
+    "[13:46:45]   [Final Assessment Quiz] Page 11...",
+    "[13:46:57]   [Final Assessment Quiz] Page 21...",
+    "[13:47:17]   [Final Assessment Quiz] Page 31..."
   ],
   "results": []
 }
