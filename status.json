@@ -5,7 +5,7 @@
   "runId": "51907809724",
   "runNumber": "35",
   "startedAt": "2026-12-26T06:16:02.094Z",
-  "updatedAt": "2026-12-26T06:49:06.217Z",
+  "updatedAt": "2026-12-26T06:49:51.219Z",
   "currentAccount": "motta_sec1104_@gmail.com",
   "activeAccounts": [
     "motta_sec1104_@gmail.com"
@@ -65,7 +65,7 @@
       "progress": 30,
       "startedAt": "2026-12-26T06:16:06.178Z",
       "endedAt": "",
-      "durationMs": 1980034,
+      "durationMs": 2025035,
       "quizzesDone": 6,
       "cacheHits": 49,
       "aiCalls": 52,
@@ -80,7 +80,7 @@
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 3,
+          "retryRounds": 4,
           "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
@@ -105,8 +105,6 @@
     }
   ],
   "logs": [
-    "[06:36:18]   [Module 5: Knowledge Assessment Quiz] Page 31...",
-    "[06:36:21]   [SCORE] Module 5: Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
     "[06:36:21]   [SELF-HEAL] Module 5: Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
     "[06:36:23]   [LEARN] M3 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[06:36:24]   [LEARN] M3 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
@@ -304,7 +302,9 @@
     "[06:48:46]   [Module 6 Knowledge Assessment Quiz] Page 31...",
     "[06:48:48]   [SCORE] Module 6 Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
     "[06:48:48]   [SELF-HEAL] Module 6 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[06:48:51]   [Course 2] Completing 121 newly unlocked note(s)..."
+    "[06:48:51]   [Course 2] Completing 121 newly unlocked note(s)...",
+    "[06:49:14]   [Course 2] Cert LOCKED -> Retry Round 4/4 (Final Assessment: 1)",
+    "[06:49:40]   [Final Assessment Quiz] Page 11..."
   ],
   "results": []
 }
