@@ -8,8 +8,7 @@
   "updatedAt": "2026-12-26T19:04:46.628Z",
   "currentAccount": "motta_sec469_@gmail.com",
   "activeAccounts": [
-    "motta_sec469_@gmail.com",
-    "motta_sec947_@gmail.com"
+    "motta_sec689_@gmail.com"
   ],
   "startup": {
     "id": "startup",
@@ -116,7 +115,7 @@
         "certificates/motta_sec469_Course1.png"
       ],
       "error": "",
-      "failReason": "",
+      "failReason": "Course 2: Final score 30/30 (100%) — needs 80% • no more attempts allowed • 121 note(s) incomplete • 28 quiz(zes) incomplete",
       "failedCourses": [],
       "stepCount": 4,
       "warningCount": 27,
