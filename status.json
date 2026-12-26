@@ -5,7 +5,7 @@
   "runId": "51955993349",
   "runNumber": "41",
   "startedAt": "2026-12-26T13:43:16.788Z",
-  "updatedAt": "2026-12-26T13:47:05.526Z",
+  "updatedAt": "2026-12-26T13:48:35.524Z",
   "currentAccount": "motta_sec817_@gmail.com",
   "activeAccounts": [
     "motta_sec817_@gmail.com"
@@ -14,42 +14,42 @@
     "id": "startup",
     "name": "Set up & AI Preflight",
     "status": "success",
-    "startedAt": "2026-12-26T13:43:28.578Z",
-    "endedAt": "2026-12-26T13:43:30.700Z",
-    "durationMs": 2122,
+    "startedAt": "2026-12-26T13:43:16.788Z",
+    "endedAt": "2026-12-26T13:43:18.796Z",
+    "durationMs": 2008,
     "lines": [
       {
-        "ts": "13:43:28",
+        "ts": "13:43:16",
         "level": "info",
         "text": "Multi-API Turbo Bot v3.1-fast-nofreeze | Students: 1 | Parallel Accounts: x1 | Courses: 2,3,4"
       },
       {
-        "ts": "13:43:28",
+        "ts": "13:43:16",
         "level": "info",
         "text": "Per-Account Concurrency: 8 notes / 3 quizzes | MaxCertRetries: 4"
       },
       {
-        "ts": "13:43:28",
+        "ts": "13:43:16",
         "level": "info",
         "text": "AI Config -> Gemini: 1 | Groq: 3 | Cerebras: 0 | OpenRouter: 0 | Ollama: ON (qwen2.5:1.5b)"
       },
       {
-        "ts": "13:43:28",
+        "ts": "13:43:16",
         "level": "info",
         "text": "Telegram Notifier: ON"
       },
       {
-        "ts": "13:43:28",
+        "ts": "13:43:16",
         "level": "ok",
         "text": "Ollama online at http://127.0.0.1:11434 | Models: qwen2.5:1.5b"
       },
       {
-        "ts": "13:43:30",
+        "ts": "13:43:18",
         "level": "ok",
         "text": "AI Preflight OK via Ollama(qwen2.5:1.5b)!"
       },
       {
-        "ts": "13:43:30",
+        "ts": "13:43:18",
         "level": "info",
         "text": "Loaded 1666 cached answers."
       }
@@ -57,11 +57,11 @@
   },
   "accounts": [
     {
-      "user": "motta_sec848_@gmail.com",
-      "file": "motta_sec848__gmail_com.json",
+      "user": "motta_sec817_@gmail.com",
+      "file": "motta_sec817__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 3 (Course2) • Reading 133 note(s)",
+      "phase": "Course 3 (Course2) • Solving 23 quiz(zes)",
       "progress": 39,
       "startedAt": "2026-12-26T13:43:20.516Z",
       "endedAt": "",
@@ -82,9 +82,9 @@
           "finalMax": 70,
           "finalPercent": 80,
           "passPercent": 80,
-          "retryRounds": 0,
+          "retryRounds": 1,
           "notesLeft": 0,
-          "quizzesLeft": 1,
+          "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
           "pdf": "certificates/motta_sec817_Course1.pdf",
@@ -118,10 +118,10 @@
       "failReason": "",
       "failedCourses": [],
       "stepCount": 5,
-      "warningCount": 17,
+      "warningCount": 29,
       "errorCount": 0,
-      "runId": "51955963314",
-      "runNumber": "40"
+      "runId": "51955993349",
+      "runNumber": "41"
     }
   ],
   "logs": [
@@ -193,7 +193,22 @@
     "[13:46:57]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
     "[13:46:57]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
     "[13:46:57]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
-    "[13:46:57]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s..."
+    "[13:46:57]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[13:47:12]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[13:47:13]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[13:47:18]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[13:47:18]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[13:47:31]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[13:47:31]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[13:47:42]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
+    "[13:47:42]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
+    "[13:48:06]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[13:48:06]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[13:48:17]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
+    "[13:48:17]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
+    "[13:48:30] [Course 3] Solving: Module1 Session 1 Self-check Quiz",
+    "[13:48:30] [Course 3] Solving: Module1 Session 2 Self-check Quiz",
+    "[13:48:30] [Course 3] Solving: Module One Session 3 Self check Quiz"
   ],
   "results": []
 }
