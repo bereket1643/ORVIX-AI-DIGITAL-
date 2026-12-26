@@ -33,7 +33,7 @@
           "notesLeft": 121,
           "quizzesLeft": 1,
           "failReason": "",
-          "lastError": "",
+          "lastError": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
           "pdf": "",
           "png": "",
           "updatedAt": "2026-12-26T19:03:50.890Z"
@@ -96,12 +96,12 @@
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 2,
-      "warningCount": 6,
+      "stepCount": 4,
+      "warningCount": 32,
       "errorCount": 0,
       "runId": "51993448336",
       "runNumber": "42",
-      "updatedAt": "2026-12-26T19:01:01.624Z",
+      "updatedAt": "2026-12-26T19:04:46.621Z",
       "runsCount": 1
     },
     {
@@ -144,12 +144,12 @@
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 3,
-      "warningCount": 2,
+      "stepCount": 4,
+      "warningCount": 27,
       "errorCount": 0,
       "runId": "51993448336",
       "runNumber": "42",
-      "updatedAt": "2026-12-26T19:01:01.617Z",
+      "updatedAt": "2026-12-26T19:04:46.618Z",
       "runsCount": 1
     },
     {
