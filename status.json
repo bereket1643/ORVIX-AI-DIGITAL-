@@ -5,7 +5,7 @@
   "runId": "51898153603",
   "runNumber": "34",
   "startedAt": "2026-12-26T04:42:38.266Z",
-  "updatedAt": "2026-12-26T05:29:12.416Z",
+  "updatedAt": "2026-12-26T05:30:42.358Z",
   "currentAccount": "motta_sec1104_@gmail.com",
   "activeAccounts": [
     "motta_sec1104_@gmail.com"
@@ -114,12 +114,12 @@
           "courseId": "4",
           "tag": "Course3",
           "status": "RUNNING",
-          "finalQuizName": "Module 2 Knowledge Assesment Quiz",
-          "finalScore": 30,
-          "finalMax": 30,
-          "finalPercent": 100,
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 68,
+          "finalMax": 70,
+          "finalPercent": 97.1,
           "passPercent": 80,
-          "retryRounds": 2,
+          "retryRounds": 3,
           "notesLeft": 0,
           "quizzesLeft": 2,
           "failReason": "",
@@ -327,14 +327,6 @@
     }
   ],
   "logs": [
-    "[05:21:56] [motta_sec1104_]   [LEARN] M1 Session 2 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[05:21:58] [motta_sec848_]   [Module 2 Knowledge Assesment Quiz] Page 21...",
-    "[05:22:06] [motta_sec1104_]   [M1 Session 2 Self Check 1 Quiz] Page 11...",
-    "[05:22:07] [motta_sec848_]   [Module 2 Knowledge Assesment Quiz] Page 31...",
-    "[05:22:07] [motta_sec1104_]   [SCORE] M1 Session 2 Self Check 1 Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
-    "[05:22:07] [motta_sec1104_]   [SELF-HEAL] M1 Session 2 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[05:22:08] [motta_sec1104_]   [LEARN] M1-Session 3 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[05:22:09] [motta_sec848_]   [SCORE] Module 2 Knowledge Assesment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
     "[05:22:09] [motta_sec848_]   [SELF-HEAL] Module 2 Knowledge Assesment Quiz: +30 right, +0 verified, -0 wrong cleared",
     "[05:22:09] [motta_sec1104_]   [LEARN] M1-Session 3 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[05:22:10] [motta_sec848_]   [Course 4] Low score on M3-Session 3 Self Check 1 Quiz (70.0%) — retrying...",
@@ -526,7 +518,15 @@
     "[05:29:00] [motta_sec1104_]   [Module 5 Knowledge Assessment Quiz] Page 31...",
     "[05:29:02] [motta_sec1104_]   [SCORE] Module 5 Knowledge Assessment Quiz: 29.0/30.0 (96.7%) | Pass: 80%",
     "[05:29:02] [motta_sec1104_]   [SELF-HEAL] Module 5 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[05:29:03] [motta_sec1104_]   [Course 4] Completing 94 newly unlocked note(s)..."
+    "[05:29:03] [motta_sec1104_]   [Course 4] Completing 94 newly unlocked note(s)...",
+    "[05:29:22] [motta_sec1104_]   [Course 4] Cert LOCKED -> Retry Round 3/4 (Final Assessment: 1)",
+    "[05:29:53] [motta_sec1104_]   [Final Assessment Quiz] Page 11...",
+    "[05:30:03] [motta_sec1104_]   [Final Assessment Quiz] Page 21...",
+    "[05:30:12] [motta_sec1104_]   [Final Assessment Quiz] Page 31...",
+    "[05:30:19] [motta_sec1104_]   [SCORE] Final Assessment Quiz: 68.0/70.0 (97.1%) | Pass: 80%",
+    "[05:30:19] [motta_sec1104_]   [SELF-HEAL] Final Assessment Quiz: +35 right, +0 verified, -0 wrong cleared",
+    "[05:30:20] [motta_sec1104_]   [Course 4] Completing 94 newly unlocked note(s)...",
+    "[05:30:39] [motta_sec1104_]   [Course 4] Final Assessment passed — checking other module assessments..."
   ],
   "results": [
     {
