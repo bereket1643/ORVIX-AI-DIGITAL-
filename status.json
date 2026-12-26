@@ -5,11 +5,9 @@
   "runId": "51907809724",
   "runNumber": "35",
   "startedAt": "2026-12-26T06:16:02.094Z",
-  "updatedAt": "2026-12-26T06:56:36.222Z",
-  "currentAccount": "motta_sec1104_@gmail.com",
-  "activeAccounts": [
-    "motta_sec1104_@gmail.com"
-  ],
+  "updatedAt": "2026-12-26T06:57:07.366Z",
+  "currentAccount": "",
+  "activeAccounts": [],
   "startup": {
     "id": "startup",
     "name": "Set up & AI Preflight",
@@ -60,18 +58,19 @@
       "user": "motta_sec1104_@gmail.com",
       "file": "motta_sec1104__gmail_com.json",
       "fullName": "",
-      "status": "running",
-      "phase": "Course 4 (Course3) • Solving 25 quiz(zes)",
-      "progress": 67,
+      "status": "success",
+      "phase": "Send to Telegram",
+      "progress": 100,
       "startedAt": "2026-12-26T06:16:06.178Z",
-      "endedAt": "",
-      "durationMs": 2388876,
-      "quizzesDone": 89,
-      "cacheHits": 1206,
+      "endedAt": "2026-12-26T06:57:07.362Z",
+      "durationMs": 2461184,
+      "quizzesDone": 90,
+      "cacheHits": 1216,
       "aiCalls": 157,
       "certs": {
         "2": "OPEN",
-        "3": "OPEN"
+        "3": "OPEN",
+        "4": "OPEN"
       },
       "courseDetails": {
         "2": {
@@ -113,32 +112,34 @@
         "4": {
           "courseId": "4",
           "tag": "Course3",
-          "status": "RUNNING",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 68,
+          "finalMax": 70,
+          "finalPercent": 97.1,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 94,
-          "quizzesLeft": 26,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-26T06:55:55.063Z"
+          "pdf": "certificates/motta_sec1104_Course3.pdf",
+          "png": "certificates/motta_sec1104_Course3.png",
+          "updatedAt": "2026-12-26T06:57:02.876Z"
         }
       },
       "files": [
         "certificates/motta_sec1104_Course2.pdf",
         "certificates/motta_sec1104_Course2.png",
         "certificates/motta_sec1104_Course1.pdf",
-        "certificates/motta_sec1104_Course1.png"
+        "certificates/motta_sec1104_Course1.png",
+        "certificates/motta_sec1104_Course3.pdf",
+        "certificates/motta_sec1104_Course3.png"
       ],
       "error": "",
-      "failReason": "Course 4: Final score 68/70 (97.1%) — needs 80% • 94 note(s) incomplete • 26 quiz(zes) incomplete",
+      "failReason": "",
       "failedCourses": [],
-      "stepCount": 7,
+      "stepCount": 10,
       "warningCount": 5,
       "errorCount": 0,
       "runId": "51907809724",
@@ -146,18 +147,6 @@
     }
   ],
   "logs": [
-    "[06:41:33]   [LEARN] Module 4 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[06:41:35]   [LEARN] Module 4 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[06:41:48]   [Module 4 Knowledge Assessment Quiz] Page 11...",
-    "[06:41:58]   [Module 4 Knowledge Assessment Quiz] Page 21...",
-    "[06:42:08]   [Module 4 Knowledge Assessment Quiz] Page 31...",
-    "[06:42:10]   [SCORE] Module 4 Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
-    "[06:42:10]   [SELF-HEAL] Module 4 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[06:42:22]   [M7 Session 1 Self-check Quiz] Page 11...",
-    "[06:42:24]   [SCORE] M7 Session 1 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
-    "[06:42:24]   [SELF-HEAL] M7 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[06:42:25]   [LEARN] M1 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared",
-    "[06:42:26]   [LEARN] M1 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared",
     "[06:42:37]   [M1 Session 1 Self Check Quiz] Page 11...",
     "[06:42:40]   [SCORE] M1 Session 1 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
     "[06:42:40]   [SELF-HEAL] M1 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared",
@@ -345,7 +334,100 @@
     "[06:56:25] [Course 4] Solving: M5-Session 2 Self Check 1 Quiz",
     "[06:56:25] [Course 4] Solving: M5-Session 3 Self Check 1 Quiz",
     "[06:56:25] [Course 4] Solving: M5-Session 4 Self Check 1 Quiz",
-    "[06:56:25] [Course 4] Solving: Module 5 Knowledge Assessment Quiz"
+    "[06:56:25] [Course 4] Solving: Module 5 Knowledge Assessment Quiz",
+    "[06:56:38]   [M5-Session 4 Self Check 1 Quiz] Page 11...",
+    "[06:56:40]   [SCORE] M5-Session 4 Self Check 1 Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[06:56:40]   [SELF-HEAL] M5-Session 4 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[06:56:40] [Course 4] Solving Final: Final Assessment Quiz",
+    "[06:56:41] [Course 4] Pass 2: 94 notes | 0 quizzes | Cert: OPEN",
+    "[06:56:57] [Course 4] Pass 3: 0 notes | 0 quizzes | Cert: OPEN",
+    "[06:57:01]   [CERT PDF SAVED] certificates/motta_sec1104_Course3.pdf (5802.1 KB)",
+    "[06:57:02]   [CERT IMAGE SAVED] certificates/motta_sec1104_Course3.png (1114.3 KB)",
+    "[06:57:02] <<< Done motta_sec1104_@gmail.com in 40m 57s | Quizzes: 90 | CacheHits: 1216 | AI Calls: 157",
+    "[06:57:02] Certificates: Course 2=OPEN | Course 3=OPEN | Course 4=OPEN",
+    "[06:57:02] Saved files: certificates/motta_sec1104_Course2.pdf, certificates/motta_sec1104_Course2.png, certificates/motta_sec1104_Course1.pdf, certificates/motta_sec1104_Course1.png, certificates/motta_sec1104_Course3.pdf, certificates/motta_sec1104_Course3.png",
+    "[06:57:07]   [TELEGRAM] Sent summary + 3 certificate(s) for motta_sec1104_@gmail.com"
   ],
-  "results": []
+  "results": [
+    {
+      "user": "motta_sec1104_@gmail.com",
+      "fullName": "",
+      "quizzesDone": 90,
+      "cacheHits": 1216,
+      "aiCalls": 157,
+      "certs": {
+        "2": "OPEN",
+        "3": "OPEN",
+        "4": "OPEN"
+      },
+      "courseDetails": {
+        "2": {
+          "courseId": "2",
+          "tag": "Course1",
+          "status": "OPEN",
+          "finalQuizName": "Module 6 Knowledge Assessment Quiz",
+          "finalScore": 30,
+          "finalMax": 30,
+          "finalPercent": 100,
+          "passPercent": 80,
+          "retryRounds": 4,
+          "notesLeft": 0,
+          "quizzesLeft": 1,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec1104_Course1.pdf",
+          "png": "certificates/motta_sec1104_Course1.png",
+          "updatedAt": "2026-12-26T06:50:24.240Z"
+        },
+        "3": {
+          "courseId": "3",
+          "tag": "Course2",
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 70,
+          "finalMax": 70,
+          "finalPercent": 100,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 1,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec1104_Course2.pdf",
+          "png": "certificates/motta_sec1104_Course2.png",
+          "updatedAt": "2026-12-26T06:55:55.054Z"
+        },
+        "4": {
+          "courseId": "4",
+          "tag": "Course3",
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 68,
+          "finalMax": 70,
+          "finalPercent": 97.1,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec1104_Course3.pdf",
+          "png": "certificates/motta_sec1104_Course3.png",
+          "updatedAt": "2026-12-26T06:57:02.876Z"
+        }
+      },
+      "files": [
+        "certificates/motta_sec1104_Course2.pdf",
+        "certificates/motta_sec1104_Course2.png",
+        "certificates/motta_sec1104_Course1.pdf",
+        "certificates/motta_sec1104_Course1.png",
+        "certificates/motta_sec1104_Course3.pdf",
+        "certificates/motta_sec1104_Course3.png"
+      ],
+      "durationMs": 2461184,
+      "file": "motta_sec1104__gmail_com.json",
+      "failReason": "",
+      "error": ""
+    }
+  ]
 }

@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-26T06:56:36.219Z",
+  "updatedAt": "2026-12-26T06:57:07.363Z",
   "accounts": [
     {
       "user": "motta_sec1104_@gmail.com",
       "file": "motta_sec1104__gmail_com.json",
       "fullName": "",
-      "status": "running",
-      "phase": "Course 4 (Course3) • Solving 25 quiz(zes)",
-      "progress": 67,
+      "status": "success",
+      "phase": "Send to Telegram",
+      "progress": 100,
       "startedAt": "2026-12-26T06:16:06.178Z",
-      "endedAt": "",
-      "durationMs": 2388876,
-      "quizzesDone": 89,
-      "cacheHits": 1206,
+      "endedAt": "2026-12-26T06:57:07.362Z",
+      "durationMs": 2461184,
+      "quizzesDone": 90,
+      "cacheHits": 1216,
       "aiCalls": 157,
       "certs": {
         "2": "OPEN",
         "3": "OPEN",
-        "4": "LOCKED"
+        "4": "OPEN"
       },
       "courseDetails": {
         "2": {
@@ -59,39 +59,39 @@
         "4": {
           "courseId": "4",
           "tag": "Course3",
-          "status": "RUNNING",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 68,
+          "finalMax": 70,
+          "finalPercent": 97.1,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 94,
-          "quizzesLeft": 26,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-26T06:55:55.063Z"
+          "pdf": "certificates/motta_sec1104_Course3.pdf",
+          "png": "certificates/motta_sec1104_Course3.png",
+          "updatedAt": "2026-12-26T06:57:02.876Z"
         }
       },
       "files": [
         "certificates/motta_sec1104_Course2.pdf",
         "certificates/motta_sec1104_Course2.png",
         "certificates/motta_sec1104_Course1.pdf",
-        "certificates/motta_sec1104_Course1.png"
+        "certificates/motta_sec1104_Course1.png",
+        "certificates/motta_sec1104_Course3.pdf",
+        "certificates/motta_sec1104_Course3.png"
       ],
       "error": "",
       "failReason": "",
-      "failedCourses": [
-        "4"
-      ],
-      "stepCount": 7,
+      "failedCourses": [],
+      "stepCount": 10,
       "warningCount": 5,
       "errorCount": 0,
       "runId": "51907809724",
       "runNumber": "35",
-      "updatedAt": "2026-12-26T06:56:36.219Z",
+      "updatedAt": "2026-12-26T06:57:07.363Z",
       "runsCount": 3
     },
     {
