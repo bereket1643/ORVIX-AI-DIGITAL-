@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T13:45:35.518Z",
+  "updatedAt": "2026-12-26T13:46:20.520Z",
   "accounts": [
     {
       "user": "motta_sec817_@gmail.com",
@@ -8,9 +8,9 @@
       "status": "running",
       "phase": "Course 2 (Course1) — Retry Final Assessment",
       "progress": 30,
-      "startedAt": "2026-12-26T13:43:32.954Z",
+      "startedAt": "2026-12-26T13:43:20.516Z",
       "endedAt": "",
-      "durationMs": 135003,
+      "durationMs": 180004,
       "quizzesDone": 0,
       "cacheHits": 0,
       "aiCalls": 0,
@@ -44,7 +44,7 @@
       "errorCount": 0,
       "runId": "51955993349",
       "runNumber": "41",
-      "updatedAt": "2026-12-26T13:45:35.518Z",
+      "updatedAt": "2026-12-26T13:46:20.520Z",
       "runsCount": 1
     },
     {
