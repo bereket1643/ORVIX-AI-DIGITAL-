@@ -5,7 +5,7 @@
   "runId": "51907809724",
   "runNumber": "35",
   "startedAt": "2026-12-26T06:16:02.094Z",
-  "updatedAt": "2026-12-26T06:49:51.219Z",
+  "updatedAt": "2026-12-26T06:50:36.221Z",
   "currentAccount": "motta_sec1104_@gmail.com",
   "activeAccounts": [
     "motta_sec1104_@gmail.com"
@@ -61,20 +61,22 @@
       "file": "motta_sec1104__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 2 (Course1) — Retry Final Assessment",
-      "progress": 30,
+      "phase": "Course 3 (Course2) • Reading 133 note(s)",
+      "progress": 39,
       "startedAt": "2026-12-26T06:16:06.178Z",
       "endedAt": "",
-      "durationMs": 2025035,
-      "quizzesDone": 6,
-      "cacheHits": 49,
-      "aiCalls": 52,
-      "certs": {},
+      "durationMs": 2058062,
+      "quizzesDone": 83,
+      "cacheHits": 1192,
+      "aiCalls": 91,
+      "certs": {
+        "2": "OPEN"
+      },
       "courseDetails": {
         "2": {
           "courseId": "2",
           "tag": "Course1",
-          "status": "RUNNING",
+          "status": "OPEN",
           "finalQuizName": "Module 6 Knowledge Assessment Quiz",
           "finalScore": 30,
           "finalMax": 30,
@@ -85,19 +87,39 @@
           "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
+          "pdf": "certificates/motta_sec1104_Course1.pdf",
+          "png": "certificates/motta_sec1104_Course1.png",
+          "updatedAt": "2026-12-26T06:50:24.240Z"
+        },
+        "3": {
+          "courseId": "3",
+          "tag": "Course2",
+          "status": "RUNNING",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 133,
+          "quizzesLeft": 22,
+          "failReason": "",
+          "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-26T06:16:12.709Z"
+          "updatedAt": "2026-12-26T06:50:24.245Z"
         }
       },
       "files": [
         "certificates/motta_sec1104_Course2.pdf",
-        "certificates/motta_sec1104_Course2.png"
+        "certificates/motta_sec1104_Course2.png",
+        "certificates/motta_sec1104_Course1.pdf",
+        "certificates/motta_sec1104_Course1.png"
       ],
       "error": "",
       "failReason": "Course 4: Final score 68/70 (97.1%) — needs 80% • 94 note(s) incomplete • 26 quiz(zes) incomplete",
       "failedCourses": [],
-      "stepCount": 3,
+      "stepCount": 5,
       "warningCount": 4,
       "errorCount": 0,
       "runId": "51907809724",
@@ -105,13 +127,6 @@
     }
   ],
   "logs": [
-    "[06:36:21]   [SELF-HEAL] Module 5: Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[06:36:23]   [LEARN] M3 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[06:36:24]   [LEARN] M3 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[06:36:36]   [M3 Session 1 Self-check Quiz] Page 11...",
-    "[06:36:38]   [SCORE] M3 Session 1 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
-    "[06:36:38]   [SELF-HEAL] M3 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[06:36:39]   [LEARN] M3 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[06:36:40]   [LEARN] M3 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[06:36:51]   [M3 Session 2 Self-check Quiz] Page 11...",
     "[06:36:53]   [SCORE] M3 Session 2 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
@@ -304,7 +319,14 @@
     "[06:48:48]   [SELF-HEAL] Module 6 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
     "[06:48:51]   [Course 2] Completing 121 newly unlocked note(s)...",
     "[06:49:14]   [Course 2] Cert LOCKED -> Retry Round 4/4 (Final Assessment: 1)",
-    "[06:49:40]   [Final Assessment Quiz] Page 11..."
+    "[06:49:40]   [Final Assessment Quiz] Page 11...",
+    "[06:49:53]   [Final Assessment Quiz] Page 21...",
+    "[06:50:07]   [Final Assessment Quiz] Page 31...",
+    "[06:50:15]   [SELF-HEAL] Final Assessment Quiz: +34 right, +0 verified, -0 wrong cleared",
+    "[06:50:19]   [Course 2] CERTIFICATE UNLOCKED after retry round 4!",
+    "[06:50:22]   [CERT PDF SAVED] certificates/motta_sec1104_Course1.pdf (5801.7 KB)",
+    "[06:50:24]   [CERT IMAGE SAVED] certificates/motta_sec1104_Course1.png (1110.2 KB)",
+    "[06:50:27] [Course 3] Pass 1: 133 notes | 22 quizzes | Cert: OPEN"
   ],
   "results": []
 }

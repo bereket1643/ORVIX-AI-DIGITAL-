@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-26T06:49:51.215Z",
+  "updatedAt": "2026-12-26T06:50:36.218Z",
   "accounts": [
     {
       "user": "motta_sec1104_@gmail.com",
       "file": "motta_sec1104__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 2 (Course1) — Retry Final Assessment",
-      "progress": 30,
+      "phase": "Course 3 (Course2) • Reading 133 note(s)",
+      "progress": 39,
       "startedAt": "2026-12-26T06:16:06.178Z",
       "endedAt": "",
-      "durationMs": 2025038,
-      "quizzesDone": 6,
-      "cacheHits": 49,
-      "aiCalls": 52,
+      "durationMs": 2058062,
+      "quizzesDone": 83,
+      "cacheHits": 1192,
+      "aiCalls": 91,
       "certs": {
-        "2": "LOCKED",
+        "2": "OPEN",
         "3": "OPEN",
         "4": "LOCKED"
       },
@@ -23,7 +23,7 @@
         "2": {
           "courseId": "2",
           "tag": "Course1",
-          "status": "RUNNING",
+          "status": "OPEN",
           "finalQuizName": "Module 6 Knowledge Assessment Quiz",
           "finalScore": 30,
           "finalMax": 30,
@@ -34,27 +34,27 @@
           "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-26T06:16:12.709Z"
+          "pdf": "certificates/motta_sec1104_Course1.pdf",
+          "png": "certificates/motta_sec1104_Course1.png",
+          "updatedAt": "2026-12-26T06:50:24.240Z"
         },
         "3": {
           "courseId": "3",
           "tag": "Course2",
-          "status": "OPEN",
-          "finalQuizName": "Final Assessment Quiz",
-          "finalScore": 70,
-          "finalMax": 70,
-          "finalPercent": 100,
+          "status": "RUNNING",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
           "passPercent": 80,
-          "retryRounds": 1,
-          "notesLeft": 0,
-          "quizzesLeft": 2,
+          "retryRounds": 0,
+          "notesLeft": 133,
+          "quizzesLeft": 22,
           "failReason": "",
           "lastError": "",
-          "pdf": "certificates/motta_sec1104_Course2.pdf",
-          "png": "certificates/motta_sec1104_Course2.png",
-          "updatedAt": "2026-12-26T05:10:48.299Z"
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-26T06:50:24.245Z"
         },
         "4": {
           "courseId": "4",
@@ -77,20 +77,21 @@
       },
       "files": [
         "certificates/motta_sec1104_Course2.pdf",
-        "certificates/motta_sec1104_Course2.png"
+        "certificates/motta_sec1104_Course2.png",
+        "certificates/motta_sec1104_Course1.pdf",
+        "certificates/motta_sec1104_Course1.png"
       ],
       "error": "",
       "failReason": "Course 4: Final score 68/70 (97.1%) — needs 80% • 94 note(s) incomplete • 26 quiz(zes) incomplete",
       "failedCourses": [
-        "2",
         "4"
       ],
-      "stepCount": 3,
+      "stepCount": 5,
       "warningCount": 4,
       "errorCount": 0,
       "runId": "51907809724",
       "runNumber": "35",
-      "updatedAt": "2026-12-26T06:49:51.215Z",
+      "updatedAt": "2026-12-26T06:50:36.218Z",
       "runsCount": 3
     },
     {
