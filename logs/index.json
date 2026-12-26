@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-26T19:09:08.514Z",
+  "updatedAt": "2026-12-26T19:09:16.768Z",
   "accounts": [
     {
       "user": "motta_sec469_@gmail.com",
       "file": "motta_sec469__gmail_com.json",
       "fullName": "",
-      "status": "running",
-      "phase": "Course 4 (Course3) — Certificate (PDF + PNG)",
-      "progress": 94,
+      "status": "success",
+      "phase": "Send to Telegram",
+      "progress": 100,
       "startedAt": "2026-12-26T18:59:31.604Z",
-      "endedAt": "",
-      "durationMs": 576907,
+      "endedAt": "2026-12-26T19:09:16.768Z",
+      "durationMs": 585164,
       "quizzesDone": 0,
       "cacheHits": 0,
       "aiCalls": 0,
@@ -49,7 +49,7 @@
           "passPercent": 80,
           "retryRounds": 0,
           "notesLeft": 0,
-          "quizzesLeft": 1,
+          "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
           "pdf": "certificates/motta_sec469_Course2.pdf",
@@ -86,12 +86,12 @@
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 7,
+      "stepCount": 9,
       "warningCount": 62,
       "errorCount": 0,
       "runId": "51993448336",
       "runNumber": "42",
-      "updatedAt": "2026-12-26T19:09:08.514Z",
+      "updatedAt": "2026-12-26T19:09:16.768Z",
       "runsCount": 1
     },
     {
@@ -99,7 +99,7 @@
       "file": "motta_sec947__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 4 (Course3) • Reading 94 note(s)",
+      "phase": "Course 4 (Course3) • Solving 25 quiz(zes)",
       "progress": 67,
       "startedAt": "2026-12-26T18:59:31.609Z",
       "endedAt": "",
@@ -108,7 +108,8 @@
       "cacheHits": 6,
       "aiCalls": 0,
       "certs": {
-        "2": "OPEN"
+        "2": "OPEN",
+        "3": "OPEN"
       },
       "courseDetails": {
         "2": {
@@ -176,11 +177,11 @@
       "failReason": "",
       "failedCourses": [],
       "stepCount": 6,
-      "warningCount": 68,
+      "warningCount": 74,
       "errorCount": 0,
       "runId": "51993448336",
       "runNumber": "42",
-      "updatedAt": "2026-12-26T19:08:31.620Z",
+      "updatedAt": "2026-12-26T19:09:16.619Z",
       "runsCount": 1
     },
     {
