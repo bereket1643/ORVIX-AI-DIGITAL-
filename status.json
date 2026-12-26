@@ -5,7 +5,7 @@
   "runId": "51926942477",
   "runNumber": "38",
   "startedAt": "2026-12-26T09:17:21.162Z",
-  "updatedAt": "2026-12-26T09:31:41.035Z",
+  "updatedAt": "2026-12-26T09:32:26.036Z",
   "currentAccount": "motta_sec848_@gmail.com",
   "activeAccounts": [
     "motta_sec848_@gmail.com"
@@ -65,7 +65,7 @@
       "progress": 30,
       "startedAt": "2026-12-26T09:17:26.019Z",
       "endedAt": "",
-      "durationMs": 855010,
+      "durationMs": 900011,
       "quizzesDone": 1,
       "cacheHits": 9,
       "aiCalls": 0,
@@ -75,7 +75,7 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "Module 1 Knowledge Assessment Quiz",
+          "finalQuizName": "Module 4 Knowledge Assessment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
@@ -105,16 +105,6 @@
     }
   ],
   "logs": [
-    "[09:17:58] [Course 2] Solving: M2 Session 2 Self-check Quiz",
-    "[09:17:58] [Course 2] Solving: M2 Session 3 Self-check Quiz",
-    "[09:17:59]   [QUIZ BLOCKED] M2 Session 1 Self-check Quiz: No more attempts allowed.",
-    "[09:17:59] [Course 2] Solving: M2 Session 4 Self-check Quiz",
-    "[09:17:59] [Course 2] Solving: M2 Session 5 Self-check Quiz",
-    "[09:17:59] [Course 2] Solving: Module Two Knowledge Assesment Quiz",
-    "[09:17:59] [Course 2] Solving: M4 Session 1 Self Check Quiz",
-    "[09:17:59] [Course 2] Solving: M4 Session 2 Self-check Quiz",
-    "[09:18:00] [Course 2] Solving: M4 Session 3 Self-check Quiz",
-    "[09:18:00] [Course 2] Solving: Module 4 Knowledge Assessment Quiz",
     "[09:18:00] [Course 2] Solving: M3 Session 1 Self-check Quiz",
     "[09:18:00] [Course 2] Solving: M3 Session 2 Self-check Quiz",
     "[09:18:00] [Course 2] Solving: M3 Session 3 Self-check Quiz",
@@ -304,7 +294,17 @@
     "[09:31:29]   [SCORE] M4 Session 2 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
     "[09:31:29]   [SELF-HEAL] M4 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[09:31:30]   [LEARN] M4 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[09:31:31]   [LEARN] M4 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared"
+    "[09:31:31]   [LEARN] M4 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[09:31:43]   [M4 Session 3 Self-check Quiz] Page 11...",
+    "[09:31:45]   [SCORE] M4 Session 3 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[09:31:45]   [SELF-HEAL] M4 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[09:31:47]   [LEARN] Module 4 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[09:31:49]   [LEARN] Module 4 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[09:32:01]   [Module 4 Knowledge Assessment Quiz] Page 11...",
+    "[09:32:12]   [Module 4 Knowledge Assessment Quiz] Page 21...",
+    "[09:32:22]   [Module 4 Knowledge Assessment Quiz] Page 31...",
+    "[09:32:24]   [SCORE] Module 4 Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
+    "[09:32:24]   [SELF-HEAL] Module 4 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared"
   ],
   "results": []
 }
