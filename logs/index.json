@@ -29,7 +29,7 @@
           "finalMax": 70,
           "finalPercent": 80,
           "passPercent": 80,
-          "retryRounds": 0,
+          "retryRounds": 1,
           "notesLeft": 0,
           "quizzesLeft": 0,
           "failReason": "",
