@@ -5,7 +5,7 @@
   "runId": "51907809724",
   "runNumber": "35",
   "startedAt": "2026-12-26T06:16:02.094Z",
-  "updatedAt": "2026-12-26T06:52:51.222Z",
+  "updatedAt": "2026-12-26T06:53:36.222Z",
   "currentAccount": "motta_sec1104_@gmail.com",
   "activeAccounts": [
     "motta_sec1104_@gmail.com"
@@ -66,9 +66,9 @@
       "startedAt": "2026-12-26T06:16:06.178Z",
       "endedAt": "",
       "durationMs": 2058062,
-      "quizzesDone": 86,
+      "quizzesDone": 87,
       "cacheHits": 1202,
-      "aiCalls": 111,
+      "aiCalls": 121,
       "certs": {
         "2": "OPEN"
       },
@@ -127,11 +127,6 @@
     }
   ],
   "logs": [
-    "[06:38:41]   [LEARN] Module Two Knowledge Assesment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[06:38:53]   [Module Two Knowledge Assesment Quiz] Page 11...",
-    "[06:39:03]   [Module Two Knowledge Assesment Quiz] Page 21...",
-    "[06:39:05]   [SCORE] Module Two Knowledge Assesment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
-    "[06:39:05]   [SELF-HEAL] Module Two Knowledge Assesment Quiz: +30 right, +0 verified, -0 wrong cleared",
     "[06:39:07]   [Course 2] Completing 121 newly unlocked note(s)...",
     "[06:39:29]   [Course 2] Cert LOCKED -> Retry Round 3/4 (Assessments: 28)",
     "[06:39:30]   [LEARN] M3 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
@@ -326,7 +321,12 @@
     "[06:52:42]   [SCORE] Module 3 - Session 2 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
     "[06:52:42]   [SELF-HEAL] Module 3 - Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[06:52:44] [Course 3] Pass 4: 0 notes | 1 quizzes | Cert: OPEN",
-    "[06:52:44] [Course 3] Solving: Module 3 - Session 3 Self-check Quiz"
+    "[06:52:44] [Course 3] Solving: Module 3 - Session 3 Self-check Quiz",
+    "[06:53:18]   [Module 3 - Session 3 Self-check Quiz] Page 11...",
+    "[06:53:20]   [SCORE] Module 3 - Session 3 Self-check Quiz: 7.0/10.0 (70.0%) | Pass: 80%",
+    "[06:53:20]   [SELF-HEAL] Module 3 - Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[06:53:21] [Course 3] Pass 5: 0 notes | 1 quizzes | Cert: OPEN",
+    "[06:53:21] [Course 3] Solving: Module 3 - Session 4 Self-check Quiz"
   ],
   "results": []
 }
