@@ -5,11 +5,9 @@
   "runId": "51993448336",
   "runNumber": "42",
   "startedAt": "2026-12-26T18:59:28.929Z",
-  "updatedAt": "2026-12-26T19:12:16.624Z",
-  "currentAccount": "motta_sec947_@gmail.com",
-  "activeAccounts": [
-    "motta_sec947_@gmail.com"
-  ],
+  "updatedAt": "2026-12-26T19:12:28.582Z",
+  "currentAccount": "",
+  "activeAccounts": [],
   "startup": {
     "id": "startup",
     "name": "Set up & AI Preflight",
@@ -151,18 +149,19 @@
       "user": "motta_sec947_@gmail.com",
       "file": "motta_sec947__gmail_com.json",
       "fullName": "",
-      "status": "running",
-      "phase": "Course 4 (Course3) • Solving Final Assessment",
-      "progress": 85,
+      "status": "error",
+      "phase": "Send to Telegram",
+      "progress": 100,
       "startedAt": "2026-12-26T18:59:31.609Z",
-      "endedAt": "",
-      "durationMs": 433461,
+      "endedAt": "2026-12-26T19:12:28.577Z",
+      "durationMs": 776968,
       "quizzesDone": 0,
       "cacheHits": 6,
       "aiCalls": 0,
       "certs": {
         "2": "OPEN",
-        "3": "OPEN"
+        "3": "OPEN",
+        "4": "ERROR"
       },
       "courseDetails": {
         "2": {
@@ -204,7 +203,7 @@
         "4": {
           "courseId": "4",
           "tag": "Course3",
-          "status": "RUNNING",
+          "status": "ERROR",
           "finalQuizName": "",
           "finalScore": null,
           "finalMax": null,
@@ -213,11 +212,11 @@
           "retryRounds": 0,
           "notesLeft": 94,
           "quizzesLeft": 26,
-          "failReason": "",
+          "failReason": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
           "lastError": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-26T19:06:45.075Z"
+          "updatedAt": "2026-12-26T19:12:24.859Z"
         }
       },
       "files": [
@@ -227,22 +226,18 @@
         "certificates/motta_sec947_Course2.png"
       ],
       "error": "",
-      "failReason": "",
-      "failedCourses": [],
-      "stepCount": 6,
-      "warningCount": 92,
-      "errorCount": 0,
+      "failReason": "Course 4: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+      "failedCourses": [
+        "4"
+      ],
+      "stepCount": 8,
+      "warningCount": 93,
+      "errorCount": 1,
       "runId": "51993448336",
       "runNumber": "42"
     }
   ],
   "logs": [
-    "[19:03:26] [motta_sec469_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
-    "[19:03:26] [motta_sec947_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
-    "[19:03:28] [motta_sec947_] [Course 3] Solving: Module 4 Knowledge Assessment Quiz",
-    "[19:03:28] [motta_sec947_] [Course 3] Solving: Module 5 - Session 1 Self-check Quiz",
-    "[19:03:29] [motta_sec947_] [Course 3] Solving: Module 5 - Session 2 Self-check Quiz",
-    "[19:03:29] [motta_sec947_] [Course 3] Solving: Module 5 - Session 3 Self-check Quiz",
     "[19:03:31] [motta_sec947_] [Course 3] Solving: Module 5 - Session 4 Self-check Quiz",
     "[19:03:31] [motta_sec947_] [Course 3] Solving: Module 5 Knowledge Assessment Quiz",
     "[19:03:31] [motta_sec947_] [Course 3] Solving: Module 6 - Session 1 Self-check Quiz",
@@ -436,7 +431,13 @@
     "[19:11:30] [motta_sec947_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
     "[19:11:44] [motta_sec947_]   [Course 4] Scan retry (2/3): fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
     "[19:11:59] [motta_sec947_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
-    "[19:12:11] [motta_sec947_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s..."
+    "[19:12:11] [motta_sec947_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
+    "[19:12:24] [motta_sec947_] [COURSE 4 ERROR] fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+    "[19:12:24] [motta_sec947_] <<< Done motta_sec947_@gmail.com in 12m 53s | Quizzes: 0 | CacheHits: 6 | AI Calls: 0",
+    "[19:12:24] [motta_sec947_] Certificates: Course 2=OPEN | Course 3=OPEN | Course 4=ERROR",
+    "[19:12:24] [motta_sec947_] Diagnostics: Course 4: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+    "[19:12:24] [motta_sec947_] Saved files: certificates/motta_sec947_Course1.pdf, certificates/motta_sec947_Course1.png, certificates/motta_sec947_Course2.pdf, certificates/motta_sec947_Course2.png",
+    "[19:12:28] [motta_sec947_]   [TELEGRAM] Sent summary + 2 certificate(s) for motta_sec947_@gmail.com"
   ],
   "results": [
     {
@@ -517,6 +518,84 @@
       "durationMs": 585164,
       "file": "motta_sec469__gmail_com.json",
       "failReason": "",
+      "error": ""
+    },
+    {
+      "user": "motta_sec947_@gmail.com",
+      "fullName": "",
+      "quizzesDone": 0,
+      "cacheHits": 6,
+      "aiCalls": 0,
+      "certs": {
+        "2": "OPEN",
+        "3": "OPEN",
+        "4": "ERROR"
+      },
+      "courseDetails": {
+        "2": {
+          "courseId": "2",
+          "tag": "Course1",
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 56,
+          "finalMax": 70,
+          "finalPercent": 80,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec947_Course1.pdf",
+          "png": "certificates/motta_sec947_Course1.png",
+          "updatedAt": "2026-12-26T19:02:08.847Z"
+        },
+        "3": {
+          "courseId": "3",
+          "tag": "Course2",
+          "status": "OPEN",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+          "pdf": "certificates/motta_sec947_Course2.pdf",
+          "png": "certificates/motta_sec947_Course2.png",
+          "updatedAt": "2026-12-26T19:06:45.070Z"
+        },
+        "4": {
+          "courseId": "4",
+          "tag": "Course3",
+          "status": "ERROR",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 94,
+          "quizzesLeft": 26,
+          "failReason": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+          "lastError": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-26T19:12:24.859Z"
+        }
+      },
+      "files": [
+        "certificates/motta_sec947_Course1.pdf",
+        "certificates/motta_sec947_Course1.png",
+        "certificates/motta_sec947_Course2.pdf",
+        "certificates/motta_sec947_Course2.png"
+      ],
+      "durationMs": 776968,
+      "file": "motta_sec947__gmail_com.json",
+      "failReason": "Course 4: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
       "error": ""
     }
   ]

@@ -1,22 +1,23 @@
 {
-  "updatedAt": "2026-12-26T19:12:16.620Z",
+  "updatedAt": "2026-12-26T19:12:28.577Z",
   "accounts": [
     {
       "user": "motta_sec947_@gmail.com",
       "file": "motta_sec947__gmail_com.json",
       "fullName": "",
-      "status": "running",
-      "phase": "Course 4 (Course3) • Solving Final Assessment",
-      "progress": 85,
+      "status": "error",
+      "phase": "Send to Telegram",
+      "progress": 100,
       "startedAt": "2026-12-26T18:59:31.609Z",
-      "endedAt": "",
-      "durationMs": 433461,
+      "endedAt": "2026-12-26T19:12:28.577Z",
+      "durationMs": 776968,
       "quizzesDone": 0,
       "cacheHits": 6,
       "aiCalls": 0,
       "certs": {
         "2": "OPEN",
-        "3": "OPEN"
+        "3": "OPEN",
+        "4": "ERROR"
       },
       "courseDetails": {
         "2": {
@@ -58,7 +59,7 @@
         "4": {
           "courseId": "4",
           "tag": "Course3",
-          "status": "RUNNING",
+          "status": "ERROR",
           "finalQuizName": "",
           "finalScore": null,
           "finalMax": null,
@@ -67,11 +68,11 @@
           "retryRounds": 0,
           "notesLeft": 94,
           "quizzesLeft": 26,
-          "failReason": "",
+          "failReason": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
           "lastError": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-26T19:06:45.075Z"
+          "updatedAt": "2026-12-26T19:12:24.859Z"
         }
       },
       "files": [
@@ -81,14 +82,16 @@
         "certificates/motta_sec947_Course2.png"
       ],
       "error": "",
-      "failReason": "",
-      "failedCourses": [],
-      "stepCount": 6,
-      "warningCount": 92,
-      "errorCount": 0,
+      "failReason": "Course 4: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+      "failedCourses": [
+        "4"
+      ],
+      "stepCount": 8,
+      "warningCount": 93,
+      "errorCount": 1,
       "runId": "51993448336",
       "runNumber": "42",
-      "updatedAt": "2026-12-26T19:12:16.620Z",
+      "updatedAt": "2026-12-26T19:12:28.577Z",
       "runsCount": 1
     },
     {
