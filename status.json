@@ -5,11 +5,9 @@
   "runId": "51943469740",
   "runNumber": "39",
   "startedAt": "2026-12-26T11:51:04.374Z",
-  "updatedAt": "2026-12-26T11:55:38.095Z",
-  "currentAccount": "motta_sec783_@gmail.com",
-  "activeAccounts": [
-    "motta_sec783_@gmail.com"
-  ],
+  "updatedAt": "2026-12-26T11:55:43.288Z",
+  "currentAccount": "",
+  "activeAccounts": [],
   "startup": {
     "id": "startup",
     "name": "Set up & AI Preflight",
@@ -64,8 +62,8 @@
       "phase": "Send to Telegram",
       "progress": 100,
       "startedAt": "2026-12-26T11:51:08.089Z",
-      "endedAt": "",
-      "durationMs": 269379,
+      "endedAt": "2026-12-26T11:55:43.284Z",
+      "durationMs": 275195,
       "quizzesDone": 2,
       "cacheHits": 20,
       "aiCalls": 0,
@@ -275,7 +273,89 @@
     "[11:55:37]   [CERT IMAGE SAVED] certificates/motta_sec783_Course3.png (1116.1 KB)",
     "[11:55:37] <<< Done motta_sec783_@gmail.com in 4m 29s | Quizzes: 2 | CacheHits: 20 | AI Calls: 0",
     "[11:55:37] Certificates: Course 2=OPEN | Course 3=OPEN | Course 4=OPEN",
-    "[11:55:37] Saved files: certificates/motta_sec783_Course2.pdf, certificates/motta_sec783_Course2.png, certificates/motta_sec783_Course3.pdf, certificates/motta_sec783_Course3.png, certificates/motta_sec783_Course1.pdf, certificates/motta_sec783_Course1.png"
+    "[11:55:37] Saved files: certificates/motta_sec783_Course2.pdf, certificates/motta_sec783_Course2.png, certificates/motta_sec783_Course3.pdf, certificates/motta_sec783_Course3.png, certificates/motta_sec783_Course1.pdf, certificates/motta_sec783_Course1.png",
+    "[11:55:43]   [TELEGRAM] Sent summary + 3 certificate(s) for motta_sec783_@gmail.com"
   ],
-  "results": []
+  "results": [
+    {
+      "user": "motta_sec783_@gmail.com",
+      "fullName": "",
+      "quizzesDone": 2,
+      "cacheHits": 20,
+      "aiCalls": 0,
+      "certs": {
+        "2": "OPEN",
+        "3": "OPEN",
+        "4": "OPEN"
+      },
+      "courseDetails": {
+        "2": {
+          "courseId": "2",
+          "tag": "Course1",
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 56,
+          "finalMax": 70,
+          "finalPercent": 80,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec783_Course1.pdf",
+          "png": "certificates/motta_sec783_Course1.png",
+          "updatedAt": "2026-12-26T11:52:55.649Z"
+        },
+        "3": {
+          "courseId": "3",
+          "tag": "Course2",
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 16,
+          "finalMax": 70,
+          "finalPercent": 22.9,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec783_Course2.pdf",
+          "png": "certificates/motta_sec783_Course2.png",
+          "updatedAt": "2026-12-26T11:54:34.744Z"
+        },
+        "4": {
+          "courseId": "4",
+          "tag": "Course3",
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 56,
+          "finalMax": 70,
+          "finalPercent": 80,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec783_Course3.pdf",
+          "png": "certificates/motta_sec783_Course3.png",
+          "updatedAt": "2026-12-26T11:55:37.464Z"
+        }
+      },
+      "files": [
+        "certificates/motta_sec783_Course2.pdf",
+        "certificates/motta_sec783_Course2.png",
+        "certificates/motta_sec783_Course3.pdf",
+        "certificates/motta_sec783_Course3.png",
+        "certificates/motta_sec783_Course1.pdf",
+        "certificates/motta_sec783_Course1.png"
+      ],
+      "durationMs": 275195,
+      "file": "motta_sec783__gmail_com.json",
+      "failReason": "",
+      "error": ""
+    }
+  ]
 }
