@@ -102,8 +102,75 @@
       "stepCount": 2,
       "warningCount": 2,
       "errorCount": 0,
-      "runId": "51993970894",
-      "runNumber": "43"
+      "runId": "51993448336",
+      "runNumber": "42"
+    },
+    {
+      "user": "motta_sec947_@gmail.com",
+      "file": "motta_sec947__gmail_com.json",
+      "fullName": "",
+      "status": "running",
+      "phase": "Course 3 (Course2) • Solving 23 quiz(zes)",
+      "progress": 39,
+      "startedAt": "2026-12-26T18:59:31.609Z",
+      "endedAt": "",
+      "durationMs": 157238,
+      "quizzesDone": 0,
+      "cacheHits": 0,
+      "aiCalls": 0,
+      "certs": {
+        "2": "OPEN"
+      },
+      "courseDetails": {
+        "2": {
+          "courseId": "2",
+          "tag": "Course1",
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 56,
+          "finalMax": 70,
+          "finalPercent": 80,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec947_Course1.pdf",
+          "png": "certificates/motta_sec947_Course1.png",
+          "updatedAt": "2026-12-26T19:02:08.847Z"
+        },
+        "3": {
+          "courseId": "3",
+          "tag": "Course2",
+          "status": "RUNNING",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 133,
+          "quizzesLeft": 24,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-26T19:02:08.852Z"
+        }
+      },
+      "files": [
+        "certificates/motta_sec947_Course1.pdf",
+        "certificates/motta_sec947_Course1.png"
+      ],
+      "error": "",
+      "failReason": "",
+      "failedCourses": [],
+      "stepCount": 4,
+      "warningCount": 27,
+      "errorCount": 0,
+      "runId": "51993448336",
+      "runNumber": "42"
     }
   ],
   "logs": [
