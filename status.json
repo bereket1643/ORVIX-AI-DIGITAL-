@@ -5,7 +5,7 @@
   "runId": "51919048451",
   "runNumber": "36",
   "startedAt": "2026-12-26T08:03:30.584Z",
-  "updatedAt": "2026-12-26T08:06:34.377Z",
+  "updatedAt": "2026-12-26T08:07:19.379Z",
   "currentAccount": "motta_sec583_@gmail.com",
   "activeAccounts": [
     "motta_sec583_@gmail.com"
@@ -61,16 +61,17 @@
       "file": "motta_sec583__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 3 (Course2) • Reading 133 note(s)",
-      "progress": 57,
+      "phase": "Course 4 (Course3) • Reading 94 note(s)",
+      "progress": 67,
       "startedAt": "2026-12-26T08:03:34.375Z",
       "endedAt": "",
-      "durationMs": 132601,
+      "durationMs": 204906,
       "quizzesDone": 7,
       "cacheHits": 105,
       "aiCalls": 3,
       "certs": {
-        "2": "OPEN"
+        "2": "OPEN",
+        "3": "OPEN"
       },
       "courseDetails": {
         "2": {
@@ -94,20 +95,38 @@
         "3": {
           "courseId": "3",
           "tag": "Course2",
-          "status": "RUNNING",
+          "status": "OPEN",
           "finalQuizName": "Final Assessment Quiz",
           "finalScore": 66,
           "finalMax": 70,
           "finalPercent": 94.3,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 133,
+          "notesLeft": 0,
           "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec583_Course2.pdf",
+          "png": "certificates/motta_sec583_Course2.png",
+          "updatedAt": "2026-12-26T08:06:59.281Z"
+        },
+        "4": {
+          "courseId": "4",
+          "tag": "Course3",
+          "status": "RUNNING",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 94,
+          "quizzesLeft": 26,
           "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-26T08:05:46.980Z"
+          "updatedAt": "2026-12-26T08:06:59.285Z"
         }
       },
       "files": [
@@ -119,7 +138,7 @@
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 4,
+      "stepCount": 6,
       "warningCount": 3,
       "errorCount": 0,
       "runId": "51919048451",
@@ -228,7 +247,11 @@
     "[08:06:21] [Course 3] Solving: Module 7 - Session 3 Self-check Quiz",
     "[08:06:21] [Course 3] Solving: Module 7 Knowledge Assessment Quiz",
     "[08:06:22] [Course 3] Solving Final: Final Assessment Quiz",
-    "[08:06:24] [Course 3] Pass 2: 133 notes | 0 quizzes | Cert: OPEN"
+    "[08:06:24] [Course 3] Pass 2: 133 notes | 0 quizzes | Cert: OPEN",
+    "[08:06:54] [Course 3] Pass 3: 0 notes | 0 quizzes | Cert: OPEN",
+    "[08:06:57]   [CERT PDF SAVED] certificates/motta_sec583_Course2.pdf (5801.9 KB)",
+    "[08:06:59]   [CERT IMAGE SAVED] certificates/motta_sec583_Course2.png (1118.3 KB)",
+    "[08:07:00] [Course 4] Pass 1: 94 notes | 26 quizzes | Cert: OPEN"
   ],
   "results": []
 }
