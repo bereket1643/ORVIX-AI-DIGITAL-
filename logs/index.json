@@ -1,22 +1,23 @@
 {
-  "updatedAt": "2026-12-26T08:07:19.375Z",
+  "updatedAt": "2026-12-26T08:08:01.211Z",
   "accounts": [
     {
       "user": "motta_sec583_@gmail.com",
       "file": "motta_sec583__gmail_com.json",
       "fullName": "",
-      "status": "running",
-      "phase": "Course 4 (Course3) • Reading 94 note(s)",
-      "progress": 67,
+      "status": "success",
+      "phase": "Send to Telegram",
+      "progress": 100,
       "startedAt": "2026-12-26T08:03:34.375Z",
-      "endedAt": "",
-      "durationMs": 204906,
+      "endedAt": "2026-12-26T08:08:01.210Z",
+      "durationMs": 266835,
       "quizzesDone": 7,
       "cacheHits": 105,
       "aiCalls": 3,
       "certs": {
         "2": "OPEN",
-        "3": "OPEN"
+        "3": "OPEN",
+        "4": "OPEN"
       },
       "courseDetails": {
         "2": {
@@ -58,37 +59,39 @@
         "4": {
           "courseId": "4",
           "tag": "Course3",
-          "status": "RUNNING",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 68,
+          "finalMax": 70,
+          "finalPercent": 97.1,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 94,
-          "quizzesLeft": 26,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-26T08:06:59.285Z"
+          "pdf": "certificates/motta_sec583_Course3.pdf",
+          "png": "certificates/motta_sec583_Course3.png",
+          "updatedAt": "2026-12-26T08:07:57.219Z"
         }
       },
       "files": [
         "certificates/motta_sec583_Course2.pdf",
         "certificates/motta_sec583_Course2.png",
         "certificates/motta_sec583_Course1.pdf",
-        "certificates/motta_sec583_Course1.png"
+        "certificates/motta_sec583_Course1.png",
+        "certificates/motta_sec583_Course3.pdf",
+        "certificates/motta_sec583_Course3.png"
       ],
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 6,
+      "stepCount": 9,
       "warningCount": 3,
       "errorCount": 0,
       "runId": "51919048451",
       "runNumber": "36",
-      "updatedAt": "2026-12-26T08:07:19.375Z",
+      "updatedAt": "2026-12-26T08:08:01.211Z",
       "runsCount": 2
     },
     {
