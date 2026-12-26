@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T13:56:50.523Z",
+  "updatedAt": "2026-12-26T13:57:35.523Z",
   "accounts": [
     {
       "user": "motta_sec817_@gmail.com",
@@ -7,7 +7,7 @@
       "fullName": "",
       "status": "running",
       "phase": "Course 4 (Course3) • Solving Final Assessment",
-      "progress": 67,
+      "progress": 85,
       "startedAt": "2026-12-26T13:43:20.516Z",
       "endedAt": "",
       "durationMs": 620402,
@@ -68,7 +68,7 @@
           "notesLeft": 94,
           "quizzesLeft": 26,
           "failReason": "",
-          "lastError": "",
+          "lastError": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
           "pdf": "",
           "png": "",
           "updatedAt": "2026-12-26T13:53:40.921Z"
@@ -84,11 +84,11 @@
       "failReason": "",
       "failedCourses": [],
       "stepCount": 7,
-      "warningCount": 90,
+      "warningCount": 93,
       "errorCount": 0,
       "runId": "51955993349",
       "runNumber": "41",
-      "updatedAt": "2026-12-26T13:56:50.523Z",
+      "updatedAt": "2026-12-26T13:57:35.523Z",
       "runsCount": 1
     },
     {
