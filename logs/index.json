@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T19:10:46.619Z",
+  "updatedAt": "2026-12-26T19:11:31.621Z",
   "accounts": [
     {
       "user": "motta_sec947_@gmail.com",
@@ -84,26 +84,26 @@
       "failReason": "",
       "failedCourses": [],
       "stepCount": 6,
-      "warningCount": 87,
+      "warningCount": 90,
       "errorCount": 0,
       "runId": "51993448336",
       "runNumber": "42",
-      "updatedAt": "2026-12-26T19:10:46.619Z",
+      "updatedAt": "2026-12-26T19:11:31.621Z",
       "runsCount": 1
     },
     {
       "user": "motta_sec469_@gmail.com",
       "file": "motta_sec469__gmail_com.json",
       "fullName": "",
-      "status": "running",
-      "phase": "Course 4 (Course3) • Reading 94 note(s)",
-      "progress": 85,
-      "startedAt": "2026-12-26T19:03:37.711Z",
-      "endedAt": "",
-      "durationMs": 334098,
-      "quizzesDone": 6,
-      "cacheHits": 99,
-      "aiCalls": 2,
+      "status": "success",
+      "phase": "Send to Telegram",
+      "progress": 100,
+      "startedAt": "2026-12-26T18:59:31.604Z",
+      "endedAt": "2026-12-26T19:09:16.768Z",
+      "durationMs": 585164,
+      "quizzesDone": 0,
+      "cacheHits": 0,
+      "aiCalls": 0,
       "certs": {
         "2": "OPEN",
         "3": "OPEN",
@@ -142,27 +142,27 @@
           "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
-          "pdf": "certificates/motta_sec689_Course2.pdf",
-          "png": "certificates/motta_sec689_Course2.png",
-          "updatedAt": "2026-12-26T19:09:11.809Z"
+          "pdf": "certificates/motta_sec469_Course2.pdf",
+          "png": "certificates/motta_sec469_Course2.png",
+          "updatedAt": "2026-12-26T19:05:38.048Z"
         },
         "4": {
           "courseId": "4",
           "tag": "Course3",
-          "status": "RUNNING",
+          "status": "OPEN",
           "finalQuizName": "Final Assessment Quiz",
-          "finalScore": 62,
+          "finalScore": 58,
           "finalMax": 70,
-          "finalPercent": 88.6,
+          "finalPercent": 82.9,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 94,
+          "notesLeft": 0,
           "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-26T19:09:11.815Z"
+          "pdf": "certificates/motta_sec469_Course3.pdf",
+          "png": "certificates/motta_sec469_Course3.png",
+          "updatedAt": "2026-12-26T19:09:08.511Z"
         }
       },
       "files": [
@@ -176,13 +176,13 @@
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 6,
-      "warningCount": 13,
+      "stepCount": 9,
+      "warningCount": 62,
       "errorCount": 0,
-      "runId": "51993970894",
-      "runNumber": "43",
-      "updatedAt": "2026-12-26T19:09:38.444Z",
-      "runsCount": 4
+      "runId": "51993448336",
+      "runNumber": "42",
+      "updatedAt": "2026-12-26T19:09:16.768Z",
+      "runsCount": 1
     },
     {
       "user": "motta_sec817_@gmail.com",
