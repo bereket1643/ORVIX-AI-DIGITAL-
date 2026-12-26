@@ -5,7 +5,7 @@
   "runId": "51907809724",
   "runNumber": "35",
   "startedAt": "2026-12-26T06:16:02.094Z",
-  "updatedAt": "2026-12-26T06:23:36.185Z",
+  "updatedAt": "2026-12-26T06:24:21.185Z",
   "currentAccount": "motta_sec1104_@gmail.com",
   "activeAccounts": [
     "motta_sec1104_@gmail.com"
@@ -65,7 +65,7 @@
       "progress": 30,
       "startedAt": "2026-12-26T06:16:06.178Z",
       "endedAt": "",
-      "durationMs": 450002,
+      "durationMs": 495003,
       "quizzesDone": 6,
       "cacheHits": 49,
       "aiCalls": 52,
@@ -207,7 +207,17 @@
     "[06:23:19]   [SELF-HEAL] M1 Session 2 Self Check Quiz: +15 right, +0 verified, -0 wrong cleared",
     "[06:23:21]   [LEARN] M1 Session 3 Self Check Quiz: +14 right, +0 verified, -0 wrong cleared",
     "[06:23:22]   [LEARN] M1 Session 3 Self Check Quiz: +14 right, +0 verified, -0 wrong cleared",
-    "[06:23:33]   [M1 Session 3 Self Check Quiz] Page 11..."
+    "[06:23:33]   [M1 Session 3 Self Check Quiz] Page 11...",
+    "[06:23:39]   [SCORE] M1 Session 3 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[06:23:39]   [SELF-HEAL] M1 Session 3 Self Check Quiz: +14 right, +0 verified, -0 wrong cleared",
+    "[06:23:41]   [LEARN] M1 Session 4 Self Check Quiz: +17 right, +0 verified, -0 wrong cleared",
+    "[06:23:42]   [LEARN] M1 Session 4 Self Check Quiz: +17 right, +0 verified, -0 wrong cleared",
+    "[06:23:52]   [M1 Session 4 Self Check Quiz] Page 11...",
+    "[06:24:01]   [SCORE] M1 Session 4 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[06:24:01]   [SELF-HEAL] M1 Session 4 Self Check Quiz: +17 right, +0 verified, -0 wrong cleared",
+    "[06:24:03]   [LEARN] Module 1 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[06:24:05]   [LEARN] Module 1 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[06:24:17]   [Module 1 Knowledge Assessment Quiz] Page 11..."
   ],
   "results": []
 }
