@@ -2,8 +2,8 @@
   "updatedAt": "2026-12-26T19:08:53.444Z",
   "accounts": [
     {
-      "user": "motta_sec689_@gmail.com",
-      "file": "motta_sec689__gmail_com.json",
+      "user": "motta_sec947_@gmail.com",
+      "file": "motta_sec947__gmail_com.json",
       "fullName": "",
       "status": "running",
       "phase": "Course 3 (Course2) • Solving 1 quiz(zes)",
@@ -119,7 +119,7 @@
       "errorCount": 0,
       "runId": "51993448336",
       "runNumber": "42",
-      "updatedAt": "2026-12-26T19:01:01.624Z",
+      "updatedAt": "2026-12-26T19:07:46.619Z",
       "runsCount": 1
     },
     {
@@ -162,12 +162,12 @@
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 3,
-      "warningCount": 2,
+      "stepCount": 6,
+      "warningCount": 58,
       "errorCount": 0,
       "runId": "51993448336",
       "runNumber": "42",
-      "updatedAt": "2026-12-26T19:01:01.617Z",
+      "updatedAt": "2026-12-26T19:07:46.618Z",
       "runsCount": 1
     },
     {
