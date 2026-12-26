@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-26T09:02:17.408Z",
+  "updatedAt": "2026-12-26T09:18:11.021Z",
   "accounts": [
     {
       "user": "motta_sec848_@gmail.com",
       "file": "motta_sec848__gmail_com.json",
       "fullName": "",
-      "status": "warning",
-      "phase": "Send to Telegram",
-      "progress": 100,
-      "startedAt": "2026-12-26T08:14:01.159Z",
-      "endedAt": "2026-12-26T09:02:17.406Z",
-      "durationMs": 2896247,
-      "quizzesDone": 105,
-      "cacheHits": 1595,
-      "aiCalls": 17,
+      "status": "running",
+      "phase": "Course 2 (Course1) • Solving 21 quiz(zes)",
+      "progress": 12,
+      "startedAt": "2026-12-26T09:17:26.019Z",
+      "endedAt": "",
+      "durationMs": 45003,
+      "quizzesDone": 0,
+      "cacheHits": 0,
+      "aiCalls": 0,
       "certs": {
         "2": "LOCKED",
         "3": "OPEN",
@@ -23,20 +23,20 @@
         "2": {
           "courseId": "2",
           "tag": "Course1",
-          "status": "LOCKED",
-          "finalQuizName": "Module Two Knowledge Assesment Quiz",
-          "finalScore": 30,
-          "finalMax": 30,
-          "finalPercent": 100,
+          "status": "RUNNING",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
           "passPercent": 80,
-          "retryRounds": 4,
+          "retryRounds": 0,
           "notesLeft": 121,
-          "quizzesLeft": 20,
-          "failReason": "Final score 30/30 (100%) — needs 80% • no more attempts allowed • 121 note(s) incomplete • 20 quiz(zes) incomplete",
+          "quizzesLeft": 21,
+          "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-26T08:44:15.982Z"
+          "updatedAt": "2026-12-26T09:17:29.453Z"
         },
         "3": {
           "courseId": "3",
@@ -80,18 +80,18 @@
         "certificates/motta_sec848_Course2.png"
       ],
       "error": "",
-      "failReason": "Course 2: Final score 30/30 (100%) — needs 80% • no more attempts allowed • 121 note(s) incomplete • 20 quiz(zes) incomplete | Course 4: Final score 70/70 (100%) — needs 80% • no more attempts allowed • 94 note(s) incomplete • 26 quiz(zes) incomplete • fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+      "failReason": "Course 4: Final score 70/70 (100%) — needs 80% • no more attempts allowed • 94 note(s) incomplete • 26 quiz(zes) incomplete • fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
       "failedCourses": [
         "2",
         "4"
       ],
-      "stepCount": 9,
-      "warningCount": 20,
+      "stepCount": 2,
+      "warningCount": 1,
       "errorCount": 0,
-      "runId": "51920150592",
-      "runNumber": "37",
-      "updatedAt": "2026-12-26T09:02:17.408Z",
-      "runsCount": 4
+      "runId": "51926942477",
+      "runNumber": "38",
+      "updatedAt": "2026-12-26T09:18:11.021Z",
+      "runsCount": 5
     },
     {
       "user": "motta_sec783_@gmail.com",
