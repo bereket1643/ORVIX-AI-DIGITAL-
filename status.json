@@ -8,7 +8,7 @@
   "updatedAt": "2026-12-26T13:44:50.520Z",
   "currentAccount": "motta_sec817_@gmail.com",
   "activeAccounts": [
-    "motta_sec817_@gmail.com"
+    "motta_sec848_@gmail.com"
   ],
   "startup": {
     "id": "startup",
@@ -87,12 +87,17 @@
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-26T13:43:26.627Z"
+          "updatedAt": "2026-12-26T13:43:37.039Z"
         }
       },
-      "files": [],
+      "files": [
+        "certificates/motta_sec848_Course2.pdf",
+        "certificates/motta_sec848_Course2.png",
+        "certificates/motta_sec848_Course3.pdf",
+        "certificates/motta_sec848_Course3.png"
+      ],
       "error": "",
-      "failReason": "",
+      "failReason": "Course 2: Final score 30/30 (100%) — needs 80% • no more attempts allowed • 121 note(s) incomplete • 26 quiz(zes) incomplete",
       "failedCourses": [],
       "stepCount": 2,
       "warningCount": 7,
