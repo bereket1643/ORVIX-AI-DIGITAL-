@@ -8,7 +8,7 @@
   "updatedAt": "2026-12-26T13:48:35.524Z",
   "currentAccount": "motta_sec817_@gmail.com",
   "activeAccounts": [
-    "motta_sec817_@gmail.com"
+    "motta_sec848_@gmail.com"
   ],
   "startup": {
     "id": "startup",
@@ -65,13 +65,11 @@
       "progress": 39,
       "startedAt": "2026-12-26T13:43:20.516Z",
       "endedAt": "",
-      "durationMs": 192125,
-      "quizzesDone": 1,
-      "cacheHits": 27,
-      "aiCalls": 4,
-      "certs": {
-        "2": "OPEN"
-      },
+      "durationMs": 225010,
+      "quizzesDone": 4,
+      "cacheHits": 80,
+      "aiCalls": 0,
+      "certs": {},
       "courseDetails": {
         "2": {
           "courseId": "2",
@@ -107,12 +105,14 @@
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-26T13:46:32.644Z"
+          "updatedAt": "2026-12-26T13:43:37.039Z"
         }
       },
       "files": [
-        "certificates/motta_sec817_Course1.pdf",
-        "certificates/motta_sec817_Course1.png"
+        "certificates/motta_sec848_Course2.pdf",
+        "certificates/motta_sec848_Course2.png",
+        "certificates/motta_sec848_Course3.pdf",
+        "certificates/motta_sec848_Course3.png"
       ],
       "error": "",
       "failReason": "",
