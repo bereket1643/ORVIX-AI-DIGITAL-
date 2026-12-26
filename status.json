@@ -5,7 +5,7 @@
   "runId": "51920150592",
   "runNumber": "37",
   "startedAt": "2026-12-26T08:13:56.736Z",
-  "updatedAt": "2026-12-26T08:59:01.213Z",
+  "updatedAt": "2026-12-26T09:00:31.216Z",
   "currentAccount": "motta_sec848_@gmail.com",
   "activeAccounts": [
     "motta_sec848_@gmail.com"
@@ -230,28 +230,13 @@
         "2"
       ],
       "stepCount": 7,
-      "warningCount": 15,
+      "warningCount": 18,
       "errorCount": 0,
       "runId": "51920150592",
       "runNumber": "37"
     }
   ],
   "logs": [
-    "[08:50:47] [motta_sec848_]   [LEARN] Module 2 Knowledge Assesment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[08:50:49] [motta_sec848_]   [LEARN] Module 2 Knowledge Assesment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[08:50:53] [motta_sec783_]   [Module 3 Knowledge Assessment Quiz] Page 31...",
-    "[08:50:56] [motta_sec783_]   [SCORE] Module 3 Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
-    "[08:50:56] [motta_sec783_]   [SELF-HEAL] Module 3 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[08:50:58] [motta_sec783_]   [LEARN] M6 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared",
-    "[08:51:01] [motta_sec848_]   [Module 2 Knowledge Assesment Quiz] Page 11...",
-    "[08:51:09] [motta_sec783_]   [M6 Session 1 Self Check Quiz] Page 11...",
-    "[08:51:11] [motta_sec848_]   [Module 2 Knowledge Assesment Quiz] Page 21...",
-    "[08:51:12] [motta_sec783_]   [SCORE] M6 Session 1 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
-    "[08:51:12] [motta_sec783_]   [SELF-HEAL] M6 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared",
-    "[08:51:22] [motta_sec848_]   [Module 2 Knowledge Assesment Quiz] Page 31...",
-    "[08:51:24] [motta_sec783_]   [M6 Session 2 Self Check Quiz] Page 11...",
-    "[08:51:25] [motta_sec848_]   [SCORE] Module 2 Knowledge Assesment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
-    "[08:51:25] [motta_sec848_]   [SELF-HEAL] Module 2 Knowledge Assesment Quiz: +30 right, +0 verified, -0 wrong cleared",
     "[08:51:26] [motta_sec783_]   [SCORE] M6 Session 2 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
     "[08:51:26] [motta_sec783_]   [SELF-HEAL] M6 Session 2 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[08:51:26] [motta_sec848_]   [Course 4] Low score on M3-Session 3 Self Check 1 Quiz (70.0%) — retrying...",
@@ -436,7 +421,22 @@
     "[08:58:31] [motta_sec848_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
     "[08:58:43] [motta_sec848_]   [RETRY QUIZ WARN] Final Assessment Quiz: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
     "[08:58:54] [motta_sec848_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
-    "[08:58:57] [motta_sec848_]   [Course 4] Completing 94 newly unlocked note(s)..."
+    "[08:58:57] [motta_sec848_]   [Course 4] Completing 94 newly unlocked note(s)...",
+    "[08:59:08] [motta_sec848_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[08:59:20] [motta_sec848_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[08:59:24] [motta_sec848_]   [Course 4] Final Assessment blocked/maxed — checking other module assessments...",
+    "[08:59:28] [motta_sec848_]   [Course 4] Low score on Module 2 Knowledge Assesment Quiz (46.7%) — retrying...",
+    "[08:59:31] [motta_sec848_]   [LEARN] Module 2 Knowledge Assesment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[08:59:32] [motta_sec848_]   [LEARN] Module 2 Knowledge Assesment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[08:59:45] [motta_sec848_]   [Module 2 Knowledge Assesment Quiz] Page 11...",
+    "[08:59:55] [motta_sec848_]   [Module 2 Knowledge Assesment Quiz] Page 21...",
+    "[09:00:05] [motta_sec848_]   [Module 2 Knowledge Assesment Quiz] Page 31...",
+    "[09:00:07] [motta_sec848_]   [SCORE] Module 2 Knowledge Assesment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
+    "[09:00:07] [motta_sec848_]   [SELF-HEAL] Module 2 Knowledge Assesment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[09:00:09] [motta_sec848_]   [Course 4] Low score on M3-Session 3 Self Check 1 Quiz (70.0%) — retrying...",
+    "[09:00:10] [motta_sec848_]   [LEARN] M3-Session 3 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[09:00:11] [motta_sec848_]   [LEARN] M3-Session 3 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[09:00:22] [motta_sec848_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s..."
   ],
   "results": [
     {
