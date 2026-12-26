@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T04:59:57.295Z",
+  "updatedAt": "2026-12-26T05:00:42.300Z",
   "accounts": [
     {
       "user": "motta_sec783_@gmail.com",
@@ -10,7 +10,7 @@
       "progress": 30,
       "startedAt": "2026-12-26T04:42:42.280Z",
       "endedAt": "",
-      "durationMs": 1035016,
+      "durationMs": 1080022,
       "quizzesDone": 8,
       "cacheHits": 82,
       "aiCalls": 3,
@@ -88,7 +88,7 @@
       "errorCount": 0,
       "runId": "51898153603",
       "runNumber": "34",
-      "updatedAt": "2026-12-26T04:59:57.295Z",
+      "updatedAt": "2026-12-26T05:00:42.300Z",
       "runsCount": 2
     },
     {
@@ -96,7 +96,7 @@
       "file": "motta_sec848__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 3 (Course2) • Reading 133 note(s)",
+      "phase": "Course 3 (Course2) • Solving 3 quiz(zes)",
       "progress": 57,
       "startedAt": "2026-12-26T04:42:42.279Z",
       "endedAt": "",
@@ -178,7 +178,7 @@
       "errorCount": 0,
       "runId": "51898153603",
       "runNumber": "34",
-      "updatedAt": "2026-12-26T04:59:57.294Z",
+      "updatedAt": "2026-12-26T05:00:42.297Z",
       "runsCount": 3
     },
     {
@@ -190,7 +190,7 @@
       "progress": 30,
       "startedAt": "2026-12-26T04:42:42.275Z",
       "endedAt": "",
-      "durationMs": 1035018,
+      "durationMs": 1080020,
       "quizzesDone": 7,
       "cacheHits": 120,
       "aiCalls": 9,
@@ -268,7 +268,7 @@
       "errorCount": 0,
       "runId": "51898153603",
       "runNumber": "34",
-      "updatedAt": "2026-12-26T04:59:57.292Z",
+      "updatedAt": "2026-12-26T05:00:42.294Z",
       "runsCount": 2
     },
     {
