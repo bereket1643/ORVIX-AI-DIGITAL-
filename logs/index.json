@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T06:31:51.184Z",
+  "updatedAt": "2026-12-26T06:33:21.185Z",
   "accounts": [
     {
       "user": "motta_sec1104_@gmail.com",
@@ -10,7 +10,7 @@
       "progress": 30,
       "startedAt": "2026-12-26T06:16:06.178Z",
       "endedAt": "",
-      "durationMs": 945007,
+      "durationMs": 1035008,
       "quizzesDone": 6,
       "cacheHits": 49,
       "aiCalls": 52,
@@ -90,7 +90,7 @@
       "errorCount": 0,
       "runId": "51907809724",
       "runNumber": "35",
-      "updatedAt": "2026-12-26T06:31:51.184Z",
+      "updatedAt": "2026-12-26T06:33:21.185Z",
       "runsCount": 3
     },
     {
