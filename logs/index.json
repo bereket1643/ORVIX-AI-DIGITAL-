@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T06:22:06.181Z",
+  "updatedAt": "2026-12-26T06:22:51.182Z",
   "accounts": [
     {
       "user": "motta_sec1104_@gmail.com",
@@ -10,7 +10,7 @@
       "progress": 30,
       "startedAt": "2026-12-26T06:16:06.178Z",
       "endedAt": "",
-      "durationMs": 360004,
+      "durationMs": 405005,
       "quizzesDone": 6,
       "cacheHits": 49,
       "aiCalls": 52,
@@ -24,9 +24,9 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "M2 Session 3 Self-check Quiz",
-          "finalScore": 10,
-          "finalMax": 10,
+          "finalQuizName": "Module Two Knowledge Assesment Quiz",
+          "finalScore": 30,
+          "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
           "retryRounds": 1,
@@ -90,7 +90,7 @@
       "errorCount": 0,
       "runId": "51907809724",
       "runNumber": "35",
-      "updatedAt": "2026-12-26T06:22:06.181Z",
+      "updatedAt": "2026-12-26T06:22:51.182Z",
       "runsCount": 3
     },
     {
