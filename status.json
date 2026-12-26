@@ -5,7 +5,7 @@
   "runId": "51926942477",
   "runNumber": "38",
   "startedAt": "2026-12-26T09:17:21.162Z",
-  "updatedAt": "2026-12-26T09:30:11.034Z",
+  "updatedAt": "2026-12-26T09:30:56.035Z",
   "currentAccount": "motta_sec848_@gmail.com",
   "activeAccounts": [
     "motta_sec848_@gmail.com"
@@ -65,7 +65,7 @@
       "progress": 30,
       "startedAt": "2026-12-26T09:17:26.019Z",
       "endedAt": "",
-      "durationMs": 765009,
+      "durationMs": 810010,
       "quizzesDone": 1,
       "cacheHits": 9,
       "aiCalls": 0,
@@ -105,7 +105,6 @@
     }
   ],
   "logs": [
-    "[09:17:21] Multi-API Turbo Bot v3.1-fast-nofreeze | Students: 1 | Parallel Accounts: x1 | Courses: 2,3,4",
     "[09:17:21] Per-Account Concurrency: 8 notes / 3 quizzes | MaxCertRetries: 4",
     "[09:17:21] AI Config -> Gemini: 1 | Groq: 3 | Cerebras: 0 | OpenRouter: 0 | Ollama: ON (qwen2.5:1.5b)",
     "[09:17:21] Telegram Notifier: ON",
@@ -298,7 +297,14 @@
     "[09:29:46]   [SELF-HEAL] M1 Session 3 Self Check Quiz: +14 right, +0 verified, -0 wrong cleared",
     "[09:29:48]   [LEARN] M1 Session 4 Self Check Quiz: +17 right, +0 verified, -0 wrong cleared",
     "[09:29:49]   [LEARN] M1 Session 4 Self Check Quiz: +17 right, +0 verified, -0 wrong cleared",
-    "[09:30:09]   [M1 Session 4 Self Check Quiz] Page 11..."
+    "[09:30:09]   [M1 Session 4 Self Check Quiz] Page 11...",
+    "[09:30:19]   [SCORE] M1 Session 4 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[09:30:19]   [SELF-HEAL] M1 Session 4 Self Check Quiz: +17 right, +0 verified, -0 wrong cleared",
+    "[09:30:21]   [LEARN] Module 1 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[09:30:23]   [LEARN] Module 1 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[09:30:35]   [Module 1 Knowledge Assessment Quiz] Page 11...",
+    "[09:30:45]   [Module 1 Knowledge Assessment Quiz] Page 21...",
+    "[09:30:54]   [Module 1 Knowledge Assessment Quiz] Page 31..."
   ],
   "results": []
 }
