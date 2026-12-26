@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T06:21:21.180Z",
+  "updatedAt": "2026-12-26T06:22:06.181Z",
   "accounts": [
     {
       "user": "motta_sec1104_@gmail.com",
@@ -10,7 +10,7 @@
       "progress": 30,
       "startedAt": "2026-12-26T06:16:06.178Z",
       "endedAt": "",
-      "durationMs": 315003,
+      "durationMs": 360004,
       "quizzesDone": 6,
       "cacheHits": 49,
       "aiCalls": 52,
@@ -24,7 +24,7 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "M2 Session 1 Self-check Quiz",
+          "finalQuizName": "M2 Session 3 Self-check Quiz",
           "finalScore": 10,
           "finalMax": 10,
           "finalPercent": 100,
@@ -90,7 +90,7 @@
       "errorCount": 0,
       "runId": "51907809724",
       "runNumber": "35",
-      "updatedAt": "2026-12-26T06:21:21.180Z",
+      "updatedAt": "2026-12-26T06:22:06.181Z",
       "runsCount": 3
     },
     {
