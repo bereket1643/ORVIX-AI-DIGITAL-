@@ -5,7 +5,7 @@
   "runId": "51907809724",
   "runNumber": "35",
   "startedAt": "2026-12-26T06:16:02.094Z",
-  "updatedAt": "2026-12-26T06:16:51.181Z",
+  "updatedAt": "2026-12-26T06:17:36.183Z",
   "currentAccount": "motta_sec1104_@gmail.com",
   "activeAccounts": [
     "motta_sec1104_@gmail.com"
@@ -65,7 +65,7 @@
       "progress": 12,
       "startedAt": "2026-12-26T06:16:06.178Z",
       "endedAt": "",
-      "durationMs": 44998,
+      "durationMs": 90000,
       "quizzesDone": 0,
       "cacheHits": 0,
       "aiCalls": 0,
@@ -95,7 +95,7 @@
         "certificates/motta_sec1104_Course2.png"
       ],
       "error": "",
-      "failReason": "Course 2: Final score 30/30 (100%) — needs 80% • no more attempts allowed • 121 note(s) incomplete • 18 quiz(zes) incomplete | Course 4: Final score 68/70 (97.1%) — needs 80% • 94 note(s) incomplete • 26 quiz(zes) incomplete",
+      "failReason": "Course 4: Final score 68/70 (97.1%) — needs 80% • 94 note(s) incomplete • 26 quiz(zes) incomplete",
       "failedCourses": [],
       "stepCount": 2,
       "warningCount": 1,
@@ -133,7 +133,8 @@
     "[06:16:39] [Course 2] Solving: M4 Session 1 Self Check Quiz",
     "[06:16:39] [Course 2] Solving: M4 Session 2 Self-check Quiz",
     "[06:16:39] [Course 2] Solving: M4 Session 3 Self-check Quiz",
-    "[06:16:39] [Course 2] Solving: Module 4 Knowledge Assessment Quiz"
+    "[06:16:39] [Course 2] Solving: Module 4 Knowledge Assessment Quiz",
+    "[06:17:16]   [Module 4 Knowledge Assessment Quiz] Page 11..."
   ],
   "results": []
 }
