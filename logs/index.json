@@ -49,7 +49,7 @@
           "passPercent": 80,
           "retryRounds": 0,
           "notesLeft": 0,
-          "quizzesLeft": 0,
+          "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
           "pdf": "certificates/motta_sec469_Course2.pdf",
@@ -108,8 +108,7 @@
       "cacheHits": 6,
       "aiCalls": 0,
       "certs": {
-        "2": "OPEN",
-        "3": "OPEN"
+        "2": "OPEN"
       },
       "courseDetails": {
         "2": {
