@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T04:56:57.294Z",
+  "updatedAt": "2026-12-26T04:57:42.295Z",
   "accounts": [
     {
       "user": "motta_sec783_@gmail.com",
@@ -10,7 +10,7 @@
       "progress": 30,
       "startedAt": "2026-12-26T04:42:42.280Z",
       "endedAt": "",
-      "durationMs": 855015,
+      "durationMs": 900016,
       "quizzesDone": 8,
       "cacheHits": 82,
       "aiCalls": 3,
@@ -88,7 +88,7 @@
       "errorCount": 0,
       "runId": "51898153603",
       "runNumber": "34",
-      "updatedAt": "2026-12-26T04:56:57.294Z",
+      "updatedAt": "2026-12-26T04:57:42.295Z",
       "runsCount": 2
     },
     {
@@ -96,16 +96,16 @@
       "file": "motta_sec848__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 2 (Course1) — Retry Final Assessment",
-      "progress": 30,
+      "phase": "Course 3 (Course2) • Solving 6 quiz(zes)",
+      "progress": 39,
       "startedAt": "2026-12-26T04:42:42.279Z",
       "endedAt": "",
-      "durationMs": 855014,
-      "quizzesDone": 7,
-      "cacheHits": 93,
-      "aiCalls": 1,
+      "durationMs": 859131,
+      "quizzesDone": 43,
+      "cacheHits": 617,
+      "aiCalls": 5,
       "certs": {
-        "2": "ERROR",
+        "2": "LOCKED",
         "3": "ERROR",
         "4": "ERROR"
       },
@@ -113,25 +113,25 @@
         "2": {
           "courseId": "2",
           "tag": "Course1",
-          "status": "RUNNING",
+          "status": "LOCKED",
           "finalQuizName": "Module 1 Knowledge Assessment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
           "retryRounds": 4,
-          "notesLeft": 0,
-          "quizzesLeft": 1,
-          "failReason": "",
+          "notesLeft": 121,
+          "quizzesLeft": 11,
+          "failReason": "Final score 30/30 (100%) — needs 80% • no more attempts allowed • 121 note(s) incomplete • 11 quiz(zes) incomplete",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-26T04:42:47.887Z"
+          "updatedAt": "2026-12-26T04:57:01.410Z"
         },
         "3": {
           "courseId": "3",
           "tag": "Course2",
-          "status": "ERROR",
+          "status": "RUNNING",
           "finalQuizName": "",
           "finalScore": null,
           "finalMax": null,
@@ -140,11 +140,11 @@
           "retryRounds": 0,
           "notesLeft": 133,
           "quizzesLeft": 6,
-          "failReason": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
-          "lastError": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+          "failReason": "",
+          "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-25T19:52:52.143Z"
+          "updatedAt": "2026-12-26T04:57:01.413Z"
         },
         "4": {
           "courseId": "4",
@@ -167,18 +167,18 @@
       },
       "files": [],
       "error": "",
-      "failReason": "Course 3: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed) | Course 4: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+      "failReason": "Course 2: Final score 30/30 (100%) — needs 80% • no more attempts allowed • 121 note(s) incomplete • 11 quiz(zes) incomplete | Course 4: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
       "failedCourses": [
         "2",
         "3",
         "4"
       ],
-      "stepCount": 3,
+      "stepCount": 4,
       "warningCount": 2,
       "errorCount": 0,
       "runId": "51898153603",
       "runNumber": "34",
-      "updatedAt": "2026-12-26T04:56:57.292Z",
+      "updatedAt": "2026-12-26T04:57:42.294Z",
       "runsCount": 3
     },
     {
@@ -190,7 +190,7 @@
       "progress": 30,
       "startedAt": "2026-12-26T04:42:42.275Z",
       "endedAt": "",
-      "durationMs": 855016,
+      "durationMs": 900018,
       "quizzesDone": 7,
       "cacheHits": 120,
       "aiCalls": 9,
@@ -204,7 +204,7 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "Module 1 Knowledge Assessment Quiz",
+          "finalQuizName": "Module 3 Knowledge Assessment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
@@ -264,11 +264,11 @@
         "4"
       ],
       "stepCount": 3,
-      "warningCount": 3,
+      "warningCount": 4,
       "errorCount": 0,
       "runId": "51898153603",
       "runNumber": "34",
-      "updatedAt": "2026-12-26T04:56:57.291Z",
+      "updatedAt": "2026-12-26T04:57:42.292Z",
       "runsCount": 2
     },
     {
