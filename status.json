@@ -13,43 +13,43 @@
   "startup": {
     "id": "startup",
     "name": "Set up & AI Preflight",
-    "status": "success",
-    "startedAt": "2026-12-26T19:03:33.020Z",
-    "endedAt": "2026-12-26T19:03:35.108Z",
-    "durationMs": 2088,
+    "status": "warning",
+    "startedAt": "2026-12-26T18:59:28.929Z",
+    "endedAt": "2026-12-26T18:59:29.531Z",
+    "durationMs": 602,
     "lines": [
       {
-        "ts": "19:03:33",
+        "ts": "18:59:28",
         "level": "info",
-        "text": "Multi-API Turbo Bot v3.1-fast-nofreeze | Students: 1 | Parallel Accounts: x1 | Courses: 2,3,4"
+        "text": "Multi-API Turbo Bot v3.1-fast-nofreeze | Students: 2 | Parallel Accounts: x2 | Courses: 2,3,4"
       },
       {
-        "ts": "19:03:33",
+        "ts": "18:59:28",
         "level": "info",
-        "text": "Per-Account Concurrency: 8 notes / 3 quizzes | MaxCertRetries: 4"
+        "text": "Per-Account Concurrency: 7 notes / 3 quizzes | MaxCertRetries: 4"
       },
       {
-        "ts": "19:03:33",
+        "ts": "18:59:28",
         "level": "info",
         "text": "AI Config -> Gemini: 1 | Groq: 3 | Cerebras: 0 | OpenRouter: 0 | Ollama: ON (qwen2.5:1.5b)"
       },
       {
-        "ts": "19:03:33",
+        "ts": "18:59:28",
         "level": "info",
         "text": "Telegram Notifier: ON"
       },
       {
-        "ts": "19:03:33",
+        "ts": "18:59:28",
         "level": "ok",
         "text": "Ollama online at http://127.0.0.1:11434 | Models: qwen2.5:1.5b"
       },
       {
-        "ts": "19:03:35",
-        "level": "ok",
-        "text": "AI Preflight OK via Ollama(qwen2.5:1.5b)!"
+        "ts": "18:59:29",
+        "level": "warn",
+        "text": "[AI PREFLIGHT WARN] Gemini failed: Gemini gemini-2.0-flash 404 | Groq failed: The model `llama-3.3-70b-versatile` does not exist or you do not have access to it. | Ollama HTTP 404"
       },
       {
-        "ts": "19:03:35",
+        "ts": "18:59:29",
         "level": "info",
         "text": "Loaded 1677 cached answers."
       }
@@ -57,8 +57,8 @@
   },
   "accounts": [
     {
-      "user": "motta_sec689_@gmail.com",
-      "file": "motta_sec689__gmail_com.json",
+      "user": "motta_sec469_@gmail.com",
+      "file": "motta_sec469__gmail_com.json",
       "fullName": "",
       "status": "running",
       "phase": "Course 3 (Course2) — Scan & Complete",
@@ -70,7 +70,8 @@
       "cacheHits": 69,
       "aiCalls": 2,
       "certs": {
-        "2": "OPEN"
+        "2": "OPEN",
+        "3": "OPEN"
       },
       "courseDetails": {
         "2": {
@@ -94,7 +95,7 @@
         "3": {
           "courseId": "3",
           "tag": "Course2",
-          "status": "RUNNING",
+          "status": "OPEN",
           "finalQuizName": "",
           "finalScore": null,
           "finalMax": null,
@@ -124,8 +125,8 @@
       "stepCount": 4,
       "warningCount": 6,
       "errorCount": 0,
-      "runId": "51993970894",
-      "runNumber": "43"
+      "runId": "51993448336",
+      "runNumber": "42"
     }
   ],
   "logs": [

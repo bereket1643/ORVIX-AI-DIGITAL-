@@ -136,7 +136,8 @@
       "cacheHits": 0,
       "aiCalls": 0,
       "certs": {
-        "2": "OPEN"
+        "2": "OPEN",
+        "3": "OPEN"
       },
       "courseDetails": {
         "2": {
