@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T04:48:42.282Z",
+  "updatedAt": "2026-12-26T04:49:27.518Z",
   "accounts": [
     {
       "user": "motta_sec783_@gmail.com",
@@ -10,7 +10,7 @@
       "progress": 30,
       "startedAt": "2026-12-26T04:42:42.280Z",
       "endedAt": "",
-      "durationMs": 360003,
+      "durationMs": 405238,
       "quizzesDone": 8,
       "cacheHits": 82,
       "aiCalls": 3,
@@ -29,7 +29,7 @@
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 1,
+          "retryRounds": 2,
           "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
@@ -88,7 +88,7 @@
       "errorCount": 0,
       "runId": "51898153603",
       "runNumber": "34",
-      "updatedAt": "2026-12-26T04:48:42.282Z",
+      "updatedAt": "2026-12-26T04:49:27.518Z",
       "runsCount": 2
     },
     {
@@ -100,7 +100,7 @@
       "progress": 30,
       "startedAt": "2026-12-26T04:42:42.279Z",
       "endedAt": "",
-      "durationMs": 360002,
+      "durationMs": 405178,
       "quizzesDone": 7,
       "cacheHits": 93,
       "aiCalls": 1,
@@ -178,7 +178,7 @@
       "errorCount": 0,
       "runId": "51898153603",
       "runNumber": "34",
-      "updatedAt": "2026-12-26T04:48:42.281Z",
+      "updatedAt": "2026-12-26T04:49:27.398Z",
       "runsCount": 3
     },
     {
@@ -190,7 +190,7 @@
       "progress": 30,
       "startedAt": "2026-12-26T04:42:42.275Z",
       "endedAt": "",
-      "durationMs": 360005,
+      "durationMs": 405062,
       "quizzesDone": 7,
       "cacheHits": 120,
       "aiCalls": 9,
@@ -204,7 +204,7 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "Module Two Knowledge Assesment Quiz",
+          "finalQuizName": "Module 1 Knowledge Assessment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
@@ -268,7 +268,7 @@
       "errorCount": 0,
       "runId": "51898153603",
       "runNumber": "34",
-      "updatedAt": "2026-12-26T04:48:42.279Z",
+      "updatedAt": "2026-12-26T04:49:27.280Z",
       "runsCount": 2
     },
     {
