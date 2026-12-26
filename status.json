@@ -5,7 +5,7 @@
   "runId": "51907809724",
   "runNumber": "35",
   "startedAt": "2026-12-26T06:16:02.094Z",
-  "updatedAt": "2026-12-26T06:31:06.187Z",
+  "updatedAt": "2026-12-26T06:31:51.187Z",
   "currentAccount": "motta_sec1104_@gmail.com",
   "activeAccounts": [
     "motta_sec1104_@gmail.com"
@@ -65,7 +65,7 @@
       "progress": 30,
       "startedAt": "2026-12-26T06:16:06.178Z",
       "endedAt": "",
-      "durationMs": 900005,
+      "durationMs": 945005,
       "quizzesDone": 6,
       "cacheHits": 49,
       "aiCalls": 52,
@@ -75,7 +75,7 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "Module 5: Knowledge Assessment Quiz",
+          "finalQuizName": "Module 6 Knowledge Assessment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
@@ -105,13 +105,6 @@
     }
   ],
   "logs": [
-    "[06:16:02] Multi-API Turbo Bot v3.1-fast-nofreeze | Students: 1 | Parallel Accounts: x1 | Courses: 2,3,4",
-    "[06:16:02] Per-Account Concurrency: 8 notes / 3 quizzes | MaxCertRetries: 4",
-    "[06:16:02] AI Config -> Gemini: 1 | Groq: 3 | Cerebras: 0 | OpenRouter: 0 | Ollama: ON (qwen2.5:1.5b)",
-    "[06:16:02] Telegram Notifier: ON",
-    "[06:16:02] Ollama online at http://127.0.0.1:11434 | Models: qwen2.5:1.5b",
-    "[06:16:04] AI Preflight OK via Ollama(qwen2.5:1.5b)!",
-    "[06:16:04] Loaded 1457 cached answers.",
     "[06:16:06] Starting student: motta_sec1104_@gmail.com",
     "[06:16:12] Logged in successfully (motta_sec1104_@gmail.com)",
     "[06:16:18] [Course 2] Pass 1: 121 notes | 18 quizzes | Cert: LOCKED",
@@ -299,7 +292,19 @@
     "[06:30:42]   [LEARN] M6 Session 3 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[06:30:53]   [M6 Session 3 Self Check Quiz] Page 11...",
     "[06:30:55]   [SCORE] M6 Session 3 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
-    "[06:30:55]   [SELF-HEAL] M6 Session 3 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared"
+    "[06:30:55]   [SELF-HEAL] M6 Session 3 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[06:31:07]   [Module 6 Knowledge Assessment Quiz] Page 11...",
+    "[06:31:17]   [Module 6 Knowledge Assessment Quiz] Page 21...",
+    "[06:31:26]   [Module 6 Knowledge Assessment Quiz] Page 31...",
+    "[06:31:28]   [SCORE] Module 6 Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
+    "[06:31:28]   [SELF-HEAL] Module 6 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[06:31:30]   [LEARN] M1 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared",
+    "[06:31:31]   [LEARN] M1 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared",
+    "[06:31:42]   [M1 Session 1 Self Check Quiz] Page 11...",
+    "[06:31:45]   [SCORE] M1 Session 1 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[06:31:45]   [SELF-HEAL] M1 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared",
+    "[06:31:46]   [LEARN] M1 Session 2 Self Check Quiz: +15 right, +0 verified, -0 wrong cleared",
+    "[06:31:47]   [LEARN] M1 Session 2 Self Check Quiz: +15 right, +0 verified, -0 wrong cleared"
   ],
   "results": []
 }
