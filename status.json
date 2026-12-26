@@ -8,7 +8,7 @@
   "updatedAt": "2026-12-26T13:46:32.968Z",
   "currentAccount": "motta_sec848_@gmail.com",
   "activeAccounts": [
-    "motta_sec848_@gmail.com"
+    "motta_sec817_@gmail.com"
   ],
   "startup": {
     "id": "startup",
@@ -63,7 +63,7 @@
       "status": "running",
       "phase": "Course 2 (Course1) • Solving Final Assessment",
       "progress": 30,
-      "startedAt": "2026-12-26T13:43:32.954Z",
+      "startedAt": "2026-12-26T13:43:20.516Z",
       "endedAt": "",
       "durationMs": 180009,
       "quizzesDone": 4,
@@ -87,15 +87,10 @@
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-26T13:43:37.039Z"
+          "updatedAt": "2026-12-26T13:43:26.627Z"
         }
       },
-      "files": [
-        "certificates/motta_sec848_Course2.pdf",
-        "certificates/motta_sec848_Course2.png",
-        "certificates/motta_sec848_Course3.pdf",
-        "certificates/motta_sec848_Course3.png"
-      ],
+      "files": [],
       "error": "",
       "failReason": "",
       "failedCourses": [],
