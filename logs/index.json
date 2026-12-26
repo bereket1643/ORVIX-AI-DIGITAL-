@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-26T05:14:57.322Z",
+  "updatedAt": "2026-12-26T05:15:35.169Z",
   "accounts": [
     {
       "user": "motta_sec783_@gmail.com",
       "file": "motta_sec783__gmail_com.json",
       "fullName": "",
-      "status": "running",
-      "phase": "Course 4 (Course3) — Retry Final Assessment",
-      "progress": 85,
+      "status": "warning",
+      "phase": "Send to Telegram",
+      "progress": 100,
       "startedAt": "2026-12-26T04:42:42.280Z",
-      "endedAt": "",
-      "durationMs": 1452890,
-      "quizzesDone": 91,
+      "endedAt": "2026-12-26T05:15:35.168Z",
+      "durationMs": 1972888,
+      "quizzesDone": 92,
       "cacheHits": 1062,
-      "aiCalls": 186,
+      "aiCalls": 221,
       "certs": {
         "2": "LOCKED",
         "3": "OPEN",
-        "4": "LOCKED"
+        "4": "OPEN"
       },
       "courseDetails": {
         "2": {
@@ -59,7 +59,7 @@
         "4": {
           "courseId": "4",
           "tag": "Course3",
-          "status": "RUNNING",
+          "status": "OPEN",
           "finalQuizName": "Final Assessment Quiz",
           "finalScore": 56,
           "finalMax": 70,
@@ -70,27 +70,28 @@
           "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-26T05:06:55.174Z"
+          "pdf": "certificates/motta_sec783_Course3.pdf",
+          "png": "certificates/motta_sec783_Course3.png",
+          "updatedAt": "2026-12-26T05:15:31.466Z"
         }
       },
       "files": [
         "certificates/motta_sec783_Course2.pdf",
-        "certificates/motta_sec783_Course2.png"
+        "certificates/motta_sec783_Course2.png",
+        "certificates/motta_sec783_Course3.pdf",
+        "certificates/motta_sec783_Course3.png"
       ],
       "error": "",
       "failReason": "Course 2: Final score 30/30 (100%) — needs 80% • no more attempts allowed • 121 note(s) incomplete • 16 quiz(zes) incomplete",
       "failedCourses": [
-        "2",
-        "4"
+        "2"
       ],
-      "stepCount": 8,
-      "warningCount": 5,
+      "stepCount": 11,
+      "warningCount": 6,
       "errorCount": 0,
       "runId": "51898153603",
       "runNumber": "34",
-      "updatedAt": "2026-12-26T05:14:57.322Z",
+      "updatedAt": "2026-12-26T05:15:35.169Z",
       "runsCount": 2
     },
     {
@@ -152,7 +153,7 @@
           "courseId": "4",
           "tag": "Course3",
           "status": "RUNNING",
-          "finalQuizName": "Module 2 Knowledge Assesment Quiz",
+          "finalQuizName": "Module 3 Knowldge Assesment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
@@ -244,10 +245,10 @@
           "courseId": "4",
           "tag": "Course3",
           "status": "RUNNING",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
+          "finalQuizName": "M1 Session 2 Self Check 1 Quiz",
+          "finalScore": 10,
+          "finalMax": 10,
+          "finalPercent": 100,
           "passPercent": 80,
           "retryRounds": 1,
           "notesLeft": 0,
