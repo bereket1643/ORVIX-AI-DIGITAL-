@@ -5,7 +5,7 @@
   "runId": "51920150592",
   "runNumber": "37",
   "startedAt": "2026-12-26T08:13:56.736Z",
-  "updatedAt": "2026-12-26T08:53:46.211Z",
+  "updatedAt": "2026-12-26T08:54:31.212Z",
   "currentAccount": "motta_sec783_@gmail.com",
   "activeAccounts": [
     "motta_sec783_@gmail.com",
@@ -67,8 +67,8 @@
       "startedAt": "2026-12-26T08:14:01.155Z",
       "endedAt": "",
       "durationMs": 2281263,
-      "quizzesDone": 98,
-      "cacheHits": 1440,
+      "quizzesDone": 100,
+      "cacheHits": 1460,
       "aiCalls": 6,
       "certs": {
         "2": "LOCKED"
@@ -211,29 +211,13 @@
         "2"
       ],
       "stepCount": 7,
-      "warningCount": 6,
+      "warningCount": 7,
       "errorCount": 0,
       "runId": "51920150592",
       "runNumber": "37"
     }
   ],
   "logs": [
-    "[08:47:15] [motta_sec848_]   [CERT IMAGE SAVED] certificates/motta_sec848_Course2.png (1114.9 KB)",
-    "[08:47:16] [motta_sec848_] [Course 4] Pass 1: 94 notes | 20 quizzes | Cert: LOCKED",
-    "[08:47:21] [motta_sec783_]   [SCORE] M1 Session 4 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
-    "[08:47:21] [motta_sec783_]   [SELF-HEAL] M1 Session 4 Self Check Quiz: +17 right, +0 verified, -0 wrong cleared",
-    "[08:47:23] [motta_sec783_]   [LEARN] Module 1 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[08:47:25] [motta_sec783_]   [LEARN] Module 1 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[08:47:33] [motta_sec848_] [Course 4] Solving: M1-Session1 Self Check 1 Quiz",
-    "[08:47:33] [motta_sec848_] [Course 4] Solving: M1 Session 2 Self Check 1 Quiz",
-    "[08:47:33] [motta_sec848_] [Course 4] Solving: M1-Session 3 Self Check 1 Quiz",
-    "[08:47:33] [motta_sec848_] [Course 4] Solving: Module 1 Knowledge Assessment Question Quiz",
-    "[08:47:33] [motta_sec848_] [Course 4] Solving: M2-Session 1 Self Check1 Quiz",
-    "[08:47:34] [motta_sec848_] [Course 4] Solving: M2-Session 2 Self check 1 Quiz",
-    "[08:47:34] [motta_sec848_] [Course 4] Solving: M2-Session 3 Self Check 1 Quiz",
-    "[08:47:34] [motta_sec848_] [Course 4] Solving: Module 2 Knowledge Assesment Quiz",
-    "[08:47:34] [motta_sec848_] [Course 4] Solving: M3-Session 1 Self Check 1 Quiz",
-    "[08:47:34] [motta_sec848_] [Course 4] Solving: M3-Session 2 Self Check 1 Quiz",
     "[08:47:34] [motta_sec848_] [Course 4] Solving: M3-Session 3 Self Check 1 Quiz",
     "[08:47:35] [motta_sec848_] [Course 4] Solving: M3-Session 4 Self Check 1 Quiz",
     "[08:47:35] [motta_sec848_] [Course 4] Solving: M3-Session 5 Self Check 1 Quiz",
@@ -417,7 +401,23 @@
     "[08:53:41] [motta_sec783_]   [SCORE] Module 3 - Session 2 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
     "[08:53:41] [motta_sec783_]   [SELF-HEAL] Module 3 - Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[08:53:42] [motta_sec783_] [Course 3] Pass 3: 0 notes | 1 quizzes | Cert: OPEN",
-    "[08:53:42] [motta_sec783_] [Course 3] Solving: Module 3 - Session 3 Self-check Quiz"
+    "[08:53:42] [motta_sec783_] [Course 3] Solving: Module 3 - Session 3 Self-check Quiz",
+    "[08:53:50] [motta_sec848_]   [Final Assessment Quiz] Page 21...",
+    "[08:53:59] [motta_sec783_]   [Module 3 - Session 3 Self-check Quiz] Page 11...",
+    "[08:54:00] [motta_sec848_]   [Final Assessment Quiz] Page 31...",
+    "[08:54:01] [motta_sec783_]   [SCORE] Module 3 - Session 3 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[08:54:01] [motta_sec783_]   [SELF-HEAL] Module 3 - Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[08:54:02] [motta_sec783_] [Course 3] Pass 4: 0 notes | 1 quizzes | Cert: OPEN",
+    "[08:54:02] [motta_sec783_] [Course 3] Solving: Module 3 - Session 4 Self-check Quiz",
+    "[08:54:08] [motta_sec848_]   [SCORE] Final Assessment Quiz: 68.0/70.0 (97.1%) | Pass: 80%",
+    "[08:54:08] [motta_sec848_]   [SELF-HEAL] Final Assessment Quiz: +35 right, +0 verified, -0 wrong cleared",
+    "[08:54:10] [motta_sec848_]   [Course 4] Completing 94 newly unlocked note(s)...",
+    "[08:54:16] [motta_sec783_]   [Module 3 - Session 4 Self-check Quiz] Page 11...",
+    "[08:54:18] [motta_sec783_]   [SCORE] Module 3 - Session 4 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[08:54:18] [motta_sec783_]   [SELF-HEAL] Module 3 - Session 4 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[08:54:19] [motta_sec783_] [Course 3] Pass 5: 0 notes | 1 quizzes | Cert: OPEN",
+    "[08:54:19] [motta_sec783_] [Course 3] Solving: Module 3 Knowledge Assessment Quiz",
+    "[08:54:20] [motta_sec848_]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s..."
   ],
   "results": []
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T08:53:46.208Z",
+  "updatedAt": "2026-12-26T08:54:31.208Z",
   "accounts": [
     {
       "user": "motta_sec848_@gmail.com",
@@ -86,11 +86,11 @@
         "4"
       ],
       "stepCount": 7,
-      "warningCount": 6,
+      "warningCount": 7,
       "errorCount": 0,
       "runId": "51920150592",
       "runNumber": "37",
-      "updatedAt": "2026-12-26T08:53:46.208Z",
+      "updatedAt": "2026-12-26T08:54:31.208Z",
       "runsCount": 4
     },
     {
@@ -103,8 +103,8 @@
       "startedAt": "2026-12-26T08:14:01.155Z",
       "endedAt": "",
       "durationMs": 2281263,
-      "quizzesDone": 98,
-      "cacheHits": 1440,
+      "quizzesDone": 100,
+      "cacheHits": 1460,
       "aiCalls": 6,
       "certs": {
         "2": "LOCKED",
@@ -183,7 +183,7 @@
       "errorCount": 0,
       "runId": "51920150592",
       "runNumber": "37",
-      "updatedAt": "2026-12-26T08:53:46.205Z",
+      "updatedAt": "2026-12-26T08:54:31.205Z",
       "runsCount": 3
     },
     {
