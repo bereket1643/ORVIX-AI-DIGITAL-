@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T04:49:27.518Z",
+  "updatedAt": "2026-12-26T04:50:57.284Z",
   "accounts": [
     {
       "user": "motta_sec783_@gmail.com",
@@ -10,7 +10,7 @@
       "progress": 30,
       "startedAt": "2026-12-26T04:42:42.280Z",
       "endedAt": "",
-      "durationMs": 405238,
+      "durationMs": 495004,
       "quizzesDone": 8,
       "cacheHits": 82,
       "aiCalls": 3,
@@ -84,11 +84,11 @@
         "4"
       ],
       "stepCount": 3,
-      "warningCount": 1,
+      "warningCount": 2,
       "errorCount": 0,
       "runId": "51898153603",
       "runNumber": "34",
-      "updatedAt": "2026-12-26T04:49:27.518Z",
+      "updatedAt": "2026-12-26T04:50:57.284Z",
       "runsCount": 2
     },
     {
@@ -100,7 +100,7 @@
       "progress": 30,
       "startedAt": "2026-12-26T04:42:42.279Z",
       "endedAt": "",
-      "durationMs": 405178,
+      "durationMs": 495004,
       "quizzesDone": 7,
       "cacheHits": 93,
       "aiCalls": 1,
@@ -119,7 +119,7 @@
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 2,
+          "retryRounds": 3,
           "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
@@ -178,7 +178,7 @@
       "errorCount": 0,
       "runId": "51898153603",
       "runNumber": "34",
-      "updatedAt": "2026-12-26T04:49:27.398Z",
+      "updatedAt": "2026-12-26T04:50:57.282Z",
       "runsCount": 3
     },
     {
@@ -190,7 +190,7 @@
       "progress": 30,
       "startedAt": "2026-12-26T04:42:42.275Z",
       "endedAt": "",
-      "durationMs": 405062,
+      "durationMs": 495006,
       "quizzesDone": 7,
       "cacheHits": 120,
       "aiCalls": 9,
@@ -204,12 +204,12 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "Module 1 Knowledge Assessment Quiz",
+          "finalQuizName": "Module 3 Knowledge Assessment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 1,
+          "retryRounds": 2,
           "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
@@ -268,7 +268,7 @@
       "errorCount": 0,
       "runId": "51898153603",
       "runNumber": "34",
-      "updatedAt": "2026-12-26T04:49:27.280Z",
+      "updatedAt": "2026-12-26T04:50:57.281Z",
       "runsCount": 2
     },
     {
