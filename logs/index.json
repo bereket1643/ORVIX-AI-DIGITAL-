@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-26T08:47:01.187Z",
+  "updatedAt": "2026-12-26T08:47:46.191Z",
   "accounts": [
     {
       "user": "motta_sec848_@gmail.com",
       "file": "motta_sec848__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 3 (Course2) • Solving 1 quiz(zes)",
-      "progress": 57,
+      "phase": "Course 4 (Course3) • Solving 19 quiz(zes)",
+      "progress": 67,
       "startedAt": "2026-12-26T08:14:01.159Z",
       "endedAt": "",
-      "durationMs": 1814823,
-      "quizzesDone": 81,
-      "cacheHits": 1166,
-      "aiCalls": 7,
+      "durationMs": 1994022,
+      "quizzesDone": 82,
+      "cacheHits": 1195,
+      "aiCalls": 8,
       "certs": {
         "2": "LOCKED",
         "3": "OPEN",
@@ -41,7 +41,7 @@
         "3": {
           "courseId": "3",
           "tag": "Course2",
-          "status": "RUNNING",
+          "status": "OPEN",
           "finalQuizName": "Final Assessment Quiz",
           "finalScore": 70,
           "finalMax": 70,
@@ -52,27 +52,27 @@
           "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-26T08:44:15.987Z"
+          "pdf": "certificates/motta_sec848_Course2.pdf",
+          "png": "certificates/motta_sec848_Course2.png",
+          "updatedAt": "2026-12-26T08:47:15.181Z"
         },
         "4": {
           "courseId": "4",
           "tag": "Course3",
-          "status": "LOCKED",
-          "finalQuizName": "Final Assessment Quiz",
-          "finalScore": 66,
-          "finalMax": 70,
-          "finalPercent": 94.3,
+          "status": "RUNNING",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
           "passPercent": 80,
-          "retryRounds": 4,
+          "retryRounds": 0,
           "notesLeft": 94,
           "quizzesLeft": 20,
-          "failReason": "Final score 66/70 (94.3%) — needs 80% • 94 note(s) incomplete • 20 quiz(zes) incomplete",
+          "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-26T05:27:03.990Z"
+          "updatedAt": "2026-12-26T08:47:15.187Z"
         }
       },
       "files": [
@@ -80,17 +80,17 @@
         "certificates/motta_sec848_Course2.png"
       ],
       "error": "",
-      "failReason": "Course 2: Final score 30/30 (100%) — needs 80% • no more attempts allowed • 121 note(s) incomplete • 20 quiz(zes) incomplete | Course 4: Final score 66/70 (94.3%) — needs 80% • 94 note(s) incomplete • 20 quiz(zes) incomplete",
+      "failReason": "Course 2: Final score 30/30 (100%) — needs 80% • no more attempts allowed • 121 note(s) incomplete • 20 quiz(zes) incomplete",
       "failedCourses": [
         "2",
         "4"
       ],
-      "stepCount": 4,
+      "stepCount": 6,
       "warningCount": 6,
       "errorCount": 0,
       "runId": "51920150592",
       "runNumber": "37",
-      "updatedAt": "2026-12-26T08:47:01.187Z",
+      "updatedAt": "2026-12-26T08:47:46.191Z",
       "runsCount": 4
     },
     {
@@ -102,7 +102,7 @@
       "progress": 30,
       "startedAt": "2026-12-26T08:14:01.155Z",
       "endedAt": "",
-      "durationMs": 1980030,
+      "durationMs": 2025034,
       "quizzesDone": 6,
       "cacheHits": 79,
       "aiCalls": 1,
@@ -183,7 +183,7 @@
       "errorCount": 0,
       "runId": "51920150592",
       "runNumber": "37",
-      "updatedAt": "2026-12-26T08:47:01.184Z",
+      "updatedAt": "2026-12-26T08:47:46.188Z",
       "runsCount": 3
     },
     {
