@@ -5,10 +5,10 @@
   "runId": "51955993349",
   "runNumber": "41",
   "startedAt": "2026-12-26T13:43:16.788Z",
-  "updatedAt": "2026-12-26T13:48:35.524Z",
+  "updatedAt": "2026-12-26T13:49:20.523Z",
   "currentAccount": "motta_sec817_@gmail.com",
   "activeAccounts": [
-    "motta_sec848_@gmail.com"
+    "motta_sec817_@gmail.com"
   ],
   "startup": {
     "id": "startup",
@@ -65,11 +65,13 @@
       "progress": 39,
       "startedAt": "2026-12-26T13:43:20.516Z",
       "endedAt": "",
-      "durationMs": 225010,
-      "quizzesDone": 4,
-      "cacheHits": 80,
-      "aiCalls": 0,
-      "certs": {},
+      "durationMs": 192125,
+      "quizzesDone": 1,
+      "cacheHits": 27,
+      "aiCalls": 4,
+      "certs": {
+        "2": "OPEN"
+      },
       "courseDetails": {
         "2": {
           "courseId": "2",
@@ -105,20 +107,18 @@
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-26T13:43:37.039Z"
+          "updatedAt": "2026-12-26T13:46:32.644Z"
         }
       },
       "files": [
-        "certificates/motta_sec848_Course2.pdf",
-        "certificates/motta_sec848_Course2.png",
-        "certificates/motta_sec848_Course3.pdf",
-        "certificates/motta_sec848_Course3.png"
+        "certificates/motta_sec817_Course1.pdf",
+        "certificates/motta_sec817_Course1.png"
       ],
       "error": "",
       "failReason": "",
       "failedCourses": [],
       "stepCount": 5,
-      "warningCount": 29,
+      "warningCount": 39,
       "errorCount": 0,
       "runId": "51955993349",
       "runNumber": "41"
@@ -208,7 +208,37 @@
     "[13:48:17]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
     "[13:48:30] [Course 3] Solving: Module1 Session 1 Self-check Quiz",
     "[13:48:30] [Course 3] Solving: Module1 Session 2 Self-check Quiz",
-    "[13:48:30] [Course 3] Solving: Module One Session 3 Self check Quiz"
+    "[13:48:30] [Course 3] Solving: Module One Session 3 Self check Quiz",
+    "[13:48:43]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[13:48:43]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[13:48:43]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[13:48:46] [Course 3] Solving: Module 1 Knowledge Assessment Quiz",
+    "[13:48:46] [Course 3] Solving: Module 2 - Session 1 Self-check Quiz",
+    "[13:48:47] [Course 3] Solving: Module2 - Session 2 Self-check Quiz",
+    "[13:48:49] [Course 3] Solving: Module 2 - Session 3 Self-check Quiz",
+    "[13:48:50] [Course 3] Solving: Module 2 Knowledge Assessment Quiz",
+    "[13:48:50]   [QUIZ BLOCKED] Module 2 Knowledge Assessment Quiz: No more attempts allowed.",
+    "[13:48:50] [Course 3] Solving: Module 3 -Session 1 Self-check Quiz",
+    "[13:48:51] [Course 3] Solving: Module 3 - Session 2 Self-check Quiz",
+    "[13:48:54]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
+    "[13:48:56]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[13:49:00] [Course 3] Solving: Module 4 Knowledge Assessment Quiz",
+    "[13:49:01]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[13:49:07] [QUIZ WARN] Module1 Session 2 Self-check Quiz: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+    "[13:49:07] [Course 3] Solving: Module 5 - Session 1 Self-check Quiz",
+    "[13:49:08] [Course 3] Solving: Module 5 - Session 2 Self-check Quiz",
+    "[13:49:09] [Course 3] Solving: Module 5 - Session 3 Self-check Quiz",
+    "[13:49:09] [Course 3] Solving: Module 5 - Session 4 Self-check Quiz",
+    "[13:49:10] [Course 3] Solving: Module 5 Knowledge Assessment Quiz",
+    "[13:49:10]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[13:49:10] [Course 3] Solving: Module 6 - Session 1 Self-check Quiz",
+    "[13:49:10] [Course 3] Solving: Module 6 - Session 2 Self-check Quiz",
+    "[13:49:11] [Course 3] Solving: Module 6 Knowledge Assessment Quiz",
+    "[13:49:11] [Course 3] Solving: Module 7 - Session 1 Self-check Quiz",
+    "[13:49:12] [Course 3] Solving: Module 7 - Session 2 Self-check Quiz",
+    "[13:49:12] [Course 3] Solving: Module 7 - Session 3 Self-check Quiz",
+    "[13:49:13] [Course 3] Solving: Module 7 Knowledge Assessment Quiz",
+    "[13:49:13]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s..."
   ],
   "results": []
 }
