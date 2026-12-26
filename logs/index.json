@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-26T05:26:12.354Z",
+  "updatedAt": "2026-12-26T05:27:06.469Z",
   "accounts": [
     {
       "user": "motta_sec848_@gmail.com",
       "file": "motta_sec848__gmail_com.json",
       "fullName": "",
-      "status": "running",
-      "phase": "Course 4 (Course3) — Retry Final Assessment",
-      "progress": 85,
+      "status": "warning",
+      "phase": "Send to Telegram",
+      "progress": 100,
       "startedAt": "2026-12-26T04:42:42.279Z",
-      "endedAt": "",
-      "durationMs": 1418259,
-      "quizzesDone": 81,
-      "cacheHits": 950,
-      "aiCalls": 252,
+      "endedAt": "2026-12-26T05:27:06.467Z",
+      "durationMs": 2664188,
+      "quizzesDone": 117,
+      "cacheHits": 1561,
+      "aiCalls": 296,
       "certs": {
         "2": "LOCKED",
         "3": "OPEN",
-        "4": "ERROR"
+        "4": "LOCKED"
       },
       "courseDetails": {
         "2": {
@@ -59,20 +59,20 @@
         "4": {
           "courseId": "4",
           "tag": "Course3",
-          "status": "RUNNING",
+          "status": "LOCKED",
           "finalQuizName": "Final Assessment Quiz",
           "finalScore": 66,
           "finalMax": 70,
           "finalPercent": 94.3,
           "passPercent": 80,
           "retryRounds": 4,
-          "notesLeft": 0,
-          "quizzesLeft": 1,
-          "failReason": "",
+          "notesLeft": 94,
+          "quizzesLeft": 20,
+          "failReason": "Final score 66/70 (94.3%) — needs 80% • 94 note(s) incomplete • 20 quiz(zes) incomplete",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-26T05:06:20.543Z"
+          "updatedAt": "2026-12-26T05:27:03.990Z"
         }
       },
       "files": [
@@ -80,17 +80,17 @@
         "certificates/motta_sec848_Course2.png"
       ],
       "error": "",
-      "failReason": "Course 2: Final score 30/30 (100%) — needs 80% • no more attempts allowed • 121 note(s) incomplete • 11 quiz(zes) incomplete",
+      "failReason": "Course 2: Final score 30/30 (100%) — needs 80% • no more attempts allowed • 121 note(s) incomplete • 11 quiz(zes) incomplete | Course 4: Final score 66/70 (94.3%) — needs 80% • 94 note(s) incomplete • 20 quiz(zes) incomplete",
       "failedCourses": [
         "2",
         "4"
       ],
-      "stepCount": 8,
-      "warningCount": 2,
+      "stepCount": 10,
+      "warningCount": 3,
       "errorCount": 0,
       "runId": "51898153603",
       "runNumber": "34",
-      "updatedAt": "2026-12-26T05:26:12.354Z",
+      "updatedAt": "2026-12-26T05:27:06.469Z",
       "runsCount": 3
     },
     {
@@ -182,7 +182,7 @@
       "errorCount": 0,
       "runId": "51898153603",
       "runNumber": "34",
-      "updatedAt": "2026-12-26T05:26:12.351Z",
+      "updatedAt": "2026-12-26T05:26:57.351Z",
       "runsCount": 2
     },
     {
