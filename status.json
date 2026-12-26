@@ -5,7 +5,7 @@
   "runId": "51955963314",
   "runNumber": "40",
   "startedAt": "2026-12-26T13:43:28.578Z",
-  "updatedAt": "2026-12-26T13:48:46.444Z",
+  "updatedAt": "2026-12-26T13:49:35.301Z",
   "currentAccount": "motta_sec848_@gmail.com",
   "activeAccounts": [
     "motta_sec848_@gmail.com"
@@ -14,42 +14,42 @@
     "id": "startup",
     "name": "Set up & AI Preflight",
     "status": "success",
-    "startedAt": "2026-12-26T13:43:16.788Z",
-    "endedAt": "2026-12-26T13:43:18.796Z",
-    "durationMs": 2008,
+    "startedAt": "2026-12-26T13:43:28.578Z",
+    "endedAt": "2026-12-26T13:43:30.700Z",
+    "durationMs": 2122,
     "lines": [
       {
-        "ts": "13:43:16",
+        "ts": "13:43:28",
         "level": "info",
         "text": "Multi-API Turbo Bot v3.1-fast-nofreeze | Students: 1 | Parallel Accounts: x1 | Courses: 2,3,4"
       },
       {
-        "ts": "13:43:16",
+        "ts": "13:43:28",
         "level": "info",
         "text": "Per-Account Concurrency: 8 notes / 3 quizzes | MaxCertRetries: 4"
       },
       {
-        "ts": "13:43:16",
+        "ts": "13:43:28",
         "level": "info",
         "text": "AI Config -> Gemini: 1 | Groq: 3 | Cerebras: 0 | OpenRouter: 0 | Ollama: ON (qwen2.5:1.5b)"
       },
       {
-        "ts": "13:43:16",
+        "ts": "13:43:28",
         "level": "info",
         "text": "Telegram Notifier: ON"
       },
       {
-        "ts": "13:43:16",
+        "ts": "13:43:28",
         "level": "ok",
         "text": "Ollama online at http://127.0.0.1:11434 | Models: qwen2.5:1.5b"
       },
       {
-        "ts": "13:43:18",
+        "ts": "13:43:30",
         "level": "ok",
         "text": "AI Preflight OK via Ollama(qwen2.5:1.5b)!"
       },
       {
-        "ts": "13:43:18",
+        "ts": "13:43:30",
         "level": "info",
         "text": "Loaded 1666 cached answers."
       }
@@ -57,21 +57,22 @@
   },
   "accounts": [
     {
-      "user": "motta_sec817_@gmail.com",
-      "file": "motta_sec817__gmail_com.json",
+      "user": "motta_sec848_@gmail.com",
+      "file": "motta_sec848__gmail_com.json",
       "fullName": "",
-      "status": "running",
-      "phase": "Course 3 (Course2) — Certificate (PDF + PNG)",
-      "progress": 67,
+      "status": "success",
+      "phase": "Send to Telegram",
+      "progress": 100,
       "startedAt": "2026-12-26T13:43:32.954Z",
       "endedAt": "",
-      "durationMs": 313485,
+      "durationMs": 362340,
       "quizzesDone": 5,
       "cacheHits": 106,
       "aiCalls": 7,
       "certs": {
         "2": "OPEN",
-        "3": "OPEN"
+        "3": "OPEN",
+        "4": "OPEN"
       },
       "courseDetails": {
         "2": {
@@ -83,7 +84,7 @@
           "finalMax": 70,
           "finalPercent": 80,
           "passPercent": 80,
-          "retryRounds": 1,
+          "retryRounds": 0,
           "notesLeft": 0,
           "quizzesLeft": 0,
           "failReason": "",
@@ -109,6 +110,24 @@
           "pdf": "certificates/motta_sec848_Course2.pdf",
           "png": "certificates/motta_sec848_Course2.png",
           "updatedAt": "2026-12-26T13:48:46.439Z"
+        },
+        "4": {
+          "courseId": "4",
+          "tag": "Course3",
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 60,
+          "finalMax": 70,
+          "finalPercent": 85.7,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec848_Course3.pdf",
+          "png": "certificates/motta_sec848_Course3.png",
+          "updatedAt": "2026-12-26T13:49:35.288Z"
         }
       },
       "files": [
@@ -122,11 +141,11 @@
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 5,
+      "stepCount": 9,
       "warningCount": 3,
       "errorCount": 0,
-      "runId": "51955993349",
-      "runNumber": "41"
+      "runId": "51955963314",
+      "runNumber": "40"
     }
   ],
   "logs": [
@@ -234,7 +253,41 @@
     "[13:48:15] [Course 3] Pass 2: 133 notes | 0 quizzes | Cert: OPEN",
     "[13:48:41] [Course 3] Pass 3: 0 notes | 0 quizzes | Cert: OPEN",
     "[13:48:44]   [CERT PDF SAVED] certificates/motta_sec848_Course2.pdf (5801.7 KB)",
-    "[13:48:46]   [CERT IMAGE SAVED] certificates/motta_sec848_Course2.png (1114.6 KB)"
+    "[13:48:46]   [CERT IMAGE SAVED] certificates/motta_sec848_Course2.png (1114.6 KB)",
+    "[13:48:51] [Course 4] Pass 1: 94 notes | 26 quizzes | Cert: OPEN",
+    "[13:49:07] [Course 4] Solving: M1-Session1 Self Check 1 Quiz",
+    "[13:49:07] [Course 4] Solving: M1 Session 2 Self Check 1 Quiz",
+    "[13:49:07] [Course 4] Solving: M1-Session 3 Self Check 1 Quiz",
+    "[13:49:07] [Course 4] Solving: Module 1 Knowledge Assessment Question Quiz",
+    "[13:49:07] [Course 4] Solving: M2-Session 1 Self Check1 Quiz",
+    "[13:49:08] [Course 4] Solving: M2-Session 2 Self check 1 Quiz",
+    "[13:49:08] [Course 4] Solving: M2-Session 3 Self Check 1 Quiz",
+    "[13:49:08] [Course 4] Solving: Module 2 Knowledge Assesment Quiz",
+    "[13:49:08] [Course 4] Solving: M3-Session 1 Self Check 1 Quiz",
+    "[13:49:08] [Course 4] Solving: M3-Session 2 Self Check 1 Quiz",
+    "[13:49:09] [Course 4] Solving: M3-Session 3 Self Check 1 Quiz",
+    "[13:49:09] [Course 4] Solving: M3-Session 4 Self Check 1 Quiz",
+    "[13:49:09] [Course 4] Solving: M3-Session 5 Self Check 1 Quiz",
+    "[13:49:10] [Course 4] Solving: M3-Session 6 Self Check 1 Quiz",
+    "[13:49:10] [Course 4] Solving: M3-Session 7 Self Check 1 Quiz",
+    "[13:49:10] [Course 4] Solving: Module 3 Knowldge Assesment Quiz",
+    "[13:49:10] [Course 4] Solving: M4-Session 1 Self check Quiz",
+    "[13:49:10] [Course 4] Solving: M4-Session 2 Self check 1 Quiz",
+    "[13:49:11] [Course 4] Solving: M4-Session 3 Self check 1 Quiz",
+    "[13:49:11] [Course 4] Solving: Module 4 Knowledge Assessment Questions Quiz",
+    "[13:49:11] [Course 4] Solving: M5-Session 1 Self Check 1 Quiz",
+    "[13:49:11] [Course 4] Solving: M5-Session 2 Self Check 1 Quiz",
+    "[13:49:11] [Course 4] Solving: M5-Session 3 Self Check 1 Quiz",
+    "[13:49:11] [Course 4] Solving: M5-Session 4 Self Check 1 Quiz",
+    "[13:49:12] [Course 4] Solving: Module 5 Knowledge Assessment Quiz",
+    "[13:49:12] [Course 4] Solving Final: Final Assessment Quiz",
+    "[13:49:14] [Course 4] Pass 2: 94 notes | 0 quizzes | Cert: OPEN",
+    "[13:49:30] [Course 4] Pass 3: 0 notes | 0 quizzes | Cert: OPEN",
+    "[13:49:33]   [CERT PDF SAVED] certificates/motta_sec848_Course3.pdf (5802.1 KB)",
+    "[13:49:35]   [CERT IMAGE SAVED] certificates/motta_sec848_Course3.png (1117.5 KB)",
+    "[13:49:35] <<< Done motta_sec848_@gmail.com in 6m 2s | Quizzes: 5 | CacheHits: 106 | AI Calls: 7",
+    "[13:49:35] Certificates: Course 2=OPEN | Course 3=OPEN | Course 4=OPEN",
+    "[13:49:35] Saved files: certificates/motta_sec848_Course2.pdf, certificates/motta_sec848_Course2.png, certificates/motta_sec848_Course3.pdf, certificates/motta_sec848_Course3.png, certificates/motta_sec848_Course1.pdf, certificates/motta_sec848_Course1.png"
   ],
   "results": []
 }
