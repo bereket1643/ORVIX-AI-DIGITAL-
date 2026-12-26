@@ -5,11 +5,9 @@
   "runId": "51993970894",
   "runNumber": "43",
   "startedAt": "2026-12-26T19:03:33.020Z",
-  "updatedAt": "2026-12-26T19:10:51.161Z",
-  "currentAccount": "motta_sec689_@gmail.com",
-  "activeAccounts": [
-    "motta_sec689_@gmail.com"
-  ],
+  "updatedAt": "2026-12-26T19:10:54.779Z",
+  "currentAccount": "",
+  "activeAccounts": [],
   "startup": {
     "id": "startup",
     "name": "Set up & AI Preflight",
@@ -60,12 +58,12 @@
       "user": "motta_sec689_@gmail.com",
       "file": "motta_sec689__gmail_com.json",
       "fullName": "",
-      "status": "running",
-      "phase": "Course 4 (Course3) — Certificate (PDF + PNG)",
-      "progress": 94,
+      "status": "success",
+      "phase": "Send to Telegram",
+      "progress": 100,
       "startedAt": "2026-12-26T19:03:37.711Z",
-      "endedAt": "",
-      "durationMs": 433443,
+      "endedAt": "2026-12-26T19:10:54.774Z",
+      "durationMs": 437063,
       "quizzesDone": 6,
       "cacheHits": 99,
       "aiCalls": 2,
@@ -141,8 +139,8 @@
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 7,
-      "warningCount": 18,
+      "stepCount": 9,
+      "warningCount": 19,
       "errorCount": 0,
       "runId": "51993970894",
       "runNumber": "43"
@@ -299,7 +297,92 @@
     "[19:10:31]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
     "[19:10:44]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
     "[19:10:49]   [CERT PDF SAVED] certificates/motta_sec689_Course3.pdf (5802.3 KB)",
-    "[19:10:51]   [CERT IMAGE SAVED] certificates/motta_sec689_Course3.png (1116.6 KB)"
+    "[19:10:51]   [CERT IMAGE SAVED] certificates/motta_sec689_Course3.png (1116.6 KB)",
+    "[19:10:51] <<< Done motta_sec689_@gmail.com in 7m 13s | Quizzes: 6 | CacheHits: 99 | AI Calls: 2",
+    "[19:10:51] Certificates: Course 2=OPEN | Course 3=OPEN | Course 4=OPEN",
+    "[19:10:51] Saved files: certificates/motta_sec689_Course2.pdf, certificates/motta_sec689_Course2.png, certificates/motta_sec689_Course3.pdf, certificates/motta_sec689_Course3.png, certificates/motta_sec689_Course1.pdf, certificates/motta_sec689_Course1.png",
+    "[19:10:54]   [TELEGRAM WARN] motta_sec689_@gmail.com: fetch failed (ETIMEDOUT)"
   ],
-  "results": []
+  "results": [
+    {
+      "user": "motta_sec689_@gmail.com",
+      "fullName": "",
+      "quizzesDone": 6,
+      "cacheHits": 99,
+      "aiCalls": 2,
+      "certs": {
+        "2": "OPEN",
+        "3": "OPEN",
+        "4": "OPEN"
+      },
+      "courseDetails": {
+        "2": {
+          "courseId": "2",
+          "tag": "Course1",
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 56,
+          "finalMax": 70,
+          "finalPercent": 80,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec689_Course1.pdf",
+          "png": "certificates/motta_sec689_Course1.png",
+          "updatedAt": "2026-12-26T19:07:23.434Z"
+        },
+        "3": {
+          "courseId": "3",
+          "tag": "Course2",
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 54,
+          "finalMax": 70,
+          "finalPercent": 77.1,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec689_Course2.pdf",
+          "png": "certificates/motta_sec689_Course2.png",
+          "updatedAt": "2026-12-26T19:09:11.809Z"
+        },
+        "4": {
+          "courseId": "4",
+          "tag": "Course3",
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 62,
+          "finalMax": 70,
+          "finalPercent": 88.6,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec689_Course3.pdf",
+          "png": "certificates/motta_sec689_Course3.png",
+          "updatedAt": "2026-12-26T19:10:51.154Z"
+        }
+      },
+      "files": [
+        "certificates/motta_sec689_Course2.pdf",
+        "certificates/motta_sec689_Course2.png",
+        "certificates/motta_sec689_Course3.pdf",
+        "certificates/motta_sec689_Course3.png",
+        "certificates/motta_sec689_Course1.pdf",
+        "certificates/motta_sec689_Course1.png"
+      ],
+      "durationMs": 437063,
+      "file": "motta_sec689__gmail_com.json",
+      "failReason": "",
+      "error": ""
+    }
+  ]
 }
