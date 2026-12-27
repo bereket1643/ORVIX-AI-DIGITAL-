@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T19:08:00.829Z",
+  "updatedAt": "2026-12-27T19:08:45.829Z",
   "accounts": [
     {
       "user": "motta_sec770_@gmail.com",
@@ -59,7 +59,7 @@
           "courseId": "4",
           "tag": "Course3",
           "status": "RUNNING",
-          "finalQuizName": "M1-Session1 Self Check 1 Quiz",
+          "finalQuizName": "M1-Session 3 Self Check 1 Quiz",
           "finalScore": 10,
           "finalMax": 10,
           "finalPercent": 100,
@@ -88,7 +88,7 @@
       "errorCount": 0,
       "runId": "52154028591",
       "runNumber": "50",
-      "updatedAt": "2026-12-27T19:08:00.829Z",
+      "updatedAt": "2026-12-27T19:08:45.829Z",
       "runsCount": 1
     },
     {
@@ -149,10 +149,10 @@
           "courseId": "4",
           "tag": "Course3",
           "status": "RUNNING",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
+          "finalQuizName": "M1-Session 3 Self Check 1 Quiz",
+          "finalScore": 10,
+          "finalMax": 10,
+          "finalPercent": 100,
           "passPercent": 80,
           "retryRounds": 1,
           "notesLeft": 0,
@@ -178,7 +178,7 @@
       "errorCount": 0,
       "runId": "52154028591",
       "runNumber": "50",
-      "updatedAt": "2026-12-27T19:08:00.828Z",
+      "updatedAt": "2026-12-27T19:08:45.828Z",
       "runsCount": 1
     },
     {
