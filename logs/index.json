@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T19:23:00.854Z",
+  "updatedAt": "2026-12-27T19:23:45.855Z",
   "accounts": [
     {
       "user": "motta_sec770_@gmail.com",
@@ -64,7 +64,7 @@
           "finalMax": 70,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 3,
+          "retryRounds": 4,
           "notesLeft": 0,
           "quizzesLeft": 2,
           "failReason": "",
@@ -88,7 +88,7 @@
       "errorCount": 0,
       "runId": "52154028591",
       "runNumber": "50",
-      "updatedAt": "2026-12-27T19:23:00.854Z",
+      "updatedAt": "2026-12-27T19:23:45.855Z",
       "runsCount": 1
     },
     {
@@ -149,9 +149,9 @@
           "courseId": "4",
           "tag": "Course3",
           "status": "RUNNING",
-          "finalQuizName": "Module 3 Knowldge Assesment Quiz",
-          "finalScore": 30,
-          "finalMax": 30,
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 70,
+          "finalMax": 70,
           "finalPercent": 100,
           "passPercent": 80,
           "retryRounds": 3,
@@ -178,7 +178,7 @@
       "errorCount": 0,
       "runId": "52154028591",
       "runNumber": "50",
-      "updatedAt": "2026-12-27T19:23:00.853Z",
+      "updatedAt": "2026-12-27T19:23:45.853Z",
       "runsCount": 1
     },
     {
