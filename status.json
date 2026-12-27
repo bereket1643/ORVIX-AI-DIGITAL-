@@ -5,7 +5,7 @@
   "runId": "52145996636",
   "runNumber": "48",
   "startedAt": "2026-12-27T17:36:38.738Z",
-  "updatedAt": "2026-12-27T17:38:58.604Z",
+  "updatedAt": "2026-12-27T17:39:43.605Z",
   "currentAccount": "motta_sec923_@gmail.com",
   "activeAccounts": [
     "motta_sec923_@gmail.com",
@@ -15,43 +15,43 @@
   "startup": {
     "id": "startup",
     "name": "Set up & AI Preflight",
-    "status": "warning",
-    "startedAt": "2026-12-27T17:33:24.516Z",
-    "endedAt": "2026-12-27T17:33:24.543Z",
-    "durationMs": 27,
+    "status": "success",
+    "startedAt": "2026-12-27T17:36:38.738Z",
+    "endedAt": "2026-12-27T17:36:41.228Z",
+    "durationMs": 2490,
     "lines": [
       {
-        "ts": "17:33:24",
+        "ts": "17:36:38",
         "level": "info",
         "text": "Multi-API Turbo Bot v3.1-fast-nofreeze | Students: 3 | Parallel Accounts: x3 | Courses: 2,3,4"
       },
       {
-        "ts": "17:33:24",
+        "ts": "17:36:38",
         "level": "info",
         "text": "Per-Account Concurrency: 5 notes / 2 quizzes | MaxCertRetries: 4"
       },
       {
-        "ts": "17:33:24",
+        "ts": "17:36:38",
         "level": "info",
         "text": "AI Config -> Gemini: 0 | Groq: 0 | Cerebras: 0 | OpenRouter: 0 | Ollama: ON (qwen2.5:1.5b)"
       },
       {
-        "ts": "17:33:24",
+        "ts": "17:36:38",
         "level": "info",
         "text": "Telegram Notifier: ON"
       },
       {
-        "ts": "17:33:24",
+        "ts": "17:36:38",
         "level": "ok",
         "text": "Ollama online at http://127.0.0.1:11434 | Models: qwen2.5:1.5b"
       },
       {
-        "ts": "17:33:24",
-        "level": "warn",
-        "text": "[AI PREFLIGHT WARN] Ollama HTTP 404"
+        "ts": "17:36:41",
+        "level": "ok",
+        "text": "AI Preflight OK via Ollama(qwen2.5:1.5b)!"
       },
       {
-        "ts": "17:33:24",
+        "ts": "17:36:41",
         "level": "info",
         "text": "Loaded 1718 cached answers."
       }
@@ -67,9 +67,9 @@
       "progress": 30,
       "startedAt": "2026-12-27T17:36:43.587Z",
       "endedAt": "",
-      "durationMs": 135009,
-      "quizzesDone": 1,
-      "cacheHits": 30,
+      "durationMs": 180010,
+      "quizzesDone": 3,
+      "cacheHits": 50,
       "aiCalls": 0,
       "certs": {},
       "courseDetails": {
@@ -83,7 +83,7 @@
           "finalPercent": null,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 121,
+          "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
@@ -116,10 +116,10 @@
       "progress": 30,
       "startedAt": "2026-12-27T17:36:43.619Z",
       "endedAt": "",
-      "durationMs": 134980,
-      "quizzesDone": 2,
-      "cacheHits": 20,
-      "aiCalls": 0,
+      "durationMs": 179980,
+      "quizzesDone": 4,
+      "cacheHits": 60,
+      "aiCalls": 1,
       "certs": {},
       "courseDetails": {
         "2": {
@@ -153,8 +153,8 @@
       "stepCount": 2,
       "warningCount": 1,
       "errorCount": 0,
-      "runId": "52145550373",
-      "runNumber": "47"
+      "runId": "52145996636",
+      "runNumber": "48"
     },
     {
       "user": "motta_sec870_@gmail.com",
@@ -163,11 +163,11 @@
       "status": "running",
       "phase": "Course 2 (Course1) • Solving 1 quiz(zes)",
       "progress": 30,
-      "startedAt": "2026-12-27T17:33:26.614Z",
+      "startedAt": "2026-12-27T17:36:43.621Z",
       "endedAt": "",
-      "durationMs": 134979,
-      "quizzesDone": 2,
-      "cacheHits": 40,
+      "durationMs": 179980,
+      "quizzesDone": 4,
+      "cacheHits": 60,
       "aiCalls": 0,
       "certs": {},
       "courseDetails": {
@@ -187,7 +187,7 @@
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-27T17:33:31.107Z"
+          "updatedAt": "2026-12-27T17:36:47.360Z"
         }
       },
       "files": [
@@ -199,11 +199,11 @@
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 3,
-      "warningCount": 4,
+      "stepCount": 2,
+      "warningCount": 1,
       "errorCount": 0,
-      "runId": "52145550373",
-      "runNumber": "47"
+      "runId": "52145996636",
+      "runNumber": "48"
     }
   ],
   "logs": [
@@ -326,7 +326,37 @@
     "[17:38:55] [motta_sec870_]   [SELF-HEAL] Module 6 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
     "[17:38:55] [motta_sec810_]   [Module 5: Knowledge Assessment Quiz] Page 11...",
     "[17:38:58] [motta_sec870_] [Course 2] Pass 3: 0 notes | 1 quizzes | Cert: LOCKED",
-    "[17:38:58] [motta_sec870_] [Course 2] Solving: M7 Session 1 Self-check Quiz"
+    "[17:38:58] [motta_sec870_] [Course 2] Solving: M7 Session 1 Self-check Quiz",
+    "[17:39:04] [motta_sec923_]   [M7 Session 1 Self-check Quiz] Page 11...",
+    "[17:39:06] [motta_sec923_]   [SCORE] M7 Session 1 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[17:39:06] [motta_sec923_]   [SELF-HEAL] M7 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[17:39:09] [motta_sec810_]   [Module 5: Knowledge Assessment Quiz] Page 21...",
+    "[17:39:09] [motta_sec923_] [Course 2] Pass 3: 0 notes | 1 quizzes | Cert: LOCKED",
+    "[17:39:09] [motta_sec923_] [Course 2] Solving: M7 Session 2 Self-Check Quiz",
+    "[17:39:13] [motta_sec870_]   [M7 Session 1 Self-check Quiz] Page 11...",
+    "[17:39:15] [motta_sec870_]   [SCORE] M7 Session 1 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[17:39:15] [motta_sec870_]   [SELF-HEAL] M7 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[17:39:18] [motta_sec870_] [Course 2] Pass 4: 0 notes | 1 quizzes | Cert: LOCKED",
+    "[17:39:18] [motta_sec870_] [Course 2] Solving: M7 Session 2 Self-Check Quiz",
+    "[17:39:21] [motta_sec810_]   [Module 5: Knowledge Assessment Quiz] Page 31...",
+    "[17:39:23] [motta_sec810_]   [SCORE] Module 5: Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
+    "[17:39:23] [motta_sec810_]   [SELF-HEAL] Module 5: Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[17:39:24] [motta_sec923_]   [M7 Session 2 Self-Check Quiz] Page 11...",
+    "[17:39:27] [motta_sec810_] [Course 2] Pass 4: 0 notes | 1 quizzes | Cert: LOCKED",
+    "[17:39:27] [motta_sec810_] [Course 2] Solving: M6 Session 1 Self Check Quiz",
+    "[17:39:27] [motta_sec923_]   [SCORE] M7 Session 2 Self-Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[17:39:27] [motta_sec923_]   [SELF-HEAL] M7 Session 2 Self-Check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[17:39:30] [motta_sec923_] [Course 2] Pass 4: 0 notes | 1 quizzes | Cert: LOCKED",
+    "[17:39:30] [motta_sec923_] [Course 2] Solving: Module 7 Knowledge Assessment Quiz",
+    "[17:39:32] [motta_sec870_]   [M7 Session 2 Self-Check Quiz] Page 11...",
+    "[17:39:34] [motta_sec870_]   [SCORE] M7 Session 2 Self-Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[17:39:34] [motta_sec870_]   [SELF-HEAL] M7 Session 2 Self-Check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[17:39:37] [motta_sec870_] [Course 2] Pass 5: 0 notes | 1 quizzes | Cert: LOCKED",
+    "[17:39:37] [motta_sec870_] [Course 2] Solving: Module 7 Knowledge Assessment Quiz",
+    "[17:39:40] [motta_sec810_]   [M6 Session 1 Self Check Quiz] Page 11...",
+    "[17:39:43] [motta_sec810_]   [SCORE] M6 Session 1 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[17:39:43] [motta_sec810_]   [SELF-HEAL] M6 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared",
+    "[17:39:43] [motta_sec923_]   [Module 7 Knowledge Assessment Quiz] Page 11..."
   ],
   "results": []
 }

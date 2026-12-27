@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T17:38:58.601Z",
+  "updatedAt": "2026-12-27T17:39:43.602Z",
   "accounts": [
     {
       "user": "motta_sec870_@gmail.com",
@@ -8,11 +8,11 @@
       "status": "running",
       "phase": "Course 2 (Course1) • Solving 1 quiz(zes)",
       "progress": 30,
-      "startedAt": "2026-12-27T17:33:26.614Z",
+      "startedAt": "2026-12-27T17:36:43.621Z",
       "endedAt": "",
-      "durationMs": 134981,
-      "quizzesDone": 2,
-      "cacheHits": 40,
+      "durationMs": 179981,
+      "quizzesDone": 4,
+      "cacheHits": 60,
       "aiCalls": 0,
       "certs": {
         "2": "LOCKED",
@@ -36,7 +36,7 @@
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-27T17:33:31.107Z"
+          "updatedAt": "2026-12-27T17:36:47.360Z"
         },
         "3": {
           "courseId": "3",
@@ -86,12 +86,12 @@
       "failedCourses": [
         "2"
       ],
-      "stepCount": 3,
-      "warningCount": 4,
+      "stepCount": 2,
+      "warningCount": 1,
       "errorCount": 0,
       "runId": "52145996636",
       "runNumber": "48",
-      "updatedAt": "2026-12-27T17:38:58.601Z",
+      "updatedAt": "2026-12-27T17:39:43.602Z",
       "runsCount": 4
     },
     {
@@ -103,10 +103,10 @@
       "progress": 30,
       "startedAt": "2026-12-27T17:36:43.619Z",
       "endedAt": "",
-      "durationMs": 134981,
-      "quizzesDone": 2,
-      "cacheHits": 20,
-      "aiCalls": 0,
+      "durationMs": 179981,
+      "quizzesDone": 4,
+      "cacheHits": 60,
+      "aiCalls": 1,
       "certs": {
         "2": "LOCKED",
         "3": "OPEN",
@@ -129,7 +129,7 @@
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-27T17:33:30.934Z"
+          "updatedAt": "2026-12-27T17:36:47.403Z"
         },
         "3": {
           "courseId": "3",
@@ -184,7 +184,7 @@
       "errorCount": 0,
       "runId": "52145996636",
       "runNumber": "48",
-      "updatedAt": "2026-12-27T17:38:58.599Z",
+      "updatedAt": "2026-12-27T17:39:43.600Z",
       "runsCount": 4
     },
     {
@@ -196,9 +196,9 @@
       "progress": 30,
       "startedAt": "2026-12-27T17:36:43.587Z",
       "endedAt": "",
-      "durationMs": 135011,
-      "quizzesDone": 1,
-      "cacheHits": 30,
+      "durationMs": 180012,
+      "quizzesDone": 3,
+      "cacheHits": 50,
       "aiCalls": 0,
       "certs": {
         "2": "LOCKED",
@@ -216,13 +216,13 @@
           "finalPercent": null,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 121,
+          "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-27T17:33:31.345Z"
+          "updatedAt": "2026-12-27T17:36:59.282Z"
         },
         "3": {
           "courseId": "3",
@@ -272,12 +272,12 @@
       "failedCourses": [
         "2"
       ],
-      "stepCount": 3,
-      "warningCount": 4,
+      "stepCount": 2,
+      "warningCount": 1,
       "errorCount": 0,
       "runId": "52145996636",
       "runNumber": "48",
-      "updatedAt": "2026-12-27T17:38:58.597Z",
+      "updatedAt": "2026-12-27T17:39:43.598Z",
       "runsCount": 4
     },
     {
