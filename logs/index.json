@@ -15,7 +15,7 @@
       "cacheHits": 170,
       "aiCalls": 5,
       "certs": {
-        "2": "OPEN",
+        "2": "LOCKED",
         "3": "OPEN",
         "4": "OPEN"
       },
@@ -34,9 +34,9 @@
           "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
-          "pdf": "certificates/motta_sec870_Course1.pdf",
-          "png": "certificates/motta_sec870_Course1.png",
-          "updatedAt": "2026-12-27T17:41:57.967Z"
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-27T17:33:31.107Z"
         },
         "3": {
           "courseId": "3",
@@ -79,15 +79,15 @@
         "certificates/motta_sec870_Course2.pdf",
         "certificates/motta_sec870_Course2.png",
         "certificates/motta_sec870_Course3.pdf",
-        "certificates/motta_sec870_Course3.png",
-        "certificates/motta_sec870_Course1.pdf",
-        "certificates/motta_sec870_Course1.png"
+        "certificates/motta_sec870_Course3.png"
       ],
       "error": "",
       "failReason": "",
-      "failedCourses": [],
-      "stepCount": 5,
-      "warningCount": 2,
+      "failedCourses": [
+        "2"
+      ],
+      "stepCount": 3,
+      "warningCount": 4,
       "errorCount": 0,
       "runId": "52145996636",
       "runNumber": "48",
@@ -180,7 +180,7 @@
         "2"
       ],
       "stepCount": 3,
-      "warningCount": 2,
+      "warningCount": 6,
       "errorCount": 0,
       "runId": "52145996636",
       "runNumber": "48",
