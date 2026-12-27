@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T16:05:07.177Z",
+  "updatedAt": "2026-12-27T16:06:37.177Z",
   "accounts": [
     {
       "user": "motta_sec870_@gmail.com",
@@ -11,8 +11,8 @@
       "startedAt": "2026-12-27T15:47:52.171Z",
       "endedAt": "",
       "durationMs": 872591,
-      "quizzesDone": 45,
-      "cacheHits": 726,
+      "quizzesDone": 52,
+      "cacheHits": 821,
       "aiCalls": 9,
       "certs": {
         "2": "LOCKED"
@@ -40,14 +40,14 @@
           "courseId": "3",
           "tag": "Course2",
           "status": "RUNNING",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 68,
+          "finalMax": 70,
+          "finalPercent": 97.1,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 133,
-          "quizzesLeft": 4,
+          "notesLeft": 0,
+          "quizzesLeft": 3,
           "failReason": "",
           "lastError": "",
           "pdf": "",
@@ -66,7 +66,7 @@
       "errorCount": 0,
       "runId": "52132485489",
       "runNumber": "45",
-      "updatedAt": "2026-12-27T16:05:07.177Z",
+      "updatedAt": "2026-12-27T16:06:37.177Z",
       "runsCount": 1
     },
     {
@@ -127,9 +127,9 @@
           "courseId": "4",
           "tag": "Course3",
           "status": "RUNNING",
-          "finalQuizName": "M1 Session 2 Self Check 1 Quiz",
-          "finalScore": 10,
-          "finalMax": 10,
+          "finalQuizName": "Module 2 Knowledge Assesment Quiz",
+          "finalScore": 30,
+          "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
           "retryRounds": 1,
@@ -156,7 +156,7 @@
       "errorCount": 0,
       "runId": "52132485489",
       "runNumber": "45",
-      "updatedAt": "2026-12-27T16:05:07.176Z",
+      "updatedAt": "2026-12-27T16:06:37.176Z",
       "runsCount": 1
     },
     {
@@ -164,14 +164,14 @@
       "file": "motta_sec923__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 3 (Course2) • Solving 6 quiz(zes)",
-      "progress": 39,
+      "phase": "Course 3 (Course2) • Solving 3 quiz(zes)",
+      "progress": 57,
       "startedAt": "2026-12-27T15:47:52.166Z",
       "endedAt": "",
       "durationMs": 971114,
-      "quizzesDone": 43,
-      "cacheHits": 629,
-      "aiCalls": 5,
+      "quizzesDone": 49,
+      "cacheHits": 787,
+      "aiCalls": 7,
       "certs": {
         "2": "LOCKED"
       },
@@ -205,7 +205,7 @@
           "passPercent": 80,
           "retryRounds": 0,
           "notesLeft": 133,
-          "quizzesLeft": 6,
+          "quizzesLeft": 4,
           "failReason": "",
           "lastError": "",
           "pdf": "",
@@ -224,7 +224,7 @@
       "errorCount": 0,
       "runId": "52132485489",
       "runNumber": "45",
-      "updatedAt": "2026-12-27T16:05:07.174Z",
+      "updatedAt": "2026-12-27T16:06:37.175Z",
       "runsCount": 1
     },
     {
