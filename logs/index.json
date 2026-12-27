@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T17:15:18.393Z",
+  "updatedAt": "2026-12-27T17:16:03.394Z",
   "accounts": [
     {
       "user": "motta_sec870_@gmail.com",
@@ -10,7 +10,7 @@
       "progress": 30,
       "startedAt": "2026-12-27T16:59:33.378Z",
       "endedAt": "",
-      "durationMs": 945016,
+      "durationMs": 990017,
       "quizzesDone": 6,
       "cacheHits": 99,
       "aiCalls": 0,
@@ -24,7 +24,7 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "Module 3 Knowledge Assessment Quiz",
+          "finalQuizName": "Module 1 Knowledge Assessment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
@@ -86,11 +86,11 @@
         "4"
       ],
       "stepCount": 3,
-      "warningCount": 3,
+      "warningCount": 4,
       "errorCount": 0,
       "runId": "52141308556",
       "runNumber": "46",
-      "updatedAt": "2026-12-27T17:15:18.393Z",
+      "updatedAt": "2026-12-27T17:16:03.394Z",
       "runsCount": 2
     },
     {
@@ -102,7 +102,7 @@
       "progress": 30,
       "startedAt": "2026-12-27T16:59:33.376Z",
       "endedAt": "",
-      "durationMs": 945016,
+      "durationMs": 990017,
       "quizzesDone": 7,
       "cacheHits": 108,
       "aiCalls": 2,
@@ -121,7 +121,7 @@
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 3,
+          "retryRounds": 4,
           "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
@@ -182,7 +182,7 @@
       "errorCount": 0,
       "runId": "52141308556",
       "runNumber": "46",
-      "updatedAt": "2026-12-27T17:15:18.391Z",
+      "updatedAt": "2026-12-27T17:16:03.392Z",
       "runsCount": 2
     },
     {
@@ -194,7 +194,7 @@
       "progress": 30,
       "startedAt": "2026-12-27T16:59:33.372Z",
       "endedAt": "",
-      "durationMs": 945018,
+      "durationMs": 990019,
       "quizzesDone": 6,
       "cacheHits": 77,
       "aiCalls": 2,
@@ -274,7 +274,7 @@
       "errorCount": 0,
       "runId": "52141308556",
       "runNumber": "46",
-      "updatedAt": "2026-12-27T17:15:18.389Z",
+      "updatedAt": "2026-12-27T17:16:03.390Z",
       "runsCount": 2
     },
     {
