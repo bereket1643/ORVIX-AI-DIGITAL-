@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T19:14:45.848Z",
+  "updatedAt": "2026-12-27T19:15:30.848Z",
   "accounts": [
     {
       "user": "motta_sec770_@gmail.com",
@@ -64,7 +64,7 @@
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 1,
+          "retryRounds": 2,
           "notesLeft": 0,
           "quizzesLeft": 2,
           "failReason": "",
@@ -88,7 +88,7 @@
       "errorCount": 0,
       "runId": "52154028591",
       "runNumber": "50",
-      "updatedAt": "2026-12-27T19:14:45.848Z",
+      "updatedAt": "2026-12-27T19:15:30.848Z",
       "runsCount": 1
     },
     {
@@ -154,7 +154,7 @@
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 1,
+          "retryRounds": 2,
           "notesLeft": 0,
           "quizzesLeft": 2,
           "failReason": "",
@@ -178,7 +178,7 @@
       "errorCount": 0,
       "runId": "52154028591",
       "runNumber": "50",
-      "updatedAt": "2026-12-27T19:14:45.847Z",
+      "updatedAt": "2026-12-27T19:15:30.846Z",
       "runsCount": 1
     },
     {
