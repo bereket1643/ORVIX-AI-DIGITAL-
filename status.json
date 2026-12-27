@@ -5,11 +5,10 @@
   "runId": "52154028591",
   "runNumber": "50",
   "startedAt": "2026-12-27T18:42:25.296Z",
-  "updatedAt": "2026-12-27T18:46:58.187Z",
+  "updatedAt": "2026-12-27T18:47:26.118Z",
   "currentAccount": "motta_sec649_@gmail.com",
   "activeAccounts": [
     "motta_sec649_@gmail.com",
-    "motta_sec853_@gmail.com",
     "motta_sec770_@gmail.com"
   ],
   "startup": {
@@ -77,7 +76,7 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "M1 Session 1 Self Check Quiz",
+          "finalQuizName": "M1 Session 2 Self Check Quiz",
           "finalScore": 10,
           "finalMax": 10,
           "finalPercent": 100,
@@ -106,12 +105,12 @@
       "user": "motta_sec853_@gmail.com",
       "file": "motta_sec853__gmail_com.json",
       "fullName": "",
-      "status": "running",
-      "phase": "Course 4 (Course3) — Certificate (PDF + PNG)",
-      "progress": 85,
+      "status": "success",
+      "phase": "Send to Telegram",
+      "progress": 100,
       "startedAt": "2026-12-27T18:42:28.185Z",
-      "endedAt": "",
-      "durationMs": 191695,
+      "endedAt": "2026-12-27T18:47:26.115Z",
+      "durationMs": 297930,
       "quizzesDone": 1,
       "cacheHits": 8,
       "aiCalls": 1,
@@ -169,11 +168,11 @@
           "retryRounds": 0,
           "notesLeft": 0,
           "quizzesLeft": 0,
-          "failReason": "",
+          "failReason": "The operation was aborted due to timeout",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-27T18:45:39.883Z"
+          "updatedAt": "2026-12-27T18:47:02.197Z"
         }
       },
       "files": [
@@ -183,8 +182,8 @@
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 7,
-      "warningCount": 6,
+      "stepCount": 9,
+      "warningCount": 7,
       "errorCount": 0,
       "runId": "52154028591",
       "runNumber": "50"
@@ -208,7 +207,7 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "M1 Session 3 Self Check Quiz",
+          "finalQuizName": "M1 Session 4 Self Check Quiz",
           "finalScore": 10,
           "finalMax": 10,
           "finalPercent": 100,
@@ -260,20 +259,6 @@
     }
   ],
   "logs": [
-    "[18:42:58] [motta_sec853_] [Course 2] Solving: M2 Session 1 Self-check Quiz",
-    "[18:42:58] [motta_sec853_] [Course 2] Solving: M2 Session 2 Self-check Quiz",
-    "[18:42:59] [motta_sec853_] [Course 2] Solving: M2 Session 3 Self-check Quiz",
-    "[18:42:59] [motta_sec853_] [Course 2] Solving: M2 Session 4 Self-check Quiz",
-    "[18:42:59] [motta_sec853_] [Course 2] Solving: M2 Session 5 Self-check Quiz",
-    "[18:42:59] [motta_sec853_] [Course 2] Solving: Module Two Knowledge Assesment Quiz",
-    "[18:42:59] [motta_sec853_] [Course 2] Solving: M3 Session 1 Self-check Quiz",
-    "[18:43:00] [motta_sec853_] [Course 2] Solving: M3 Session 2 Self-check Quiz",
-    "[18:43:00] [motta_sec853_] [Course 2] Solving: M3 Session 3 Self-check Quiz",
-    "[18:43:00] [motta_sec853_] [Course 2] Solving: Module 3 Knowledge Assessment Quiz",
-    "[18:43:00] [motta_sec853_] [Course 2] Solving: M5 Session 1 Self Check Quiz",
-    "[18:43:01] [motta_sec853_] [Course 2] Solving: M5 Session 2 Self Check Quiz",
-    "[18:43:01] [motta_sec853_] [Course 2] Solving: M5 Session 3 Self Checck Quiz",
-    "[18:43:02] [motta_sec853_] [Course 2] Solving: Module 5: Knowledge Assessment Quiz",
     "[18:43:02] [motta_sec853_] [Course 2] Solving: M7 Session 1 Self-check Quiz",
     "[18:43:02] [motta_sec853_] [Course 2] Solving: M7 Session 2 Self-Check Quiz",
     "[18:43:03] [motta_sec853_] [Course 2] Solving: Module 7 Knowledge Assessment Quiz",
@@ -459,7 +444,98 @@
     "[18:46:49] [motta_sec649_]   [LEARN] M1 Session 2 Self Check Quiz: +15 right, +0 verified, -0 wrong cleared",
     "[18:46:50] [motta_sec770_]   [SCORE] M1 Session 3 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
     "[18:46:50] [motta_sec770_]   [SELF-HEAL] M1 Session 3 Self Check Quiz: +14 right, +0 verified, -0 wrong cleared",
-    "[18:46:52] [motta_sec770_]   [LEARN] M1 Session 4 Self Check Quiz: +17 right, +0 verified, -0 wrong cleared"
+    "[18:46:52] [motta_sec770_]   [LEARN] M1 Session 4 Self Check Quiz: +17 right, +0 verified, -0 wrong cleared",
+    "[18:47:02] [motta_sec853_]   [CERT WARN] The operation was aborted due to timeout",
+    "[18:47:02] [motta_sec853_] <<< Done motta_sec853_@gmail.com in 4m 34s | Quizzes: 1 | CacheHits: 8 | AI Calls: 1",
+    "[18:47:02] [motta_sec853_] Certificates: Course 2=OPEN | Course 3=OPEN | Course 4=OPEN",
+    "[18:47:02] [motta_sec853_] Saved files: certificates/motta_sec853_Course1.pdf, certificates/motta_sec853_Course1.png",
+    "[18:47:02] [motta_sec649_]   [M1 Session 2 Self Check Quiz] Page 11...",
+    "[18:47:05] [motta_sec770_]   [M1 Session 4 Self Check Quiz] Page 11...",
+    "[18:47:10] [motta_sec649_]   [SCORE] M1 Session 2 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[18:47:10] [motta_sec649_]   [SELF-HEAL] M1 Session 2 Self Check Quiz: +15 right, +0 verified, -0 wrong cleared",
+    "[18:47:12] [motta_sec649_]   [LEARN] M1 Session 3 Self Check Quiz: +14 right, +0 verified, -0 wrong cleared",
+    "[18:47:14] [motta_sec770_]   [SCORE] M1 Session 4 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[18:47:14] [motta_sec770_]   [SELF-HEAL] M1 Session 4 Self Check Quiz: +17 right, +0 verified, -0 wrong cleared",
+    "[18:47:17] [motta_sec770_]   [LEARN] Module 1 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[18:47:24] [motta_sec649_]   [M1 Session 3 Self Check Quiz] Page 11...",
+    "[18:47:26] [motta_sec853_]   [TELEGRAM] Sent summary + 1 certificate(s) for motta_sec853_@gmail.com"
   ],
-  "results": []
+  "results": [
+    {
+      "user": "motta_sec853_@gmail.com",
+      "fullName": "",
+      "quizzesDone": 1,
+      "cacheHits": 8,
+      "aiCalls": 1,
+      "certs": {
+        "2": "OPEN",
+        "3": "OPEN",
+        "4": "OPEN"
+      },
+      "courseDetails": {
+        "2": {
+          "courseId": "2",
+          "tag": "Course1",
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 56,
+          "finalMax": 70,
+          "finalPercent": 80,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec853_Course1.pdf",
+          "png": "certificates/motta_sec853_Course1.png",
+          "updatedAt": "2026-12-27T18:44:11.913Z"
+        },
+        "3": {
+          "courseId": "3",
+          "tag": "Course2",
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 58,
+          "finalMax": 70,
+          "finalPercent": 82.9,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "The operation was aborted due to timeout",
+          "lastError": "",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-27T18:45:39.880Z"
+        },
+        "4": {
+          "courseId": "4",
+          "tag": "Course3",
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 64,
+          "finalMax": 70,
+          "finalPercent": 91.4,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "The operation was aborted due to timeout",
+          "lastError": "",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-27T18:47:02.197Z"
+        }
+      },
+      "files": [
+        "certificates/motta_sec853_Course1.pdf",
+        "certificates/motta_sec853_Course1.png"
+      ],
+      "durationMs": 297930,
+      "file": "motta_sec853__gmail_com.json",
+      "failReason": "",
+      "error": ""
+    }
+  ]
 }
