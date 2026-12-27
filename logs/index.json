@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T17:54:46.713Z",
+  "updatedAt": "2026-12-27T17:55:31.714Z",
   "accounts": [
     {
       "user": "motta_sec810_@gmail.com",
@@ -10,7 +10,7 @@
       "progress": 30,
       "startedAt": "2026-12-27T17:36:43.619Z",
       "endedAt": "",
-      "durationMs": 1083095,
+      "durationMs": 1128096,
       "quizzesDone": 6,
       "cacheHits": 80,
       "aiCalls": 1,
@@ -24,7 +24,7 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "Module 3 Knowledge Assessment Quiz",
+          "finalQuizName": "Module 6 Knowledge Assessment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
@@ -91,7 +91,7 @@
       "errorCount": 0,
       "runId": "52145996636",
       "runNumber": "48",
-      "updatedAt": "2026-12-27T17:54:46.713Z",
+      "updatedAt": "2026-12-27T17:55:31.714Z",
       "runsCount": 4
     },
     {
