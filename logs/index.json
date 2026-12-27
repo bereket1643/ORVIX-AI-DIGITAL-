@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-27T16:06:37.177Z",
+  "updatedAt": "2026-12-27T16:07:22.177Z",
   "accounts": [
     {
       "user": "motta_sec870_@gmail.com",
       "file": "motta_sec870__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 3 (Course2) • Solving 3 quiz(zes)",
+      "phase": "Course 3 (Course2) • Solving 2 quiz(zes)",
       "progress": 57,
       "startedAt": "2026-12-27T15:47:52.171Z",
       "endedAt": "",
       "durationMs": 872591,
-      "quizzesDone": 52,
-      "cacheHits": 821,
-      "aiCalls": 9,
+      "quizzesDone": 58,
+      "cacheHits": 900,
+      "aiCalls": 10,
       "certs": {
         "2": "LOCKED"
       },
@@ -47,7 +47,7 @@
           "passPercent": 80,
           "retryRounds": 0,
           "notesLeft": 0,
-          "quizzesLeft": 3,
+          "quizzesLeft": 2,
           "failReason": "",
           "lastError": "",
           "pdf": "",
@@ -66,7 +66,7 @@
       "errorCount": 0,
       "runId": "52132485489",
       "runNumber": "45",
-      "updatedAt": "2026-12-27T16:06:37.177Z",
+      "updatedAt": "2026-12-27T16:07:22.177Z",
       "runsCount": 1
     },
     {
@@ -156,7 +156,7 @@
       "errorCount": 0,
       "runId": "52132485489",
       "runNumber": "45",
-      "updatedAt": "2026-12-27T16:06:37.176Z",
+      "updatedAt": "2026-12-27T16:07:22.176Z",
       "runsCount": 1
     },
     {
@@ -164,7 +164,7 @@
       "file": "motta_sec923__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 3 (Course2) • Solving 3 quiz(zes)",
+      "phase": "Course 3 (Course2) • Solving Final Assessment",
       "progress": 57,
       "startedAt": "2026-12-27T15:47:52.166Z",
       "endedAt": "",
@@ -224,7 +224,7 @@
       "errorCount": 0,
       "runId": "52132485489",
       "runNumber": "45",
-      "updatedAt": "2026-12-27T16:06:37.175Z",
+      "updatedAt": "2026-12-27T16:07:22.175Z",
       "runsCount": 1
     },
     {
