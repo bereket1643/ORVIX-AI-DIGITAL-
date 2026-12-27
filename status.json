@@ -5,7 +5,7 @@
   "runId": "52147664349",
   "runNumber": "49",
   "startedAt": "2026-12-27T17:50:32.321Z",
-  "updatedAt": "2026-12-27T17:55:06.994Z",
+  "updatedAt": "2026-12-27T17:55:51.995Z",
   "currentAccount": "motta_sec810_@gmail.com",
   "activeAccounts": [
     "motta_sec810_@gmail.com"
@@ -21,12 +21,12 @@
       {
         "ts": "17:50:32",
         "level": "info",
-        "text": "Multi-API Turbo Bot v3.1-fast-nofreeze | Students: 3 | Parallel Accounts: x3 | Courses: 2,3,4"
+        "text": "Multi-API Turbo Bot v3.1-fast-nofreeze | Students: 1 | Parallel Accounts: x1 | Courses: 2,3,4"
       },
       {
         "ts": "17:50:32",
         "level": "info",
-        "text": "Per-Account Concurrency: 5 notes / 2 quizzes | MaxCertRetries: 4"
+        "text": "Per-Account Concurrency: 8 notes / 3 quizzes | MaxCertRetries: 4"
       },
       {
         "ts": "17:50:32",
@@ -51,21 +51,21 @@
       {
         "ts": "17:50:33",
         "level": "info",
-        "text": "Loaded 1718 cached answers."
+        "text": "Loaded 1720 cached answers."
       }
     ]
   },
   "accounts": [
     {
-      "user": "motta_sec923_@gmail.com",
-      "file": "motta_sec923__gmail_com.json",
+      "user": "motta_sec810_@gmail.com",
+      "file": "motta_sec810__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 2 (Course1) — Certificate (PDF + PNG)",
-      "progress": 30,
+      "phase": "Course 3 (Course2) • Solving 27 quiz(zes)",
+      "progress": 39,
       "startedAt": "2026-12-27T17:50:36.988Z",
       "endedAt": "",
-      "durationMs": 270002,
+      "durationMs": 288047,
       "quizzesDone": 5,
       "cacheHits": 112,
       "aiCalls": 3,
@@ -87,60 +87,42 @@
           "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
-          "pdf": "certificates/motta_sec923_Course1.pdf",
-          "png": "certificates/motta_sec923_Course1.png",
-          "updatedAt": "2026-12-27T17:41:02.109Z"
+          "pdf": "certificates/motta_sec810_Course1.pdf",
+          "png": "certificates/motta_sec810_Course1.png",
+          "updatedAt": "2026-12-27T17:55:25.035Z"
         },
         "3": {
           "courseId": "3",
           "tag": "Course2",
-          "status": "OPEN",
-          "finalQuizName": "Final Assessment Quiz",
-          "finalScore": 68,
-          "finalMax": 70,
-          "finalPercent": 97.1,
+          "status": "RUNNING",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 0,
-          "quizzesLeft": 0,
+          "notesLeft": 133,
+          "quizzesLeft": 28,
           "failReason": "",
           "lastError": "",
-          "pdf": "certificates/motta_sec923_Course2.pdf",
-          "png": "certificates/motta_sec923_Course2.png",
-          "updatedAt": "2026-12-27T17:43:11.048Z"
-        },
-        "4": {
-          "courseId": "4",
-          "tag": "Course3",
-          "status": "OPEN",
-          "finalQuizName": "Final Assessment Quiz",
-          "finalScore": 68,
-          "finalMax": 70,
-          "finalPercent": 97.1,
-          "passPercent": 80,
-          "retryRounds": 0,
-          "notesLeft": 0,
-          "quizzesLeft": 0,
-          "failReason": "",
-          "lastError": "",
-          "pdf": "certificates/motta_sec923_Course3.pdf",
-          "png": "certificates/motta_sec923_Course3.png",
-          "updatedAt": "2026-12-27T17:44:22.522Z"
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-27T17:55:25.043Z"
         }
       },
       "files": [
-        "certificates/motta_sec923_Course2.pdf",
-        "certificates/motta_sec923_Course2.png",
-        "certificates/motta_sec923_Course3.pdf",
-        "certificates/motta_sec923_Course3.png",
-        "certificates/motta_sec923_Course1.pdf",
-        "certificates/motta_sec923_Course1.png"
+        "certificates/motta_sec810_Course2.pdf",
+        "certificates/motta_sec810_Course2.png",
+        "certificates/motta_sec810_Course3.pdf",
+        "certificates/motta_sec810_Course3.png",
+        "certificates/motta_sec810_Course1.pdf",
+        "certificates/motta_sec810_Course1.png"
       ],
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 3,
-      "warningCount": 6,
+      "stepCount": 4,
+      "warningCount": 7,
       "errorCount": 0,
       "runId": "52147664349",
       "runNumber": "49"
@@ -219,7 +201,36 @@
     "[17:54:36]   [Final Assessment Quiz] Page 21...",
     "[17:54:47]   [Final Assessment Quiz] Page 31...",
     "[17:54:55]   [SCORE] Final Assessment Quiz: 56.0/70.0 (80.0%) | Pass: 80%",
-    "[17:54:58] [Course 2] Pass 6: 0 notes | 0 quizzes | Cert: OPEN"
+    "[17:54:58] [Course 2] Pass 6: 0 notes | 0 quizzes | Cert: OPEN",
+    "[17:55:23]   [CERT PDF SAVED] certificates/motta_sec810_Course1.pdf (5801.9 KB)",
+    "[17:55:25]   [CERT IMAGE SAVED] certificates/motta_sec810_Course1.png (1112.1 KB)",
+    "[17:55:27] [Course 3] Pass 1: 133 notes | 28 quizzes | Cert: OPEN",
+    "[17:55:47] [Course 3] Solving: Module1 Session 1 Self-check Quiz",
+    "[17:55:47] [Course 3] Solving: Module1 Session 2 Self-check Quiz",
+    "[17:55:47] [Course 3] Solving: Module One Session 3 Self check Quiz",
+    "[17:55:48] [Course 3] Solving: Module 1 Knowledge Assessment Quiz",
+    "[17:55:48] [Course 3] Solving: Module 2 - Session 1 Self-check Quiz",
+    "[17:55:48] [Course 3] Solving: Module2 - Session 2 Self-check Quiz",
+    "[17:55:48] [Course 3] Solving: Module 2 - Session 3 Self-check Quiz",
+    "[17:55:48] [Course 3] Solving: Module 2 Knowledge Assessment Quiz",
+    "[17:55:49] [Course 3] Solving: Module 3 -Session 1 Self-check Quiz",
+    "[17:55:49] [Course 3] Solving: Module 3 - Session 2 Self-check Quiz",
+    "[17:55:49]   [QUIZ BLOCKED] Module 2 Knowledge Assessment Quiz: No more attempts allowed.",
+    "[17:55:49] [Course 3] Solving: Module 3 - Session 3 Self-check Quiz",
+    "[17:55:49] [Course 3] Solving: Module 3 - Session 4 Self-check Quiz",
+    "[17:55:49] [Course 3] Solving: Module 3 Knowledge Assessment Quiz",
+    "[17:55:49] [Course 3] Solving: Module 4 - Session 1 Self-check Quiz",
+    "[17:55:49] [Course 3] Solving: Module 4 Knowledge Assessment Quiz",
+    "[17:55:50] [Course 3] Solving: Module 5 - Session 1 Self-check Quiz",
+    "[17:55:50] [Course 3] Solving: Module 5 - Session 2 Self-check Quiz",
+    "[17:55:50] [Course 3] Solving: Module 5 - Session 3 Self-check Quiz",
+    "[17:55:50] [Course 3] Solving: Module 5 - Session 4 Self-check Quiz",
+    "[17:55:50] [Course 3] Solving: Module 5 Knowledge Assessment Quiz",
+    "[17:55:51] [Course 3] Solving: Module 6 - Session 1 Self-check Quiz",
+    "[17:55:51] [Course 3] Solving: Module 6 - Session 2 Self-check Quiz",
+    "[17:55:51] [Course 3] Solving: Module 6 Knowledge Assessment Quiz",
+    "[17:55:51] [Course 3] Solving: Module 7 - Session 1 Self-check Quiz",
+    "[17:55:51] [Course 3] Solving: Module 7 - Session 2 Self-check Quiz"
   ],
   "results": []
 }
