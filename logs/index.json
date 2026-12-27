@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T18:02:45.395Z",
+  "updatedAt": "2026-12-27T18:03:30.395Z",
   "accounts": [
     {
       "user": "motta_sec810_@gmail.com",
@@ -10,7 +10,7 @@
       "progress": 30,
       "startedAt": "2026-12-27T17:33:26.591Z",
       "endedAt": "",
-      "durationMs": 1758804,
+      "durationMs": 1803804,
       "quizzesDone": 6,
       "cacheHits": 98,
       "aiCalls": 2,
@@ -29,10 +29,10 @@
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 2,
+          "retryRounds": 3,
           "notesLeft": 0,
           "quizzesLeft": 1,
-          "failReason": "The operation was aborted due to timeout",
+          "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
@@ -91,7 +91,7 @@
       "errorCount": 0,
       "runId": "52145550373",
       "runNumber": "47",
-      "updatedAt": "2026-12-27T18:02:45.395Z",
+      "updatedAt": "2026-12-27T18:03:30.395Z",
       "runsCount": 3
     },
     {
