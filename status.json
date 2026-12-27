@@ -5,7 +5,7 @@
   "runId": "52147664349",
   "runNumber": "49",
   "startedAt": "2026-12-27T17:50:32.321Z",
-  "updatedAt": "2026-12-27T17:56:36.996Z",
+  "updatedAt": "2026-12-27T17:57:21.997Z",
   "currentAccount": "motta_sec810_@gmail.com",
   "activeAccounts": [
     "motta_sec810_@gmail.com"
@@ -13,43 +13,43 @@
   "startup": {
     "id": "startup",
     "name": "Set up & AI Preflight",
-    "status": "warning",
-    "startedAt": "2026-12-27T17:33:24.516Z",
-    "endedAt": "2026-12-27T17:33:24.543Z",
-    "durationMs": 27,
+    "status": "success",
+    "startedAt": "2026-12-27T17:50:32.321Z",
+    "endedAt": "2026-12-27T17:50:33.964Z",
+    "durationMs": 1643,
     "lines": [
       {
-        "ts": "17:33:24",
+        "ts": "17:50:32",
         "level": "info",
         "text": "Multi-API Turbo Bot v3.1-fast-nofreeze | Students: 1 | Parallel Accounts: x1 | Courses: 2,3,4"
       },
       {
-        "ts": "17:33:24",
+        "ts": "17:50:32",
         "level": "info",
         "text": "Per-Account Concurrency: 8 notes / 3 quizzes | MaxCertRetries: 4"
       },
       {
-        "ts": "17:33:24",
+        "ts": "17:50:32",
         "level": "info",
         "text": "AI Config -> Gemini: 0 | Groq: 0 | Cerebras: 0 | OpenRouter: 0 | Ollama: ON (qwen2.5:1.5b)"
       },
       {
-        "ts": "17:33:24",
+        "ts": "17:50:32",
         "level": "info",
         "text": "Telegram Notifier: ON"
       },
       {
-        "ts": "17:33:24",
+        "ts": "17:50:32",
         "level": "ok",
         "text": "Ollama online at http://127.0.0.1:11434 | Models: qwen2.5:1.5b"
       },
       {
-        "ts": "17:33:24",
-        "level": "warn",
-        "text": "[AI PREFLIGHT WARN] Ollama HTTP 404"
+        "ts": "17:50:33",
+        "level": "ok",
+        "text": "AI Preflight OK via Ollama(qwen2.5:1.5b)!"
       },
       {
-        "ts": "17:33:24",
+        "ts": "17:50:33",
         "level": "info",
         "text": "Loaded 1720 cached answers."
       }
@@ -61,32 +61,31 @@
       "file": "motta_sec810__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 3 (Course2) • Solving 1 quiz(zes)",
+      "phase": "Course 3 (Course2) — Certificate (PDF + PNG)",
       "progress": 57,
       "startedAt": "2026-12-27T17:50:36.988Z",
       "endedAt": "",
       "durationMs": 288047,
-      "quizzesDone": 6,
-      "cacheHits": 122,
+      "quizzesDone": 8,
+      "cacheHits": 142,
       "aiCalls": 3,
       "certs": {
         "2": "OPEN",
-        "3": "OPEN",
-        "4": "OPEN"
+        "3": "OPEN"
       },
       "courseDetails": {
         "2": {
           "courseId": "2",
           "tag": "Course1",
           "status": "OPEN",
-          "finalQuizName": "Module 5: Knowledge Assessment Quiz",
-          "finalScore": 30,
-          "finalMax": 30,
-          "finalPercent": 100,
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 56,
+          "finalMax": 70,
+          "finalPercent": 80,
           "passPercent": 80,
-          "retryRounds": 1,
+          "retryRounds": 0,
           "notesLeft": 0,
-          "quizzesLeft": 1,
+          "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
           "pdf": "certificates/motta_sec810_Course1.pdf",
@@ -96,15 +95,15 @@
         "3": {
           "courseId": "3",
           "tag": "Course2",
-          "status": "RUNNING",
+          "status": "OPEN",
           "finalQuizName": "Final Assessment Quiz",
           "finalScore": 70,
           "finalMax": 70,
           "finalPercent": 100,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 133,
-          "quizzesLeft": 1,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
           "pdf": "",
@@ -123,7 +122,7 @@
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 4,
+      "stepCount": 5,
       "warningCount": 7,
       "errorCount": 0,
       "runId": "52147664349",
@@ -240,7 +239,16 @@
     "[17:56:05]   [SELF-HEAL] Module 4 - Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[17:56:05] [Course 3] Solving Final: Final Assessment Quiz",
     "[17:56:07] [Course 3] Pass 2: 133 notes | 1 quizzes | Cert: OPEN",
-    "[17:56:26] [Course 3] Solving: Module 4 - Session 2 Self-check Quiz"
+    "[17:56:26] [Course 3] Solving: Module 4 - Session 2 Self-check Quiz",
+    "[17:56:41]   [Module 4 - Session 2 Self-check Quiz] Page 11...",
+    "[17:56:43]   [SCORE] Module 4 - Session 2 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[17:56:43]   [SELF-HEAL] Module 4 - Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[17:56:44] [Course 3] Pass 3: 0 notes | 1 quizzes | Cert: OPEN",
+    "[17:56:44] [Course 3] Solving: Module 4 - Session 3 Self-check Quiz",
+    "[17:56:56]   [Module 4 - Session 3 Self-check Quiz] Page 11...",
+    "[17:56:58]   [SCORE] Module 4 - Session 3 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[17:56:58]   [SELF-HEAL] Module 4 - Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[17:57:00] [Course 3] Pass 4: 0 notes | 0 quizzes | Cert: OPEN"
   ],
   "results": []
 }
