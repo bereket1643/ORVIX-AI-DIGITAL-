@@ -65,7 +65,7 @@
       "status": "running",
       "phase": "Course 2 (Course1) • Solving Final Assessment",
       "progress": 30,
-      "startedAt": "2026-12-27T17:36:43.587Z",
+      "startedAt": "2026-12-27T17:33:26.565Z",
       "endedAt": "",
       "durationMs": 225011,
       "quizzesDone": 4,
@@ -77,19 +77,19 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
+          "finalQuizName": "Module Two Knowledge Assesment Quiz",
+          "finalScore": 30,
+          "finalMax": 30,
+          "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 0,
+          "retryRounds": 1,
           "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-27T17:36:59.282Z"
+          "updatedAt": "2026-12-27T17:33:31.345Z"
         }
       },
       "files": [
@@ -101,11 +101,11 @@
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 2,
-      "warningCount": 1,
+      "stepCount": 3,
+      "warningCount": 4,
       "errorCount": 0,
-      "runId": "52145996636",
-      "runNumber": "48"
+      "runId": "52145550373",
+      "runNumber": "47"
     },
     {
       "user": "motta_sec810_@gmail.com",
@@ -114,7 +114,7 @@
       "status": "running",
       "phase": "Course 2 (Course1) — Retry Final Assessment",
       "progress": 30,
-      "startedAt": "2026-12-27T17:36:43.619Z",
+      "startedAt": "2026-12-27T17:33:26.591Z",
       "endedAt": "",
       "durationMs": 224982,
       "quizzesDone": 6,
@@ -138,7 +138,7 @@
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-27T17:36:47.403Z"
+          "updatedAt": "2026-12-27T17:33:30.934Z"
         }
       },
       "files": [
@@ -175,12 +175,12 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
+          "finalQuizName": "Module Two Knowledge Assesment Quiz",
+          "finalScore": 30,
+          "finalMax": 30,
+          "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 0,
+          "retryRounds": 1,
           "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
