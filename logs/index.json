@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T16:26:08.745Z",
+  "updatedAt": "2026-12-27T16:26:53.746Z",
   "accounts": [
     {
       "user": "motta_sec870_@gmail.com",
@@ -59,12 +59,12 @@
           "courseId": "4",
           "tag": "Course3",
           "status": "RUNNING",
-          "finalQuizName": "Module 2 Knowledge Assesment Quiz",
-          "finalScore": 30,
-          "finalMax": 30,
-          "finalPercent": 100,
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 68,
+          "finalMax": 70,
+          "finalPercent": 97.1,
           "passPercent": 80,
-          "retryRounds": 2,
+          "retryRounds": 3,
           "notesLeft": 0,
           "quizzesLeft": 2,
           "failReason": "",
@@ -88,7 +88,7 @@
       "errorCount": 0,
       "runId": "52132485489",
       "runNumber": "45",
-      "updatedAt": "2026-12-27T16:26:08.745Z",
+      "updatedAt": "2026-12-27T16:26:53.746Z",
       "runsCount": 1
     },
     {
@@ -178,7 +178,7 @@
       "errorCount": 0,
       "runId": "52132485489",
       "runNumber": "45",
-      "updatedAt": "2026-12-27T16:26:08.743Z",
+      "updatedAt": "2026-12-27T16:26:53.744Z",
       "runsCount": 1
     },
     {
