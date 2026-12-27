@@ -8,11 +8,11 @@
       "status": "running",
       "phase": "Course 2 (Course1) — Retry Final Assessment",
       "progress": 30,
-      "startedAt": "2026-12-27T19:29:01.691Z",
+      "startedAt": "2026-12-27T19:23:46.964Z",
       "endedAt": "",
       "durationMs": 945007,
       "quizzesDone": 6,
-      "cacheHits": 88,
+      "cacheHits": 99,
       "aiCalls": 0,
       "certs": {
         "2": "LOCKED",
@@ -23,7 +23,7 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "Module 4 Knowledge Assessment Quiz",
+          "finalQuizName": "Module 5: Knowledge Assessment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
@@ -32,10 +32,10 @@
           "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
-          "lastError": "",
+          "lastError": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-27T19:29:14.253Z"
+          "updatedAt": "2026-12-27T19:23:59.369Z"
         },
         "3": {
           "courseId": "3",
@@ -84,7 +84,7 @@
         "2"
       ],
       "stepCount": 3,
-      "warningCount": 8,
+      "warningCount": 30,
       "errorCount": 0,
       "runId": "52159631478",
       "runNumber": "52",
@@ -98,7 +98,7 @@
       "status": "running",
       "phase": "Course 2 (Course1) — Retry Final Assessment",
       "progress": 30,
-      "startedAt": "2026-12-27T19:29:01.686Z",
+      "startedAt": "2026-12-27T19:23:46.959Z",
       "endedAt": "",
       "durationMs": 945010,
       "quizzesDone": 5,
@@ -118,14 +118,14 @@
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 2,
+          "retryRounds": 3,
           "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-27T19:29:27.473Z"
+          "updatedAt": "2026-12-27T19:23:56.791Z"
         },
         "3": {
           "courseId": "3",
@@ -174,7 +174,7 @@
         "2"
       ],
       "stepCount": 3,
-      "warningCount": 7,
+      "warningCount": 34,
       "errorCount": 0,
       "runId": "52159631478",
       "runNumber": "52",
@@ -188,9 +188,9 @@
       "status": "success",
       "phase": "Summary",
       "progress": 100,
-      "startedAt": "2026-12-27T19:29:01.690Z",
-      "endedAt": "2026-12-27T19:32:34.384Z",
-      "durationMs": 212694,
+      "startedAt": "2026-12-27T19:23:46.963Z",
+      "endedAt": "2026-12-27T19:27:14.453Z",
+      "durationMs": 207490,
       "quizzesDone": 0,
       "cacheHits": 0,
       "aiCalls": 0,
@@ -216,7 +216,7 @@
           "lastError": "",
           "pdf": "certificates/motta_sec853_Course1.pdf",
           "png": "certificates/motta_sec853_Course1.png",
-          "updatedAt": "2026-12-27T19:30:21.884Z"
+          "updatedAt": "2026-12-27T19:25:11.473Z"
         },
         "3": {
           "courseId": "3",
@@ -234,7 +234,7 @@
           "lastError": "",
           "pdf": "certificates/motta_sec853_Course2.pdf",
           "png": "certificates/motta_sec853_Course2.png",
-          "updatedAt": "2026-12-27T19:31:42.118Z"
+          "updatedAt": "2026-12-27T19:26:20.594Z"
         },
         "4": {
           "courseId": "4",
@@ -252,7 +252,7 @@
           "lastError": "",
           "pdf": "certificates/motta_sec853_Course3.pdf",
           "png": "certificates/motta_sec853_Course3.png",
-          "updatedAt": "2026-12-27T19:32:34.381Z"
+          "updatedAt": "2026-12-27T19:27:14.449Z"
         }
       },
       "files": [
@@ -269,10 +269,10 @@
       "stepCount": 8,
       "warningCount": 6,
       "errorCount": 0,
-      "runId": "52159631478",
-      "runNumber": "52",
-      "updatedAt": "2026-12-27T19:32:34.385Z",
-      "runsCount": 3
+      "runId": "52159052656",
+      "runNumber": "51",
+      "updatedAt": "2026-12-27T19:27:14.453Z",
+      "runsCount": 2
     },
     {
       "user": "motta_sec729_@gmail.com",
