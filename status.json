@@ -81,7 +81,7 @@
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 2,
+          "retryRounds": 1,
           "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
@@ -111,9 +111,9 @@
       "status": "success",
       "phase": "Summary",
       "progress": 100,
-      "startedAt": "2026-12-27T19:23:46.963Z",
-      "endedAt": "2026-12-27T19:27:14.453Z",
-      "durationMs": 207490,
+      "startedAt": "2026-12-27T19:29:01.690Z",
+      "endedAt": "2026-12-27T19:32:34.384Z",
+      "durationMs": 212694,
       "quizzesDone": 0,
       "cacheHits": 0,
       "aiCalls": 0,
@@ -157,7 +157,7 @@
           "lastError": "",
           "pdf": "certificates/motta_sec853_Course2.pdf",
           "png": "certificates/motta_sec853_Course2.png",
-          "updatedAt": "2026-12-27T19:26:20.594Z"
+          "updatedAt": "2026-12-27T19:31:42.118Z"
         },
         "4": {
           "courseId": "4",
@@ -175,7 +175,7 @@
           "lastError": "",
           "pdf": "certificates/motta_sec853_Course3.pdf",
           "png": "certificates/motta_sec853_Course3.png",
-          "updatedAt": "2026-12-27T19:27:14.449Z"
+          "updatedAt": "2026-12-27T19:32:34.381Z"
         }
       },
       "files": [
