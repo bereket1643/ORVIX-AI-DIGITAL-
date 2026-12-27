@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T17:29:33.407Z",
+  "updatedAt": "2026-12-27T17:30:18.407Z",
   "accounts": [
     {
       "user": "motta_sec923_@gmail.com",
@@ -7,12 +7,12 @@
       "fullName": "",
       "status": "running",
       "phase": "Course 4 (Course3) • Reading 94 note(s)",
-      "progress": 67,
+      "progress": 85,
       "startedAt": "2026-12-27T16:59:33.372Z",
       "endedAt": "",
       "durationMs": 1786416,
-      "quizzesDone": 82,
-      "cacheHits": 1196,
+      "quizzesDone": 83,
+      "cacheHits": 1206,
       "aiCalls": 7,
       "certs": {
         "2": "LOCKED",
@@ -60,14 +60,14 @@
           "courseId": "4",
           "tag": "Course3",
           "status": "RUNNING",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 68,
+          "finalMax": 70,
+          "finalPercent": 97.1,
           "passPercent": 80,
           "retryRounds": 0,
           "notesLeft": 94,
-          "quizzesLeft": 26,
+          "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
           "pdf": "",
@@ -90,7 +90,7 @@
       "errorCount": 0,
       "runId": "52141308556",
       "runNumber": "46",
-      "updatedAt": "2026-12-27T17:29:33.407Z",
+      "updatedAt": "2026-12-27T17:30:18.407Z",
       "runsCount": 2
     },
     {
