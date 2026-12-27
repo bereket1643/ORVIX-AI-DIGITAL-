@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-27T19:02:45.823Z",
+  "updatedAt": "2026-12-27T19:03:30.824Z",
   "accounts": [
     {
       "user": "motta_sec770_@gmail.com",
       "file": "motta_sec770__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 3 (Course2) • Solving 3 quiz(zes)",
+      "phase": "Course 3 (Course2) — Retry Final Assessment",
       "progress": 57,
       "startedAt": "2026-12-27T18:42:28.187Z",
       "endedAt": "",
       "durationMs": 937502,
-      "quizzesDone": 55,
-      "cacheHits": 872,
+      "quizzesDone": 60,
+      "cacheHits": 922,
       "aiCalls": 8,
       "certs": {
         "2": "LOCKED"
@@ -45,9 +45,9 @@
           "finalMax": 70,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 0,
+          "retryRounds": 1,
           "notesLeft": 0,
-          "quizzesLeft": 3,
+          "quizzesLeft": 2,
           "failReason": "",
           "lastError": "",
           "pdf": "",
@@ -61,12 +61,12 @@
       "failedCourses": [
         "2"
       ],
-      "stepCount": 4,
-      "warningCount": 11,
+      "stepCount": 5,
+      "warningCount": 12,
       "errorCount": 0,
       "runId": "52154028591",
       "runNumber": "50",
-      "updatedAt": "2026-12-27T19:02:45.823Z",
+      "updatedAt": "2026-12-27T19:03:30.824Z",
       "runsCount": 1
     },
     {
@@ -74,13 +74,13 @@
       "file": "motta_sec649__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 3 (Course2) • Solving 3 quiz(zes)",
+      "phase": "Course 3 (Course2) — Retry Final Assessment",
       "progress": 57,
       "startedAt": "2026-12-27T18:42:28.181Z",
       "endedAt": "",
       "durationMs": 948978,
-      "quizzesDone": 55,
-      "cacheHits": 873,
+      "quizzesDone": 60,
+      "cacheHits": 923,
       "aiCalls": 7,
       "certs": {
         "2": "LOCKED"
@@ -113,9 +113,9 @@
           "finalMax": 70,
           "finalPercent": 97.1,
           "passPercent": 80,
-          "retryRounds": 0,
+          "retryRounds": 1,
           "notesLeft": 0,
-          "quizzesLeft": 3,
+          "quizzesLeft": 2,
           "failReason": "",
           "lastError": "",
           "pdf": "",
@@ -129,12 +129,12 @@
       "failedCourses": [
         "2"
       ],
-      "stepCount": 4,
+      "stepCount": 5,
       "warningCount": 14,
       "errorCount": 0,
       "runId": "52154028591",
       "runNumber": "50",
-      "updatedAt": "2026-12-27T19:02:45.822Z",
+      "updatedAt": "2026-12-27T19:03:30.823Z",
       "runsCount": 1
     },
     {
