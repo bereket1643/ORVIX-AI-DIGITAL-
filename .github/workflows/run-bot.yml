@@ -106,8 +106,10 @@ jobs:
           GROQ_KEYS: ${{ github.event.inputs.groq_keys }},${{ secrets.GROQ_KEYS }}
           CEREBRAS_KEYS: ${{ github.event.inputs.cerebras_keys }},${{ secrets.CEREBRAS_KEYS }}
           OPENROUTER_KEYS: ${{ github.event.inputs.openrouter_keys }},${{ secrets.OPENROUTER_KEYS }}
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+          TG_ADMIN_ID: ${{ secrets.TG_ADMIN_ID }}
+          # ሰርተፍኬቶቹ Public GitHub ላይ እንዳይወጡና በ Telegram ብቻ በግል እንዲላኩ ከፈለግክ "1" አድርገው:
+          PRIVATE_CERTS_ONLY: "0"
         run: |
           OLLAMA_PID=""
           cleanup() {
