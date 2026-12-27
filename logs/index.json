@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T19:47:01.700Z",
+  "updatedAt": "2026-12-27T19:47:46.701Z",
   "accounts": [
     {
       "user": "motta_sec770_@gmail.com",
@@ -10,7 +10,7 @@
       "progress": 30,
       "startedAt": "2026-12-27T19:29:01.691Z",
       "endedAt": "",
-      "durationMs": 1080010,
+      "durationMs": 1125011,
       "quizzesDone": 6,
       "cacheHits": 88,
       "aiCalls": 0,
@@ -23,12 +23,12 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "Module 1 Knowledge Assessment Quiz",
+          "finalQuizName": "Module 5: Knowledge Assessment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 2,
+          "retryRounds": 3,
           "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
@@ -88,7 +88,7 @@
       "errorCount": 0,
       "runId": "52159631478",
       "runNumber": "52",
-      "updatedAt": "2026-12-27T19:47:01.700Z",
+      "updatedAt": "2026-12-27T19:47:46.701Z",
       "runsCount": 3
     },
     {
@@ -100,7 +100,7 @@
       "progress": 30,
       "startedAt": "2026-12-27T19:29:01.686Z",
       "endedAt": "",
-      "durationMs": 1080013,
+      "durationMs": 1125014,
       "quizzesDone": 5,
       "cacheHits": 69,
       "aiCalls": 1,
@@ -178,7 +178,7 @@
       "errorCount": 0,
       "runId": "52159631478",
       "runNumber": "52",
-      "updatedAt": "2026-12-27T19:47:01.699Z",
+      "updatedAt": "2026-12-27T19:47:46.699Z",
       "runsCount": 3
     },
     {
