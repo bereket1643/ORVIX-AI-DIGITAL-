@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-27T18:01:31.719Z",
+  "updatedAt": "2026-12-27T18:01:42.760Z",
   "accounts": [
     {
       "user": "motta_sec810_@gmail.com",
       "file": "motta_sec810__gmail_com.json",
       "fullName": "",
-      "status": "running",
-      "phase": "Course 4 (Course3) • Reading 94 note(s)",
-      "progress": 85,
+      "status": "success",
+      "phase": "Send to Telegram",
+      "progress": 100,
       "startedAt": "2026-12-27T17:36:43.619Z",
-      "endedAt": "",
-      "durationMs": 1668804,
-      "quizzesDone": 6,
-      "cacheHits": 98,
-      "aiCalls": 2,
+      "endedAt": "2026-12-27T18:01:42.759Z",
+      "durationMs": 1499140,
+      "quizzesDone": 55,
+      "cacheHits": 824,
+      "aiCalls": 3,
       "certs": {
         "2": "OPEN",
         "3": "OPEN",
@@ -23,8 +23,8 @@
         "2": {
           "courseId": "2",
           "tag": "Course1",
-          "status": "RUNNING",
-          "finalQuizName": "Module 6 Knowledge Assessment Quiz",
+          "status": "OPEN",
+          "finalQuizName": "Module 5: Knowledge Assessment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
@@ -59,20 +59,20 @@
         "4": {
           "courseId": "4",
           "tag": "Course3",
-          "status": "RUNNING",
+          "status": "OPEN",
           "finalQuizName": "Final Assessment Quiz",
           "finalScore": 70,
           "finalMax": 70,
           "finalPercent": 100,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 94,
+          "notesLeft": 0,
           "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-27T18:00:36.424Z"
+          "pdf": "certificates/motta_sec810_Course3.pdf",
+          "png": "certificates/motta_sec810_Course3.png",
+          "updatedAt": "2026-12-27T18:01:39.813Z"
         }
       },
       "files": [
@@ -84,12 +84,12 @@
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 7,
+      "stepCount": 10,
       "warningCount": 6,
       "errorCount": 0,
       "runId": "52145996636",
       "runNumber": "48",
-      "updatedAt": "2026-12-27T18:01:31.719Z",
+      "updatedAt": "2026-12-27T18:01:42.760Z",
       "runsCount": 4
     },
     {
@@ -174,13 +174,16 @@
         "certificates/motta_sec870_Course1.pdf",
         "certificates/motta_sec870_Course1.png"
       ],
-      "stepCount": 3,
-      "warningCount": 9,
+      "error": "",
+      "failReason": "",
+      "failedCourses": [],
+      "stepCount": 10,
+      "warningCount": 2,
       "errorCount": 0,
-      "runId": "52145550373",
-      "runNumber": "47",
-      "updatedAt": "2026-12-27T18:01:15.395Z",
-      "runsCount": 3
+      "runId": "52145996636",
+      "runNumber": "48",
+      "updatedAt": "2026-12-27T17:45:05.725Z",
+      "runsCount": 4
     },
     {
       "user": "motta_sec923_@gmail.com",
