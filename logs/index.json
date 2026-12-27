@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-27T17:39:43.602Z",
+  "updatedAt": "2026-12-27T17:40:28.605Z",
   "accounts": [
     {
       "user": "motta_sec870_@gmail.com",
       "file": "motta_sec870__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 2 (Course1) • Solving 1 quiz(zes)",
+      "phase": "Course 2 (Course1) • Solving Final Assessment",
       "progress": 30,
       "startedAt": "2026-12-27T17:36:43.621Z",
       "endedAt": "",
-      "durationMs": 179981,
-      "quizzesDone": 4,
-      "cacheHits": 60,
+      "durationMs": 224985,
+      "quizzesDone": 5,
+      "cacheHits": 90,
       "aiCalls": 0,
       "certs": {
         "2": "LOCKED",
@@ -91,7 +91,7 @@
       "errorCount": 0,
       "runId": "52145996636",
       "runNumber": "48",
-      "updatedAt": "2026-12-27T17:39:43.602Z",
+      "updatedAt": "2026-12-27T17:40:28.605Z",
       "runsCount": 4
     },
     {
@@ -101,11 +101,11 @@
       "status": "running",
       "phase": "Course 2 (Course1) — Retry Final Assessment",
       "progress": 30,
-      "startedAt": "2026-12-27T17:33:26.591Z",
+      "startedAt": "2026-12-27T17:36:43.619Z",
       "endedAt": "",
-      "durationMs": 179981,
-      "quizzesDone": 4,
-      "cacheHits": 60,
+      "durationMs": 224984,
+      "quizzesDone": 6,
+      "cacheHits": 80,
       "aiCalls": 1,
       "certs": {
         "2": "LOCKED",
@@ -117,9 +117,9 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "Module 1 Knowledge Assessment Quiz",
-          "finalScore": 30,
-          "finalMax": 30,
+          "finalQuizName": "M2 Session 1 Self-check Quiz",
+          "finalScore": 10,
+          "finalMax": 10,
           "finalPercent": 100,
           "passPercent": 80,
           "retryRounds": 1,
@@ -180,11 +180,11 @@
         "2"
       ],
       "stepCount": 3,
-      "warningCount": 5,
+      "warningCount": 2,
       "errorCount": 0,
       "runId": "52145996636",
       "runNumber": "48",
-      "updatedAt": "2026-12-27T17:39:43.600Z",
+      "updatedAt": "2026-12-27T17:40:28.602Z",
       "runsCount": 4
     },
     {
@@ -192,13 +192,13 @@
       "file": "motta_sec923__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 2 (Course1) • Solving 1 quiz(zes)",
+      "phase": "Course 2 (Course1) • Solving Final Assessment",
       "progress": 30,
       "startedAt": "2026-12-27T17:36:43.587Z",
       "endedAt": "",
-      "durationMs": 180012,
-      "quizzesDone": 3,
-      "cacheHits": 50,
+      "durationMs": 225014,
+      "quizzesDone": 4,
+      "cacheHits": 80,
       "aiCalls": 0,
       "certs": {
         "2": "LOCKED",
@@ -277,7 +277,7 @@
       "errorCount": 0,
       "runId": "52145996636",
       "runNumber": "48",
-      "updatedAt": "2026-12-27T17:39:43.598Z",
+      "updatedAt": "2026-12-27T17:40:28.600Z",
       "runsCount": 4
     },
     {
