@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T16:00:37.177Z",
+  "updatedAt": "2026-12-27T16:02:07.176Z",
   "accounts": [
     {
       "user": "motta_sec870_@gmail.com",
@@ -10,7 +10,7 @@
       "progress": 30,
       "startedAt": "2026-12-27T15:47:52.171Z",
       "endedAt": "",
-      "durationMs": 765007,
+      "durationMs": 855006,
       "quizzesDone": 7,
       "cacheHits": 106,
       "aiCalls": 1,
@@ -40,11 +40,11 @@
       "failReason": "",
       "failedCourses": [],
       "stepCount": 3,
-      "warningCount": 3,
+      "warningCount": 5,
       "errorCount": 0,
       "runId": "52132485489",
       "runNumber": "45",
-      "updatedAt": "2026-12-27T16:00:37.177Z",
+      "updatedAt": "2026-12-27T16:02:07.176Z",
       "runsCount": 1
     },
     {
@@ -52,13 +52,13 @@
       "file": "motta_sec810__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 4 (Course3) • Solving 6 quiz(zes)",
-      "progress": 67,
+      "phase": "Course 4 (Course3) • Solving 4 quiz(zes)",
+      "progress": 85,
       "startedAt": "2026-12-27T15:47:52.169Z",
       "endedAt": "",
       "durationMs": 694259,
-      "quizzesDone": 32,
-      "cacheHits": 503,
+      "quizzesDone": 42,
+      "cacheHits": 703,
       "aiCalls": 15,
       "certs": {
         "2": "LOCKED",
@@ -111,8 +111,8 @@
           "finalPercent": null,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 94,
-          "quizzesLeft": 6,
+          "notesLeft": 0,
+          "quizzesLeft": 4,
           "failReason": "",
           "lastError": "",
           "pdf": "",
@@ -134,7 +134,7 @@
       "errorCount": 0,
       "runId": "52132485489",
       "runNumber": "45",
-      "updatedAt": "2026-12-27T16:00:37.176Z",
+      "updatedAt": "2026-12-27T16:02:07.175Z",
       "runsCount": 1
     },
     {
@@ -146,7 +146,7 @@
       "progress": 30,
       "startedAt": "2026-12-27T15:47:52.166Z",
       "endedAt": "",
-      "durationMs": 765009,
+      "durationMs": 855009,
       "quizzesDone": 7,
       "cacheHits": 105,
       "aiCalls": 1,
@@ -156,7 +156,7 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "Module 1 Knowledge Assessment Quiz",
+          "finalQuizName": "Module Two Knowledge Assesment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
@@ -180,7 +180,7 @@
       "errorCount": 0,
       "runId": "52132485489",
       "runNumber": "45",
-      "updatedAt": "2026-12-27T16:00:37.174Z",
+      "updatedAt": "2026-12-27T16:02:07.174Z",
       "runsCount": 1
     },
     {
