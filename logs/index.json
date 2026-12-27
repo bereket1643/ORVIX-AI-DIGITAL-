@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T19:29:01.963Z",
+  "updatedAt": "2026-12-27T19:30:31.963Z",
   "accounts": [
     {
       "user": "motta_sec770_@gmail.com",
@@ -10,7 +10,7 @@
       "progress": 30,
       "startedAt": "2026-12-27T19:23:46.964Z",
       "endedAt": "",
-      "durationMs": 315000,
+      "durationMs": 405000,
       "quizzesDone": 6,
       "cacheHits": 99,
       "aiCalls": 0,
@@ -23,9 +23,9 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "M1 Session 4 Self Check Quiz",
-          "finalScore": 10,
-          "finalMax": 10,
+          "finalQuizName": "Module 1 Knowledge Assessment Quiz",
+          "finalScore": 30,
+          "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
           "retryRounds": 1,
@@ -84,11 +84,11 @@
         "2"
       ],
       "stepCount": 3,
-      "warningCount": 7,
+      "warningCount": 8,
       "errorCount": 0,
       "runId": "52159052656",
       "runNumber": "51",
-      "updatedAt": "2026-12-27T19:29:01.963Z",
+      "updatedAt": "2026-12-27T19:30:31.963Z",
       "runsCount": 2
     },
     {
@@ -100,7 +100,7 @@
       "progress": 30,
       "startedAt": "2026-12-27T19:23:46.959Z",
       "endedAt": "",
-      "durationMs": 315003,
+      "durationMs": 405004,
       "quizzesDone": 6,
       "cacheHits": 98,
       "aiCalls": 1,
@@ -113,9 +113,9 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "M1 Session 4 Self Check Quiz",
-          "finalScore": 10,
-          "finalMax": 10,
+          "finalQuizName": "Module 3 Knowledge Assessment Quiz",
+          "finalScore": 30,
+          "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
           "retryRounds": 1,
@@ -174,11 +174,11 @@
         "2"
       ],
       "stepCount": 3,
-      "warningCount": 4,
+      "warningCount": 5,
       "errorCount": 0,
       "runId": "52159052656",
       "runNumber": "51",
-      "updatedAt": "2026-12-27T19:29:01.961Z",
+      "updatedAt": "2026-12-27T19:30:31.962Z",
       "runsCount": 2
     },
     {
