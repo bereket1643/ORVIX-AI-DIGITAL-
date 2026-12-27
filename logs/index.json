@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T15:56:52.174Z",
+  "updatedAt": "2026-12-27T15:57:37.174Z",
   "accounts": [
     {
       "user": "motta_sec870_@gmail.com",
@@ -10,7 +10,7 @@
       "progress": 30,
       "startedAt": "2026-12-27T15:47:52.171Z",
       "endedAt": "",
-      "durationMs": 540003,
+      "durationMs": 585003,
       "quizzesDone": 7,
       "cacheHits": 106,
       "aiCalls": 1,
@@ -44,7 +44,7 @@
       "errorCount": 0,
       "runId": "52132485489",
       "runNumber": "45",
-      "updatedAt": "2026-12-27T15:56:52.174Z",
+      "updatedAt": "2026-12-27T15:57:37.174Z",
       "runsCount": 1
     },
     {
@@ -52,13 +52,13 @@
       "file": "motta_sec810__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 3 (Course2) • Solving Final Assessment",
+      "phase": "Course 3 (Course2) • Solving 3 quiz(zes)",
       "progress": 57,
       "startedAt": "2026-12-27T15:47:52.169Z",
       "endedAt": "",
       "durationMs": 351353,
-      "quizzesDone": 16,
-      "cacheHits": 275,
+      "quizzesDone": 23,
+      "cacheHits": 370,
       "aiCalls": 13,
       "certs": {
         "2": "LOCKED"
@@ -86,14 +86,14 @@
           "courseId": "3",
           "tag": "Course2",
           "status": "RUNNING",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 70,
+          "finalMax": 70,
+          "finalPercent": 100,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 133,
-          "quizzesLeft": 4,
+          "notesLeft": 0,
+          "quizzesLeft": 3,
           "failReason": "",
           "lastError": "",
           "pdf": "",
@@ -112,7 +112,7 @@
       "errorCount": 0,
       "runId": "52132485489",
       "runNumber": "45",
-      "updatedAt": "2026-12-27T15:56:52.173Z",
+      "updatedAt": "2026-12-27T15:57:37.173Z",
       "runsCount": 1
     },
     {
@@ -124,7 +124,7 @@
       "progress": 30,
       "startedAt": "2026-12-27T15:47:52.166Z",
       "endedAt": "",
-      "durationMs": 540006,
+      "durationMs": 585007,
       "quizzesDone": 7,
       "cacheHits": 105,
       "aiCalls": 1,
@@ -139,7 +139,7 @@
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 2,
+          "retryRounds": 3,
           "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
@@ -158,7 +158,7 @@
       "errorCount": 0,
       "runId": "52132485489",
       "runNumber": "45",
-      "updatedAt": "2026-12-27T15:56:52.172Z",
+      "updatedAt": "2026-12-27T15:57:37.172Z",
       "runsCount": 1
     },
     {
