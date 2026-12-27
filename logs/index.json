@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T19:45:31.697Z",
+  "updatedAt": "2026-12-27T19:46:16.699Z",
   "accounts": [
     {
       "user": "motta_sec770_@gmail.com",
@@ -10,7 +10,7 @@
       "progress": 30,
       "startedAt": "2026-12-27T19:29:01.691Z",
       "endedAt": "",
-      "durationMs": 990006,
+      "durationMs": 1035008,
       "quizzesDone": 6,
       "cacheHits": 88,
       "aiCalls": 0,
@@ -23,12 +23,12 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "Module 4 Knowledge Assessment Quiz",
+          "finalQuizName": "Module 1 Knowledge Assessment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 3,
+          "retryRounds": 2,
           "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
@@ -88,7 +88,7 @@
       "errorCount": 0,
       "runId": "52159631478",
       "runNumber": "52",
-      "updatedAt": "2026-12-27T19:45:31.697Z",
+      "updatedAt": "2026-12-27T19:46:16.699Z",
       "runsCount": 3
     },
     {
@@ -100,7 +100,7 @@
       "progress": 30,
       "startedAt": "2026-12-27T19:29:01.686Z",
       "endedAt": "",
-      "durationMs": 990010,
+      "durationMs": 1035012,
       "quizzesDone": 5,
       "cacheHits": 69,
       "aiCalls": 1,
@@ -118,7 +118,7 @@
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 2,
+          "retryRounds": 3,
           "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
@@ -178,7 +178,7 @@
       "errorCount": 0,
       "runId": "52159631478",
       "runNumber": "52",
-      "updatedAt": "2026-12-27T19:45:31.695Z",
+      "updatedAt": "2026-12-27T19:46:16.697Z",
       "runsCount": 3
     },
     {
