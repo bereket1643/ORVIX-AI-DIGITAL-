@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T17:13:03.391Z",
+  "updatedAt": "2026-12-27T17:13:48.392Z",
   "accounts": [
     {
       "user": "motta_sec870_@gmail.com",
@@ -10,7 +10,7 @@
       "progress": 30,
       "startedAt": "2026-12-27T16:59:33.378Z",
       "endedAt": "",
-      "durationMs": 810013,
+      "durationMs": 855014,
       "quizzesDone": 6,
       "cacheHits": 99,
       "aiCalls": 0,
@@ -90,7 +90,7 @@
       "errorCount": 0,
       "runId": "52141308556",
       "runNumber": "46",
-      "updatedAt": "2026-12-27T17:13:03.391Z",
+      "updatedAt": "2026-12-27T17:13:48.392Z",
       "runsCount": 2
     },
     {
@@ -102,7 +102,7 @@
       "progress": 30,
       "startedAt": "2026-12-27T16:59:33.376Z",
       "endedAt": "",
-      "durationMs": 810014,
+      "durationMs": 855015,
       "quizzesDone": 7,
       "cacheHits": 108,
       "aiCalls": 2,
@@ -182,7 +182,7 @@
       "errorCount": 0,
       "runId": "52141308556",
       "runNumber": "46",
-      "updatedAt": "2026-12-27T17:13:03.389Z",
+      "updatedAt": "2026-12-27T17:13:48.390Z",
       "runsCount": 2
     },
     {
@@ -194,7 +194,7 @@
       "progress": 30,
       "startedAt": "2026-12-27T16:59:33.372Z",
       "endedAt": "",
-      "durationMs": 810016,
+      "durationMs": 855017,
       "quizzesDone": 6,
       "cacheHits": 77,
       "aiCalls": 2,
@@ -213,7 +213,7 @@
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 2,
+          "retryRounds": 3,
           "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
@@ -274,7 +274,7 @@
       "errorCount": 0,
       "runId": "52141308556",
       "runNumber": "46",
-      "updatedAt": "2026-12-27T17:13:03.387Z",
+      "updatedAt": "2026-12-27T17:13:48.388Z",
       "runsCount": 2
     },
     {
