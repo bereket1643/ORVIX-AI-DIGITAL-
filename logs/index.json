@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-27T19:05:45.826Z",
+  "updatedAt": "2026-12-27T19:06:30.826Z",
   "accounts": [
     {
       "user": "motta_sec770_@gmail.com",
       "file": "motta_sec770__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 4 (Course3) • Reading 94 note(s)",
+      "phase": "Course 4 (Course3) • Solving 4 quiz(zes)",
       "progress": 85,
       "startedAt": "2026-12-27T18:42:28.187Z",
       "endedAt": "",
       "durationMs": 1285463,
-      "quizzesDone": 67,
-      "cacheHits": 1117,
+      "quizzesDone": 71,
+      "cacheHits": 1157,
       "aiCalls": 8,
       "certs": {
         "2": "LOCKED",
@@ -65,7 +65,7 @@
           "finalPercent": null,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 94,
+          "notesLeft": 0,
           "quizzesLeft": 4,
           "failReason": "",
           "lastError": "",
@@ -84,11 +84,11 @@
         "2"
       ],
       "stepCount": 7,
-      "warningCount": 13,
+      "warningCount": 14,
       "errorCount": 0,
       "runId": "52154028591",
       "runNumber": "50",
-      "updatedAt": "2026-12-27T19:05:45.826Z",
+      "updatedAt": "2026-12-27T19:06:30.826Z",
       "runsCount": 1
     },
     {
@@ -96,13 +96,13 @@
       "file": "motta_sec649__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 4 (Course3) • Solving 6 quiz(zes)",
-      "progress": 67,
+      "phase": "Course 4 (Course3) • Solving 4 quiz(zes)",
+      "progress": 85,
       "startedAt": "2026-12-27T18:42:28.181Z",
       "endedAt": "",
       "durationMs": 1296771,
-      "quizzesDone": 61,
-      "cacheHits": 958,
+      "quizzesDone": 67,
+      "cacheHits": 1118,
       "aiCalls": 7,
       "certs": {
         "2": "LOCKED",
@@ -156,7 +156,7 @@
           "passPercent": 80,
           "retryRounds": 0,
           "notesLeft": 94,
-          "quizzesLeft": 6,
+          "quizzesLeft": 4,
           "failReason": "",
           "lastError": "",
           "pdf": "",
@@ -174,11 +174,11 @@
         "2"
       ],
       "stepCount": 7,
-      "warningCount": 14,
+      "warningCount": 16,
       "errorCount": 0,
       "runId": "52154028591",
       "runNumber": "50",
-      "updatedAt": "2026-12-27T19:05:45.825Z",
+      "updatedAt": "2026-12-27T19:06:30.825Z",
       "runsCount": 1
     },
     {
