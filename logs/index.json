@@ -29,7 +29,7 @@
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 2,
+          "retryRounds": 3,
           "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
@@ -52,34 +52,36 @@
           "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
-          "pdf": "certificates/motta_sec810_Course2.pdf",
-          "png": "certificates/motta_sec810_Course2.png",
-          "updatedAt": "2026-12-27T17:22:47.265Z"
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-27T17:57:26.593Z"
         },
         "4": {
           "courseId": "4",
           "tag": "Course3",
-          "status": "OPEN",
+          "status": "RUNNING",
           "finalQuizName": "Final Assessment Quiz",
           "finalScore": 70,
           "finalMax": 70,
           "finalPercent": 100,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 0,
+          "notesLeft": 94,
           "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
-          "pdf": "certificates/motta_sec810_Course3.pdf",
-          "png": "certificates/motta_sec810_Course3.png",
-          "updatedAt": "2026-12-27T17:23:50.541Z"
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-27T17:57:26.598Z"
         }
       },
       "files": [
         "certificates/motta_sec810_Course2.pdf",
         "certificates/motta_sec810_Course2.png",
         "certificates/motta_sec810_Course3.pdf",
-        "certificates/motta_sec810_Course3.png"
+        "certificates/motta_sec810_Course3.png",
+        "certificates/motta_sec810_Course1.pdf",
+        "certificates/motta_sec810_Course1.png"
       ],
       "error": "",
       "failReason": "",
