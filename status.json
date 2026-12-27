@@ -8,9 +8,7 @@
   "updatedAt": "2026-12-27T19:25:17.058Z",
   "currentAccount": "motta_sec649_@gmail.com",
   "activeAccounts": [
-    "motta_sec649_@gmail.com",
-    "motta_sec853_@gmail.com",
-    "motta_sec770_@gmail.com"
+    "motta_sec649_@gmail.com"
   ],
   "startup": {
     "id": "startup",
@@ -203,7 +201,43 @@
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-27T19:23:59.369Z"
+          "updatedAt": "2026-12-27T18:58:05.689Z"
+        },
+        "3": {
+          "courseId": "3",
+          "tag": "Course2",
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 70,
+          "finalMax": 70,
+          "finalPercent": 100,
+          "passPercent": 80,
+          "retryRounds": 1,
+          "notesLeft": 0,
+          "quizzesLeft": 2,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec770_Course2.pdf",
+          "png": "certificates/motta_sec770_Course2.png",
+          "updatedAt": "2026-12-27T19:03:53.650Z"
+        },
+        "4": {
+          "courseId": "4",
+          "tag": "Course3",
+          "status": "LOCKED",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 70,
+          "finalMax": 70,
+          "finalPercent": 100,
+          "passPercent": 80,
+          "retryRounds": 4,
+          "notesLeft": 94,
+          "quizzesLeft": 26,
+          "failReason": "Final score 70/70 (100%) — needs 80% • 94 note(s) incomplete • 26 quiz(zes) incomplete",
+          "lastError": "",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-27T19:25:12.235Z"
         }
       },
       "files": [

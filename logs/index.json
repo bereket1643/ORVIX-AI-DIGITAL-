@@ -16,7 +16,8 @@
       "aiCalls": 0,
       "certs": {
         "2": "LOCKED",
-        "3": "OPEN"
+        "3": "OPEN",
+        "4": "LOCKED"
       },
       "courseDetails": {
         "2": {
@@ -58,7 +59,7 @@
         "4": {
           "courseId": "4",
           "tag": "Course3",
-          "status": "RUNNING",
+          "status": "LOCKED",
           "finalQuizName": "Final Assessment Quiz",
           "finalScore": 70,
           "finalMax": 70,
@@ -71,7 +72,7 @@
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-27T19:03:53.654Z"
+          "updatedAt": "2026-12-27T19:25:12.235Z"
         }
       },
       "files": [
@@ -79,12 +80,13 @@
         "certificates/motta_sec770_Course2.png"
       ],
       "error": "",
-      "failReason": "",
+      "failReason": "Course 2: Final score 30/30 (100%) — needs 80% • no more attempts allowed • 121 note(s) incomplete • 10 quiz(zes) incomplete | Course 4: Final score 70/70 (100%) — needs 80% • 94 note(s) incomplete • 26 quiz(zes) incomplete",
       "failedCourses": [
-        "2"
+        "2",
+        "4"
       ],
-      "stepCount": 2,
-      "warningCount": 3,
+      "stepCount": 10,
+      "warningCount": 16,
       "errorCount": 0,
       "runId": "52159052656",
       "runNumber": "51",
