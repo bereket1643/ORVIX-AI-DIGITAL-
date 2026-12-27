@@ -5,7 +5,7 @@
   "runId": "52145996636",
   "runNumber": "48",
   "startedAt": "2026-12-27T17:36:38.738Z",
-  "updatedAt": "2026-12-27T18:00:01.723Z",
+  "updatedAt": "2026-12-27T18:00:46.723Z",
   "currentAccount": "motta_sec810_@gmail.com",
   "activeAccounts": [
     "motta_sec810_@gmail.com"
@@ -13,43 +13,43 @@
   "startup": {
     "id": "startup",
     "name": "Set up & AI Preflight",
-    "status": "warning",
-    "startedAt": "2026-12-27T17:33:24.516Z",
-    "endedAt": "2026-12-27T17:33:24.543Z",
-    "durationMs": 27,
+    "status": "success",
+    "startedAt": "2026-12-27T17:36:38.738Z",
+    "endedAt": "2026-12-27T17:36:41.228Z",
+    "durationMs": 2490,
     "lines": [
       {
-        "ts": "17:33:24",
+        "ts": "17:36:38",
         "level": "info",
         "text": "Multi-API Turbo Bot v3.1-fast-nofreeze | Students: 3 | Parallel Accounts: x3 | Courses: 2,3,4"
       },
       {
-        "ts": "17:33:24",
+        "ts": "17:36:38",
         "level": "info",
         "text": "Per-Account Concurrency: 5 notes / 2 quizzes | MaxCertRetries: 4"
       },
       {
-        "ts": "17:33:24",
+        "ts": "17:36:38",
         "level": "info",
         "text": "AI Config -> Gemini: 0 | Groq: 0 | Cerebras: 0 | OpenRouter: 0 | Ollama: ON (qwen2.5:1.5b)"
       },
       {
-        "ts": "17:33:24",
+        "ts": "17:36:38",
         "level": "info",
         "text": "Telegram Notifier: ON"
       },
       {
-        "ts": "17:33:24",
+        "ts": "17:36:38",
         "level": "ok",
         "text": "Ollama online at http://127.0.0.1:11434 | Models: qwen2.5:1.5b"
       },
       {
-        "ts": "17:33:24",
-        "level": "warn",
-        "text": "[AI PREFLIGHT WARN] Ollama HTTP 404"
+        "ts": "17:36:41",
+        "level": "ok",
+        "text": "AI Preflight OK via Ollama(qwen2.5:1.5b)!"
       },
       {
-        "ts": "17:33:24",
+        "ts": "17:36:41",
         "level": "info",
         "text": "Loaded 1718 cached answers."
       }
@@ -79,14 +79,14 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "OPEN",
-          "finalQuizName": "Module 5: Knowledge Assessment Quiz",
-          "finalScore": 30,
-          "finalMax": 30,
-          "finalPercent": 100,
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 56,
+          "finalMax": 70,
+          "finalPercent": 80,
           "passPercent": 80,
-          "retryRounds": 1,
+          "retryRounds": 0,
           "notesLeft": 0,
-          "quizzesLeft": 1,
+          "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
           "pdf": "certificates/motta_sec923_Course1.pdf",
@@ -152,15 +152,18 @@
       "file": "motta_sec810__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 3 (Course2) • Reading 133 note(s)",
-      "progress": 57,
+      "phase": "Course 4 (Course3) • Reading 94 note(s)",
+      "progress": 67,
       "startedAt": "2026-12-27T17:36:43.619Z",
       "endedAt": "",
-      "durationMs": 1578802,
-      "quizzesDone": 6,
-      "cacheHits": 98,
-      "aiCalls": 2,
-      "certs": {},
+      "durationMs": 1432799,
+      "quizzesDone": 55,
+      "cacheHits": 824,
+      "aiCalls": 3,
+      "certs": {
+        "2": "OPEN",
+        "3": "OPEN"
+      },
       "courseDetails": {
         "2": {
           "courseId": "2",
@@ -183,20 +186,38 @@
         "3": {
           "courseId": "3",
           "tag": "Course2",
-          "status": "RUNNING",
+          "status": "OPEN",
           "finalQuizName": "Final Assessment Quiz",
           "finalScore": 70,
           "finalMax": 70,
           "finalPercent": 100,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 133,
+          "notesLeft": 0,
           "quizzesLeft": 0,
+          "failReason": "The operation was aborted due to timeout",
+          "lastError": "",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-27T18:00:36.418Z"
+        },
+        "4": {
+          "courseId": "4",
+          "tag": "Course3",
+          "status": "RUNNING",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 94,
+          "quizzesLeft": 26,
           "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-27T17:33:30.934Z"
+          "updatedAt": "2026-12-27T18:00:36.424Z"
         }
       },
       "files": [
@@ -208,8 +229,8 @@
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 5,
-      "warningCount": 5,
+      "stepCount": 7,
+      "warningCount": 6,
       "errorCount": 0,
       "runId": "52145996636",
       "runNumber": "48"
@@ -307,9 +328,6 @@
     }
   ],
   "logs": [
-    "[17:46:49] [motta_sec810_]   [LEARN] M6 Session 3 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[17:47:00] [motta_sec810_]   [M6 Session 3 Self Check Quiz] Page 11...",
-    "[17:47:01] [motta_sec810_]   [SCORE] M6 Session 3 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
     "[17:47:01] [motta_sec810_]   [SELF-HEAL] M6 Session 3 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[17:47:03] [motta_sec810_]   [LEARN] M5 Session 1 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[17:47:04] [motta_sec810_]   [LEARN] M5 Session 1 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
@@ -506,7 +524,10 @@
     "[17:59:30] [motta_sec810_] [Course 3] Solving: Module 7 - Session 3 Self-check Quiz",
     "[17:59:30] [motta_sec810_] [Course 3] Solving: Module 7 Knowledge Assessment Quiz",
     "[17:59:32] [motta_sec810_] [Course 3] Solving Final: Final Assessment Quiz",
-    "[17:59:36] [motta_sec810_] [Course 3] Pass 2: 133 notes | 0 quizzes | Cert: OPEN"
+    "[17:59:36] [motta_sec810_] [Course 3] Pass 2: 133 notes | 0 quizzes | Cert: OPEN",
+    "[18:00:10] [motta_sec810_] [Course 3] Pass 3: 0 notes | 0 quizzes | Cert: OPEN",
+    "[18:00:36] [motta_sec810_]   [CERT WARN] The operation was aborted due to timeout",
+    "[18:00:38] [motta_sec810_] [Course 4] Pass 1: 94 notes | 26 quizzes | Cert: OPEN"
   ],
   "results": [
     {
