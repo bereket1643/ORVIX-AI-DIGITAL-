@@ -13,43 +13,43 @@
   "startup": {
     "id": "startup",
     "name": "Set up & AI Preflight",
-    "status": "warning",
-    "startedAt": "2026-12-27T17:33:24.516Z",
-    "endedAt": "2026-12-27T17:33:24.543Z",
-    "durationMs": 27,
+    "status": "success",
+    "startedAt": "2026-12-27T17:50:32.321Z",
+    "endedAt": "2026-12-27T17:50:33.964Z",
+    "durationMs": 1643,
     "lines": [
       {
-        "ts": "17:33:24",
+        "ts": "17:50:32",
         "level": "info",
         "text": "Multi-API Turbo Bot v3.1-fast-nofreeze | Students: 3 | Parallel Accounts: x3 | Courses: 2,3,4"
       },
       {
-        "ts": "17:33:24",
+        "ts": "17:50:32",
         "level": "info",
         "text": "Per-Account Concurrency: 5 notes / 2 quizzes | MaxCertRetries: 4"
       },
       {
-        "ts": "17:33:24",
+        "ts": "17:50:32",
         "level": "info",
         "text": "AI Config -> Gemini: 0 | Groq: 0 | Cerebras: 0 | OpenRouter: 0 | Ollama: ON (qwen2.5:1.5b)"
       },
       {
-        "ts": "17:33:24",
+        "ts": "17:50:32",
         "level": "info",
         "text": "Telegram Notifier: ON"
       },
       {
-        "ts": "17:33:24",
+        "ts": "17:50:32",
         "level": "ok",
         "text": "Ollama online at http://127.0.0.1:11434 | Models: qwen2.5:1.5b"
       },
       {
-        "ts": "17:33:24",
-        "level": "warn",
-        "text": "[AI PREFLIGHT WARN] Ollama HTTP 404"
+        "ts": "17:50:33",
+        "level": "ok",
+        "text": "AI Preflight OK via Ollama(qwen2.5:1.5b)!"
       },
       {
-        "ts": "17:33:24",
+        "ts": "17:50:33",
         "level": "info",
         "text": "Loaded 1718 cached answers."
       }
@@ -71,22 +71,21 @@
       "aiCalls": 2,
       "certs": {
         "2": "OPEN",
-        "3": "OPEN",
-        "4": "OPEN"
+        "3": "OPEN"
       },
       "courseDetails": {
         "2": {
           "courseId": "2",
           "tag": "Course1",
           "status": "OPEN",
-          "finalQuizName": "Module 5: Knowledge Assessment Quiz",
-          "finalScore": 30,
-          "finalMax": 30,
-          "finalPercent": 100,
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 56,
+          "finalMax": 70,
+          "finalPercent": 80,
           "passPercent": 80,
-          "retryRounds": 1,
+          "retryRounds": 0,
           "notesLeft": 0,
-          "quizzesLeft": 1,
+          "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
           "pdf": "certificates/motta_sec923_Course1.pdf",
@@ -178,7 +177,7 @@
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-27T17:33:30.934Z"
+          "updatedAt": "2026-12-27T17:36:47.403Z"
         }
       },
       "files": [
@@ -190,8 +189,8 @@
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 3,
-      "warningCount": 8,
+      "stepCount": 5,
+      "warningCount": 7,
       "errorCount": 0,
       "runId": "52145550373",
       "runNumber": "47"

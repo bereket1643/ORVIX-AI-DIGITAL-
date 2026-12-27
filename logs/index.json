@@ -15,7 +15,7 @@
       "cacheHits": 98,
       "aiCalls": 2,
       "certs": {
-        "2": "LOCKED",
+        "2": "OPEN",
         "3": "OPEN",
         "4": "OPEN"
       },
@@ -29,14 +29,14 @@
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 3,
+          "retryRounds": 2,
           "notesLeft": 0,
-          "quizzesLeft": 1,
+          "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-27T17:33:30.934Z"
+          "pdf": "certificates/motta_sec810_Course1.pdf",
+          "png": "certificates/motta_sec810_Course1.png",
+          "updatedAt": "2026-12-27T17:55:25.035Z"
         },
         "3": {
           "courseId": "3",
@@ -49,7 +49,7 @@
           "passPercent": 80,
           "retryRounds": 0,
           "notesLeft": 0,
-          "quizzesLeft": 1,
+          "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
           "pdf": "certificates/motta_sec810_Course2.pdf",
@@ -83,11 +83,9 @@
       ],
       "error": "",
       "failReason": "",
-      "failedCourses": [
-        "2"
-      ],
-      "stepCount": 3,
-      "warningCount": 8,
+      "failedCourses": [],
+      "stepCount": 5,
+      "warningCount": 7,
       "errorCount": 0,
       "runId": "52145550373",
       "runNumber": "47",
