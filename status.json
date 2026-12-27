@@ -5,7 +5,7 @@
   "runId": "52132485489",
   "runNumber": "45",
   "startedAt": "2026-12-27T15:47:48.219Z",
-  "updatedAt": "2026-12-27T16:26:53.749Z",
+  "updatedAt": "2026-12-27T16:27:38.749Z",
   "currentAccount": "motta_sec923_@gmail.com",
   "activeAccounts": [
     "motta_sec923_@gmail.com",
@@ -298,7 +298,7 @@
           "finalMax": 70,
           "finalPercent": 97.1,
           "passPercent": 80,
-          "retryRounds": 3,
+          "retryRounds": 4,
           "notesLeft": 0,
           "quizzesLeft": 2,
           "failReason": "",
@@ -325,16 +325,6 @@
     }
   ],
   "logs": [
-    "[16:21:05] [motta_sec870_]   [SCORE] Module 2 Knowledge Assesment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
-    "[16:21:05] [motta_sec870_]   [SELF-HEAL] Module 2 Knowledge Assesment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[16:21:07] [motta_sec870_]   [LEARN] M3-Session 1 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[16:21:07] [motta_sec810_] <<< Done motta_sec810_@gmail.com in 33m 15s | Quizzes: 104 | CacheHits: 1563 | AI Calls: 25",
-    "[16:21:07] [motta_sec810_] Certificates: Course 2=LOCKED | Course 3=OPEN | Course 4=LOCKED",
-    "[16:21:07] [motta_sec810_] Diagnostics: Course 2: Final score 10/10 (100%) — needs 80% • 121 note(s) incomplete • 5 quiz(zes) incomplete | Course 4: Final score 70/70 (100%) — needs 80% • 94 note(s) incomplete • 26 quiz(zes) incomplete",
-    "[16:21:07] [motta_sec810_] Saved files: certificates/motta_sec810_Course2.pdf, certificates/motta_sec810_Course2.png",
-    "[16:21:07] [motta_sec923_]   [Module 1 Knowledge Assessment Question Quiz] Page 21...",
-    "[16:21:07] [motta_sec870_]   [LEARN] M3-Session 1 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[16:21:10] [motta_sec810_]   [TELEGRAM] Sent summary + 1 certificate(s) for motta_sec810_@gmail.com",
     "[16:21:18] [motta_sec870_]   [M3-Session 1 Self Check 1 Quiz] Page 11...",
     "[16:21:20] [motta_sec870_]   [SCORE] M3-Session 1 Self Check 1 Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
     "[16:21:20] [motta_sec870_]   [SELF-HEAL] M3-Session 1 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
@@ -524,7 +514,17 @@
     "[16:26:45] [motta_sec923_]   [LEARN] Module 5 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
     "[16:26:49] [motta_sec870_]   [SCORE] Final Assessment Quiz: 68.0/70.0 (97.1%) | Pass: 80%",
     "[16:26:49] [motta_sec870_]   [SELF-HEAL] Final Assessment Quiz: +35 right, +0 verified, -0 wrong cleared",
-    "[16:26:50] [motta_sec870_]   [Course 4] Completing 94 newly unlocked note(s)..."
+    "[16:26:50] [motta_sec870_]   [Course 4] Completing 94 newly unlocked note(s)...",
+    "[16:26:58] [motta_sec923_]   [Module 5 Knowledge Assessment Quiz] Page 11...",
+    "[16:27:07] [motta_sec923_]   [Module 5 Knowledge Assessment Quiz] Page 21...",
+    "[16:27:11] [motta_sec870_]   [Course 4] Final Assessment passed — checking other module assessments...",
+    "[16:27:15] [motta_sec923_]   [Module 5 Knowledge Assessment Quiz] Page 31...",
+    "[16:27:17] [motta_sec923_]   [SCORE] Module 5 Knowledge Assessment Quiz: 29.0/30.0 (96.7%) | Pass: 80%",
+    "[16:27:17] [motta_sec923_]   [SELF-HEAL] Module 5 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[16:27:18] [motta_sec923_]   [Course 4] Completing 94 newly unlocked note(s)...",
+    "[16:27:23] [motta_sec870_]   [Course 4] Cert LOCKED -> Retry Round 4/4 (Final Assessment: 1)",
+    "[16:27:25] [motta_sec870_]   [LEARN] Final Assessment Quiz: +35 right, +0 verified, -0 wrong cleared",
+    "[16:27:34] [motta_sec870_]   [Final Assessment Quiz] Page 11..."
   ],
   "results": [
     {
