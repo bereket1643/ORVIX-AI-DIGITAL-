@@ -10,10 +10,10 @@
       "progress": 85,
       "startedAt": "2026-12-27T17:36:43.619Z",
       "endedAt": "",
-      "durationMs": 1432799,
-      "quizzesDone": 55,
-      "cacheHits": 824,
-      "aiCalls": 3,
+      "durationMs": 1668804,
+      "quizzesDone": 6,
+      "cacheHits": 98,
+      "aiCalls": 2,
       "certs": {
         "2": "OPEN",
         "3": "OPEN",
@@ -23,8 +23,8 @@
         "2": {
           "courseId": "2",
           "tag": "Course1",
-          "status": "OPEN",
-          "finalQuizName": "Module 5: Knowledge Assessment Quiz",
+          "status": "RUNNING",
+          "finalQuizName": "Module 6 Knowledge Assessment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
@@ -174,16 +174,13 @@
         "certificates/motta_sec870_Course1.pdf",
         "certificates/motta_sec870_Course1.png"
       ],
-      "error": "",
-      "failReason": "",
-      "failedCourses": [],
-      "stepCount": 10,
-      "warningCount": 2,
+      "stepCount": 3,
+      "warningCount": 9,
       "errorCount": 0,
-      "runId": "52145996636",
-      "runNumber": "48",
-      "updatedAt": "2026-12-27T17:45:05.725Z",
-      "runsCount": 4
+      "runId": "52145550373",
+      "runNumber": "47",
+      "updatedAt": "2026-12-27T18:01:15.395Z",
+      "runsCount": 3
     },
     {
       "user": "motta_sec923_@gmail.com",
