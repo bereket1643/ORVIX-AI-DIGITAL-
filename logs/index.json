@@ -23,13 +23,13 @@
         "2": {
           "courseId": "2",
           "tag": "Course1",
-          "status": "OPEN",
-          "finalQuizName": "Final Assessment Quiz",
-          "finalScore": 56,
-          "finalMax": 70,
-          "finalPercent": 80,
+          "status": "RUNNING",
+          "finalQuizName": "Module 4 Knowledge Assessment Quiz",
+          "finalScore": 30,
+          "finalMax": 30,
+          "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 0,
+          "retryRounds": 2,
           "notesLeft": 0,
           "quizzesLeft": 0,
           "failReason": "",
@@ -52,9 +52,9 @@
           "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-27T17:55:25.043Z"
+          "pdf": "certificates/motta_sec810_Course2.pdf",
+          "png": "certificates/motta_sec810_Course2.png",
+          "updatedAt": "2026-12-27T17:22:47.265Z"
         },
         "4": {
           "courseId": "4",
@@ -79,9 +79,7 @@
         "certificates/motta_sec810_Course2.pdf",
         "certificates/motta_sec810_Course2.png",
         "certificates/motta_sec810_Course3.pdf",
-        "certificates/motta_sec810_Course3.png",
-        "certificates/motta_sec810_Course1.pdf",
-        "certificates/motta_sec810_Course1.png"
+        "certificates/motta_sec810_Course3.png"
       ],
       "error": "",
       "failReason": "",
