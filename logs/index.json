@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T18:51:30.814Z",
+  "updatedAt": "2026-12-27T18:52:04.006Z",
   "accounts": [
     {
       "user": "motta_sec729_@gmail.com",
@@ -9,8 +9,8 @@
       "phase": "Send to Telegram",
       "progress": 100,
       "startedAt": "2026-12-27T18:47:27.277Z",
-      "endedAt": "",
-      "durationMs": 203433,
+      "endedAt": "2026-12-27T18:52:04.006Z",
+      "durationMs": 276729,
       "quizzesDone": 0,
       "cacheHits": 0,
       "aiCalls": 0,
@@ -91,7 +91,7 @@
       "errorCount": 0,
       "runId": "52154028591",
       "runNumber": "50",
-      "updatedAt": "2026-12-27T18:51:30.814Z",
+      "updatedAt": "2026-12-27T18:52:04.006Z",
       "runsCount": 1
     },
     {
