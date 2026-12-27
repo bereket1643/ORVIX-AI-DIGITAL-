@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T17:56:00.391Z",
+  "updatedAt": "2026-12-27T17:56:45.392Z",
   "accounts": [
     {
       "user": "motta_sec810_@gmail.com",
@@ -10,7 +10,7 @@
       "progress": 30,
       "startedAt": "2026-12-27T17:33:26.591Z",
       "endedAt": "",
-      "durationMs": 1353801,
+      "durationMs": 1398801,
       "quizzesDone": 6,
       "cacheHits": 98,
       "aiCalls": 2,
@@ -29,7 +29,7 @@
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 0,
+          "retryRounds": 3,
           "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
@@ -41,20 +41,20 @@
         "3": {
           "courseId": "3",
           "tag": "Course2",
-          "status": "RUNNING",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 70,
+          "finalMax": 70,
+          "finalPercent": 100,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 133,
-          "quizzesLeft": 28,
+          "notesLeft": 0,
+          "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-27T17:55:25.043Z"
+          "pdf": "certificates/motta_sec810_Course2.pdf",
+          "png": "certificates/motta_sec810_Course2.png",
+          "updatedAt": "2026-12-27T17:22:47.265Z"
         },
         "4": {
           "courseId": "4",
@@ -79,9 +79,7 @@
         "certificates/motta_sec810_Course2.pdf",
         "certificates/motta_sec810_Course2.png",
         "certificates/motta_sec810_Course3.pdf",
-        "certificates/motta_sec810_Course3.png",
-        "certificates/motta_sec810_Course1.pdf",
-        "certificates/motta_sec810_Course1.png"
+        "certificates/motta_sec810_Course3.png"
       ],
       "error": "",
       "failReason": "",
@@ -93,7 +91,7 @@
       "errorCount": 0,
       "runId": "52145550373",
       "runNumber": "47",
-      "updatedAt": "2026-12-27T17:56:00.391Z",
+      "updatedAt": "2026-12-27T17:56:45.392Z",
       "runsCount": 3
     },
     {
