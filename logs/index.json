@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-27T17:58:15.393Z",
+  "updatedAt": "2026-12-27T17:59:00.393Z",
   "accounts": [
     {
       "user": "motta_sec810_@gmail.com",
       "file": "motta_sec810__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 4 (Course3) • Reading 94 note(s)",
-      "progress": 85,
-      "startedAt": "2026-12-27T17:50:36.988Z",
+      "phase": "Course 2 (Course1) — Retry Final Assessment",
+      "progress": 30,
+      "startedAt": "2026-12-27T17:33:26.591Z",
       "endedAt": "",
-      "durationMs": 1488803,
+      "durationMs": 1533802,
       "quizzesDone": 6,
       "cacheHits": 98,
       "aiCalls": 2,
@@ -23,11 +23,11 @@
         "2": {
           "courseId": "2",
           "tag": "Course1",
-          "status": "OPEN",
-          "finalQuizName": "Final Assessment Quiz",
-          "finalScore": 56,
-          "finalMax": 70,
-          "finalPercent": 80,
+          "status": "RUNNING",
+          "finalQuizName": "Module 4 Knowledge Assessment Quiz",
+          "finalScore": 30,
+          "finalMax": 30,
+          "finalPercent": 100,
           "passPercent": 80,
           "retryRounds": 3,
           "notesLeft": 0,
@@ -52,36 +52,34 @@
           "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-27T17:57:26.593Z"
+          "pdf": "certificates/motta_sec810_Course2.pdf",
+          "png": "certificates/motta_sec810_Course2.png",
+          "updatedAt": "2026-12-27T17:22:47.265Z"
         },
         "4": {
           "courseId": "4",
           "tag": "Course3",
-          "status": "RUNNING",
+          "status": "OPEN",
           "finalQuizName": "Final Assessment Quiz",
           "finalScore": 70,
           "finalMax": 70,
           "finalPercent": 100,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 94,
+          "notesLeft": 0,
           "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-27T17:57:26.598Z"
+          "pdf": "certificates/motta_sec810_Course3.pdf",
+          "png": "certificates/motta_sec810_Course3.png",
+          "updatedAt": "2026-12-27T17:23:50.541Z"
         }
       },
       "files": [
         "certificates/motta_sec810_Course2.pdf",
         "certificates/motta_sec810_Course2.png",
         "certificates/motta_sec810_Course3.pdf",
-        "certificates/motta_sec810_Course3.png",
-        "certificates/motta_sec810_Course1.pdf",
-        "certificates/motta_sec810_Course1.png"
+        "certificates/motta_sec810_Course3.png"
       ],
       "error": "",
       "failReason": "",
@@ -93,7 +91,7 @@
       "errorCount": 0,
       "runId": "52145550373",
       "runNumber": "47",
-      "updatedAt": "2026-12-27T17:58:15.393Z",
+      "updatedAt": "2026-12-27T17:59:00.393Z",
       "runsCount": 3
     },
     {
