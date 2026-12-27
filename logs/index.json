@@ -116,10 +116,10 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
+          "finalQuizName": "Module Two Knowledge Assesment Quiz",
+          "finalScore": 30,
+          "finalMax": 30,
+          "finalPercent": 100,
           "passPercent": 80,
           "retryRounds": 0,
           "notesLeft": 0,
@@ -218,7 +218,7 @@
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-27T19:29:14.253Z"
+          "updatedAt": "2026-12-27T19:23:59.369Z"
         },
         "3": {
           "courseId": "3",
