@@ -63,14 +63,14 @@
       "file": "motta_sec923__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 2 (Course1) — Retry Final Assessment",
+      "phase": "Course 2 (Course1) • Solving Final Assessment",
       "progress": 30,
       "startedAt": "2026-12-27T17:33:26.565Z",
       "endedAt": "",
       "durationMs": 450004,
       "quizzesDone": 6,
       "cacheHits": 80,
-      "aiCalls": 1,
+      "aiCalls": 0,
       "certs": {},
       "courseDetails": {
         "2": {
@@ -118,8 +118,8 @@
       "endedAt": "",
       "durationMs": 449979,
       "quizzesDone": 6,
-      "cacheHits": 98,
-      "aiCalls": 2,
+      "cacheHits": 80,
+      "aiCalls": 1,
       "certs": {},
       "courseDetails": {
         "2": {
@@ -151,7 +151,7 @@
       "failReason": "",
       "failedCourses": [],
       "stepCount": 3,
-      "warningCount": 5,
+      "warningCount": 2,
       "errorCount": 0,
       "runId": "52145550373",
       "runNumber": "47"
@@ -161,7 +161,7 @@
       "file": "motta_sec870__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 2 (Course1) — Retry Final Assessment",
+      "phase": "Course 2 (Course1) • Solving Final Assessment",
       "progress": 30,
       "startedAt": "2026-12-27T17:33:26.614Z",
       "endedAt": "",
