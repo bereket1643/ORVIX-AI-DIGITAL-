@@ -5,7 +5,7 @@
   "runId": "52145996636",
   "runNumber": "48",
   "startedAt": "2026-12-27T17:36:38.738Z",
-  "updatedAt": "2026-12-27T17:55:31.718Z",
+  "updatedAt": "2026-12-27T17:57:01.719Z",
   "currentAccount": "motta_sec810_@gmail.com",
   "activeAccounts": [
     "motta_sec810_@gmail.com"
@@ -14,42 +14,42 @@
     "id": "startup",
     "name": "Set up & AI Preflight",
     "status": "success",
-    "startedAt": "2026-12-27T17:50:32.321Z",
-    "endedAt": "2026-12-27T17:50:33.964Z",
-    "durationMs": 1643,
+    "startedAt": "2026-12-27T17:36:38.738Z",
+    "endedAt": "2026-12-27T17:36:41.228Z",
+    "durationMs": 2490,
     "lines": [
       {
-        "ts": "17:50:32",
+        "ts": "17:36:38",
         "level": "info",
         "text": "Multi-API Turbo Bot v3.1-fast-nofreeze | Students: 3 | Parallel Accounts: x3 | Courses: 2,3,4"
       },
       {
-        "ts": "17:50:32",
+        "ts": "17:36:38",
         "level": "info",
         "text": "Per-Account Concurrency: 5 notes / 2 quizzes | MaxCertRetries: 4"
       },
       {
-        "ts": "17:50:32",
+        "ts": "17:36:38",
         "level": "info",
         "text": "AI Config -> Gemini: 0 | Groq: 0 | Cerebras: 0 | OpenRouter: 0 | Ollama: ON (qwen2.5:1.5b)"
       },
       {
-        "ts": "17:50:32",
+        "ts": "17:36:38",
         "level": "info",
         "text": "Telegram Notifier: ON"
       },
       {
-        "ts": "17:50:32",
+        "ts": "17:36:38",
         "level": "ok",
         "text": "Ollama online at http://127.0.0.1:11434 | Models: qwen2.5:1.5b"
       },
       {
-        "ts": "17:50:33",
+        "ts": "17:36:41",
         "level": "ok",
         "text": "AI Preflight OK via Ollama(qwen2.5:1.5b)!"
       },
       {
-        "ts": "17:50:33",
+        "ts": "17:36:41",
         "level": "info",
         "text": "Loaded 1718 cached answers."
       }
@@ -60,17 +60,19 @@
       "user": "motta_sec923_@gmail.com",
       "file": "motta_sec923__gmail_com.json",
       "fullName": "",
-      "status": "running",
-      "phase": "Course 2 (Course1) — Certificate (PDF + PNG)",
-      "progress": 30,
-      "startedAt": "2026-12-27T17:50:36.988Z",
-      "endedAt": "",
-      "durationMs": 270002,
-      "quizzesDone": 5,
-      "cacheHits": 112,
-      "aiCalls": 3,
+      "status": "success",
+      "phase": "Send to Telegram",
+      "progress": 100,
+      "startedAt": "2026-12-27T17:36:43.587Z",
+      "endedAt": "2026-12-27T17:44:30.840Z",
+      "durationMs": 467253,
+      "quizzesDone": 8,
+      "cacheHits": 140,
+      "aiCalls": 2,
       "certs": {
-        "2": "OPEN"
+        "2": "OPEN",
+        "3": "OPEN",
+        "4": "OPEN"
       },
       "courseDetails": {
         "2": {
@@ -139,11 +141,11 @@
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 10,
-      "warningCount": 5,
+      "stepCount": 9,
+      "warningCount": 2,
       "errorCount": 0,
-      "runId": "52145550373",
-      "runNumber": "47"
+      "runId": "52145996636",
+      "runNumber": "48"
     },
     {
       "user": "motta_sec810_@gmail.com",
@@ -152,31 +154,31 @@
       "status": "running",
       "phase": "Course 2 (Course1) — Retry Final Assessment",
       "progress": 30,
-      "startedAt": "2026-12-27T17:33:26.591Z",
+      "startedAt": "2026-12-27T17:36:43.619Z",
       "endedAt": "",
-      "durationMs": 1128094,
+      "durationMs": 1218095,
       "quizzesDone": 6,
-      "cacheHits": 98,
-      "aiCalls": 2,
+      "cacheHits": 80,
+      "aiCalls": 1,
       "certs": {},
       "courseDetails": {
         "2": {
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "Module 6 Knowledge Assessment Quiz",
+          "finalQuizName": "Module 4 Knowledge Assessment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 3,
+          "retryRounds": 2,
           "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-27T17:33:30.934Z"
+          "updatedAt": "2026-12-27T17:36:47.403Z"
         }
       },
       "files": [
@@ -189,7 +191,7 @@
       "failReason": "",
       "failedCourses": [],
       "stepCount": 3,
-      "warningCount": 6,
+      "warningCount": 3,
       "errorCount": 0,
       "runId": "52145996636",
       "runNumber": "48"
@@ -287,26 +289,6 @@
     }
   ],
   "logs": [
-    "[17:44:10] [motta_sec870_] [Course 4] Solving: M3-Session 5 Self Check 1 Quiz",
-    "[17:44:10] [motta_sec870_] [Course 4] Solving: M3-Session 6 Self Check 1 Quiz",
-    "[17:44:11] [motta_sec870_] [Course 4] Solving: M3-Session 7 Self Check 1 Quiz",
-    "[17:44:11] [motta_sec870_] [Course 4] Solving: Module 3 Knowldge Assesment Quiz",
-    "[17:44:11] [motta_sec870_] [Course 4] Solving: M4-Session 1 Self check Quiz",
-    "[17:44:11] [motta_sec870_] [Course 4] Solving: M4-Session 2 Self check 1 Quiz",
-    "[17:44:11] [motta_sec870_] [Course 4] Solving: M4-Session 3 Self check 1 Quiz",
-    "[17:44:11] [motta_sec870_] [Course 4] Solving: Module 4 Knowledge Assessment Questions Quiz",
-    "[17:44:12] [motta_sec870_] [Course 4] Solving: M5-Session 1 Self Check 1 Quiz",
-    "[17:44:12] [motta_sec810_]   [SCORE] M3 Session 3 Self-check Quiz: 6.4/10.0 (64.3%) | Pass: 80%",
-    "[17:44:12] [motta_sec810_]   [SELF-HEAL] M3 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[17:44:12] [motta_sec870_] [Course 4] Solving: M5-Session 2 Self Check 1 Quiz",
-    "[17:44:12] [motta_sec870_] [Course 4] Solving: M5-Session 3 Self Check 1 Quiz",
-    "[17:44:12] [motta_sec870_] [Course 4] Solving: M5-Session 4 Self Check 1 Quiz",
-    "[17:44:13] [motta_sec870_] [Course 4] Solving: Module 5 Knowledge Assessment Quiz",
-    "[17:44:13] [motta_sec870_] [Course 4] Solving Final: Final Assessment Quiz",
-    "[17:44:14] [motta_sec810_]   [LEARN] Module 3 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[17:44:15] [motta_sec870_] [Course 4] Pass 2: 94 notes | 0 quizzes | Cert: OPEN",
-    "[17:44:15] [motta_sec810_]   [LEARN] Module 3 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[17:44:20] [motta_sec923_]   [CERT PDF SAVED] certificates/motta_sec923_Course3.pdf (5801.9 KB)",
     "[17:44:22] [motta_sec923_]   [CERT IMAGE SAVED] certificates/motta_sec923_Course3.png (1115.6 KB)",
     "[17:44:22] [motta_sec923_] <<< Done motta_sec923_@gmail.com in 7m 39s | Quizzes: 8 | CacheHits: 140 | AI Calls: 2",
     "[17:44:22] [motta_sec923_] Certificates: Course 2=OPEN | Course 3=OPEN | Course 4=OPEN",
@@ -486,7 +468,27 @@
     "[17:55:24] [motta_sec810_]   [SCORE] M4 Session 2 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
     "[17:55:24] [motta_sec810_]   [SELF-HEAL] M4 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[17:55:25] [motta_sec810_]   [LEARN] M4 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[17:55:26] [motta_sec810_]   [LEARN] M4 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared"
+    "[17:55:26] [motta_sec810_]   [LEARN] M4 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[17:55:39] [motta_sec810_]   [M4 Session 3 Self-check Quiz] Page 11...",
+    "[17:55:41] [motta_sec810_]   [SCORE] M4 Session 3 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[17:55:41] [motta_sec810_]   [SELF-HEAL] M4 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[17:55:43] [motta_sec810_]   [LEARN] Module 4 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[17:55:45] [motta_sec810_]   [LEARN] Module 4 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[17:55:57] [motta_sec810_]   [Module 4 Knowledge Assessment Quiz] Page 11...",
+    "[17:56:06] [motta_sec810_]   [Module 4 Knowledge Assessment Quiz] Page 21...",
+    "[17:56:16] [motta_sec810_]   [Module 4 Knowledge Assessment Quiz] Page 31...",
+    "[17:56:19] [motta_sec810_]   [SCORE] Module 4 Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
+    "[17:56:19] [motta_sec810_]   [SELF-HEAL] Module 4 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[17:56:21] [motta_sec810_]   [LEARN] M5 Session 1 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[17:56:23] [motta_sec810_]   [LEARN] M5 Session 1 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[17:56:35] [motta_sec810_]   [M5 Session 1 Self Check Quiz] Page 11...",
+    "[17:56:37] [motta_sec810_]   [SCORE] M5 Session 1 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[17:56:37] [motta_sec810_]   [SELF-HEAL] M5 Session 1 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[17:56:39] [motta_sec810_]   [LEARN] M5 Session 2 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[17:56:41] [motta_sec810_]   [LEARN] M5 Session 2 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[17:56:55] [motta_sec810_]   [M5 Session 2 Self Check Quiz] Page 11...",
+    "[17:56:57] [motta_sec810_]   [SCORE] M5 Session 2 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[17:56:57] [motta_sec810_]   [SELF-HEAL] M5 Session 2 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared"
   ],
   "results": [
     {
