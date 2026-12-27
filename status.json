@@ -13,43 +13,43 @@
   "startup": {
     "id": "startup",
     "name": "Set up & AI Preflight",
-    "status": "warning",
-    "startedAt": "2026-12-27T17:33:24.516Z",
-    "endedAt": "2026-12-27T17:33:24.543Z",
-    "durationMs": 27,
+    "status": "success",
+    "startedAt": "2026-12-27T17:36:38.738Z",
+    "endedAt": "2026-12-27T17:36:41.228Z",
+    "durationMs": 2490,
     "lines": [
       {
-        "ts": "17:33:24",
+        "ts": "17:36:38",
         "level": "info",
         "text": "Multi-API Turbo Bot v3.1-fast-nofreeze | Students: 3 | Parallel Accounts: x3 | Courses: 2,3,4"
       },
       {
-        "ts": "17:33:24",
+        "ts": "17:36:38",
         "level": "info",
         "text": "Per-Account Concurrency: 5 notes / 2 quizzes | MaxCertRetries: 4"
       },
       {
-        "ts": "17:33:24",
+        "ts": "17:36:38",
         "level": "info",
         "text": "AI Config -> Gemini: 0 | Groq: 0 | Cerebras: 0 | OpenRouter: 0 | Ollama: ON (qwen2.5:1.5b)"
       },
       {
-        "ts": "17:33:24",
+        "ts": "17:36:38",
         "level": "info",
         "text": "Telegram Notifier: ON"
       },
       {
-        "ts": "17:33:24",
+        "ts": "17:36:38",
         "level": "ok",
         "text": "Ollama online at http://127.0.0.1:11434 | Models: qwen2.5:1.5b"
       },
       {
-        "ts": "17:33:24",
-        "level": "warn",
-        "text": "[AI PREFLIGHT WARN] Ollama HTTP 404"
+        "ts": "17:36:41",
+        "level": "ok",
+        "text": "AI Preflight OK via Ollama(qwen2.5:1.5b)!"
       },
       {
-        "ts": "17:33:24",
+        "ts": "17:36:41",
         "level": "info",
         "text": "Loaded 1718 cached answers."
       }
@@ -79,14 +79,14 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "OPEN",
-          "finalQuizName": "Module 5: Knowledge Assessment Quiz",
-          "finalScore": 30,
-          "finalMax": 30,
-          "finalPercent": 100,
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 56,
+          "finalMax": 70,
+          "finalPercent": 80,
           "passPercent": 80,
-          "retryRounds": 1,
+          "retryRounds": 0,
           "notesLeft": 0,
-          "quizzesLeft": 1,
+          "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
           "pdf": "certificates/motta_sec923_Course1.pdf",
@@ -152,9 +152,9 @@
       "file": "motta_sec810__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 2 (Course1) — Retry Final Assessment",
-      "progress": 30,
-      "startedAt": "2026-12-27T17:33:26.591Z",
+      "phase": "Course 4 (Course3) • Reading 94 note(s)",
+      "progress": 67,
+      "startedAt": "2026-12-27T17:36:43.619Z",
       "endedAt": "",
       "durationMs": 1668803,
       "quizzesDone": 6,
@@ -174,11 +174,47 @@
           "retryRounds": 3,
           "notesLeft": 0,
           "quizzesLeft": 1,
+          "failReason": "The operation was aborted due to timeout",
+          "lastError": "",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-27T17:58:45.656Z"
+        },
+        "3": {
+          "courseId": "3",
+          "tag": "Course2",
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 70,
+          "finalMax": 70,
+          "finalPercent": 100,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "The operation was aborted due to timeout",
+          "lastError": "",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-27T18:00:36.418Z"
+        },
+        "4": {
+          "courseId": "4",
+          "tag": "Course3",
+          "status": "RUNNING",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 94,
+          "quizzesLeft": 26,
           "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-27T17:33:30.934Z"
+          "updatedAt": "2026-12-27T18:00:36.424Z"
         }
       },
       "files": [
