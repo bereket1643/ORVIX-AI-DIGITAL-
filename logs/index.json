@@ -8,7 +8,7 @@
       "status": "running",
       "phase": "Course 2 (Course1) — Retry Final Assessment",
       "progress": 30,
-      "startedAt": "2026-12-27T17:33:26.614Z",
+      "startedAt": "2026-12-27T17:36:43.621Z",
       "endedAt": "",
       "durationMs": 404957,
       "quizzesDone": 6,
@@ -36,7 +36,7 @@
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-27T17:33:31.107Z"
+          "updatedAt": "2026-12-27T17:36:47.360Z"
         },
         "3": {
           "courseId": "3",
@@ -86,8 +86,8 @@
       "failedCourses": [
         "2"
       ],
-      "stepCount": 3,
-      "warningCount": 4,
+      "stepCount": 2,
+      "warningCount": 1,
       "errorCount": 0,
       "runId": "52145550373",
       "runNumber": "47",
@@ -129,7 +129,7 @@
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-27T17:33:30.934Z"
+          "updatedAt": "2026-12-27T17:36:47.403Z"
         },
         "3": {
           "courseId": "3",
@@ -222,7 +222,7 @@
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-27T17:33:31.345Z"
+          "updatedAt": "2026-12-27T17:36:59.282Z"
         },
         "3": {
           "courseId": "3",
@@ -272,8 +272,8 @@
       "failedCourses": [
         "2"
       ],
-      "stepCount": 3,
-      "warningCount": 4,
+      "stepCount": 2,
+      "warningCount": 1,
       "errorCount": 0,
       "runId": "52145550373",
       "runNumber": "47",
