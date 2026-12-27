@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T17:41:41.573Z",
+  "updatedAt": "2026-12-27T17:42:26.573Z",
   "accounts": [
     {
       "user": "motta_sec870_@gmail.com",
@@ -10,7 +10,7 @@
       "progress": 30,
       "startedAt": "2026-12-27T17:33:26.614Z",
       "endedAt": "",
-      "durationMs": 494960,
+      "durationMs": 539960,
       "quizzesDone": 6,
       "cacheHits": 80,
       "aiCalls": 1,
@@ -24,7 +24,7 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "Module Two Knowledge Assesment Quiz",
+          "finalQuizName": "Module 3 Knowledge Assessment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
@@ -91,7 +91,7 @@
       "errorCount": 0,
       "runId": "52145550373",
       "runNumber": "47",
-      "updatedAt": "2026-12-27T17:41:41.573Z",
+      "updatedAt": "2026-12-27T17:42:26.573Z",
       "runsCount": 3
     },
     {
@@ -103,7 +103,7 @@
       "progress": 30,
       "startedAt": "2026-12-27T17:33:26.591Z",
       "endedAt": "",
-      "durationMs": 494981,
+      "durationMs": 539981,
       "quizzesDone": 6,
       "cacheHits": 98,
       "aiCalls": 2,
@@ -117,7 +117,7 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "Module Two Knowledge Assesment Quiz",
+          "finalQuizName": "Module 4 Knowledge Assessment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
@@ -184,7 +184,7 @@
       "errorCount": 0,
       "runId": "52145550373",
       "runNumber": "47",
-      "updatedAt": "2026-12-27T17:41:41.572Z",
+      "updatedAt": "2026-12-27T17:42:26.572Z",
       "runsCount": 3
     },
     {
@@ -196,7 +196,7 @@
       "progress": 30,
       "startedAt": "2026-12-27T17:33:26.565Z",
       "endedAt": "",
-      "durationMs": 495005,
+      "durationMs": 540006,
       "quizzesDone": 6,
       "cacheHits": 80,
       "aiCalls": 1,
@@ -210,7 +210,7 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "Module Two Knowledge Assesment Quiz",
+          "finalQuizName": "Module 4 Knowledge Assessment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
@@ -277,7 +277,7 @@
       "errorCount": 0,
       "runId": "52145550373",
       "runNumber": "47",
-      "updatedAt": "2026-12-27T17:41:41.570Z",
+      "updatedAt": "2026-12-27T17:42:26.570Z",
       "runsCount": 3
     },
     {
