@@ -15,43 +15,43 @@
   "startup": {
     "id": "startup",
     "name": "Set up & AI Preflight",
-    "status": "success",
-    "startedAt": "2026-12-27T17:36:38.738Z",
-    "endedAt": "2026-12-27T17:36:41.228Z",
-    "durationMs": 2490,
+    "status": "warning",
+    "startedAt": "2026-12-27T17:33:24.516Z",
+    "endedAt": "2026-12-27T17:33:24.543Z",
+    "durationMs": 27,
     "lines": [
       {
-        "ts": "17:36:38",
+        "ts": "17:33:24",
         "level": "info",
         "text": "Multi-API Turbo Bot v3.1-fast-nofreeze | Students: 3 | Parallel Accounts: x3 | Courses: 2,3,4"
       },
       {
-        "ts": "17:36:38",
+        "ts": "17:33:24",
         "level": "info",
         "text": "Per-Account Concurrency: 5 notes / 2 quizzes | MaxCertRetries: 4"
       },
       {
-        "ts": "17:36:38",
+        "ts": "17:33:24",
         "level": "info",
         "text": "AI Config -> Gemini: 0 | Groq: 0 | Cerebras: 0 | OpenRouter: 0 | Ollama: ON (qwen2.5:1.5b)"
       },
       {
-        "ts": "17:36:38",
+        "ts": "17:33:24",
         "level": "info",
         "text": "Telegram Notifier: ON"
       },
       {
-        "ts": "17:36:38",
+        "ts": "17:33:24",
         "level": "ok",
         "text": "Ollama online at http://127.0.0.1:11434 | Models: qwen2.5:1.5b"
       },
       {
-        "ts": "17:36:41",
-        "level": "ok",
-        "text": "AI Preflight OK via Ollama(qwen2.5:1.5b)!"
+        "ts": "17:33:24",
+        "level": "warn",
+        "text": "[AI PREFLIGHT WARN] Ollama HTTP 404"
       },
       {
-        "ts": "17:36:41",
+        "ts": "17:33:24",
         "level": "info",
         "text": "Loaded 1718 cached answers."
       }
@@ -153,8 +153,8 @@
       "stepCount": 2,
       "warningCount": 1,
       "errorCount": 0,
-      "runId": "52145996636",
-      "runNumber": "48"
+      "runId": "52145550373",
+      "runNumber": "47"
     },
     {
       "user": "motta_sec870_@gmail.com",
@@ -163,7 +163,7 @@
       "status": "running",
       "phase": "Course 2 (Course1) • Solving 1 quiz(zes)",
       "progress": 30,
-      "startedAt": "2026-12-27T17:36:43.621Z",
+      "startedAt": "2026-12-27T17:33:26.614Z",
       "endedAt": "",
       "durationMs": 134979,
       "quizzesDone": 2,
@@ -187,7 +187,7 @@
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-27T17:36:47.360Z"
+          "updatedAt": "2026-12-27T17:33:31.107Z"
         }
       },
       "files": [
@@ -199,11 +199,11 @@
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 2,
-      "warningCount": 1,
+      "stepCount": 3,
+      "warningCount": 4,
       "errorCount": 0,
-      "runId": "52145996636",
-      "runNumber": "48"
+      "runId": "52145550373",
+      "runNumber": "47"
     }
   ],
   "logs": [
