@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T17:20:33.398Z",
+  "updatedAt": "2026-12-27T17:21:18.399Z",
   "accounts": [
     {
       "user": "motta_sec870_@gmail.com",
@@ -10,7 +10,7 @@
       "progress": 30,
       "startedAt": "2026-12-27T16:59:33.378Z",
       "endedAt": "",
-      "durationMs": 1260021,
+      "durationMs": 1305022,
       "quizzesDone": 6,
       "cacheHits": 99,
       "aiCalls": 0,
@@ -24,7 +24,7 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "Module 4 Knowledge Assessment Quiz",
+          "finalQuizName": "Module Two Knowledge Assesment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
@@ -90,7 +90,7 @@
       "errorCount": 0,
       "runId": "52141308556",
       "runNumber": "46",
-      "updatedAt": "2026-12-27T17:20:33.398Z",
+      "updatedAt": "2026-12-27T17:21:18.399Z",
       "runsCount": 2
     },
     {
@@ -98,13 +98,13 @@
       "file": "motta_sec810__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 3 (Course2) • Reading 133 note(s)",
+      "phase": "Course 3 (Course2) • Solving 1 quiz(zes)",
       "progress": 57,
       "startedAt": "2026-12-27T16:59:33.376Z",
       "endedAt": "",
       "durationMs": 1211874,
-      "quizzesDone": 56,
-      "cacheHits": 820,
+      "quizzesDone": 57,
+      "cacheHits": 830,
       "aiCalls": 7,
       "certs": {
         "2": "LOCKED",
@@ -140,7 +140,7 @@
           "finalPercent": 100,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 133,
+          "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
@@ -182,7 +182,7 @@
       "errorCount": 0,
       "runId": "52141308556",
       "runNumber": "46",
-      "updatedAt": "2026-12-27T17:20:33.397Z",
+      "updatedAt": "2026-12-27T17:21:18.398Z",
       "runsCount": 2
     },
     {
@@ -194,7 +194,7 @@
       "progress": 30,
       "startedAt": "2026-12-27T16:59:33.372Z",
       "endedAt": "",
-      "durationMs": 1260024,
+      "durationMs": 1305025,
       "quizzesDone": 6,
       "cacheHits": 77,
       "aiCalls": 2,
@@ -270,11 +270,11 @@
         "4"
       ],
       "stepCount": 3,
-      "warningCount": 4,
+      "warningCount": 5,
       "errorCount": 0,
       "runId": "52141308556",
       "runNumber": "46",
-      "updatedAt": "2026-12-27T17:20:33.395Z",
+      "updatedAt": "2026-12-27T17:21:18.396Z",
       "runsCount": 2
     },
     {
