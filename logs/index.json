@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T19:40:16.972Z",
+  "updatedAt": "2026-12-27T19:41:01.972Z",
   "accounts": [
     {
       "user": "motta_sec770_@gmail.com",
@@ -10,7 +10,7 @@
       "progress": 30,
       "startedAt": "2026-12-27T19:23:46.964Z",
       "endedAt": "",
-      "durationMs": 990008,
+      "durationMs": 1035009,
       "quizzesDone": 6,
       "cacheHits": 99,
       "aiCalls": 0,
@@ -84,11 +84,11 @@
         "2"
       ],
       "stepCount": 3,
-      "warningCount": 17,
+      "warningCount": 21,
       "errorCount": 0,
       "runId": "52159052656",
       "runNumber": "51",
-      "updatedAt": "2026-12-27T19:40:16.972Z",
+      "updatedAt": "2026-12-27T19:41:01.972Z",
       "runsCount": 2
     },
     {
@@ -100,7 +100,7 @@
       "progress": 30,
       "startedAt": "2026-12-27T19:23:46.959Z",
       "endedAt": "",
-      "durationMs": 990011,
+      "durationMs": 1035011,
       "quizzesDone": 6,
       "cacheHits": 98,
       "aiCalls": 1,
@@ -174,11 +174,11 @@
         "2"
       ],
       "stepCount": 3,
-      "warningCount": 25,
+      "warningCount": 28,
       "errorCount": 0,
       "runId": "52159052656",
       "runNumber": "51",
-      "updatedAt": "2026-12-27T19:40:16.969Z",
+      "updatedAt": "2026-12-27T19:41:01.969Z",
       "runsCount": 2
     },
     {
