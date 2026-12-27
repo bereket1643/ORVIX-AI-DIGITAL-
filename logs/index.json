@@ -194,12 +194,12 @@
       "status": "running",
       "phase": "Course 2 (Course1) — Retry Final Assessment",
       "progress": 30,
-      "startedAt": "2026-12-27T17:36:43.619Z",
+      "startedAt": "2026-12-27T17:33:26.591Z",
       "endedAt": "",
       "durationMs": 269984,
       "quizzesDone": 6,
-      "cacheHits": 80,
-      "aiCalls": 1,
+      "cacheHits": 98,
+      "aiCalls": 2,
       "certs": {
         "2": "LOCKED",
         "3": "OPEN",
@@ -222,7 +222,7 @@
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-27T17:36:47.403Z"
+          "updatedAt": "2026-12-27T17:33:30.934Z"
         },
         "3": {
           "courseId": "3",
@@ -273,7 +273,7 @@
         "2"
       ],
       "stepCount": 3,
-      "warningCount": 2,
+      "warningCount": 5,
       "errorCount": 0,
       "runId": "52145996636",
       "runNumber": "48",
