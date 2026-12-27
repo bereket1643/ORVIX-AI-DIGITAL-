@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T19:28:16.961Z",
+  "updatedAt": "2026-12-27T19:29:01.963Z",
   "accounts": [
     {
       "user": "motta_sec770_@gmail.com",
@@ -10,7 +10,7 @@
       "progress": 30,
       "startedAt": "2026-12-27T19:23:46.964Z",
       "endedAt": "",
-      "durationMs": 269998,
+      "durationMs": 315000,
       "quizzesDone": 6,
       "cacheHits": 99,
       "aiCalls": 0,
@@ -23,7 +23,7 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "M1 Session 2 Self Check Quiz",
+          "finalQuizName": "M1 Session 4 Self Check Quiz",
           "finalScore": 10,
           "finalMax": 10,
           "finalPercent": 100,
@@ -84,11 +84,11 @@
         "2"
       ],
       "stepCount": 3,
-      "warningCount": 6,
+      "warningCount": 7,
       "errorCount": 0,
       "runId": "52159052656",
       "runNumber": "51",
-      "updatedAt": "2026-12-27T19:28:16.961Z",
+      "updatedAt": "2026-12-27T19:29:01.963Z",
       "runsCount": 2
     },
     {
@@ -100,7 +100,7 @@
       "progress": 30,
       "startedAt": "2026-12-27T19:23:46.959Z",
       "endedAt": "",
-      "durationMs": 270001,
+      "durationMs": 315003,
       "quizzesDone": 6,
       "cacheHits": 98,
       "aiCalls": 1,
@@ -174,11 +174,11 @@
         "2"
       ],
       "stepCount": 3,
-      "warningCount": 3,
+      "warningCount": 4,
       "errorCount": 0,
       "runId": "52159052656",
       "runNumber": "51",
-      "updatedAt": "2026-12-27T19:28:16.960Z",
+      "updatedAt": "2026-12-27T19:29:01.961Z",
       "runsCount": 2
     },
     {
