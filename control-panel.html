@@ -548,7 +548,7 @@ mark.hl { background: rgba(245,158,11,0.45); color: #fff; border-radius: 3px; pa
   background: var(--glass);
   backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
   border-top: 1px solid var(--border);
-  display: grid; grid-template-columns: repeat(4, 1fr);
+  display: grid; grid-template-columns: repeat(5, 1fr);
 }
 @media (min-width: 900px) { .bottom-nav { display: none; } }
 .bnav-btn {
@@ -696,6 +696,88 @@ html[data-theme="light"] .fail-box.warn { color: #b45309; }
 
 .helper-row { display: flex; gap: 6px; align-items: center; }
 .divider { height: 1px; background: var(--border); margin: 4px 0; }
+
+/* ==================== V3.2 REGISTER & AGENTS COMMISSION ==================== */
+.reg-grid-form {
+  display: grid; gap: 10px;
+  grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
+}
+.reg-row {
+  background: var(--surface-3); border: 1px solid var(--border); border-radius: 13px;
+  padding: 12px 13px; display: flex; justify-content: space-between; align-items: flex-start;
+  gap: 10px; flex-wrap: wrap; transition: border-color .15s ease;
+}
+.reg-row:hover { border-color: var(--border-strong); }
+.reg-row.st-done { border-left: 3px solid var(--green); }
+.reg-row.st-pending { border-left: 3px solid var(--amber); }
+.reg-row.st-issue { border-left: 3px solid var(--rose); }
+.reg-code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-weight: 800; font-size: 0.84rem; padding: 2px 8px; border-radius: 7px;
+  background: rgba(56,189,248,0.14); color: var(--accent); border: 1px solid rgba(56,189,248,0.3);
+}
+.reg-actions { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+.quick-toggle {
+  padding: 4px 10px; border-radius: 999px; font-size: 0.72rem; font-weight: 700;
+  border: 1px solid var(--border); cursor: pointer; transition: all .15s ease;
+}
+.quick-toggle:hover { filter: brightness(1.1); }
+.qt-done { background: var(--green-soft); color: var(--green); border-color: var(--green-line); }
+.qt-pending { background: var(--amber-soft); color: #fbbf24; border-color: var(--amber-line); }
+.qt-issue { background: var(--rose-soft); color: var(--rose); border-color: var(--rose-line); }
+.qt-paid { background: var(--green-soft); color: var(--green); border-color: var(--green-line); }
+.qt-unpaid { background: var(--surface-2); color: var(--muted); border-color: var(--border); }
+html[data-theme="light"] .qt-pending { color: #b45309; }
+
+.agent-card {
+  background: var(--surface-3); border: 1px solid var(--border); border-radius: 15px;
+  overflow: hidden; transition: border-color .15s ease;
+}
+.agent-card:hover { border-color: var(--border-strong); }
+.agent-head {
+  padding: 13px 15px; background: var(--surface-2);
+  display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; flex-wrap: wrap;
+}
+.agent-money {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px;
+  padding: 10px 15px; border-top: 1px solid var(--border); background: var(--surface-3);
+}
+.am-box {
+  background: var(--surface-solid); border: 1px solid var(--border); border-radius: 10px;
+  padding: 8px 10px; text-align: center;
+}
+.am-val { font-size: 0.98rem; font-weight: 800; font-variant-numeric: tabular-nums; }
+.am-lbl { font-size: 0.68rem; color: var(--muted); font-weight: 600; margin-top: 1px; }
+.agent-students {
+  padding: 10px 14px; border-top: 1px solid var(--border); display: grid; gap: 7px;
+}
+.agent-students.hidden { display: none; }
+.mini-stu-row {
+  display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap;
+  padding: 7px 10px; border-radius: 9px; background: var(--surface-solid); border: 1px solid var(--border);
+  font-size: 0.8rem;
+}
+.dup-warn {
+  margin-top: 8px; padding: 9px 12px; border-radius: 10px; font-size: 0.8rem; font-weight: 600;
+  background: var(--amber-soft); border: 1px solid var(--amber-line); color: #fcd34d;
+  display: none; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap;
+}
+.dup-warn.show { display: flex; }
+html[data-theme="light"] .dup-warn { color: #b45309; }
+.comm-bar {
+  display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(155px, 1fr));
+  padding: 12px; border-radius: 13px; background: var(--surface-3); border: 1px solid var(--border);
+  margin-bottom: 12px;
+}
+.btn-danger {
+  background: var(--rose-soft); color: var(--rose); border: 1px solid var(--rose-line);
+}
+.btn-danger:hover { filter: brightness(1.08); }
+.payout-log {
+  margin-top: 8px; padding: 8px 10px; border-radius: 9px; background: var(--surface-solid);
+  border: 1px solid var(--border); font-size: 0.74rem; color: var(--muted); display: grid; gap: 4px;
+}
+
 </style>
 </head>
 <body>
@@ -730,6 +812,10 @@ html[data-theme="light"] .fail-box.warn { color: #b45309; }
       <button class="dnav-btn" data-view="results" onclick="switchView('results')">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
         Certs
+      </button>
+      <button class="dnav-btn" data-view="register" onclick="switchView('register')">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M9 12h6M9 16h4"/></svg>
+        Register
       </button>
       <button class="dnav-btn" data-view="settings" onclick="switchView('settings')">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"/></svg>
@@ -1037,6 +1123,266 @@ html[data-theme="light"] .fail-box.warn { color: #b45309; }
     </div>
   </section>
 
+  <!-- ========== VIEW 5: REGISTER & AGENTS COMMISSION (መዝገብ እና ኮሚሽን) ========== -->
+  <section id="view-register" class="view">
+
+    <!-- Register KPI Strip -->
+    <div class="kpi-grid">
+      <div class="kpi" onclick="setRegTab('students');setRegFilter('all')">
+        <div class="kpi-ico c-blue">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </div>
+        <div>
+          <div class="kpi-val" id="rkTotal">0</div>
+          <div class="kpi-lbl" id="rkTotalSub">Total Registered</div>
+        </div>
+      </div>
+      <div class="kpi" onclick="setRegTab('students');setRegFilter('pending')">
+        <div class="kpi-ico c-amber">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        </div>
+        <div>
+          <div class="kpi-val" id="rkPending">0</div>
+          <div class="kpi-lbl">ያልተሠሩ (Pending)</div>
+        </div>
+      </div>
+      <div class="kpi" onclick="setRegTab('students');setRegFilter('unpaid')">
+        <div class="kpi-ico c-green">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+        </div>
+        <div>
+          <div class="kpi-val" id="rkCollected">0 ETB</div>
+          <div class="kpi-lbl" id="rkUnpaidSub">Unpaid: 0</div>
+        </div>
+      </div>
+      <div class="kpi" onclick="setRegTab('agents')">
+        <div class="kpi-ico c-violet">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+        </div>
+        <div>
+          <div class="kpi-val" id="rkCommDue">0 ETB</div>
+          <div class="kpi-lbl">የወኪሎች ቀሪ ኮሚሽን</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Action Bar + Sub-tabs -->
+    <div class="card" style="padding:14px 16px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">
+        <div style="display:flex;gap:6px;flex-wrap:wrap;">
+          <button class="btn btn-accent btn-sm" id="regTabStu" onclick="setRegTab('students')">📋 ተማሪዎች (Students)</button>
+          <button class="btn btn-sec btn-sm" id="regTabAgt" onclick="setRegTab('agents')">🤝 ወኪሎች እና ኮሚሽን (Agents)</button>
+        </div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;">
+          <button class="btn btn-sec btn-sm" onclick="syncRegisterWithBot(true)" title="Sync Done/Failed status from Bot logs">🔄 Sync Bot</button>
+          <button class="btn btn-primary btn-sm" style="background:linear-gradient(135deg,#34d399,#10b981);color:#031521;" onclick="sendPendingToBot('')">▶ ያልተሠሩትን ላክ</button>
+          <button class="btn btn-sec btn-sm" onclick="exportRegisterCsv()" title="Download Excel CSV">📊 Excel</button>
+          <button class="btn btn-sec btn-sm" onclick="exportRegisterJson()" title="Save JSON Backup">⬇ Backup</button>
+          <button class="btn btn-sec btn-sm" onclick="$('regImportFile').click()" title="Restore JSON Backup">⬆ Restore</button>
+          <input type="file" id="regImportFile" accept=".json,application/json" style="display:none;" onchange="importRegisterJson(event)">
+        </div>
+      </div>
+      <div class="card-sub" style="margin-top:8px;">
+        🔒 መረጃው በስልክህ/ብራውዘርህ ውስጥ ብቻ (Local) ይቀመጣል — Public GitHub ላይ አይወጣም። እንዳይጠፋ አልፎ አልፎ <b>⬇ Backup</b> አውርድ።
+      </div>
+    </div>
+
+    <!-- ===== SUB-PANE A: STUDENTS ===== -->
+    <div id="regPaneStudents" style="display:grid;gap:14px;">
+
+      <!-- Add / Bulk Add Student Card -->
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <div class="card-title" id="regFormHeading">➕ አዲስ ተማሪ መዝግብ (Register Student)</div>
+            <div class="card-sub">ኮድ፣ ስም፣ ክላስ እና ያመጣውን ሰው (Agent) መዝግብ — ድግግሞሽ ካለ ራሱ ያስጠነቅቃል።</div>
+          </div>
+          <div style="display:flex;gap:6px;">
+            <button class="btn btn-sec btn-sm" id="regModeSingleBtn" onclick="setRegAddMode('single')">1 ተማሪ</button>
+            <button class="btn btn-sec btn-sm" id="regModeBulkBtn" onclick="setRegAddMode('bulk')">📦 ብዙ (Bulk)</button>
+          </div>
+        </div>
+
+        <!-- Single Add / Edit Form -->
+        <div id="regSingleBox">
+          <input type="hidden" id="regEditId">
+          <div class="reg-grid-form">
+            <div class="field">
+              <label class="field-label" for="regCode">ኮድ / Username *</label>
+              <input id="regCode" type="text" placeholder="ለምሳሌ 583" oninput="checkRegDuplicate()">
+            </div>
+            <div class="field">
+              <label class="field-label" for="regName">ስም (Name)</label>
+              <input id="regName" type="text" placeholder="ለምሳሌ አበበ ከበደ">
+            </div>
+            <div class="field">
+              <label class="field-label" for="regClass">ክላስ (Class)</label>
+              <input id="regClass" type="text" list="regClassList" placeholder="ለምሳሌ 11A">
+            </div>
+            <div class="field">
+              <label class="field-label" for="regAgent">ያመጣው ሰው (Agent)</label>
+              <input id="regAgent" type="text" list="regAgentList" placeholder="ባዶ = ራሴ / Direct">
+            </div>
+            <div class="field">
+              <label class="field-label" for="regCourses">ኮርሶች (Courses)</label>
+              <input id="regCourses" type="text" value="2,3,4" placeholder="2,3,4">
+            </div>
+            <div class="field">
+              <label class="field-label" for="regPrice">ዋጋ (ETB)</label>
+              <input id="regPrice" type="text" inputmode="numeric" placeholder="ለምሳሌ 150">
+            </div>
+            <div class="field">
+              <label class="field-label" for="regStatus">የሥራ ሁኔታ</label>
+              <select id="regStatus">
+                <option value="pending">⏳ ያልተሠራ (Pending)</option>
+                <option value="done">✅ የተሠራ (Done)</option>
+                <option value="issue">⚠ ችግር ያለበት (Issue)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label class="field-label" for="regPaid">ክፍያ</label>
+              <select id="regPaid">
+                <option value="unpaid">💸 ያልከፈለ (Unpaid)</option>
+                <option value="paid">💵 የከፈለ (Paid)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label class="field-label" for="regPhone">ስልክ / Telegram</label>
+              <input id="regPhone" type="text" placeholder="09... / @user">
+            </div>
+            <div class="field" style="grid-column: 1 / -1;">
+              <label class="field-label" for="regNote">ማስታወሻ (Note)</label>
+              <input id="regNote" type="text" placeholder="ተጨማሪ ማስታወሻ ካለ...">
+            </div>
+          </div>
+
+          <div id="regDupWarn" class="dup-warn">
+            <span id="regDupText"></span>
+            <button type="button" class="btn btn-sec btn-sm" onclick="editDuplicateStudent()">Edit Existing</button>
+          </div>
+
+          <div class="btn-row">
+            <button class="btn btn-accent" id="regSaveBtn" onclick="saveRegStudent()">💾 መዝግብ (Save)</button>
+            <button class="btn btn-sec" id="regCancelEditBtn" style="display:none;" onclick="resetRegForm()">Cancel Edit</button>
+          </div>
+        </div>
+
+        <!-- Bulk Add Form -->
+        <div id="regBulkBox" style="display:none;">
+          <div class="reg-grid-form" style="margin-bottom:10px;">
+            <div class="field">
+              <label class="field-label" for="bulkAgent">ያመጣው ሰው (Agent)</label>
+              <input id="bulkAgent" type="text" list="regAgentList" placeholder="ለምሳሌ አበበ (ባዶ = ራሴ)">
+            </div>
+            <div class="field">
+              <label class="field-label" for="bulkClass">ነባሪ ክላስ (Default Class)</label>
+              <input id="bulkClass" type="text" list="regClassList" placeholder="ለምሳሌ 11A">
+            </div>
+            <div class="field">
+              <label class="field-label" for="bulkPrice">ነባሪ ዋጋ (ETB)</label>
+              <input id="bulkPrice" type="text" inputmode="numeric" placeholder="ለምሳሌ 150">
+            </div>
+            <div class="field">
+              <label class="field-label" for="bulkCourses">ኮርሶች</label>
+              <input id="bulkCourses" type="text" value="2,3,4" placeholder="2,3,4">
+            </div>
+          </div>
+          <div class="field">
+            <label class="field-label" for="bulkLines">
+              <span>ተማሪዎች (በየመስመሩ አንድ — <code>583</code> ወይም <code>583, አበበ, 11A</code>)</span>
+            </label>
+            <textarea id="bulkLines" style="min-height:110px;" placeholder="583, ዳዊት አለሙ, 11A&#10;624, ሳራ ከበደ, 11B&#10;1051"></textarea>
+          </div>
+          <div class="btn-row">
+            <button class="btn btn-accent" onclick="saveBulkStudents()">📦 ሁሉንም መዝግብ (Add All)</button>
+            <button class="btn btn-sec" onclick="setRegAddMode('single')">Back to Single</button>
+          </div>
+        </div>
+
+        <datalist id="regAgentList"></datalist>
+        <datalist id="regClassList"></datalist>
+      </div>
+
+      <!-- Registered Students List Card -->
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <div class="card-title">📑 የተመዘገቡ ተማሪዎች <span id="regShownBadge" class="badge badge-run">0</span></div>
+            <div class="card-sub">የሁኔታ/ክፍያ ቁልፎቹን በአንድ ንኪ ቀይር — ወይም Edit / Certs ክፈት።</div>
+          </div>
+          <div class="gh-controls">
+            <select id="regFilterAgent" style="width:auto;padding:6px 10px;font-size:0.78rem;border-radius:9px;" onchange="renderRegister()">
+              <option value="">All Agents</option>
+            </select>
+            <select id="regFilterClass" style="width:auto;padding:6px 10px;font-size:0.78rem;border-radius:9px;" onchange="renderRegister()">
+              <option value="">All Classes</option>
+            </select>
+            <input id="regSearch" class="search-box" type="text" placeholder="ኮድ / ስም ፈልግ..." oninput="renderRegister()">
+          </div>
+        </div>
+
+        <div class="filter-pills" style="margin:0 0 12px;">
+          <button class="pill active" data-rf="all" onclick="setRegFilter('all')">ሁሉም (All)</button>
+          <button class="pill" data-rf="pending" onclick="setRegFilter('pending')">⏳ ያልተሠሩ</button>
+          <button class="pill" data-rf="done" onclick="setRegFilter('done')">✅ የተሠሩ</button>
+          <button class="pill" data-rf="issue" onclick="setRegFilter('issue')">⚠ ችግር</button>
+          <button class="pill" data-rf="unpaid" onclick="setRegFilter('unpaid')">💸 ያልከፈሉ</button>
+          <button class="pill" data-rf="paid" onclick="setRegFilter('paid')">💵 የከፈሉ</button>
+        </div>
+
+        <div id="regStudentList" style="display:grid;gap:8px;">
+          <div class="empty">ገና የተመዘገበ ተማሪ የለም። ከላይ አዲስ ተማሪ መዝግብ!</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== SUB-PANE B: AGENTS & COMMISSION ===== -->
+    <div id="regPaneAgents" style="display:none;gap:14px;">
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <div class="card-title">🤝 ወኪሎች እና ኮሚሽን (Agents & Commission)</div>
+            <div class="card-sub">እያንዳንዱ ሰው ያመጣቸው ተማሪዎች በስሙ ሥር ተደራጅተው ኮሚሽኑ ራሱ ይሰላል።</div>
+          </div>
+          <input id="agentSearch" class="search-box" type="text" placeholder="የወኪል ስም ፈልግ..." oninput="renderAgents()">
+        </div>
+
+        <!-- Global Commission Settings -->
+        <div class="comm-bar">
+          <div class="field">
+            <label class="field-label" for="commType">የኮሚሽን ዓይነት (Mode)</label>
+            <select id="commType" onchange="saveCommSettings()">
+              <option value="fixed">💵 ቋሚ ብር በተማሪ (Fixed ETB)</option>
+              <option value="percent">📊 በመቶኛ (% of Price)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label class="field-label" for="commRate">ነባሪ መጠን (Default Rate)</label>
+            <input id="commRate" type="text" inputmode="decimal" value="50" placeholder="50" oninput="saveCommSettings()">
+          </div>
+          <div class="field">
+            <label class="field-label" for="commRule">ኮሚሽን መቼ ይቆጠር?</label>
+            <select id="commRule" onchange="saveCommSettings()">
+              <option value="done">✅ የተሠሩ ብቻ (Done)</option>
+              <option value="paid">💵 የከፈሉ ብቻ (Paid)</option>
+              <option value="done_paid">⭐ የተሠሩ እና የከፈሉ (Done + Paid)</option>
+              <option value="all">📋 ሁሉም የተመዘገቡ (All)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label class="field-label" for="defStuPrice">ነባሪ የተማሪ ዋጋ (ETB)</label>
+            <input id="defStuPrice" type="text" inputmode="numeric" value="150" placeholder="150" oninput="saveCommSettings()">
+          </div>
+        </div>
+
+        <div id="regAgentsList" style="display:grid;gap:12px;">
+          <div class="empty">ገና በወኪል (Agent) የተመዘገበ ተማሪ የለም። ተማሪ ስትመዘግብ "ያመጣው ሰው" ላይ ስሙን (ለምሳሌ አበበ) ጻፍ።</div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
   <!-- ========== VIEW 4: SETTINGS (GITHUB + AI KEYS + OLLAMA) ========== -->
   <section id="view-settings" class="view">
     <div class="card">
@@ -1152,11 +1498,52 @@ html[data-theme="light"] .fail-box.warn { color: #b45309; }
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
     <span>Certs</span>
   </button>
+  <button class="bnav-btn" data-view="register" onclick="switchView('register')">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M9 12h6M9 16h4"/></svg>
+    <span>መዝገብ</span>
+  </button>
   <button class="bnav-btn" data-view="settings" onclick="switchView('settings')">
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"/></svg>
     <span>Settings</span>
   </button>
 </nav>
+
+<!-- ==================== AGENT PAYOUT / RATE MODAL ==================== -->
+<div class="modal" id="agentModal" onclick="if(event.target===this) closeAgentModal()">
+  <div class="acct-modal-box" style="max-width:500px;">
+    <div class="modal-head">
+      <div>
+        <div style="font-weight:800;font-size:0.96rem;" id="agtModalTitle">Agent Commission</div>
+        <div class="card-sub" id="agtModalSub"></div>
+      </div>
+      <button class="btn btn-sec btn-sm" onclick="closeAgentModal()">✕ Close</button>
+    </div>
+    <div class="acct-modal-body">
+      <input type="hidden" id="agtModalName">
+      <div class="field">
+        <label class="field-label" for="agtCustomRate">የዚህ ወኪል ልዩ ኮሚሽን (Custom Rate — ባዶ = ነባሪው)</label>
+        <input id="agtCustomRate" type="text" inputmode="decimal" placeholder="ባዶ ከሆነ Default ይጠቀማል">
+      </div>
+      <div class="divider"></div>
+      <div class="field">
+        <label class="field-label" for="agtPayAmount">አሁን የከፈልከው ኮሚሽን (ETB)</label>
+        <div style="display:flex;gap:6px;">
+          <input id="agtPayAmount" type="text" inputmode="decimal" placeholder="ለምሳሌ 200">
+          <button type="button" class="btn btn-sec btn-sm" onclick="fillFullDue()">ቀሪውን ሙላ</button>
+        </div>
+      </div>
+      <div class="field">
+        <label class="field-label" for="agtPayNote">የክፍያ ማስታወሻ (ምሳሌ Telebirr / Cash)</label>
+        <input id="agtPayNote" type="text" placeholder="Telebirr / CBE / Cash">
+      </div>
+      <div class="btn-row" style="margin-top:4px;">
+        <button class="btn btn-accent" onclick="saveAgentModal()">💾 Save / Record Payout</button>
+        <button class="btn btn-sec" onclick="closeAgentModal()">Cancel</button>
+      </div>
+      <div id="agtModalHistory"></div>
+    </div>
+  </div>
+</div>
 
 <!-- ==================== ACCOUNT DETAIL MODAL (CERTS + FAIL DIAGNOSIS + ACTIONS) ==================== -->
 <div class="modal" id="acctModal" onclick="if(event.target===this) closeAcctModal()">
@@ -1301,6 +1688,8 @@ function switchView(v) {
     renderFinishedList();
     renderCerts();
     renderHeaderAndKpis();
+  } else if (v === "register") {
+    renderRegister();
   }
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
@@ -2728,6 +3117,7 @@ async function loadLogs(forceRefetchSelected = false) {
     renderSidebar();
     renderMainPane();
     loadLiveGhRunBanner();
+    syncRegisterWithBot(false);
   } catch (_) {}
 }
 
@@ -2926,10 +3316,810 @@ async function refreshAll(force = false) {
 
 // ===== KEYBOARD SHORTCUTS =====
 document.addEventListener("keydown", (e) => {
-  if (e.key === "Escape") { closeModal(); closeAcctModal(); }
+  if (e.key === "Escape") { closeModal(); closeAcctModal(); closeAgentModal(); }
 });
 
+
+// ==================== REGISTER & AGENTS COMMISSION ENGINE (LOCAL ONLY) ====================
+const REG_STORAGE_KEY = "orvix_reg_v1";
+let REG = {
+  students: [],
+  agents: {}, // agentNameLower -> { name, customRate: "", payouts: [{ id, amount, note, date }] }
+  settings: { commType: "fixed", commRate: 50, commRule: "done", defPrice: 150 }
+};
+let REG_UI = {
+  subTab: "students",
+  addMode: "single",
+  filter: "all",
+  expandedAgents: new Set(),
+  pendingDeleteId: "",
+  dupStudentId: "",
+  modalDue: 0
+};
+
+function normCode(raw) {
+  const s = String(raw || "").trim();
+  if (!s) return "";
+  const m = s.match(/motta_sec(\d+)_/i);
+  if (m) return m[1];
+  if (/^\d+$/.test(s)) return s;
+  return s.toLowerCase();
+}
+
+function codeToAccountEmail(raw) {
+  const s = String(raw || "").trim();
+  if (!s) return "";
+  if (s.includes(":")) return s.split(":")[0].trim();
+  if (s.includes("@")) return s;
+  if (/^\d+$/.test(s)) return `motta_sec${s}_@gmail.com`;
+  return s;
+}
+
+function loadRegister() {
+  try {
+    const raw = localStorage.getItem(REG_STORAGE_KEY);
+    if (raw) {
+      const parsed = JSON.parse(raw);
+      if (parsed && typeof parsed === "object") {
+        REG.students = Array.isArray(parsed.students) ? parsed.students : [];
+        REG.agents = parsed.agents && typeof parsed.agents === "object" ? parsed.agents : {};
+        REG.settings = {
+          commType: parsed.settings?.commType || "fixed",
+          commRate: Number.isFinite(Number(parsed.settings?.commRate)) ? Number(parsed.settings.commRate) : 50,
+          commRule: parsed.settings?.commRule || "done",
+          defPrice: Number.isFinite(Number(parsed.settings?.defPrice)) ? Number(parsed.settings.defPrice) : 150
+        };
+      }
+    }
+  } catch (_) {}
+  $("commType").value = REG.settings.commType;
+  $("commRate").value = String(REG.settings.commRate);
+  $("commRule").value = REG.settings.commRule;
+  $("defStuPrice").value = String(REG.settings.defPrice);
+  if (!$("regPrice").value) $("regPrice").value = String(REG.settings.defPrice || "");
+  if (!$("bulkPrice").value) $("bulkPrice").value = String(REG.settings.defPrice || "");
+  renderRegister();
+}
+
+function persistRegister() {
+  try {
+    localStorage.setItem(REG_STORAGE_KEY, JSON.stringify(REG));
+  } catch (e) {
+    toast("Storage full! Export backup.", "err");
+  }
+}
+
+function saveCommSettings() {
+  REG.settings.commType = $("commType").value || "fixed";
+  REG.settings.commRate = Math.max(0, Number($("commRate").value) || 0);
+  REG.settings.commRule = $("commRule").value || "done";
+  REG.settings.defPrice = Math.max(0, Number($("defStuPrice").value) || 0);
+  persistRegister();
+  renderRegister();
+}
+
+function setRegTab(tab) {
+  REG_UI.subTab = tab;
+  $("regPaneStudents").style.display = tab === "students" ? "grid" : "none";
+  $("regPaneAgents").style.display = tab === "agents" ? "grid" : "none";
+  $("regTabStu").className = tab === "students" ? "btn btn-accent btn-sm" : "btn btn-sec btn-sm";
+  $("regTabAgt").className = tab === "agents" ? "btn btn-accent btn-sm" : "btn btn-sec btn-sm";
+  renderRegister();
+}
+
+function setRegAddMode(mode) {
+  REG_UI.addMode = mode;
+  $("regSingleBox").style.display = mode === "single" ? "block" : "none";
+  $("regBulkBox").style.display = mode === "bulk" ? "block" : "none";
+  $("regModeSingleBtn").className = mode === "single" ? "btn btn-accent btn-sm" : "btn btn-sec btn-sm";
+  $("regModeBulkBtn").className = mode === "bulk" ? "btn btn-accent btn-sm" : "btn btn-sec btn-sm";
+}
+
+function setRegFilter(f) {
+  REG_UI.filter = f;
+  document.querySelectorAll("[data-rf]").forEach(el => el.classList.toggle("active", el.dataset.rf === f));
+  renderRegister();
+}
+
+function checkRegDuplicate() {
+  const code = normCode($("regCode").value);
+  const editId = $("regEditId").value;
+  const warnEl = $("regDupWarn");
+  if (!code) {
+    warnEl.classList.remove("show");
+    REG_UI.dupStudentId = "";
+    return null;
+  }
+  const dup = REG.students.find(s => normCode(s.code) === code && s.id !== editId);
+  if (dup) {
+    REG_UI.dupStudentId = dup.id;
+    $("regDupText").textContent = `⚠ ኮድ "${dup.code}" ቀድሞ ተመዝግቧል: ${dup.name || "(ስም የለውም)"}${dup.cls ? " (" + dup.cls + ")" : ""}${dup.agent ? " — Agent: " + dup.agent : ""}`;
+    warnEl.classList.add("show");
+    return dup;
+  }
+  warnEl.classList.remove("show");
+  REG_UI.dupStudentId = "";
+  return null;
+}
+
+function editDuplicateStudent() {
+  if (REG_UI.dupStudentId) editRegStudent(REG_UI.dupStudentId);
+}
+
+function ensureAgentMeta(agentName) {
+  const clean = String(agentName || "").trim();
+  if (!clean) return;
+  const key = clean.toLowerCase();
+  if (!REG.agents[key]) {
+    REG.agents[key] = { name: clean, customRate: "", payouts: [] };
+  } else if (!REG.agents[key].name) {
+    REG.agents[key].name = clean;
+  }
+}
+
+function saveRegStudent() {
+  const rawCode = $("regCode").value.trim();
+  if (!rawCode) { toast("ኮድ ወይም Username ጻፍ!", "warn"); return; }
+  const editId = $("regEditId").value;
+  const dup = checkRegDuplicate();
+  if (dup && !editId) {
+    toast("ይህ ኮድ ቀድሞ ተመዝግቧል! Edit ንካ።", "warn");
+    return;
+  }
+  const now = new Date().toISOString();
+  const agent = $("regAgent").value.trim();
+  if (agent) ensureAgentMeta(agent);
+
+  const rec = {
+    id: editId || ("s_" + Date.now() + "_" + Math.random().toString(36).slice(2, 6)),
+    code: rawCode,
+    name: $("regName").value.trim(),
+    cls: $("regClass").value.trim(),
+    agent,
+    courses: $("regCourses").value.trim() || "2,3,4",
+    price: Math.max(0, Number($("regPrice").value) || 0),
+    status: $("regStatus").value || "pending",
+    paid: $("regPaid").value === "paid",
+    phone: $("regPhone").value.trim(),
+    note: $("regNote").value.trim(),
+    updatedAt: now
+  };
+
+  if (editId) {
+    const idx = REG.students.findIndex(s => s.id === editId);
+    if (idx >= 0) {
+      rec.createdAt = REG.students[idx].createdAt || now;
+      REG.students[idx] = rec;
+    }
+    toast("ተማሪው ተስተካክሏል!", "ok");
+  } else {
+    rec.createdAt = now;
+    REG.students.unshift(rec);
+    toast(`ኮድ ${rawCode} ተመዝግቧል!`, "ok");
+  }
+
+  persistRegister();
+  resetRegForm();
+  syncRegisterWithBot(false);
+  renderRegister();
+}
+
+function resetRegForm() {
+  $("regEditId").value = "";
+  $("regCode").value = "";
+  $("regName").value = "";
+  $("regPhone").value = "";
+  $("regNote").value = "";
+  $("regStatus").value = "pending";
+  $("regPaid").value = "unpaid";
+  $("regPrice").value = String(REG.settings.defPrice || "");
+  $("regDupWarn").classList.remove("show");
+  REG_UI.dupStudentId = "";
+  $("regFormHeading").textContent = "➕ አዲስ ተማሪ መዝግብ (Register Student)";
+  $("regSaveBtn").textContent = "💾 መዝግብ (Save)";
+  $("regCancelEditBtn").style.display = "none";
+}
+
+function editRegStudent(id) {
+  const s = REG.students.find(x => x.id === id);
+  if (!s) return;
+  setRegTab("students");
+  setRegAddMode("single");
+  $("regEditId").value = s.id;
+  $("regCode").value = s.code || "";
+  $("regName").value = s.name || "";
+  $("regClass").value = s.cls || "";
+  $("regAgent").value = s.agent || "";
+  $("regCourses").value = s.courses || "2,3,4";
+  $("regPrice").value = s.price ? String(s.price) : "";
+  $("regStatus").value = s.status || "pending";
+  $("regPaid").value = s.paid ? "paid" : "unpaid";
+  $("regPhone").value = s.phone || "";
+  $("regNote").value = s.note || "";
+  $("regDupWarn").classList.remove("show");
+  $("regFormHeading").textContent = `✏️ Edit Student — ${s.code}`;
+  $("regSaveBtn").textContent = "💾 Update Student";
+  $("regCancelEditBtn").style.display = "inline-flex";
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function saveBulkStudents() {
+  const raw = $("bulkLines").value.trim();
+  if (!raw) { toast("ቢያንስ አንድ መስመር ጻፍ!", "warn"); return; }
+  const defAgent = $("bulkAgent").value.trim();
+  const defCls = $("bulkClass").value.trim();
+  const defPrice = Math.max(0, Number($("bulkPrice").value) || REG.settings.defPrice || 0);
+  const defCourses = $("bulkCourses").value.trim() || "2,3,4";
+  if (defAgent) ensureAgentMeta(defAgent);
+
+  const existingCodes = new Set(REG.students.map(s => normCode(s.code)));
+  const lines = raw.split(/\r?\n/).map(l => l.trim()).filter(Boolean);
+  let added = 0, skipped = 0;
+  const now = new Date().toISOString();
+
+  for (const line of lines) {
+    // Support: "583", "583, Abebe, 11A", "583 - Abebe - 11A", "583 | Abebe | 11A"
+    const parts = line.split(/[,|\t]+|\s+-\s+/).map(p => p.trim()).filter(Boolean);
+    const code = parts[0] || "";
+    const nc = normCode(code);
+    if (!nc) continue;
+    if (existingCodes.has(nc)) { skipped++; continue; }
+    existingCodes.add(nc);
+    REG.students.unshift({
+      id: "s_" + Date.now() + "_" + Math.random().toString(36).slice(2, 6) + added,
+      code,
+      name: parts[1] || "",
+      cls: parts[2] || defCls,
+      agent: parts[3] || defAgent,
+      courses: defCourses,
+      price: defPrice,
+      status: "pending",
+      paid: false,
+      phone: "",
+      note: "",
+      createdAt: now,
+      updatedAt: now
+    });
+    if (parts[3]) ensureAgentMeta(parts[3]);
+    added++;
+  }
+
+  persistRegister();
+  $("bulkLines").value = "";
+  syncRegisterWithBot(false);
+  renderRegister();
+  toast(`✅ ${added} ተመዝግበዋል${skipped ? ` (${skipped} ድግግሞሽ ታልፏል)` : ""}`, added ? "ok" : "warn");
+}
+
+function cycleStudentStatus(id) {
+  const s = REG.students.find(x => x.id === id);
+  if (!s) return;
+  const order = ["pending", "done", "issue"];
+  s.status = order[(order.indexOf(s.status || "pending") + 1) % order.length];
+  s.updatedAt = new Date().toISOString();
+  persistRegister();
+  renderRegister();
+}
+
+function toggleStudentPaid(id) {
+  const s = REG.students.find(x => x.id === id);
+  if (!s) return;
+  s.paid = !s.paid;
+  s.updatedAt = new Date().toISOString();
+  persistRegister();
+  renderRegister();
+}
+
+function deleteRegStudent(id) {
+  if (REG_UI.pendingDeleteId !== id) {
+    REG_UI.pendingDeleteId = id;
+    toast("ለማጥፋት ድጋሚ Delete ንካ (2-tap confirm)", "warn");
+    renderRegister();
+    setTimeout(() => {
+      if (REG_UI.pendingDeleteId === id) {
+        REG_UI.pendingDeleteId = "";
+        renderRegister();
+      }
+    }, 3500);
+    return;
+  }
+  REG.students = REG.students.filter(s => s.id !== id);
+  REG_UI.pendingDeleteId = "";
+  persistRegister();
+  renderRegister();
+  toast("ተማሪው ተሰርዟል", "ok");
+}
+
+// Match registered student with Bot accounts/certificates
+function findBotAccountForReg(s) {
+  const targetEmail = codeToAccountEmail(s.code).toLowerCase();
+  const targetNorm = normCode(s.code);
+  const all = getMergedAccounts();
+  return all.find(a => {
+    const au = String(a.user || "").toLowerCase();
+    return au === targetEmail || normCode(au) === targetNorm;
+  }) || null;
+}
+
+function syncRegisterWithBot(showMsg = false) {
+  if (!REG.students.length) {
+    if (showMsg) toast("መዝገቡ ባዶ ነው!", "warn");
+    return;
+  }
+  let updated = 0;
+  for (const s of REG.students) {
+    const botAcct = findBotAccountForReg(s);
+    if (!botAcct) continue;
+    let changed = false;
+    if (!s.name && botAcct.fullName) {
+      s.name = botAcct.fullName;
+      changed = true;
+    }
+    const hasErrOrLock = isAccountFailedOrLocked(botAcct);
+    if (botAcct.status === "success" && !hasErrOrLock && s.status !== "done") {
+      s.status = "done";
+      changed = true;
+    } else if (hasErrOrLock && s.status === "pending") {
+      s.status = "issue";
+      const fr = getAccountFailReason(botAcct);
+      if (fr && !s.note) s.note = fr.slice(0, 120);
+      changed = true;
+    }
+    if (changed) {
+      s.updatedAt = new Date().toISOString();
+      updated++;
+    }
+  }
+  if (updated > 0) persistRegister();
+  if (STATE.view === "register") renderRegister();
+  if (showMsg) toast(updated ? `🔄 ${updated} ተማሪ(ዎች) ከቦቱ ጋር ተዘምነዋል!` : "ሁሉም አስቀድሞ የተዘመነ ነው!", "ok");
+}
+
+function sendPendingToBot(agentFilterName = "") {
+  const afLow = String(agentFilterName || "").trim().toLowerCase();
+  const list = REG.students.filter(s => {
+    if (s.status === "done") return false;
+    if (afLow) return String(s.agent || "").trim().toLowerCase() === afLow;
+    return true;
+  });
+  if (!list.length) {
+    toast("ያልተሠራ ተማሪ የለም! ሁሉም ተጠናቋል።", "ok");
+    return;
+  }
+  $("students").value = list.map(s => s.code).join("\n");
+  renderStudentPreview();
+  switchView("run");
+  toast(`▶ ${list.length} ያልተሠሩ ተማሪዎች ወደ Run ገብተዋል!`, "ok");
+}
+
+// ===== COMMISSION CALCULATOR =====
+function isStudentCommissionEligible(s) {
+  const rule = REG.settings.commRule || "done";
+  if (rule === "all") return true;
+  if (rule === "done") return s.status === "done";
+  if (rule === "paid") return Boolean(s.paid);
+  if (rule === "done_paid") return s.status === "done" && Boolean(s.paid);
+  return s.status === "done";
+}
+
+function computeAgentStats(agentKey) {
+  const meta = REG.agents[agentKey] || { name: agentKey, customRate: "", payouts: [] };
+  const stuList = REG.students.filter(s => String(s.agent || "").trim().toLowerCase() === agentKey);
+  const doneCnt = stuList.filter(s => s.status === "done").length;
+  const pendingCnt = stuList.filter(s => s.status === "pending").length;
+  const issueCnt = stuList.filter(s => s.status === "issue").length;
+  const paidStuCnt = stuList.filter(s => s.paid).length;
+  const eligibleList = stuList.filter(isStudentCommissionEligible);
+
+  const hasCustom = meta.customRate !== "" && meta.customRate !== null && meta.customRate !== undefined && Number.isFinite(Number(meta.customRate));
+  const rate = hasCustom ? Number(meta.customRate) : Number(REG.settings.commRate || 0);
+  const type = REG.settings.commType || "fixed";
+
+  let earned = 0;
+  for (const s of eligibleList) {
+    if (type === "percent") {
+      const p = Number(s.price || REG.settings.defPrice || 0);
+      earned += (p * rate) / 100;
+    } else {
+      earned += rate;
+    }
+  }
+  earned = Math.round(earned * 100) / 100;
+  const payouts = Array.isArray(meta.payouts) ? meta.payouts : [];
+  const paidOut = Math.round(payouts.reduce((acc, p) => acc + (Number(p.amount) || 0), 0) * 100) / 100;
+  const due = Math.max(0, Math.round((earned - paidOut) * 100) / 100);
+
+  return {
+    key: agentKey,
+    name: meta.name || (stuList[0]?.agent || agentKey),
+    rate,
+    hasCustom,
+    type,
+    students: stuList,
+    total: stuList.length,
+    doneCnt,
+    pendingCnt,
+    issueCnt,
+    paidStuCnt,
+    eligibleCnt: eligibleList.length,
+    earned,
+    paidOut,
+    due,
+    payouts
+  };
+}
+
+function getAllAgentKeys() {
+  const keys = new Set(Object.keys(REG.agents));
+  for (const s of REG.students) {
+    const a = String(s.agent || "").trim();
+    if (a) {
+      const k = a.toLowerCase();
+      keys.add(k);
+      if (!REG.agents[k]) REG.agents[k] = { name: a, customRate: "", payouts: [] };
+    }
+  }
+  return Array.from(keys).filter(k => {
+    const st = computeAgentStats(k);
+    return st.total > 0 || st.paidOut > 0;
+  });
+}
+
+function toggleAgentStudents(key) {
+  if (REG_UI.expandedAgents.has(key)) REG_UI.expandedAgents.delete(key);
+  else REG_UI.expandedAgents.add(key);
+  renderAgents();
+}
+
+function openAgentModal(agentKey) {
+  const st = computeAgentStats(agentKey);
+  REG_UI.modalDue = st.due;
+  $("agtModalName").value = agentKey;
+  $("agtModalTitle").textContent = `💰 ${st.name} — Commission`;
+  $("agtModalSub").textContent = `Eligible: ${st.eligibleCnt}/${st.total} • Earned: ${st.earned} ETB • Paid: ${st.paidOut} ETB • Due: ${st.due} ETB`;
+  $("agtCustomRate").value = st.hasCustom ? String(st.rate) : "";
+  $("agtPayAmount").value = st.due > 0 ? String(st.due) : "";
+  $("agtPayNote").value = "";
+
+  if (st.payouts.length) {
+    $("agtModalHistory").innerHTML = `
+      <div style="font-weight:700;font-size:0.8rem;margin-bottom:4px;">📜 የክፍያ ታሪክ (Payout History)</div>
+      <div class="payout-log">
+        ${st.payouts.slice().reverse().map(p => `
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
+            <span><b>${escHtml(p.amount)} ETB</b>${p.note ? " — " + escHtml(p.note) : ""} (${new Date(p.date).toLocaleDateString()})</span>
+            <button class="btn btn-danger btn-sm" style="padding:1px 7px;font-size:0.68rem;" onclick="deleteAgentPayout('${escHtml(agentKey)}','${escHtml(p.id)}')">✕</button>
+          </div>
+        `).join("")}
+      </div>
+    `;
+  } else {
+    $("agtModalHistory").innerHTML = `<div class="card-sub">ገና የተመዘገበ የኮሚሽን ክፍያ የለም።</div>`;
+  }
+  $("agentModal").classList.add("open");
+}
+
+function closeAgentModal() {
+  $("agentModal").classList.remove("open");
+}
+
+function fillFullDue() {
+  $("agtPayAmount").value = String(REG_UI.modalDue || 0);
+}
+
+function saveAgentModal() {
+  const key = $("agtModalName").value;
+  if (!key) return;
+  if (!REG.agents[key]) REG.agents[key] = { name: key, customRate: "", payouts: [] };
+  const cRate = $("agtCustomRate").value.trim();
+  REG.agents[key].customRate = cRate === "" ? "" : Math.max(0, Number(cRate) || 0);
+
+  const payAmt = Number($("agtPayAmount").value);
+  if (payAmt > 0) {
+    if (!Array.isArray(REG.agents[key].payouts)) REG.agents[key].payouts = [];
+    REG.agents[key].payouts.push({
+      id: "p_" + Date.now(),
+      amount: Math.round(payAmt * 100) / 100,
+      note: $("agtPayNote").value.trim(),
+      date: new Date().toISOString()
+    });
+  }
+  persistRegister();
+  closeAgentModal();
+  renderRegister();
+  toast(payAmt > 0 ? `✅ ${payAmt} ETB ኮሚሽን ተመዝግቧል!` : "✅ የወኪሉ መረጃ ተቀምጧል!", "ok");
+}
+
+function deleteAgentPayout(agentKey, payoutId) {
+  const meta = REG.agents[agentKey];
+  if (!meta || !Array.isArray(meta.payouts)) return;
+  meta.payouts = meta.payouts.filter(p => p.id !== payoutId);
+  persistRegister();
+  openAgentModal(agentKey);
+  renderRegister();
+  toast("ክፍያው ተሰርዟል", "ok");
+}
+
+function copyAgentReport(agentKey) {
+  const st = computeAgentStats(agentKey);
+  const unit = st.type === "percent" ? `${st.rate}%` : `${st.rate} ETB/ተማሪ`;
+  const lines = [
+    `🤝 የወኪል ሪፖርት — ${st.name}`,
+    `👥 ጠቅላላ ያመጣሃቸው: ${st.total} ተማሪዎች`,
+    `✅ የተሠሩ: ${st.doneCnt} | ⏳ የቀሩ: ${st.pendingCnt}${st.issueCnt ? ` | ⚠ ችግር: ${st.issueCnt}` : ""}`,
+    `💵 የከፈሉ ተማሪዎች: ${st.paidStuCnt}/${st.total}`,
+    `💰 ኮሚሽን (${unit}): ${st.earned} ETB`,
+    `✔ የተከፈለህ: ${st.paidOut} ETB`,
+    `📌 ቀሪ ሂሳብ: ${st.due} ETB`,
+    "",
+    "📋 ዝርዝር:"
+  ];
+  st.students.forEach((s, i) => {
+    const ic = s.status === "done" ? "✅" : (s.status === "issue" ? "⚠" : "⏳");
+    lines.push(`${i + 1}. ${ic} ${s.code}${s.name ? " — " + s.name : ""}${s.cls ? " (" + s.cls + ")" : ""}${s.paid ? " [Paid]" : ""}`);
+  });
+  navigator.clipboard?.writeText(lines.join("\n"))
+    .then(() => toast(`የ ${st.name} ሪፖርት ኮፒ ሆኗል!`, "ok"))
+    .catch(() => toast("Could not copy", "err"));
+}
+
+// ===== RENDER REGISTER VIEW =====
+function renderRegister() {
+  const all = REG.students;
+  const doneCnt = all.filter(s => s.status === "done").length;
+  const pendCnt = all.filter(s => s.status === "pending").length;
+  const paidAmt = all.filter(s => s.paid).reduce((a, s) => a + (Number(s.price) || 0), 0);
+  const unpaidCnt = all.filter(s => !s.paid).length;
+  const agentKeys = getAllAgentKeys();
+  const totalDue = Math.round(agentKeys.reduce((a, k) => a + computeAgentStats(k).due, 0) * 100) / 100;
+
+  $("rkTotal").textContent = String(all.length);
+  $("rkTotalSub").textContent = `Done: ${doneCnt} • Agents: ${agentKeys.length}`;
+  $("rkPending").textContent = String(pendCnt);
+  $("rkCollected").textContent = `${paidAmt} ETB`;
+  $("rkUnpaidSub").textContent = `Unpaid: ${unpaidCnt}`;
+  $("rkCommDue").textContent = `${totalDue} ETB`;
+
+  // Populate datalists & dropdown filters (preserve selected value)
+  const agentsMap = new Map();
+  const classesSet = new Set();
+  for (const k of agentKeys) agentsMap.set(k, computeAgentStats(k).name);
+  for (const s of all) {
+    if (s.cls) classesSet.add(s.cls);
+    if (s.agent) agentsMap.set(s.agent.toLowerCase(), s.agent);
+  }
+  const agentNames = Array.from(agentsMap.values()).sort((a, b) => a.localeCompare(b));
+  const classNames = Array.from(classesSet).sort((a, b) => a.localeCompare(b));
+
+  $("regAgentList").innerHTML = agentNames.map(a => `<option value="${escHtml(a)}">`).join("");
+  $("regClassList").innerHTML = classNames.map(c => `<option value="${escHtml(c)}">`).join("");
+
+  const prevAgt = $("regFilterAgent").value;
+  $("regFilterAgent").innerHTML = `<option value="">All Agents (${agentNames.length})</option><option value="__direct__">Direct / ራሴ</option>` +
+    agentNames.map(a => `<option value="${escHtml(a.toLowerCase())}">${escHtml(a)}</option>`).join("");
+  $("regFilterAgent").value = prevAgt;
+
+  const prevCls = $("regFilterClass").value;
+  $("regFilterClass").innerHTML = `<option value="">All Classes (${classNames.length})</option>` +
+    classNames.map(c => `<option value="${escHtml(c)}">${escHtml(c)}</option>`).join("");
+  $("regFilterClass").value = prevCls;
+
+  if (REG_UI.subTab === "agents") {
+    renderAgents();
+    return;
+  }
+
+  // Filter students list
+  const q = ($("regSearch").value || "").trim().toLowerCase();
+  const fAgt = $("regFilterAgent").value;
+  const fCls = $("regFilterClass").value;
+
+  const filtered = all.filter(s => {
+    if (REG_UI.filter === "pending" && s.status !== "pending") return false;
+    if (REG_UI.filter === "done" && s.status !== "done") return false;
+    if (REG_UI.filter === "issue" && s.status !== "issue") return false;
+    if (REG_UI.filter === "paid" && !s.paid) return false;
+    if (REG_UI.filter === "unpaid" && s.paid) return false;
+    if (fAgt === "__direct__" && s.agent) return false;
+    if (fAgt && fAgt !== "__direct__" && String(s.agent || "").trim().toLowerCase() !== fAgt) return false;
+    if (fCls && s.cls !== fCls) return false;
+    if (q) {
+      const hay = `${s.code} ${s.name} ${s.cls} ${s.agent} ${s.phone} ${s.note}`.toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  });
+
+  $("regShownBadge").textContent = `${filtered.length}/${all.length}`;
+
+  if (!filtered.length) {
+    $("regStudentList").innerHTML = `<div class="empty">${all.length ? "ምንም የሚዛመድ ተማሪ አልተገኘም።" : "ገና የተመዘገበ ተማሪ የለም። ከላይ አዲስ ተማሪ መዝግብ!"}</div>`;
+    return;
+  }
+
+  $("regStudentList").innerHTML = filtered.map(s => {
+    const stCls = s.status === "done" ? "qt-done" : (s.status === "issue" ? "qt-issue" : "qt-pending");
+    const stLbl = s.status === "done" ? "✅ የተሠራ" : (s.status === "issue" ? "⚠ ችግር" : "⏳ ያልተሠራ");
+    const botAcct = findBotAccountForReg(s);
+    const botCerts = botAcct ? getAccountCerts(botAcct) : [];
+    const isDelConfirm = REG_UI.pendingDeleteId === s.id;
+    const dt = s.createdAt ? new Date(s.createdAt).toLocaleDateString([], { month: "short", day: "numeric" }) : "";
+
+    return `
+      <div class="reg-row st-${escHtml(s.status || "pending")}">
+        <div style="min-width:0;flex:1;">
+          <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
+            <span class="reg-code">${escHtml(s.code)}</span>
+            <strong style="font-size:0.9rem;">${escHtml(s.name || "ስም አልተጻፈም")}</strong>
+            ${s.cls ? `<span class="badge">${escHtml(s.cls)}</span>` : ""}
+            ${s.agent ? `<span class="badge badge-ver">🤝 ${escHtml(s.agent)}</span>` : `<span class="badge">Direct</span>`}
+          </div>
+          <div class="card-sub" style="margin-top:5px;">
+            Courses: <b>${escHtml(s.courses || "2,3,4")}</b>${s.price ? ` • <b>${escHtml(s.price)} ETB</b>` : ""}${s.phone ? ` • 📞 ${escHtml(s.phone)}` : ""}${dt ? ` • ${escHtml(dt)}` : ""}
+          </div>
+          ${s.note ? `<div class="card-sub" style="margin-top:3px;color:var(--text-2);">📝 ${escHtml(s.note)}</div>` : ""}
+        </div>
+        <div class="reg-actions">
+          <button class="quick-toggle ${stCls}" onclick="cycleStudentStatus('${escHtml(s.id)}')" title="Click to toggle Done / Pending / Issue">${stLbl}</button>
+          <button class="quick-toggle ${s.paid ? "qt-paid" : "qt-unpaid"}" onclick="toggleStudentPaid('${escHtml(s.id)}')" title="Click to toggle Paid / Unpaid">${s.paid ? "💵 ከፍሏል" : "💸 አልከፈለም"}</button>
+          ${botAcct ? `<button class="btn btn-sec btn-sm" onclick="openAccountDetail('${escHtml(botAcct.user)}')" title="View Bot Certs & Logs">${botCerts.length ? `🖼 ${botCerts.length}` : "📜 Bot"}</button>` : ""}
+          <button class="btn btn-sec btn-sm" onclick="editRegStudent('${escHtml(s.id)}')" title="Edit">✏️</button>
+          <button class="btn ${isDelConfirm ? "btn-danger" : "btn-sec"} btn-sm" onclick="deleteRegStudent('${escHtml(s.id)}')" title="Delete">${isDelConfirm ? "Confirm?" : "🗑"}</button>
+        </div>
+      </div>
+    `;
+  }).join("");
+}
+
+function renderAgents() {
+  const q = ($("agentSearch").value || "").trim().toLowerCase();
+  const keys = getAllAgentKeys();
+  const statsList = keys.map(computeAgentStats).filter(st => !q || st.name.toLowerCase().includes(q));
+  statsList.sort((a, b) => b.due - a.due || b.total - a.total);
+
+  if (!statsList.length) {
+    $("regAgentsList").innerHTML = `<div class="empty">${keys.length ? "ምንም የሚዛመድ ወኪል አልተገኘም።" : 'ገና በወኪል (Agent) የተመዘገበ ተማሪ የለም። ተማሪ ስትመዘግብ "ያመጣው ሰው" ላይ ስሙን (ለምሳሌ አበበ) ጻፍ።'}</div>`;
+    return;
+  }
+
+  $("regAgentsList").innerHTML = statsList.map(st => {
+    const isExp = REG_UI.expandedAgents.has(st.key);
+    const rateTxt = st.type === "percent" ? `${st.rate}%` : `${st.rate} ETB/ተማሪ`;
+    return `
+      <div class="agent-card">
+        <div class="agent-head">
+          <div style="min-width:0;flex:1;">
+            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+              <strong style="font-size:1rem;">🤝 ${escHtml(st.name)}</strong>
+              <span class="badge badge-run">${st.total} ተማሪ</span>
+              <span class="badge badge-fin">✅ ${st.doneCnt}</span>
+              ${st.pendingCnt ? `<span class="badge badge-warn">⏳ ${st.pendingCnt}</span>` : ""}
+              <span class="badge badge-ver">${escHtml(rateTxt)}${st.hasCustom ? " (Custom)" : ""}</span>
+            </div>
+            <div class="card-sub" style="margin-top:3px;">
+              ኮሚሽን የሚቆጠርላቸው: <b>${st.eligibleCnt}/${st.total}</b> • የከፈሉ ተማሪዎች: <b>${st.paidStuCnt}/${st.total}</b>
+            </div>
+          </div>
+          <div class="reg-actions">
+            <button class="btn btn-accent btn-sm" onclick="openAgentModal('${escHtml(st.key)}')">💰 ክፍያ / Rate</button>
+            <button class="btn btn-sec btn-sm" onclick="copyAgentReport('${escHtml(st.key)}')">📋 Report</button>
+            ${st.pendingCnt || st.issueCnt ? `<button class="btn btn-warn btn-sm" onclick="sendPendingToBot('${escHtml(st.name)}')">▶ Run (${st.pendingCnt + st.issueCnt})</button>` : ""}
+            <button class="btn btn-sec btn-sm" onclick="toggleAgentStudents('${escHtml(st.key)}')">${isExp ? "Hide ▲" : `ተማሪዎች (${st.total}) ▼`}</button>
+          </div>
+        </div>
+
+        <div class="agent-money">
+          <div class="am-box">
+            <div class="am-val" style="color:var(--accent);">${st.earned} ETB</div>
+            <div class="am-lbl">ጠቅላላ ኮሚሽን</div>
+          </div>
+          <div class="am-box">
+            <div class="am-val" style="color:var(--green);">${st.paidOut} ETB</div>
+            <div class="am-lbl">የተከፈለ</div>
+          </div>
+          <div class="am-box">
+            <div class="am-val" style="color:${st.due > 0 ? "var(--rose)" : "var(--green)"};">${st.due} ETB</div>
+            <div class="am-lbl">ቀሪ የሚከፈል</div>
+          </div>
+        </div>
+
+        <div class="agent-students ${isExp ? "" : "hidden"}">
+          ${st.students.map(s => {
+            const stCls = s.status === "done" ? "qt-done" : (s.status === "issue" ? "qt-issue" : "qt-pending");
+            const stLbl = s.status === "done" ? "✅ Done" : (s.status === "issue" ? "⚠ Issue" : "⏳ Pending");
+            return `
+              <div class="mini-stu-row">
+                <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;min-width:0;">
+                  <span class="reg-code">${escHtml(s.code)}</span>
+                  <strong>${escHtml(s.name || "—")}</strong>
+                  ${s.cls ? `<span class="badge">${escHtml(s.cls)}</span>` : ""}
+                  ${s.price ? `<span class="card-sub">${escHtml(s.price)} ETB</span>` : ""}
+                </div>
+                <div style="display:flex;gap:5px;align-items:center;">
+                  <button class="quick-toggle ${stCls}" onclick="cycleStudentStatus('${escHtml(s.id)}')">${stLbl}</button>
+                  <button class="quick-toggle ${s.paid ? "qt-paid" : "qt-unpaid"}" onclick="toggleStudentPaid('${escHtml(s.id)}')">${s.paid ? "💵 Paid" : "Unpaid"}</button>
+                  <button class="btn btn-sec btn-sm" style="padding:3px 7px;" onclick="editRegStudent('${escHtml(s.id)}')">✏️</button>
+                </div>
+              </div>
+            `;
+          }).join("")}
+        </div>
+      </div>
+    `;
+  }).join("");
+}
+
+// ===== BACKUP / RESTORE / EXCEL CSV EXPORT =====
+function exportRegisterJson() {
+  const blob = new Blob([JSON.stringify({ exportedAt: new Date().toISOString(), ...REG }, null, 2)], { type: "application/json" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = `orvix-register-backup-${new Date().toISOString().slice(0, 10)}.json`;
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1500);
+  toast("Backup JSON downloaded!", "ok");
+}
+
+function importRegisterJson(ev) {
+  const file = ev.target.files?.[0];
+  ev.target.value = "";
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = () => {
+    try {
+      const data = JSON.parse(String(reader.result || "{}"));
+      if (!Array.isArray(data.students)) throw new Error("Invalid backup format");
+      // Merge safely by code so existing records are not lost
+      const byCode = new Map(REG.students.map(s => [normCode(s.code), s]));
+      let added = 0;
+      for (const s of data.students) {
+        const nc = normCode(s.code);
+        if (nc && !byCode.has(nc)) {
+          byCode.set(nc, s);
+          added++;
+        }
+      }
+      REG.students = Array.from(byCode.values());
+      if (data.agents && typeof data.agents === "object") {
+        REG.agents = { ...data.agents, ...REG.agents };
+      }
+      if (data.settings && typeof data.settings === "object") {
+        REG.settings = { ...REG.settings, ...data.settings };
+      }
+      persistRegister();
+      loadRegister();
+      toast(`✅ Restored! +${added} student(s) imported.`, "ok");
+    } catch (e) {
+      toast("Restore failed: " + e.message, "err");
+    }
+  };
+  reader.readAsText(file);
+}
+
+function exportRegisterCsv() {
+  if (!REG.students.length) { toast("ምንም የሚወርድ መረጃ የለም!", "warn"); return; }
+  const escCsv = (v) => `"${String(v ?? "").replace(/"/g, '""')}"`;
+  const headers = ["Code", "Name", "Class", "Agent", "Courses", "Status", "Paid", "Price_ETB", "Phone", "Note", "CreatedAt"];
+  const rows = [headers.join(",")];
+  for (const s of REG.students) {
+    rows.push([
+      s.code, s.name, s.cls, s.agent || "Direct", s.courses,
+      s.status, s.paid ? "PAID" : "UNPAID", s.price || 0,
+      s.phone, s.note, s.createdAt
+    ].map(escCsv).join(","));
+  }
+  // UTF-8 BOM so Amharic opens cleanly in Excel
+  const blob = new Blob(["\uFEFF" + rows.join("\r\n")], { type: "text/csv;charset=utf-8;" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = `orvix-students-${new Date().toISOString().slice(0, 10)}.csv`;
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1500);
+  toast("Excel CSV downloaded!", "ok");
+}
+
 loadCfg();
+loadRegister();
 refreshAll(false);
 setInterval(() => {
   if (STATE.autoOn && STATE.activeTab === "accounts") loadLogs(false);
