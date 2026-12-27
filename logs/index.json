@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T19:41:01.972Z",
+  "updatedAt": "2026-12-27T19:41:46.972Z",
   "accounts": [
     {
       "user": "motta_sec770_@gmail.com",
@@ -10,7 +10,7 @@
       "progress": 30,
       "startedAt": "2026-12-27T19:23:46.964Z",
       "endedAt": "",
-      "durationMs": 1035009,
+      "durationMs": 1080008,
       "quizzesDone": 6,
       "cacheHits": 99,
       "aiCalls": 0,
@@ -32,7 +32,7 @@
           "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
-          "lastError": "",
+          "lastError": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
           "pdf": "",
           "png": "",
           "updatedAt": "2026-12-27T19:23:59.369Z"
@@ -84,11 +84,11 @@
         "2"
       ],
       "stepCount": 3,
-      "warningCount": 21,
+      "warningCount": 24,
       "errorCount": 0,
       "runId": "52159052656",
       "runNumber": "51",
-      "updatedAt": "2026-12-27T19:41:01.972Z",
+      "updatedAt": "2026-12-27T19:41:46.972Z",
       "runsCount": 2
     },
     {
@@ -100,7 +100,7 @@
       "progress": 30,
       "startedAt": "2026-12-27T19:23:46.959Z",
       "endedAt": "",
-      "durationMs": 1035011,
+      "durationMs": 1080012,
       "quizzesDone": 6,
       "cacheHits": 98,
       "aiCalls": 1,
@@ -113,12 +113,12 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "Module 5: Knowledge Assessment Quiz",
+          "finalQuizName": "Module 4 Knowledge Assessment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 2,
+          "retryRounds": 3,
           "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
@@ -174,11 +174,11 @@
         "2"
       ],
       "stepCount": 3,
-      "warningCount": 28,
+      "warningCount": 31,
       "errorCount": 0,
       "runId": "52159052656",
       "runNumber": "51",
-      "updatedAt": "2026-12-27T19:41:01.969Z",
+      "updatedAt": "2026-12-27T19:41:46.970Z",
       "runsCount": 2
     },
     {
