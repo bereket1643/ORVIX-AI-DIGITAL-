@@ -5,53 +5,52 @@
   "runId": "52145996636",
   "runNumber": "48",
   "startedAt": "2026-12-27T17:36:38.738Z",
-  "updatedAt": "2026-12-27T17:44:16.685Z",
-  "currentAccount": "motta_sec923_@gmail.com",
+  "updatedAt": "2026-12-27T17:44:30.844Z",
+  "currentAccount": "motta_sec810_@gmail.com",
   "activeAccounts": [
-    "motta_sec923_@gmail.com",
     "motta_sec810_@gmail.com",
     "motta_sec870_@gmail.com"
   ],
   "startup": {
     "id": "startup",
     "name": "Set up & AI Preflight",
-    "status": "warning",
-    "startedAt": "2026-12-27T17:33:24.516Z",
-    "endedAt": "2026-12-27T17:33:24.543Z",
-    "durationMs": 27,
+    "status": "success",
+    "startedAt": "2026-12-27T17:36:38.738Z",
+    "endedAt": "2026-12-27T17:36:41.228Z",
+    "durationMs": 2490,
     "lines": [
       {
-        "ts": "17:33:24",
+        "ts": "17:36:38",
         "level": "info",
         "text": "Multi-API Turbo Bot v3.1-fast-nofreeze | Students: 3 | Parallel Accounts: x3 | Courses: 2,3,4"
       },
       {
-        "ts": "17:33:24",
+        "ts": "17:36:38",
         "level": "info",
         "text": "Per-Account Concurrency: 5 notes / 2 quizzes | MaxCertRetries: 4"
       },
       {
-        "ts": "17:33:24",
+        "ts": "17:36:38",
         "level": "info",
         "text": "AI Config -> Gemini: 0 | Groq: 0 | Cerebras: 0 | OpenRouter: 0 | Ollama: ON (qwen2.5:1.5b)"
       },
       {
-        "ts": "17:33:24",
+        "ts": "17:36:38",
         "level": "info",
         "text": "Telegram Notifier: ON"
       },
       {
-        "ts": "17:33:24",
+        "ts": "17:36:38",
         "level": "ok",
         "text": "Ollama online at http://127.0.0.1:11434 | Models: qwen2.5:1.5b"
       },
       {
-        "ts": "17:33:24",
-        "level": "warn",
-        "text": "[AI PREFLIGHT WARN] Ollama HTTP 404"
+        "ts": "17:36:41",
+        "level": "ok",
+        "text": "AI Preflight OK via Ollama(qwen2.5:1.5b)!"
       },
       {
-        "ts": "17:33:24",
+        "ts": "17:36:41",
         "level": "info",
         "text": "Loaded 1718 cached answers."
       }
@@ -62,12 +61,12 @@
       "user": "motta_sec923_@gmail.com",
       "file": "motta_sec923__gmail_com.json",
       "fullName": "",
-      "status": "running",
-      "phase": "Course 4 (Course3) — Certificate (PDF + PNG)",
-      "progress": 85,
+      "status": "success",
+      "phase": "Send to Telegram",
+      "progress": 100,
       "startedAt": "2026-12-27T17:36:43.587Z",
-      "endedAt": "",
-      "durationMs": 387461,
+      "endedAt": "2026-12-27T17:44:30.840Z",
+      "durationMs": 467253,
       "quizzesDone": 8,
       "cacheHits": 140,
       "aiCalls": 2,
@@ -127,9 +126,9 @@
           "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-27T17:43:11.053Z"
+          "pdf": "certificates/motta_sec923_Course3.pdf",
+          "png": "certificates/motta_sec923_Course3.png",
+          "updatedAt": "2026-12-27T17:44:22.522Z"
         }
       },
       "files": [
@@ -143,7 +142,7 @@
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 7,
+      "stepCount": 9,
       "warningCount": 2,
       "errorCount": 0,
       "runId": "52145996636",
@@ -168,7 +167,7 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "Module 3 Knowledge Assessment Quiz",
+          "finalQuizName": "Module 1 Knowledge Assessment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
@@ -180,56 +179,7 @@
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-27T17:33:31.345Z"
-        }
-      },
-      "files": [
-        "certificates/motta_sec923_Course2.pdf",
-        "certificates/motta_sec923_Course2.png",
-        "certificates/motta_sec923_Course3.pdf",
-        "certificates/motta_sec923_Course3.png"
-      ],
-      "error": "",
-      "failReason": "",
-      "failedCourses": [],
-      "stepCount": 3,
-      "warningCount": 4,
-      "errorCount": 0,
-      "runId": "52145550373",
-      "runNumber": "47"
-    },
-    {
-      "user": "motta_sec810_@gmail.com",
-      "file": "motta_sec810__gmail_com.json",
-      "fullName": "",
-      "status": "running",
-      "phase": "Course 2 (Course1) — Retry Final Assessment",
-      "progress": 30,
-      "startedAt": "2026-12-27T17:33:26.591Z",
-      "endedAt": "",
-      "durationMs": 629982,
-      "quizzesDone": 6,
-      "cacheHits": 98,
-      "aiCalls": 2,
-      "certs": {},
-      "courseDetails": {
-        "2": {
-          "courseId": "2",
-          "tag": "Course1",
-          "status": "RUNNING",
-          "finalQuizName": "Module 3 Knowledge Assessment Quiz",
-          "finalScore": 30,
-          "finalMax": 30,
-          "finalPercent": 100,
-          "passPercent": 80,
-          "retryRounds": 2,
-          "notesLeft": 0,
-          "quizzesLeft": 1,
-          "failReason": "",
-          "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-27T17:33:30.934Z"
+          "updatedAt": "2026-12-27T17:36:47.403Z"
         }
       },
       "files": [
@@ -244,8 +194,8 @@
       "stepCount": 3,
       "warningCount": 2,
       "errorCount": 0,
-      "runId": "52145550373",
-      "runNumber": "47"
+      "runId": "52145996636",
+      "runNumber": "48"
     },
     {
       "user": "motta_sec870_@gmail.com",
@@ -268,11 +218,11 @@
         "2": {
           "courseId": "2",
           "tag": "Course1",
-          "status": "RUNNING",
-          "finalQuizName": "Module 4 Knowledge Assessment Quiz",
-          "finalScore": 30,
-          "finalMax": 30,
-          "finalPercent": 100,
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 56,
+          "finalMax": 70,
+          "finalPercent": 80,
           "passPercent": 80,
           "retryRounds": 1,
           "notesLeft": 0,
@@ -334,17 +284,11 @@
       "stepCount": 7,
       "warningCount": 2,
       "errorCount": 0,
-      "runId": "52145550373",
-      "runNumber": "47"
+      "runId": "52145996636",
+      "runNumber": "48"
     }
   ],
   "logs": [
-    "[17:41:23] [motta_sec870_]   [Final Assessment Quiz] Page 21...",
-    "[17:41:29] [motta_sec923_] [Course 3] Solving: Module1 Session 1 Self-check Quiz",
-    "[17:41:29] [motta_sec923_] [Course 3] Solving: Module1 Session 2 Self-check Quiz",
-    "[17:41:30] [motta_sec923_] [Course 3] Solving: Module One Session 3 Self check Quiz",
-    "[17:41:30] [motta_sec923_] [Course 3] Solving: Module 1 Knowledge Assessment Quiz",
-    "[17:41:30] [motta_sec923_] [Course 3] Solving: Module 2 - Session 1 Self-check Quiz",
     "[17:41:30] [motta_sec923_] [Course 3] Solving: Module2 - Session 2 Self-check Quiz",
     "[17:41:31] [motta_sec923_] [Course 3] Solving: Module 2 - Session 3 Self-check Quiz",
     "[17:41:31] [motta_sec923_] [Course 3] Solving: Module 2 Knowledge Assessment Quiz",
@@ -538,7 +482,94 @@
     "[17:44:13] [motta_sec870_] [Course 4] Solving Final: Final Assessment Quiz",
     "[17:44:14] [motta_sec810_]   [LEARN] Module 3 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
     "[17:44:15] [motta_sec870_] [Course 4] Pass 2: 94 notes | 0 quizzes | Cert: OPEN",
-    "[17:44:15] [motta_sec810_]   [LEARN] Module 3 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared"
+    "[17:44:15] [motta_sec810_]   [LEARN] Module 3 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[17:44:20] [motta_sec923_]   [CERT PDF SAVED] certificates/motta_sec923_Course3.pdf (5801.9 KB)",
+    "[17:44:22] [motta_sec923_]   [CERT IMAGE SAVED] certificates/motta_sec923_Course3.png (1115.6 KB)",
+    "[17:44:22] [motta_sec923_] <<< Done motta_sec923_@gmail.com in 7m 39s | Quizzes: 8 | CacheHits: 140 | AI Calls: 2",
+    "[17:44:22] [motta_sec923_] Certificates: Course 2=OPEN | Course 3=OPEN | Course 4=OPEN",
+    "[17:44:22] [motta_sec923_] Saved files: certificates/motta_sec923_Course2.pdf, certificates/motta_sec923_Course2.png, certificates/motta_sec923_Course3.pdf, certificates/motta_sec923_Course3.png, certificates/motta_sec923_Course1.pdf, certificates/motta_sec923_Course1.png",
+    "[17:44:30] [motta_sec923_]   [TELEGRAM] Sent summary + 3 certificate(s) for motta_sec923_@gmail.com"
   ],
-  "results": []
+  "results": [
+    {
+      "user": "motta_sec923_@gmail.com",
+      "fullName": "",
+      "quizzesDone": 8,
+      "cacheHits": 140,
+      "aiCalls": 2,
+      "certs": {
+        "2": "OPEN",
+        "3": "OPEN",
+        "4": "OPEN"
+      },
+      "courseDetails": {
+        "2": {
+          "courseId": "2",
+          "tag": "Course1",
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 56,
+          "finalMax": 70,
+          "finalPercent": 80,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec923_Course1.pdf",
+          "png": "certificates/motta_sec923_Course1.png",
+          "updatedAt": "2026-12-27T17:41:02.109Z"
+        },
+        "3": {
+          "courseId": "3",
+          "tag": "Course2",
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 68,
+          "finalMax": 70,
+          "finalPercent": 97.1,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec923_Course2.pdf",
+          "png": "certificates/motta_sec923_Course2.png",
+          "updatedAt": "2026-12-27T17:43:11.048Z"
+        },
+        "4": {
+          "courseId": "4",
+          "tag": "Course3",
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 68,
+          "finalMax": 70,
+          "finalPercent": 97.1,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec923_Course3.pdf",
+          "png": "certificates/motta_sec923_Course3.png",
+          "updatedAt": "2026-12-27T17:44:22.522Z"
+        }
+      },
+      "files": [
+        "certificates/motta_sec923_Course2.pdf",
+        "certificates/motta_sec923_Course2.png",
+        "certificates/motta_sec923_Course3.pdf",
+        "certificates/motta_sec923_Course3.png",
+        "certificates/motta_sec923_Course1.pdf",
+        "certificates/motta_sec923_Course1.png"
+      ],
+      "durationMs": 467253,
+      "file": "motta_sec923__gmail_com.json",
+      "failReason": "",
+      "error": ""
+    }
+  ]
 }
