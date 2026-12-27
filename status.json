@@ -9,6 +9,7 @@
   "currentAccount": "motta_sec649_@gmail.com",
   "activeAccounts": [
     "motta_sec649_@gmail.com",
+    "motta_sec853_@gmail.com",
     "motta_sec770_@gmail.com"
   ],
   "startup": {
@@ -219,14 +220,14 @@
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 1,
-          "notesLeft": 0,
-          "quizzesLeft": 1,
+          "retryRounds": 0,
+          "notesLeft": 121,
+          "quizzesLeft": 16,
           "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-27T19:23:59.369Z"
+          "updatedAt": "2026-12-27T19:29:14.253Z"
         }
       },
       "files": [
