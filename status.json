@@ -5,7 +5,7 @@
   "runId": "52145550373",
   "runNumber": "47",
   "startedAt": "2026-12-27T17:33:24.516Z",
-  "updatedAt": "2026-12-27T17:47:36.116Z",
+  "updatedAt": "2026-12-27T17:48:30.383Z",
   "currentAccount": "motta_sec810_@gmail.com",
   "activeAccounts": [
     "motta_sec810_@gmail.com"
@@ -156,7 +156,7 @@
       "progress": 30,
       "startedAt": "2026-12-27T17:33:26.591Z",
       "endedAt": "",
-      "durationMs": 813789,
+      "durationMs": 903788,
       "quizzesDone": 6,
       "cacheHits": 98,
       "aiCalls": 2,
@@ -166,7 +166,7 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "Module 4 Knowledge Assessment Quiz",
+          "finalQuizName": "Module 5: Knowledge Assessment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
@@ -289,17 +289,6 @@
     }
   ],
   "logs": [
-    "[17:44:34] [motta_sec923_]   [Module 5: Knowledge Assessment Quiz] Page 11...",
-    "[17:44:34] [motta_sec810_]   [LEARN] M2 Session 5 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[17:44:36] [motta_sec870_]   [Module 5: Knowledge Assessment Quiz] Page 31...",
-    "[17:44:38] [motta_sec870_]   [SCORE] Module 5: Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
-    "[17:44:38] [motta_sec870_]   [SELF-HEAL] Module 5: Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[17:44:40] [motta_sec870_]   [Course 2] CERTIFICATE UNLOCKED after retry round 1!",
-    "[17:44:45] [motta_sec923_]   [Module 5: Knowledge Assessment Quiz] Page 21...",
-    "[17:44:46] [motta_sec810_]   [M2 Session 5 Self-check Quiz] Page 11...",
-    "[17:44:48] [motta_sec810_]   [SCORE] M2 Session 5 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
-    "[17:44:48] [motta_sec810_]   [SELF-HEAL] M2 Session 5 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[17:44:50] [motta_sec810_]   [LEARN] Module Two Knowledge Assesment Quiz: +30 right, +0 verified, -0 wrong cleared",
     "[17:44:52] [motta_sec810_]   [LEARN] Module Two Knowledge Assesment Quiz: +30 right, +0 verified, -0 wrong cleared",
     "[17:44:55] [motta_sec923_]   [Module 5: Knowledge Assessment Quiz] Page 31...",
     "[17:44:55] [motta_sec870_]   [CERT PDF SAVED] certificates/motta_sec870_Course1.pdf (5802.1 KB)",
@@ -488,7 +477,18 @@
     "[17:47:33] [motta_sec810_]   [M5 Session 3 Self Checck Quiz] Page 11...",
     "[17:47:35] [motta_sec810_]   [SCORE] M5 Session 3 Self Checck Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
     "[17:47:35] [motta_sec810_]   [SELF-HEAL] M5 Session 3 Self Checck Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[17:47:36] [motta_sec923_]   [TELEGRAM] Sent summary + 3 certificate(s) for motta_sec923_@gmail.com"
+    "[17:47:36] [motta_sec923_]   [TELEGRAM] Sent summary + 3 certificate(s) for motta_sec923_@gmail.com",
+    "[17:47:39] [motta_sec810_]   [LEARN] Module 5: Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[17:47:52] [motta_sec810_]   [Module 5: Knowledge Assessment Quiz] Page 11...",
+    "[17:48:01] [motta_sec810_]   [SCORE] Module 5: Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
+    "[17:48:01] [motta_sec810_]   [SELF-HEAL] Module 5: Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[17:48:03] [motta_sec810_]   [LEARN] M1 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared",
+    "[17:48:04] [motta_sec810_]   [LEARN] M1 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared",
+    "[17:48:13] [motta_sec810_]   [M1 Session 1 Self Check Quiz] Page 11...",
+    "[17:48:16] [motta_sec810_]   [SCORE] M1 Session 1 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[17:48:16] [motta_sec810_]   [SELF-HEAL] M1 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared",
+    "[17:48:17] [motta_sec810_]   [LEARN] M1 Session 2 Self Check Quiz: +15 right, +0 verified, -0 wrong cleared",
+    "[17:48:18] [motta_sec810_]   [LEARN] M1 Session 2 Self Check Quiz: +15 right, +0 verified, -0 wrong cleared"
   ],
   "results": [
     {
