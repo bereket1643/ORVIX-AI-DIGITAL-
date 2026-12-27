@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-27T17:42:26.573Z",
+  "updatedAt": "2026-12-27T17:43:11.574Z",
   "accounts": [
     {
       "user": "motta_sec870_@gmail.com",
       "file": "motta_sec870__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 2 (Course1) — Certificate (PDF + PNG)",
-      "progress": 39,
-      "startedAt": "2026-12-27T17:36:43.621Z",
+      "phase": "Course 2 (Course1) — Retry Final Assessment",
+      "progress": 30,
+      "startedAt": "2026-12-27T17:33:26.614Z",
       "endedAt": "",
-      "durationMs": 539960,
+      "durationMs": 584960,
       "quizzesDone": 6,
       "cacheHits": 80,
       "aiCalls": 1,
       "certs": {
-        "2": "OPEN",
+        "2": "LOCKED",
         "3": "OPEN",
         "4": "OPEN"
       },
@@ -34,9 +34,9 @@
           "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
-          "pdf": "certificates/motta_sec870_Course1.pdf",
-          "png": "certificates/motta_sec870_Course1.png",
-          "updatedAt": "2026-12-27T17:41:57.967Z"
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-27T17:33:31.107Z"
         },
         "3": {
           "courseId": "3",
@@ -79,19 +79,19 @@
         "certificates/motta_sec870_Course2.pdf",
         "certificates/motta_sec870_Course2.png",
         "certificates/motta_sec870_Course3.pdf",
-        "certificates/motta_sec870_Course3.png",
-        "certificates/motta_sec870_Course1.pdf",
-        "certificates/motta_sec870_Course1.png"
+        "certificates/motta_sec870_Course3.png"
       ],
       "error": "",
       "failReason": "",
-      "failedCourses": [],
-      "stepCount": 4,
-      "warningCount": 1,
+      "failedCourses": [
+        "2"
+      ],
+      "stepCount": 3,
+      "warningCount": 4,
       "errorCount": 0,
       "runId": "52145550373",
       "runNumber": "47",
-      "updatedAt": "2026-12-27T17:42:26.573Z",
+      "updatedAt": "2026-12-27T17:43:11.574Z",
       "runsCount": 3
     },
     {
@@ -103,7 +103,7 @@
       "progress": 30,
       "startedAt": "2026-12-27T17:33:26.591Z",
       "endedAt": "",
-      "durationMs": 539981,
+      "durationMs": 584982,
       "quizzesDone": 6,
       "cacheHits": 98,
       "aiCalls": 2,
@@ -117,7 +117,7 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "Module 4 Knowledge Assessment Quiz",
+          "finalQuizName": "Module 3 Knowledge Assessment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
@@ -180,11 +180,11 @@
         "2"
       ],
       "stepCount": 3,
-      "warningCount": 5,
+      "warningCount": 6,
       "errorCount": 0,
       "runId": "52145550373",
       "runNumber": "47",
-      "updatedAt": "2026-12-27T17:42:26.572Z",
+      "updatedAt": "2026-12-27T17:43:11.572Z",
       "runsCount": 3
     },
     {
@@ -196,7 +196,7 @@
       "progress": 30,
       "startedAt": "2026-12-27T17:33:26.565Z",
       "endedAt": "",
-      "durationMs": 540006,
+      "durationMs": 585007,
       "quizzesDone": 6,
       "cacheHits": 80,
       "aiCalls": 1,
@@ -277,7 +277,7 @@
       "errorCount": 0,
       "runId": "52145550373",
       "runNumber": "47",
-      "updatedAt": "2026-12-27T17:42:26.570Z",
+      "updatedAt": "2026-12-27T17:43:11.571Z",
       "runsCount": 3
     },
     {
