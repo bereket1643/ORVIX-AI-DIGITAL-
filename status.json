@@ -82,7 +82,7 @@
           "finalMax": 10,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 1,
+          "retryRounds": 2,
           "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
@@ -97,7 +97,7 @@
       "failReason": "",
       "failedCourses": [],
       "stepCount": 3,
-      "warningCount": 0,
+      "warningCount": 1,
       "errorCount": 0,
       "runId": "52280873120",
       "runNumber": "70"
