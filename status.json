@@ -5,7 +5,7 @@
   "runId": "52290009616",
   "runNumber": "71",
   "startedAt": "2026-12-28T11:59:26.979Z",
-  "updatedAt": "2026-12-28T12:31:03.051Z",
+  "updatedAt": "2026-12-28T12:31:48.052Z",
   "currentAccount": "motta_sec332_@gmail.com",
   "activeAccounts": [
     "motta_sec332_@gmail.com"
@@ -152,13 +152,13 @@
       "file": "motta_sec332__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 3 (Course2) • Reading 133 note(s)",
+      "phase": "Course 3 (Course2) • Solving 1 quiz(zes)",
       "progress": 57,
       "startedAt": "2026-12-28T11:59:33.021Z",
       "endedAt": "",
       "durationMs": 1837551,
-      "quizzesDone": 81,
-      "cacheHits": 1186,
+      "quizzesDone": 83,
+      "cacheHits": 1206,
       "aiCalls": 7,
       "certs": {
         "2": "LOCKED"
@@ -192,7 +192,7 @@
           "finalPercent": 97.1,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 133,
+          "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
@@ -218,17 +218,6 @@
     }
   ],
   "logs": [
-    "[12:18:19] [motta_sec332_]   [LEARN] M3 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[12:18:33] [motta_sec332_]   [M3 Session 2 Self-check Quiz] Page 11...",
-    "[12:18:35] [motta_sec332_]   [SCORE] M3 Session 2 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
-    "[12:18:35] [motta_sec332_]   [SELF-HEAL] M3 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[12:18:37] [motta_sec332_]   [LEARN] M3 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[12:18:39] [motta_sec332_]   [LEARN] M3 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[12:18:44] [motta_sec332_]   [SCORE] M3 Session 3 Self-check Quiz: 6.4/10.0 (64.3%) | Pass: 80%",
-    "[12:18:44] [motta_sec332_]   [SELF-HEAL] M3 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[12:18:46] [motta_sec332_]   [LEARN] Module 3 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[12:18:48] [motta_sec332_]   [LEARN] Module 3 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[12:18:59] [motta_sec332_]   [Module 3 Knowledge Assessment Quiz] Page 11...",
     "[12:19:11] [motta_sec332_]   [Module 3 Knowledge Assessment Quiz] Page 21...",
     "[12:19:21] [motta_sec332_]   [Module 3 Knowledge Assessment Quiz] Page 31...",
     "[12:19:23] [motta_sec332_]   [SCORE] Module 3 Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
@@ -417,7 +406,18 @@
     "[12:30:51] [motta_sec332_]   [SCORE] Module 2 - Session 3 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
     "[12:30:51] [motta_sec332_]   [SELF-HEAL] Module 2 - Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[12:30:51] [motta_sec332_] [Course 3] Solving Final: Final Assessment Quiz",
-    "[12:30:53] [motta_sec332_] [Course 3] Pass 2: 133 notes | 1 quizzes | Cert: OPEN"
+    "[12:30:53] [motta_sec332_] [Course 3] Pass 2: 133 notes | 1 quizzes | Cert: OPEN",
+    "[12:31:18] [motta_sec332_] [Course 3] Solving: Module 3 -Session 1 Self-check Quiz",
+    "[12:31:29] [motta_sec332_]   [Module 3 -Session 1 Self-check Quiz] Page 11...",
+    "[12:31:31] [motta_sec332_]   [SCORE] Module 3 -Session 1 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[12:31:31] [motta_sec332_]   [SELF-HEAL] Module 3 -Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[12:31:32] [motta_sec332_] [Course 3] Pass 3: 0 notes | 1 quizzes | Cert: OPEN",
+    "[12:31:32] [motta_sec332_] [Course 3] Solving: Module 3 - Session 2 Self-check Quiz",
+    "[12:31:44] [motta_sec332_]   [Module 3 - Session 2 Self-check Quiz] Page 11...",
+    "[12:31:46] [motta_sec332_]   [SCORE] Module 3 - Session 2 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[12:31:46] [motta_sec332_]   [SELF-HEAL] Module 3 - Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[12:31:47] [motta_sec332_] [Course 3] Pass 4: 0 notes | 1 quizzes | Cert: OPEN",
+    "[12:31:47] [motta_sec332_] [Course 3] Solving: Module 3 - Session 3 Self-check Quiz"
   ],
   "results": [
     {
