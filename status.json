@@ -5,7 +5,7 @@
   "runId": "52290009616",
   "runNumber": "71",
   "startedAt": "2026-12-28T11:59:26.979Z",
-  "updatedAt": "2026-12-28T12:15:18.040Z",
+  "updatedAt": "2026-12-28T12:16:03.041Z",
   "currentAccount": "motta_sec332_@gmail.com",
   "activeAccounts": [
     "motta_sec332_@gmail.com"
@@ -156,7 +156,7 @@
       "progress": 30,
       "startedAt": "2026-12-28T11:59:33.021Z",
       "endedAt": "",
-      "durationMs": 945013,
+      "durationMs": 990014,
       "quizzesDone": 6,
       "cacheHits": 77,
       "aiCalls": 2,
@@ -171,7 +171,7 @@
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 2,
+          "retryRounds": 3,
           "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
@@ -196,14 +196,6 @@
     }
   ],
   "logs": [
-    "[12:02:13] [motta_sec628_] [Course 4] Solving Final: Final Assessment Quiz",
-    "[12:02:14] [motta_sec332_]   [SCORE] M4 Session 2 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
-    "[12:02:14] [motta_sec332_]   [SELF-HEAL] M4 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[12:02:15] [motta_sec628_] [Course 4] Pass 2: 94 notes | 0 quizzes | Cert: OPEN",
-    "[12:02:17] [motta_sec332_] [Course 2] Pass 6: 0 notes | 1 quizzes | Cert: LOCKED",
-    "[12:02:17] [motta_sec332_] [Course 2] Solving: M4 Session 3 Self-check Quiz",
-    "[12:02:27] [motta_sec332_]   [M4 Session 3 Self-check Quiz] Page 11...",
-    "[12:02:29] [motta_sec332_]   [SCORE] M4 Session 3 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
     "[12:02:29] [motta_sec332_]   [SELF-HEAL] M4 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[12:02:29] [motta_sec332_]   [Course 2] Cert LOCKED -> Retry Round 1/4 (Assessments: 18)",
     "[12:02:31] [motta_sec332_]   [LEARN] M1 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared",
@@ -395,7 +387,15 @@
     "[12:15:07] [motta_sec332_]   [Module Two Knowledge Assesment Quiz] Page 21...",
     "[12:15:09] [motta_sec332_]   [SCORE] Module Two Knowledge Assesment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
     "[12:15:09] [motta_sec332_]   [SELF-HEAL] Module Two Knowledge Assesment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[12:15:13] [motta_sec332_]   [Course 2] Completing 121 newly unlocked note(s)..."
+    "[12:15:13] [motta_sec332_]   [Course 2] Completing 121 newly unlocked note(s)...",
+    "[12:15:38] [motta_sec332_]   [Course 2] Cert LOCKED -> Retry Round 3/4 (Assessments: 20)",
+    "[12:15:40] [motta_sec332_]   [LEARN] M1 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared",
+    "[12:15:41] [motta_sec332_]   [LEARN] M1 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared",
+    "[12:15:52] [motta_sec332_]   [M1 Session 1 Self Check Quiz] Page 11...",
+    "[12:15:55] [motta_sec332_]   [SCORE] M1 Session 1 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[12:15:55] [motta_sec332_]   [SELF-HEAL] M1 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared",
+    "[12:15:57] [motta_sec332_]   [LEARN] M1 Session 2 Self Check Quiz: +15 right, +0 verified, -0 wrong cleared",
+    "[12:15:58] [motta_sec332_]   [LEARN] M1 Session 2 Self Check Quiz: +15 right, +0 verified, -0 wrong cleared"
   ],
   "results": [
     {
