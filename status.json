@@ -5,10 +5,10 @@
   "runId": "52261822819",
   "runNumber": "67",
   "startedAt": "2026-12-28T09:02:40.395Z",
-  "updatedAt": "2026-12-28T09:05:44.009Z",
+  "updatedAt": "2026-12-28T09:06:29.010Z",
   "currentAccount": "motta_sec524_@gmail.com",
   "activeAccounts": [
-    "motta_sec641_@gmail.com"
+    "motta_sec524_@gmail.com"
   ],
   "startup": {
     "id": "startup",
@@ -65,9 +65,9 @@
       "progress": 65,
       "startedAt": "2026-12-28T09:02:44.001Z",
       "endedAt": "",
-      "durationMs": 180003,
-      "quizzesDone": 4,
-      "cacheHits": 59,
+      "durationMs": 225005,
+      "quizzesDone": 5,
+      "cacheHits": 89,
       "aiCalls": 1,
       "certs": {},
       "courseDetails": {
@@ -75,32 +75,32 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "Module Two Knowledge Assesment Quiz",
-          "finalScore": 30,
-          "finalMax": 30,
-          "finalPercent": 100,
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
           "passPercent": 80,
-          "retryRounds": 1,
+          "retryRounds": 0,
           "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-28T08:58:38.337Z"
+          "updatedAt": "2026-12-28T09:02:48.078Z"
         }
       },
       "files": [
-        "certificates/motta_sec641_Course2.pdf",
-        "certificates/motta_sec641_Course2.png",
-        "certificates/motta_sec641_Course3.pdf",
-        "certificates/motta_sec641_Course3.png"
+        "certificates/motta_sec524_Course2.pdf",
+        "certificates/motta_sec524_Course2.png",
+        "certificates/motta_sec524_Course3.pdf",
+        "certificates/motta_sec524_Course3.png"
       ],
       "error": "",
       "failReason": "",
       "failedCourses": [],
       "stepCount": 2,
-      "warningCount": 3,
+      "warningCount": 4,
       "errorCount": 0,
       "runId": "52261822819",
       "runNumber": "67"
@@ -156,7 +156,14 @@
     "[09:05:21]   [SELF-HEAL] M4 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[09:05:23] [Course 2] Pass 5: 0 notes | 1 quizzes | Cert: LOCKED",
     "[09:05:23] [Course 2] Solving: Module 4 Knowledge Assessment Quiz",
-    "[09:05:35]   [Module 4 Knowledge Assessment Quiz] Page 11..."
+    "[09:05:35]   [Module 4 Knowledge Assessment Quiz] Page 11...",
+    "[09:05:48]   [Module 4 Knowledge Assessment Quiz] Page 21...",
+    "[09:05:58]   [Module 4 Knowledge Assessment Quiz] Page 31...",
+    "[09:06:00]   [SCORE] Module 4 Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
+    "[09:06:00]   [SELF-HEAL] Module 4 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[09:06:12]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[09:06:15] [Course 2] Pass 6: 0 notes | 1 quizzes | Cert: LOCKED",
+    "[09:06:15] [Course 2] Solving: M5 Session 1 Self Check Quiz"
   ],
   "results": []
 }
