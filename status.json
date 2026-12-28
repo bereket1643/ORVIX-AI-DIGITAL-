@@ -5,7 +5,7 @@
   "runId": "52261210802",
   "runNumber": "66",
   "startedAt": "2026-12-28T08:58:30.037Z",
-  "updatedAt": "2026-12-28T09:09:03.009Z",
+  "updatedAt": "2026-12-28T09:09:48.010Z",
   "currentAccount": "motta_sec641_@gmail.com",
   "activeAccounts": [
     "motta_sec641_@gmail.com"
@@ -65,7 +65,7 @@
       "progress": 65,
       "startedAt": "2026-12-28T08:58:33.000Z",
       "endedAt": "",
-      "durationMs": 630004,
+      "durationMs": 675005,
       "quizzesDone": 6,
       "cacheHits": 79,
       "aiCalls": 2,
@@ -80,7 +80,7 @@
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 1,
+          "retryRounds": 2,
           "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
@@ -291,7 +291,16 @@
     "[09:08:53]   [Module 5: Knowledge Assessment Quiz] Page 31...",
     "[09:08:55]   [SCORE] Module 5: Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
     "[09:08:55]   [SELF-HEAL] Module 5: Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[09:08:57]   [Course 2] Completing 121 newly unlocked note(s)..."
+    "[09:08:57]   [Course 2] Completing 121 newly unlocked note(s)...",
+    "[09:09:17]   [Course 2] Cert LOCKED -> Retry Round 2/4 (Assessments: 26)",
+    "[09:09:18]   [LEARN] M1 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared",
+    "[09:09:19]   [LEARN] M1 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared",
+    "[09:09:29]   [M1 Session 1 Self Check Quiz] Page 11...",
+    "[09:09:32]   [SCORE] M1 Session 1 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[09:09:32]   [SELF-HEAL] M1 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared",
+    "[09:09:34]   [LEARN] M1 Session 2 Self Check Quiz: +15 right, +0 verified, -0 wrong cleared",
+    "[09:09:35]   [LEARN] M1 Session 2 Self Check Quiz: +15 right, +0 verified, -0 wrong cleared",
+    "[09:09:45]   [M1 Session 2 Self Check Quiz] Page 11..."
   ],
   "results": []
 }
