@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-28T12:33:18.048Z",
+  "updatedAt": "2026-12-28T12:34:04.624Z",
   "accounts": [
     {
       "user": "motta_sec332_@gmail.com",
       "file": "motta_sec332__gmail_com.json",
       "fullName": "",
-      "status": "running",
-      "phase": "Course 4 (Course3) • Reading 94 note(s)",
-      "progress": 67,
+      "status": "warning",
+      "phase": "Send to Telegram",
+      "progress": 100,
       "startedAt": "2026-12-28T11:59:33.021Z",
       "endedAt": "",
-      "durationMs": 2006377,
-      "quizzesDone": 86,
-      "cacheHits": 1255,
+      "durationMs": 2071599,
+      "quizzesDone": 87,
+      "cacheHits": 1265,
       "aiCalls": 8,
       "certs": {
         "2": "LOCKED",
         "3": "OPEN",
-        "4": "LOCKED"
+        "4": "OPEN"
       },
       "courseDetails": {
         "2": {
@@ -59,38 +59,39 @@
         "4": {
           "courseId": "4",
           "tag": "Course3",
-          "status": "RUNNING",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 70,
+          "finalMax": 70,
+          "finalPercent": 100,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 94,
-          "quizzesLeft": 26,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-28T12:32:59.404Z"
+          "pdf": "certificates/motta_sec332_Course3.pdf",
+          "png": "certificates/motta_sec332_Course3.png",
+          "updatedAt": "2026-12-28T12:34:04.614Z"
         }
       },
       "files": [
         "certificates/motta_sec332_Course2.pdf",
-        "certificates/motta_sec332_Course2.png"
+        "certificates/motta_sec332_Course2.png",
+        "certificates/motta_sec332_Course3.pdf",
+        "certificates/motta_sec332_Course3.png"
       ],
       "error": "",
       "failReason": "Course 2: Final score 30/30 (100%) — needs 80% • no more attempts allowed • 121 note(s) incomplete • 21 quiz(zes) incomplete",
       "failedCourses": [
-        "2",
-        "4"
+        "2"
       ],
-      "stepCount": 6,
-      "warningCount": 6,
+      "stepCount": 9,
+      "warningCount": 7,
       "errorCount": 0,
       "runId": "52290009616",
       "runNumber": "71",
-      "updatedAt": "2026-12-28T12:33:18.048Z",
+      "updatedAt": "2026-12-28T12:34:04.624Z",
       "runsCount": 4
     },
     {
