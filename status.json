@@ -5,7 +5,7 @@
   "runId": "52256464626",
   "runNumber": "65",
   "startedAt": "2026-12-28T08:27:14.659Z",
-  "updatedAt": "2026-12-28T08:51:18.595Z",
+  "updatedAt": "2026-12-28T08:52:03.596Z",
   "currentAccount": "motta_sec641_@gmail.com",
   "activeAccounts": [
     "motta_sec641_@gmail.com"
@@ -156,7 +156,7 @@
       "progress": 30,
       "startedAt": "2026-12-28T08:27:18.572Z",
       "endedAt": "",
-      "durationMs": 1440017,
+      "durationMs": 1485018,
       "quizzesDone": 6,
       "cacheHits": 96,
       "aiCalls": 3,
@@ -166,7 +166,7 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "Module Two Knowledge Assesment Quiz",
+          "finalQuizName": "Module 3 Knowledge Assessment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
@@ -196,12 +196,6 @@
     }
   ],
   "logs": [
-    "[08:45:15] [motta_sec524_]   [LEARN] Module Two Knowledge Assesment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[08:45:16] [motta_sec641_]   [LEARN] Module Two Knowledge Assesment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[08:45:16] [motta_sec524_]   [LEARN] Module Two Knowledge Assesment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[08:45:17] [motta_sec641_]   [LEARN] Module Two Knowledge Assesment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[08:45:27] [motta_sec524_]   [Module Two Knowledge Assesment Quiz] Page 11...",
-    "[08:45:28] [motta_sec641_]   [Module Two Knowledge Assesment Quiz] Page 11...",
     "[08:45:35] [motta_sec524_]   [Module Two Knowledge Assesment Quiz] Page 21...",
     "[08:45:36] [motta_sec641_]   [Module Two Knowledge Assesment Quiz] Page 21...",
     "[08:45:37] [motta_sec524_]   [SCORE] Module Two Knowledge Assesment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
@@ -395,7 +389,13 @@
     "[08:51:10] [motta_sec641_]   [SCORE] M3 Session 3 Self-check Quiz: 6.4/10.0 (64.3%) | Pass: 80%",
     "[08:51:10] [motta_sec641_]   [SELF-HEAL] M3 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[08:51:12] [motta_sec641_]   [LEARN] Module 3 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[08:51:13] [motta_sec641_]   [LEARN] Module 3 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared"
+    "[08:51:13] [motta_sec641_]   [LEARN] Module 3 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[08:51:28] [motta_sec641_]   [Module 3 Knowledge Assessment Quiz] Page 11...",
+    "[08:51:37] [motta_sec641_]   [Module 3 Knowledge Assessment Quiz] Page 21...",
+    "[08:51:47] [motta_sec641_]   [Module 3 Knowledge Assessment Quiz] Page 31...",
+    "[08:51:49] [motta_sec641_]   [SCORE] Module 3 Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
+    "[08:51:49] [motta_sec641_]   [SELF-HEAL] Module 3 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[08:51:52] [motta_sec641_]   [Course 2] Completing 121 newly unlocked note(s)..."
   ],
   "results": [
     {
