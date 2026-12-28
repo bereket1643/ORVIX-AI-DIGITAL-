@@ -5,10 +5,10 @@
   "runId": "52261210802",
   "runNumber": "66",
   "startedAt": "2026-12-28T08:58:30.037Z",
-  "updatedAt": "2026-12-28T09:09:48.010Z",
+  "updatedAt": "2026-12-28T09:10:33.009Z",
   "currentAccount": "motta_sec641_@gmail.com",
   "activeAccounts": [
-    "motta_sec524_@gmail.com"
+    "motta_sec641_@gmail.com"
   ],
   "startup": {
     "id": "startup",
@@ -65,7 +65,7 @@
       "progress": 65,
       "startedAt": "2026-12-28T08:58:33.000Z",
       "endedAt": "",
-      "durationMs": 675005,
+      "durationMs": 720005,
       "quizzesDone": 6,
       "cacheHits": 79,
       "aiCalls": 2,
@@ -75,7 +75,7 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "Module Two Knowledge Assesment Quiz",
+          "finalQuizName": "Module 5: Knowledge Assessment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
@@ -87,32 +87,26 @@
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-28T09:02:48.078Z"
+          "updatedAt": "2026-12-28T08:58:38.337Z"
         }
       },
       "files": [
-        "certificates/motta_sec524_Course2.pdf",
-        "certificates/motta_sec524_Course2.png",
-        "certificates/motta_sec524_Course3.pdf",
-        "certificates/motta_sec524_Course3.png"
+        "certificates/motta_sec641_Course2.pdf",
+        "certificates/motta_sec641_Course2.png",
+        "certificates/motta_sec641_Course3.pdf",
+        "certificates/motta_sec641_Course3.png"
       ],
       "error": "",
       "failReason": "",
       "failedCourses": [],
       "stepCount": 3,
-      "warningCount": 5,
+      "warningCount": 2,
       "errorCount": 0,
       "runId": "52261210802",
       "runNumber": "66"
     }
   ],
   "logs": [
-    "[08:58:30] Multi-API Turbo Bot v3.1-fast-nofreeze | Students: 1 | Parallel Accounts: x1 | Courses: 2",
-    "[08:58:30] Per-Account Concurrency: 8 notes / 3 quizzes | MaxCertRetries: 4",
-    "[08:58:30] AI Config -> Gemini: 2 | Groq: 1 | Cerebras: 0 | OpenRouter: 0 | Ollama: ON (qwen2.5:1.5b)",
-    "[08:58:30] Telegram Notifier: ON",
-    "[08:58:30] Ollama online at http://127.0.0.1:11434 | Models: qwen2.5:1.5b",
-    "[08:58:31] AI Preflight OK via Gemini(gemini-2.5-flash)!",
     "[08:58:31] Loaded 1758 cached answers.",
     "[08:58:33] Starting student: motta_sec641_@gmail.com",
     "[08:58:38] Logged in successfully (motta_sec641_@gmail.com)",
@@ -300,7 +294,19 @@
     "[09:09:32]   [SELF-HEAL] M1 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared",
     "[09:09:34]   [LEARN] M1 Session 2 Self Check Quiz: +15 right, +0 verified, -0 wrong cleared",
     "[09:09:35]   [LEARN] M1 Session 2 Self Check Quiz: +15 right, +0 verified, -0 wrong cleared",
-    "[09:09:45]   [M1 Session 2 Self Check Quiz] Page 11..."
+    "[09:09:45]   [M1 Session 2 Self Check Quiz] Page 11...",
+    "[09:09:54]   [SCORE] M1 Session 2 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[09:09:54]   [SELF-HEAL] M1 Session 2 Self Check Quiz: +15 right, +0 verified, -0 wrong cleared",
+    "[09:09:55]   [LEARN] M1 Session 3 Self Check Quiz: +14 right, +0 verified, -0 wrong cleared",
+    "[09:09:56]   [LEARN] M1 Session 3 Self Check Quiz: +14 right, +0 verified, -0 wrong cleared",
+    "[09:10:06]   [M1 Session 3 Self Check Quiz] Page 11...",
+    "[09:10:12]   [SCORE] M1 Session 3 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[09:10:12]   [SELF-HEAL] M1 Session 3 Self Check Quiz: +14 right, +0 verified, -0 wrong cleared",
+    "[09:10:13]   [LEARN] M1 Session 4 Self Check Quiz: +17 right, +0 verified, -0 wrong cleared",
+    "[09:10:14]   [LEARN] M1 Session 4 Self Check Quiz: +17 right, +0 verified, -0 wrong cleared",
+    "[09:10:24]   [M1 Session 4 Self Check Quiz] Page 11...",
+    "[09:10:32]   [SCORE] M1 Session 4 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[09:10:32]   [SELF-HEAL] M1 Session 4 Self Check Quiz: +17 right, +0 verified, -0 wrong cleared"
   ],
   "results": []
 }
