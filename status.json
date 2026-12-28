@@ -5,12 +5,10 @@
   "runId": "52280718799",
   "runNumber": "69",
   "startedAt": "2026-12-28T11:00:37.165Z",
-  "updatedAt": "2026-12-28T11:05:54.539Z",
+  "updatedAt": "2026-12-28T11:06:39.541Z",
   "currentAccount": "motta_sec332_@gmail.com",
   "activeAccounts": [
-    "motta_sec332_@gmail.com",
-    "motta_sec641_@gmail.com",
-    "motta_sec524_@gmail.com"
+    "motta_sec332_@gmail.com"
   ],
   "startup": {
     "id": "startup",
@@ -67,7 +65,7 @@
       "progress": 65,
       "startedAt": "2026-12-28T11:00:39.533Z",
       "endedAt": "",
-      "durationMs": 315002,
+      "durationMs": 360003,
       "quizzesDone": 4,
       "cacheHits": 59,
       "aiCalls": 0,
@@ -77,9 +75,9 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "M1 Session 2 Self Check Quiz",
-          "finalScore": 10,
-          "finalMax": 10,
+          "finalQuizName": "Module 1 Knowledge Assessment Quiz",
+          "finalScore": 30,
+          "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
           "retryRounds": 2,
@@ -89,7 +87,7 @@
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-28T11:01:41.195Z"
+          "updatedAt": "2026-12-28T11:00:43.493Z"
         }
       },
       "files": [],
@@ -99,128 +97,8 @@
       "stepCount": 3,
       "warningCount": 1,
       "errorCount": 0,
-      "runId": "52280873120",
-      "runNumber": "70"
-    },
-    {
-      "user": "motta_sec641_@gmail.com",
-      "file": "motta_sec641__gmail_com.json",
-      "fullName": "",
-      "status": "running",
-      "phase": "Course 3 (Course2) • Solving 1 quiz(zes)",
-      "progress": 57,
-      "startedAt": "2026-12-28T11:01:38.405Z",
-      "endedAt": "",
-      "durationMs": 153563,
-      "quizzesDone": 4,
-      "cacheHits": 84,
-      "aiCalls": 0,
-      "certs": {
-        "2": "OPEN"
-      },
-      "courseDetails": {
-        "2": {
-          "courseId": "2",
-          "tag": "Course1",
-          "status": "OPEN",
-          "finalQuizName": "Final Assessment Quiz",
-          "finalScore": 56,
-          "finalMax": 70,
-          "finalPercent": 80,
-          "passPercent": 80,
-          "retryRounds": 0,
-          "notesLeft": 0,
-          "quizzesLeft": 0,
-          "failReason": "",
-          "lastError": "",
-          "pdf": "certificates/motta_sec641_Course1.pdf",
-          "png": "certificates/motta_sec641_Course1.png",
-          "updatedAt": "2026-12-28T11:04:11.968Z"
-        },
-        "3": {
-          "courseId": "3",
-          "tag": "Course2",
-          "status": "RUNNING",
-          "finalQuizName": "Final Assessment Quiz",
-          "finalScore": 70,
-          "finalMax": 70,
-          "finalPercent": 100,
-          "passPercent": 80,
-          "retryRounds": 0,
-          "notesLeft": 133,
-          "quizzesLeft": 1,
-          "failReason": "",
-          "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-28T11:04:11.974Z"
-        }
-      },
-      "files": [
-        "certificates/motta_sec641_Course2.pdf",
-        "certificates/motta_sec641_Course2.png",
-        "certificates/motta_sec641_Course3.pdf",
-        "certificates/motta_sec641_Course3.png",
-        "certificates/motta_sec641_Course1.pdf",
-        "certificates/motta_sec641_Course1.png"
-      ],
-      "error": "",
-      "failReason": "",
-      "failedCourses": [],
-      "stepCount": 4,
-      "warningCount": 2,
-      "errorCount": 0,
-      "runId": "52280873120",
-      "runNumber": "70"
-    },
-    {
-      "user": "motta_sec524_@gmail.com",
-      "file": "motta_sec524__gmail_com.json",
-      "fullName": "",
-      "status": "running",
-      "phase": "Course 2 (Course1) — Retry Final Assessment",
-      "progress": 30,
-      "startedAt": "2026-12-28T11:01:38.407Z",
-      "endedAt": "",
-      "durationMs": 225002,
-      "quizzesDone": 6,
-      "cacheHits": 81,
-      "aiCalls": 0,
-      "certs": {},
-      "courseDetails": {
-        "2": {
-          "courseId": "2",
-          "tag": "Course1",
-          "status": "RUNNING",
-          "finalQuizName": "M2 Session 5 Self-check Quiz",
-          "finalScore": 10,
-          "finalMax": 10,
-          "finalPercent": 100,
-          "passPercent": 80,
-          "retryRounds": 1,
-          "notesLeft": 0,
-          "quizzesLeft": 1,
-          "failReason": "",
-          "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-28T11:01:41.378Z"
-        }
-      },
-      "files": [
-        "certificates/motta_sec524_Course2.pdf",
-        "certificates/motta_sec524_Course2.png",
-        "certificates/motta_sec524_Course3.pdf",
-        "certificates/motta_sec524_Course3.png"
-      ],
-      "error": "",
-      "failReason": "",
-      "failedCourses": [],
-      "stepCount": 3,
-      "warningCount": 2,
-      "errorCount": 0,
-      "runId": "52280873120",
-      "runNumber": "70"
+      "runId": "52280718799",
+      "runNumber": "69"
     }
   ],
   "logs": [
@@ -297,7 +175,19 @@
     "[11:05:49]   [SCORE] M2 Session 2 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
     "[11:05:49]   [SELF-HEAL] M2 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[11:05:51]   [LEARN] M2 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[11:05:52]   [LEARN] M2 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared"
+    "[11:05:52]   [LEARN] M2 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[11:06:05]   [M2 Session 3 Self-check Quiz] Page 11...",
+    "[11:06:06]   [SCORE] M2 Session 3 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[11:06:06]   [SELF-HEAL] M2 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[11:06:13]   [SCORE] M2 Session 4 Self-check Quiz: 7.8/10.0 (78.0%) | Pass: 80%",
+    "[11:06:13]   [SELF-HEAL] M2 Session 4 Self-check Quiz: +12 right, +0 verified, -0 wrong cleared",
+    "[11:06:14]   [LEARN] M1 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared",
+    "[11:06:15]   [LEARN] M1 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared",
+    "[11:06:25]   [M1 Session 1 Self Check Quiz] Page 11...",
+    "[11:06:28]   [SCORE] M1 Session 1 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[11:06:28]   [SELF-HEAL] M1 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared",
+    "[11:06:29]   [LEARN] M1 Session 2 Self Check Quiz: +15 right, +0 verified, -0 wrong cleared",
+    "[11:06:30]   [LEARN] M1 Session 2 Self Check Quiz: +15 right, +0 verified, -0 wrong cleared"
   ],
   "results": []
 }
