@@ -1,21 +1,23 @@
 {
-  "updatedAt": "2026-12-28T04:59:58.846Z",
+  "updatedAt": "2026-12-28T05:00:43.846Z",
   "accounts": [
     {
       "user": "motta_sec309_@gmail.com",
       "file": "motta_sec309__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 3 (Course2) • Reading 133 note(s)",
-      "progress": 57,
+      "phase": "Course 4 (Course3) — Certificate (PDF + PNG)",
+      "progress": 85,
       "startedAt": "2026-12-28T04:58:28.845Z",
       "endedAt": "",
-      "durationMs": 51699,
+      "durationMs": 100548,
       "quizzesDone": 0,
       "cacheHits": 0,
       "aiCalls": 0,
       "certs": {
-        "2": "OPEN"
+        "2": "OPEN",
+        "3": "OPEN",
+        "4": "OPEN"
       },
       "courseDetails": {
         "2": {
@@ -39,35 +41,55 @@
         "3": {
           "courseId": "3",
           "tag": "Course2",
-          "status": "RUNNING",
+          "status": "OPEN",
           "finalQuizName": "Final Assessment Quiz",
           "finalScore": 60,
           "finalMax": 70,
           "finalPercent": 85.7,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 133,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec309_Course2.pdf",
+          "png": "certificates/motta_sec309_Course2.png",
+          "updatedAt": "2026-12-28T05:00:09.393Z"
+        },
+        "4": {
+          "courseId": "4",
+          "tag": "Course3",
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 36,
+          "finalMax": 70,
+          "finalPercent": 51.4,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
           "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-28T04:59:20.548Z"
+          "updatedAt": "2026-12-28T05:00:09.397Z"
         }
       },
       "files": [
         "certificates/motta_sec309_Course1.pdf",
-        "certificates/motta_sec309_Course1.png"
+        "certificates/motta_sec309_Course1.png",
+        "certificates/motta_sec309_Course2.pdf",
+        "certificates/motta_sec309_Course2.png"
       ],
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 4,
+      "stepCount": 7,
       "warningCount": 1,
       "errorCount": 0,
       "runId": "52227811983",
       "runNumber": "59",
-      "updatedAt": "2026-12-28T04:59:58.846Z",
+      "updatedAt": "2026-12-28T05:00:43.846Z",
       "runsCount": 1
     },
     {
