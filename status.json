@@ -66,7 +66,7 @@
       "progress": 30,
       "startedAt": "2026-12-28T11:01:38.402Z",
       "endedAt": "",
-      "durationMs": 270003,
+      "durationMs": 360003,
       "quizzesDone": 4,
       "cacheHits": 61,
       "aiCalls": 1,
@@ -88,7 +88,7 @@
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-28T11:01:41.195Z"
+          "updatedAt": "2026-12-28T11:00:43.493Z"
         }
       },
       "files": [],
