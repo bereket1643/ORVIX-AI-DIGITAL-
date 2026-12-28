@@ -5,7 +5,7 @@
   "runId": "52261210802",
   "runNumber": "66",
   "startedAt": "2026-12-28T08:58:30.037Z",
-  "updatedAt": "2026-12-28T09:15:03.012Z",
+  "updatedAt": "2026-12-28T09:15:48.013Z",
   "currentAccount": "motta_sec641_@gmail.com",
   "activeAccounts": [
     "motta_sec641_@gmail.com"
@@ -14,42 +14,42 @@
     "id": "startup",
     "name": "Set up & AI Preflight",
     "status": "success",
-    "startedAt": "2026-12-28T09:02:40.395Z",
-    "endedAt": "2026-12-28T09:02:41.614Z",
-    "durationMs": 1219,
+    "startedAt": "2026-12-28T08:58:30.037Z",
+    "endedAt": "2026-12-28T08:58:31.560Z",
+    "durationMs": 1523,
     "lines": [
       {
-        "ts": "09:02:40",
+        "ts": "08:58:30",
         "level": "info",
         "text": "Multi-API Turbo Bot v3.1-fast-nofreeze | Students: 1 | Parallel Accounts: x1 | Courses: 2"
       },
       {
-        "ts": "09:02:40",
+        "ts": "08:58:30",
         "level": "info",
         "text": "Per-Account Concurrency: 8 notes / 3 quizzes | MaxCertRetries: 4"
       },
       {
-        "ts": "09:02:40",
+        "ts": "08:58:30",
         "level": "info",
         "text": "AI Config -> Gemini: 2 | Groq: 1 | Cerebras: 0 | OpenRouter: 0 | Ollama: ON (qwen2.5:1.5b)"
       },
       {
-        "ts": "09:02:40",
+        "ts": "08:58:30",
         "level": "info",
         "text": "Telegram Notifier: ON"
       },
       {
-        "ts": "09:02:40",
+        "ts": "08:58:30",
         "level": "ok",
         "text": "Ollama online at http://127.0.0.1:11434 | Models: qwen2.5:1.5b"
       },
       {
-        "ts": "09:02:41",
+        "ts": "08:58:31",
         "level": "ok",
         "text": "AI Preflight OK via Gemini(gemini-2.5-flash)!"
       },
       {
-        "ts": "09:02:41",
+        "ts": "08:58:31",
         "level": "info",
         "text": "Loaded 1758 cached answers."
       }
@@ -57,17 +57,17 @@
   },
   "accounts": [
     {
-      "user": "motta_sec524_@gmail.com",
-      "file": "motta_sec524__gmail_com.json",
+      "user": "motta_sec641_@gmail.com",
+      "file": "motta_sec641__gmail_com.json",
       "fullName": "",
       "status": "running",
       "phase": "Course 2 (Course1) — Retry Final Assessment",
       "progress": 65,
-      "startedAt": "2026-12-28T09:02:44.001Z",
+      "startedAt": "2026-12-28T08:58:33.000Z",
       "endedAt": "",
-      "durationMs": 990007,
+      "durationMs": 1035008,
       "quizzesDone": 6,
-      "cacheHits": 98,
+      "cacheHits": 79,
       "aiCalls": 2,
       "certs": {},
       "courseDetails": {
@@ -75,7 +75,7 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "Module 5: Knowledge Assessment Quiz",
+          "finalQuizName": "Module 3 Knowledge Assessment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
@@ -102,23 +102,11 @@
       "stepCount": 3,
       "warningCount": 3,
       "errorCount": 0,
-      "runId": "52261822819",
-      "runNumber": "67"
+      "runId": "52261210802",
+      "runNumber": "66"
     }
   ],
   "logs": [
-    "[09:02:36]   [SELF-HEAL] M1 Session 4 Self Check Quiz: +17 right, +0 verified, -0 wrong cleared",
-    "[09:02:38]   [LEARN] Module 1 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[09:02:40]   [LEARN] Module 1 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[09:02:51]   [Module 1 Knowledge Assessment Quiz] Page 11...",
-    "[09:03:00]   [Module 1 Knowledge Assessment Quiz] Page 21...",
-    "[09:03:12]   [Module 1 Knowledge Assessment Quiz] Page 31...",
-    "[09:03:14]   [SCORE] Module 1 Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
-    "[09:03:14]   [SELF-HEAL] Module 1 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[09:03:15]   [LEARN] M2 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[09:03:16]   [LEARN] M2 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[09:03:16]   [QUIZ BLOCKED] M2 Session 1 Self-check Quiz: No more attempts allowed.",
-    "[09:03:17]   [LEARN] M2 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[09:03:18]   [LEARN] M2 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[09:03:29]   [M2 Session 2 Self-check Quiz] Page 11...",
     "[09:03:31]   [SCORE] M2 Session 2 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
@@ -306,7 +294,19 @@
     "[09:14:41]   [SELF-HEAL] M3 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[09:14:43]   [LEARN] Module 3 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
     "[09:14:45]   [LEARN] Module 3 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[09:14:57]   [Module 3 Knowledge Assessment Quiz] Page 11..."
+    "[09:14:57]   [Module 3 Knowledge Assessment Quiz] Page 11...",
+    "[09:15:08]   [Module 3 Knowledge Assessment Quiz] Page 21...",
+    "[09:15:18]   [Module 3 Knowledge Assessment Quiz] Page 31...",
+    "[09:15:20]   [SCORE] Module 3 Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
+    "[09:15:20]   [SELF-HEAL] Module 3 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[09:15:21]   [LEARN] M4 Session 1 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[09:15:22]   [LEARN] M4 Session 1 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[09:15:32]   [M4 Session 1 Self Check Quiz] Page 11...",
+    "[09:15:34]   [SCORE] M4 Session 1 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[09:15:34]   [SELF-HEAL] M4 Session 1 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[09:15:35]   [LEARN] M4 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[09:15:36]   [LEARN] M4 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[09:15:46]   [M4 Session 2 Self-check Quiz] Page 11..."
   ],
   "results": []
 }
