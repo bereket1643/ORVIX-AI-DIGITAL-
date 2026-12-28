@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-28T08:54:18.591Z",
+  "updatedAt": "2026-12-28T08:55:03.592Z",
   "accounts": [
     {
       "user": "motta_sec641_@gmail.com",
       "file": "motta_sec641__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 3 (Course2) • Solving 1 quiz(zes)",
-      "progress": 57,
+      "phase": "Course 4 (Course3) • Reading 94 note(s)",
+      "progress": 67,
       "startedAt": "2026-12-28T08:27:18.572Z",
       "endedAt": "",
-      "durationMs": 1494784,
-      "quizzesDone": 77,
-      "cacheHits": 1126,
-      "aiCalls": 7,
+      "durationMs": 1646996,
+      "quizzesDone": 78,
+      "cacheHits": 1155,
+      "aiCalls": 8,
       "certs": {
         "2": "LOCKED",
         "3": "OPEN"
@@ -40,7 +40,7 @@
         "3": {
           "courseId": "3",
           "tag": "Course2",
-          "status": "RUNNING",
+          "status": "OPEN",
           "finalQuizName": "Final Assessment Quiz",
           "finalScore": 70,
           "finalMax": 70,
@@ -51,27 +51,27 @@
           "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-28T08:52:13.360Z"
+          "pdf": "certificates/motta_sec641_Course2.pdf",
+          "png": "certificates/motta_sec641_Course2.png",
+          "updatedAt": "2026-12-28T08:54:45.568Z"
         },
         "4": {
           "courseId": "4",
           "tag": "Course3",
           "status": "RUNNING",
-          "finalQuizName": "Module 2 Knowledge Assesment Quiz",
-          "finalScore": 30,
-          "finalMax": 30,
-          "finalPercent": 100,
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
           "passPercent": 80,
-          "retryRounds": 2,
-          "notesLeft": 0,
-          "quizzesLeft": 2,
+          "retryRounds": 0,
+          "notesLeft": 94,
+          "quizzesLeft": 26,
           "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-28T08:08:53.814Z"
+          "updatedAt": "2026-12-28T08:54:45.574Z"
         }
       },
       "files": [
@@ -83,12 +83,12 @@
       "failedCourses": [
         "2"
       ],
-      "stepCount": 4,
+      "stepCount": 6,
       "warningCount": 6,
       "errorCount": 0,
       "runId": "52256464626",
       "runNumber": "65",
-      "updatedAt": "2026-12-28T08:54:18.591Z",
+      "updatedAt": "2026-12-28T08:55:03.592Z",
       "runsCount": 2
     },
     {
