@@ -246,14 +246,11 @@
       "progress": 85,
       "startedAt": "2026-12-28T07:48:25.097Z",
       "endedAt": "",
-      "durationMs": 1228711,
-      "quizzesDone": 83,
-      "cacheHits": 1275,
-      "aiCalls": 10,
-      "certs": {
-        "2": "LOCKED",
-        "3": "OPEN"
-      },
+      "durationMs": 180006,
+      "quizzesDone": 6,
+      "cacheHits": 78,
+      "aiCalls": 2,
+      "certs": {},
       "courseDetails": {
         "2": {
           "courseId": "2",
