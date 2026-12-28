@@ -5,7 +5,7 @@
   "runId": "52372316675",
   "runNumber": "73",
   "startedAt": "2026-12-28T19:50:17.594Z",
-  "updatedAt": "2026-12-28T19:54:51.385Z",
+  "updatedAt": "2026-12-28T19:55:36.386Z",
   "currentAccount": "motta_sec727_@gmail.com",
   "activeAccounts": [
     "motta_sec727_@gmail.com"
@@ -65,7 +65,7 @@
       "progress": 30,
       "startedAt": "2026-12-28T19:50:21.380Z",
       "endedAt": "",
-      "durationMs": 270001,
+      "durationMs": 315001,
       "quizzesDone": 6,
       "cacheHits": 97,
       "aiCalls": 0,
@@ -95,7 +95,7 @@
       "failReason": "",
       "failedCourses": [],
       "stepCount": 3,
-      "warningCount": 15,
+      "warningCount": 18,
       "errorCount": 0,
       "runId": "52372316675",
       "runNumber": "73"
@@ -159,7 +159,11 @@
     "[19:54:20]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
     "[19:54:31]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
     "[19:54:44] [QUIZ WARN] M2 Session 2 Self-check Quiz: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
-    "[19:54:44]   [Course 2] Cert LOCKED -> Retry Round 1/4 (Assessments: 7)"
+    "[19:54:44]   [Course 2] Cert LOCKED -> Retry Round 1/4 (Assessments: 7)",
+    "[19:54:56]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[19:55:07]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
+    "[19:55:13]   [LEARN] M1 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared",
+    "[19:55:24]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s..."
   ],
   "results": []
 }
