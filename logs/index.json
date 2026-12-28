@@ -2,17 +2,17 @@
   "updatedAt": "2026-12-28T09:22:59.017Z",
   "accounts": [
     {
-      "user": "motta_sec524_@gmail.com",
-      "file": "motta_sec524__gmail_com.json",
+      "user": "motta_sec641_@gmail.com",
+      "file": "motta_sec641__gmail_com.json",
       "fullName": "",
       "status": "running",
       "phase": "Course 2 (Course1) — Retry Final Assessment",
       "progress": 65,
-      "startedAt": "2026-12-28T09:02:44.001Z",
+      "startedAt": "2026-12-28T08:58:33.000Z",
       "endedAt": "",
       "durationMs": 1215017,
       "quizzesDone": 6,
-      "cacheHits": 98,
+      "cacheHits": 79,
       "aiCalls": 2,
       "certs": {
         "2": "LOCKED",
@@ -24,7 +24,7 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "Module Two Knowledge Assesment Quiz",
+          "finalQuizName": "Module 3 Knowledge Assessment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
@@ -179,8 +179,8 @@
       "failedCourses": [
         "2"
       ],
-      "stepCount": 2,
-      "warningCount": 1,
+      "stepCount": 3,
+      "warningCount": 3,
       "errorCount": 0,
       "runId": "52261210802",
       "runNumber": "66",
