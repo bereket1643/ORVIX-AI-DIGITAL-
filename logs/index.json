@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T12:41:08.527Z",
+  "updatedAt": "2026-12-28T12:41:53.527Z",
   "accounts": [
     {
       "user": "motta_sec332_@gmail.com",
@@ -10,7 +10,7 @@
       "progress": 65,
       "startedAt": "2026-12-28T12:36:38.525Z",
       "endedAt": "",
-      "durationMs": 270003,
+      "durationMs": 315003,
       "quizzesDone": 6,
       "cacheHits": 100,
       "aiCalls": 1,
@@ -24,9 +24,9 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "M2 Session 5 Self-check Quiz",
-          "finalScore": 10,
-          "finalMax": 10,
+          "finalQuizName": "Module Two Knowledge Assesment Quiz",
+          "finalScore": 30,
+          "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
           "retryRounds": 1,
@@ -91,7 +91,7 @@
       "errorCount": 0,
       "runId": "52296116847",
       "runNumber": "72",
-      "updatedAt": "2026-12-28T12:41:08.527Z",
+      "updatedAt": "2026-12-28T12:41:53.527Z",
       "runsCount": 5
     },
     {
