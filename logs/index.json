@@ -1,6 +1,52 @@
 {
-  "updatedAt": "2026-12-28T09:45:31.370Z",
+  "updatedAt": "2026-12-28T10:32:36.771Z",
   "accounts": [
+    {
+      "user": "motta_sec334_@gmail.com",
+      "file": "motta_sec334__gmail_com.json",
+      "fullName": "",
+      "status": "running",
+      "phase": "Course 2 (Course1) • Solving Final Assessment",
+      "progress": 65,
+      "startedAt": "2026-12-28T10:31:51.771Z",
+      "endedAt": "",
+      "durationMs": 45001,
+      "quizzesDone": 1,
+      "cacheHits": 15,
+      "aiCalls": 0,
+      "certs": {},
+      "courseDetails": {
+        "2": {
+          "courseId": "2",
+          "tag": "Course1",
+          "status": "RUNNING",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 56,
+          "finalMax": 70,
+          "finalPercent": 80,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 121,
+          "quizzesLeft": 30,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-28T10:31:55.169Z"
+        }
+      },
+      "files": [],
+      "error": "",
+      "failReason": "",
+      "failedCourses": [],
+      "stepCount": 2,
+      "warningCount": 0,
+      "errorCount": 0,
+      "runId": "52276214752",
+      "runNumber": "68",
+      "updatedAt": "2026-12-28T10:32:36.771Z",
+      "runsCount": 1
+    },
     {
       "user": "motta_sec524_@gmail.com",
       "file": "motta_sec524__gmail_com.json",
