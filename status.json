@@ -8,6 +8,7 @@
   "updatedAt": "2026-12-28T08:28:10.119Z",
   "currentAccount": "motta_sec641_@gmail.com",
   "activeAccounts": [
+    "motta_sec524_@gmail.com",
     "motta_sec641_@gmail.com"
   ],
   "startup": {
@@ -229,7 +230,7 @@
         "certificates/motta_sec628_Course3.png"
       ],
       "error": "",
-      "failReason": "",
+      "failReason": "Course 2: Final score 10/10 (100%) — needs 80% • 121 note(s) incomplete • 5 quiz(zes) incomplete | Course 4: Final score 70/70 (100%) — needs 80% • 94 note(s) incomplete • 26 quiz(zes) incomplete",
       "failedCourses": [],
       "stepCount": 9,
       "warningCount": 1,
@@ -246,25 +247,22 @@
       "progress": 85,
       "startedAt": "2026-12-28T07:48:25.097Z",
       "endedAt": "",
-      "durationMs": 1228711,
-      "quizzesDone": 83,
-      "cacheHits": 1275,
-      "aiCalls": 10,
-      "certs": {
-        "2": "LOCKED",
-        "3": "OPEN"
-      },
+      "durationMs": 44999,
+      "quizzesDone": 0,
+      "cacheHits": 0,
+      "aiCalls": 0,
+      "certs": {},
       "courseDetails": {
         "2": {
           "courseId": "2",
           "tag": "Course1",
-          "status": "LOCKED",
-          "finalQuizName": "Module 1 Knowledge Assessment Quiz",
-          "finalScore": 30,
-          "finalMax": 30,
-          "finalPercent": 100,
+          "status": "RUNNING",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
           "passPercent": 80,
-          "retryRounds": 4,
+          "retryRounds": 0,
           "notesLeft": 121,
           "quizzesLeft": 10,
           "failReason": "Final score 30/30 (100%) — needs 80% • no more attempts allowed • 121 note(s) incomplete • 10 quiz(zes) incomplete",
@@ -307,7 +305,7 @@
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-28T08:08:53.814Z"
+          "updatedAt": "2026-12-28T08:27:27.526Z"
         }
       },
       "files": [
