@@ -5,7 +5,7 @@
   "runId": "52372316675",
   "runNumber": "73",
   "startedAt": "2026-12-28T19:50:17.594Z",
-  "updatedAt": "2026-12-28T20:21:51.401Z",
+  "updatedAt": "2026-12-28T20:22:36.402Z",
   "currentAccount": "motta_sec727_@gmail.com",
   "activeAccounts": [
     "motta_sec727_@gmail.com"
@@ -114,7 +114,7 @@
           "courseId": "4",
           "tag": "Course3",
           "status": "RUNNING",
-          "finalQuizName": "Module 1 Knowledge Assessment Question Quiz",
+          "finalQuizName": "Module 2 Knowledge Assesment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
@@ -146,16 +146,6 @@
     }
   ],
   "logs": [
-    "[20:11:46]   [Module 1 Knowledge Assessment Quiz] Page 11...",
-    "[20:11:46]   [Module 7 - Session 1 Self-check Quiz] Page 11...",
-    "[20:11:47]   [SCORE] Module 5 - Session 3 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
-    "[20:11:47]   [SELF-HEAL] Module 5 - Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[20:11:48]   [SCORE] Module 7 - Session 1 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
-    "[20:11:48]   [SELF-HEAL] Module 7 - Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[20:11:55]   [Module 1 Knowledge Assessment Quiz] Page 21...",
-    "[20:12:04]   [Module 1 Knowledge Assessment Quiz] Page 31...",
-    "[20:12:07]   [SCORE] Module 1 Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
-    "[20:12:07]   [SELF-HEAL] Module 1 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
     "[20:12:09] [Course 3] Pass 5: 0 notes | 3 quizzes | Cert: LOCKED",
     "[20:12:09] [Course 3] Solving: Module 2 - Session 1 Self-check Quiz",
     "[20:12:09] [Course 3] Solving: Module 5 - Session 4 Self-check Quiz",
@@ -345,7 +335,17 @@
     "[20:21:37]   [SCORE] M2-Session 3 Self Check 1 Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
     "[20:21:37]   [SELF-HEAL] M2-Session 3 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[20:21:39]   [LEARN] Module 2 Knowledge Assesment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[20:21:49]   [Module 2 Knowledge Assesment Quiz] Page 11..."
+    "[20:21:49]   [Module 2 Knowledge Assesment Quiz] Page 11...",
+    "[20:22:00]   [Module 2 Knowledge Assesment Quiz] Page 21...",
+    "[20:22:09]   [Module 2 Knowledge Assesment Quiz] Page 31...",
+    "[20:22:11]   [SCORE] Module 2 Knowledge Assesment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
+    "[20:22:11]   [SELF-HEAL] Module 2 Knowledge Assesment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[20:22:12]   [LEARN] M3-Session 1 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[20:22:22]   [M3-Session 1 Self Check 1 Quiz] Page 11...",
+    "[20:22:24]   [SCORE] M3-Session 1 Self Check 1 Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[20:22:24]   [SELF-HEAL] M3-Session 1 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[20:22:25]   [LEARN] M3-Session 2 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[20:22:35]   [M3-Session 2 Self Check 1 Quiz] Page 11..."
   ],
   "results": []
 }
