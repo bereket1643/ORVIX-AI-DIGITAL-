@@ -5,11 +5,9 @@
   "runId": "52296116847",
   "runNumber": "72",
   "startedAt": "2026-12-28T12:36:36.361Z",
-  "updatedAt": "2026-12-28T13:20:08.556Z",
-  "currentAccount": "motta_sec332_@gmail.com",
-  "activeAccounts": [
-    "motta_sec332_@gmail.com"
-  ],
+  "updatedAt": "2026-12-28T13:20:21.835Z",
+  "currentAccount": "",
+  "activeAccounts": [],
   "startup": {
     "id": "startup",
     "name": "Set up & AI Preflight",
@@ -60,34 +58,36 @@
       "user": "motta_sec332_@gmail.com",
       "file": "motta_sec332__gmail_com.json",
       "fullName": "",
-      "status": "running",
-      "phase": "Course 2 (Course1) — Retry Final Assessment",
-      "progress": 65,
+      "status": "warning",
+      "phase": "Send to Telegram",
+      "progress": 100,
       "startedAt": "2026-12-28T12:36:38.525Z",
-      "endedAt": "",
-      "durationMs": 2610025,
-      "quizzesDone": 6,
-      "cacheHits": 100,
-      "aiCalls": 1,
-      "certs": {},
+      "endedAt": "2026-12-28T13:20:21.829Z",
+      "durationMs": 2623304,
+      "quizzesDone": 116,
+      "cacheHits": 1764,
+      "aiCalls": 5,
+      "certs": {
+        "2": "LOCKED"
+      },
       "courseDetails": {
         "2": {
           "courseId": "2",
           "tag": "Course1",
-          "status": "RUNNING",
+          "status": "LOCKED",
           "finalQuizName": "Module 4 Knowledge Assessment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
           "retryRounds": 4,
-          "notesLeft": 0,
-          "quizzesLeft": 1,
-          "failReason": "",
+          "notesLeft": 121,
+          "quizzesLeft": 30,
+          "failReason": "Final score 30/30 (100%) — needs 80% • no more attempts allowed • 121 note(s) incomplete • 30 quiz(zes) incomplete",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-28T12:36:42.595Z"
+          "updatedAt": "2026-12-28T13:20:21.070Z"
         }
       },
       "files": [
@@ -97,21 +97,18 @@
         "certificates/motta_sec332_Course3.png"
       ],
       "error": "",
-      "failReason": "",
-      "failedCourses": [],
-      "stepCount": 3,
-      "warningCount": 5,
+      "failReason": "Course 2: Final score 30/30 (100%) — needs 80% • no more attempts allowed • 121 note(s) incomplete • 30 quiz(zes) incomplete",
+      "failedCourses": [
+        "2"
+      ],
+      "stepCount": 5,
+      "warningCount": 6,
       "errorCount": 0,
       "runId": "52296116847",
       "runNumber": "72"
     }
   ],
   "logs": [
-    "[13:06:39]   [M4 Session 1 Self Check Quiz] Page 11...",
-    "[13:06:41]   [SCORE] M4 Session 1 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
-    "[13:06:41]   [SELF-HEAL] M4 Session 1 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[13:06:43]   [LEARN] M4 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[13:06:44]   [LEARN] M4 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[13:06:55]   [M4 Session 2 Self-check Quiz] Page 11...",
     "[13:06:56]   [SCORE] M4 Session 2 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
     "[13:06:56]   [SELF-HEAL] M4 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
@@ -306,7 +303,53 @@
     "[13:19:51]   [Module 4 Knowledge Assessment Quiz] Page 31...",
     "[13:19:53]   [SCORE] Module 4 Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
     "[13:19:53]   [SELF-HEAL] Module 4 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[13:19:58]   [Course 2] Completing 121 newly unlocked note(s)..."
+    "[13:19:58]   [Course 2] Completing 121 newly unlocked note(s)...",
+    "[13:20:21] <<< Done motta_sec332_@gmail.com in 43m 43s | Quizzes: 116 | CacheHits: 1764 | AI Calls: 5",
+    "[13:20:21] Certificates: Course 2=LOCKED",
+    "[13:20:21] Diagnostics: Course 2: Final score 30/30 (100%) — needs 80% • no more attempts allowed • 121 note(s) incomplete • 30 quiz(zes) incomplete",
+    "[13:20:21] Saved files: certificates/motta_sec332_Course2.pdf, certificates/motta_sec332_Course2.png, certificates/motta_sec332_Course3.pdf, certificates/motta_sec332_Course3.png",
+    "[13:20:21]   [TELEGRAM] Sent summary + 0 certificate(s) for motta_sec332_@gmail.com"
   ],
-  "results": []
+  "results": [
+    {
+      "user": "motta_sec332_@gmail.com",
+      "fullName": "",
+      "quizzesDone": 116,
+      "cacheHits": 1764,
+      "aiCalls": 5,
+      "certs": {
+        "2": "LOCKED"
+      },
+      "courseDetails": {
+        "2": {
+          "courseId": "2",
+          "tag": "Course1",
+          "status": "LOCKED",
+          "finalQuizName": "Module 4 Knowledge Assessment Quiz",
+          "finalScore": 30,
+          "finalMax": 30,
+          "finalPercent": 100,
+          "passPercent": 80,
+          "retryRounds": 4,
+          "notesLeft": 121,
+          "quizzesLeft": 30,
+          "failReason": "Final score 30/30 (100%) — needs 80% • no more attempts allowed • 121 note(s) incomplete • 30 quiz(zes) incomplete",
+          "lastError": "",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-28T13:20:21.070Z"
+        }
+      },
+      "files": [
+        "certificates/motta_sec332_Course2.pdf",
+        "certificates/motta_sec332_Course2.png",
+        "certificates/motta_sec332_Course3.pdf",
+        "certificates/motta_sec332_Course3.png"
+      ],
+      "durationMs": 2623304,
+      "file": "motta_sec332__gmail_com.json",
+      "failReason": "Course 2: Final score 30/30 (100%) — needs 80% • no more attempts allowed • 121 note(s) incomplete • 30 quiz(zes) incomplete",
+      "error": ""
+    }
+  ]
 }
