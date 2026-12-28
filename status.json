@@ -5,11 +5,10 @@
   "runId": "52280718799",
   "runNumber": "69",
   "startedAt": "2026-12-28T11:00:37.165Z",
-  "updatedAt": "2026-12-28T11:10:24.542Z",
+  "updatedAt": "2026-12-28T11:11:09.543Z",
   "currentAccount": "motta_sec332_@gmail.com",
   "activeAccounts": [
-    "motta_sec332_@gmail.com",
-    "motta_sec524_@gmail.com"
+    "motta_sec332_@gmail.com"
   ],
   "startup": {
     "id": "startup",
@@ -66,7 +65,7 @@
       "progress": 65,
       "startedAt": "2026-12-28T11:00:39.533Z",
       "endedAt": "",
-      "durationMs": 585005,
+      "durationMs": 630005,
       "quizzesDone": 4,
       "cacheHits": 59,
       "aiCalls": 0,
@@ -81,14 +80,14 @@
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 2,
+          "retryRounds": 3,
           "notesLeft": 0,
           "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-28T11:01:41.195Z"
+          "updatedAt": "2026-12-28T11:00:43.493Z"
         }
       },
       "files": [],
@@ -96,7 +95,7 @@
       "failReason": "",
       "failedCourses": [],
       "stepCount": 3,
-      "warningCount": 1,
+      "warningCount": 2,
       "errorCount": 0,
       "runId": "52280718799",
       "runNumber": "69"
@@ -234,88 +233,21 @@
     "[11:10:00]   [LEARN] Module 1 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
     "[11:10:02]   [LEARN] Module 1 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
     "[11:10:14]   [Module 1 Knowledge Assessment Quiz] Page 11...",
-    "[11:10:24]   [Module 1 Knowledge Assessment Quiz] Page 21..."
+    "[11:10:24]   [Module 1 Knowledge Assessment Quiz] Page 21...",
+    "[11:10:35]   [Module 1 Knowledge Assessment Quiz] Page 31...",
+    "[11:10:37]   [SCORE] Module 1 Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
+    "[11:10:37]   [SELF-HEAL] Module 1 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[11:10:38]   [LEARN] M2 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[11:10:39]   [LEARN] M2 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[11:10:39]   [QUIZ BLOCKED] M2 Session 1 Self-check Quiz: No more attempts allowed.",
+    "[11:10:40]   [LEARN] M2 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[11:10:41]   [LEARN] M2 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[11:10:54]   [M2 Session 2 Self-check Quiz] Page 11...",
+    "[11:10:55]   [SCORE] M2 Session 2 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[11:10:55]   [SELF-HEAL] M2 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[11:10:57]   [LEARN] M2 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[11:10:58]   [LEARN] M2 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[11:11:09]   [M2 Session 3 Self-check Quiz] Page 11..."
   ],
-  "results": [
-    {
-      "user": "motta_sec641_@gmail.com",
-      "fullName": "",
-      "quizzesDone": 6,
-      "cacheHits": 104,
-      "aiCalls": 0,
-      "certs": {
-        "2": "OPEN",
-        "3": "OPEN",
-        "4": "OPEN"
-      },
-      "courseDetails": {
-        "2": {
-          "courseId": "2",
-          "tag": "Course1",
-          "status": "OPEN",
-          "finalQuizName": "Final Assessment Quiz",
-          "finalScore": 56,
-          "finalMax": 70,
-          "finalPercent": 80,
-          "passPercent": 80,
-          "retryRounds": 0,
-          "notesLeft": 0,
-          "quizzesLeft": 0,
-          "failReason": "",
-          "lastError": "",
-          "pdf": "certificates/motta_sec641_Course1.pdf",
-          "png": "certificates/motta_sec641_Course1.png",
-          "updatedAt": "2026-12-28T11:04:11.968Z"
-        },
-        "3": {
-          "courseId": "3",
-          "tag": "Course2",
-          "status": "OPEN",
-          "finalQuizName": "Final Assessment Quiz",
-          "finalScore": 70,
-          "finalMax": 70,
-          "finalPercent": 100,
-          "passPercent": 80,
-          "retryRounds": 0,
-          "notesLeft": 0,
-          "quizzesLeft": 0,
-          "failReason": "",
-          "lastError": "",
-          "pdf": "certificates/motta_sec641_Course2.pdf",
-          "png": "certificates/motta_sec641_Course2.png",
-          "updatedAt": "2026-12-28T11:05:53.082Z"
-        },
-        "4": {
-          "courseId": "4",
-          "tag": "Course3",
-          "status": "OPEN",
-          "finalQuizName": "Final Assessment Quiz",
-          "finalScore": 70,
-          "finalMax": 70,
-          "finalPercent": 100,
-          "passPercent": 80,
-          "retryRounds": 0,
-          "notesLeft": 0,
-          "quizzesLeft": 0,
-          "failReason": "",
-          "lastError": "",
-          "pdf": "certificates/motta_sec641_Course3.pdf",
-          "png": "certificates/motta_sec641_Course3.png",
-          "updatedAt": "2026-12-28T11:06:46.600Z"
-        }
-      },
-      "files": [
-        "certificates/motta_sec641_Course2.pdf",
-        "certificates/motta_sec641_Course2.png",
-        "certificates/motta_sec641_Course3.pdf",
-        "certificates/motta_sec641_Course3.png",
-        "certificates/motta_sec641_Course1.pdf",
-        "certificates/motta_sec641_Course1.png"
-      ],
-      "durationMs": 312588,
-      "file": "motta_sec641__gmail_com.json",
-      "failReason": "",
-      "error": ""
-    }
-  ]
+  "results": []
 }
