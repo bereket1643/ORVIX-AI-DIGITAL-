@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-28T12:34:10.881Z",
+  "updatedAt": "2026-12-28T12:37:23.526Z",
   "accounts": [
     {
       "user": "motta_sec332_@gmail.com",
       "file": "motta_sec332__gmail_com.json",
       "fullName": "",
-      "status": "warning",
-      "phase": "Send to Telegram",
-      "progress": 100,
-      "startedAt": "2026-12-28T11:59:33.021Z",
-      "endedAt": "2026-12-28T12:34:10.880Z",
-      "durationMs": 2077859,
-      "quizzesDone": 87,
-      "cacheHits": 1265,
-      "aiCalls": 8,
+      "status": "running",
+      "phase": "Course 2 (Course1) • Solving 21 quiz(zes)",
+      "progress": 12,
+      "startedAt": "2026-12-28T12:36:38.525Z",
+      "endedAt": "",
+      "durationMs": 45002,
+      "quizzesDone": 0,
+      "cacheHits": 0,
+      "aiCalls": 0,
       "certs": {
         "2": "LOCKED",
         "3": "OPEN",
@@ -23,20 +23,20 @@
         "2": {
           "courseId": "2",
           "tag": "Course1",
-          "status": "LOCKED",
-          "finalQuizName": "Module Two Knowledge Assesment Quiz",
-          "finalScore": 30,
-          "finalMax": 30,
-          "finalPercent": 100,
+          "status": "RUNNING",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
           "passPercent": 80,
-          "retryRounds": 4,
+          "retryRounds": 0,
           "notesLeft": 121,
           "quizzesLeft": 21,
-          "failReason": "Final score 30/30 (100%) — needs 80% • no more attempts allowed • 121 note(s) incomplete • 21 quiz(zes) incomplete",
+          "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-28T12:30:10.572Z"
+          "updatedAt": "2026-12-28T12:36:42.595Z"
         },
         "3": {
           "courseId": "3",
@@ -82,17 +82,17 @@
         "certificates/motta_sec332_Course3.png"
       ],
       "error": "",
-      "failReason": "Course 2: Final score 30/30 (100%) — needs 80% • no more attempts allowed • 121 note(s) incomplete • 21 quiz(zes) incomplete",
+      "failReason": "",
       "failedCourses": [
         "2"
       ],
-      "stepCount": 9,
-      "warningCount": 7,
+      "stepCount": 2,
+      "warningCount": 1,
       "errorCount": 0,
-      "runId": "52290009616",
-      "runNumber": "71",
-      "updatedAt": "2026-12-28T12:34:10.881Z",
-      "runsCount": 4
+      "runId": "52296116847",
+      "runNumber": "72",
+      "updatedAt": "2026-12-28T12:37:23.526Z",
+      "runsCount": 5
     },
     {
       "user": "motta_sec628_@gmail.com",
