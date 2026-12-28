@@ -5,7 +5,7 @@
   "runId": "52290009616",
   "runNumber": "71",
   "startedAt": "2026-12-28T11:59:26.979Z",
-  "updatedAt": "2026-12-28T12:25:03.045Z",
+  "updatedAt": "2026-12-28T12:25:48.046Z",
   "currentAccount": "motta_sec332_@gmail.com",
   "activeAccounts": [
     "motta_sec332_@gmail.com"
@@ -156,7 +156,7 @@
       "progress": 30,
       "startedAt": "2026-12-28T11:59:33.021Z",
       "endedAt": "",
-      "durationMs": 1530018,
+      "durationMs": 1575019,
       "quizzesDone": 6,
       "cacheHits": 77,
       "aiCalls": 2,
@@ -196,17 +196,6 @@
     }
   ],
   "logs": [
-    "[12:10:57] [motta_sec332_]   [Module 3 Knowledge Assessment Quiz] Page 11...",
-    "[12:11:07] [motta_sec332_]   [Module 3 Knowledge Assessment Quiz] Page 21...",
-    "[12:11:17] [motta_sec332_]   [Module 3 Knowledge Assessment Quiz] Page 31...",
-    "[12:11:19] [motta_sec332_]   [SCORE] Module 3 Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
-    "[12:11:19] [motta_sec332_]   [SELF-HEAL] Module 3 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[12:11:21] [motta_sec332_]   [LEARN] M1 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared",
-    "[12:11:22] [motta_sec332_]   [LEARN] M1 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared",
-    "[12:11:34] [motta_sec332_]   [M1 Session 1 Self Check Quiz] Page 11...",
-    "[12:11:37] [motta_sec332_]   [SCORE] M1 Session 1 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
-    "[12:11:37] [motta_sec332_]   [SELF-HEAL] M1 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared",
-    "[12:11:39] [motta_sec332_]   [LEARN] M1 Session 2 Self Check Quiz: +15 right, +0 verified, -0 wrong cleared",
     "[12:11:40] [motta_sec332_]   [LEARN] M1 Session 2 Self Check Quiz: +15 right, +0 verified, -0 wrong cleared",
     "[12:11:52] [motta_sec332_]   [M1 Session 2 Self Check Quiz] Page 11...",
     "[12:11:59] [motta_sec332_]   [SCORE] M1 Session 2 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
@@ -395,7 +384,18 @@
     "[12:24:56] [motta_sec332_]   [SCORE] M3 Session 1 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
     "[12:24:56] [motta_sec332_]   [SELF-HEAL] M3 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[12:24:57] [motta_sec332_]   [LEARN] M3 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[12:24:58] [motta_sec332_]   [LEARN] M3 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared"
+    "[12:24:58] [motta_sec332_]   [LEARN] M3 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[12:25:10] [motta_sec332_]   [M3 Session 2 Self-check Quiz] Page 11...",
+    "[12:25:12] [motta_sec332_]   [SCORE] M3 Session 2 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[12:25:12] [motta_sec332_]   [SELF-HEAL] M3 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[12:25:14] [motta_sec332_]   [LEARN] M3 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[12:25:15] [motta_sec332_]   [LEARN] M3 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[12:25:19] [motta_sec332_]   [SCORE] M3 Session 3 Self-check Quiz: 6.4/10.0 (64.3%) | Pass: 80%",
+    "[12:25:19] [motta_sec332_]   [SELF-HEAL] M3 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[12:25:21] [motta_sec332_]   [LEARN] Module 3 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[12:25:23] [motta_sec332_]   [LEARN] Module 3 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[12:25:35] [motta_sec332_]   [Module 3 Knowledge Assessment Quiz] Page 11...",
+    "[12:25:45] [motta_sec332_]   [Module 3 Knowledge Assessment Quiz] Page 21..."
   ],
   "results": [
     {
