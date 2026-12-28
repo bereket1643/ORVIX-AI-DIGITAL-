@@ -5,7 +5,7 @@
   "runId": "52280873120",
   "runNumber": "70",
   "startedAt": "2026-12-28T11:01:33.138Z",
-  "updatedAt": "2026-12-28T11:43:38.797Z",
+  "updatedAt": "2026-12-28T11:44:23.802Z",
   "currentAccount": "motta_sec332_@gmail.com",
   "activeAccounts": [
     "motta_sec332_@gmail.com"
@@ -328,9 +328,6 @@
     }
   ],
   "logs": [
-    "[11:29:34] [motta_sec332_]   [SCORE] M2-Session 3 Self Check 1 Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
-    "[11:29:34] [motta_sec332_]   [SELF-HEAL] M2-Session 3 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[11:29:36] [motta_sec332_]   [LEARN] Module 2 Knowledge Assesment Quiz: +30 right, +0 verified, -0 wrong cleared",
     "[11:29:47] [motta_sec332_]   [Module 2 Knowledge Assesment Quiz] Page 11...",
     "[11:29:57] [motta_sec332_]   [Module 2 Knowledge Assesment Quiz] Page 21...",
     "[11:30:06] [motta_sec332_]   [Module 2 Knowledge Assesment Quiz] Page 31...",
@@ -527,7 +524,10 @@
     "[11:43:06] [motta_sec332_]   [SCORE] Module 5 Knowledge Assessment Quiz: 28.0/30.0 (93.3%) | Pass: 80%",
     "[11:43:06] [motta_sec332_]   [SELF-HEAL] Module 5 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
     "[11:43:07] [motta_sec332_]   [Course 4] Completing 94 newly unlocked note(s)...",
-    "[11:43:29] [motta_sec332_]   [Course 4] Cert LOCKED -> Retry Round 3/4 (Final Assessment: 1)"
+    "[11:43:29] [motta_sec332_]   [Course 4] Cert LOCKED -> Retry Round 3/4 (Final Assessment: 1)",
+    "[11:43:42] [motta_sec332_]   [Final Assessment Quiz] Page 11...",
+    "[11:43:52] [motta_sec332_]   [Final Assessment Quiz] Page 21...",
+    "[11:44:18] [motta_sec332_]   [Final Assessment Quiz] Page 31..."
   ],
   "results": [
     {
