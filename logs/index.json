@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-28T12:01:48.021Z",
+  "updatedAt": "2026-12-28T12:02:33.023Z",
   "accounts": [
     {
       "user": "motta_sec332_@gmail.com",
       "file": "motta_sec332__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 2 (Course1) • Solving 1 quiz(zes)",
+      "phase": "Course 2 (Course1) — Retry Final Assessment",
       "progress": 30,
       "startedAt": "2026-12-28T11:59:33.021Z",
       "endedAt": "",
-      "durationMs": 135000,
-      "quizzesDone": 3,
-      "cacheHits": 47,
+      "durationMs": 180002,
+      "quizzesDone": 6,
+      "cacheHits": 77,
       "aiCalls": 2,
       "certs": {
         "2": "LOCKED",
@@ -29,7 +29,7 @@
           "finalMax": null,
           "finalPercent": null,
           "passPercent": 80,
-          "retryRounds": 0,
+          "retryRounds": 1,
           "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
@@ -85,12 +85,12 @@
         "2",
         "4"
       ],
-      "stepCount": 2,
+      "stepCount": 3,
       "warningCount": 1,
       "errorCount": 0,
       "runId": "52290009616",
       "runNumber": "71",
-      "updatedAt": "2026-12-28T12:01:48.021Z",
+      "updatedAt": "2026-12-28T12:02:33.023Z",
       "runsCount": 4
     },
     {
@@ -98,11 +98,11 @@
       "file": "motta_sec628__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 3 (Course2) — Certificate (PDF + PNG)",
-      "progress": 57,
+      "phase": "Course 4 (Course3) — Certificate (PDF + PNG)",
+      "progress": 85,
       "startedAt": "2026-12-28T11:59:33.017Z",
       "endedAt": "",
-      "durationMs": 69430,
+      "durationMs": 139847,
       "quizzesDone": 0,
       "cacheHits": 0,
       "aiCalls": 0,
@@ -144,9 +144,9 @@
           "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-28T12:00:42.452Z"
+          "pdf": "certificates/motta_sec628_Course2.pdf",
+          "png": "certificates/motta_sec628_Course2.png",
+          "updatedAt": "2026-12-28T12:01:52.864Z"
         },
         "4": {
           "courseId": "4",
@@ -162,9 +162,9 @@
           "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
-          "pdf": "certificates/motta_sec628_Course3.pdf",
-          "png": "certificates/motta_sec628_Course3.png",
-          "updatedAt": "2026-12-28T07:51:43.434Z"
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-28T12:01:52.868Z"
         }
       },
       "files": [
@@ -178,12 +178,12 @@
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 5,
+      "stepCount": 7,
       "warningCount": 1,
       "errorCount": 0,
       "runId": "52290009616",
       "runNumber": "71",
-      "updatedAt": "2026-12-28T12:01:48.019Z",
+      "updatedAt": "2026-12-28T12:02:33.021Z",
       "runsCount": 2
     },
     {
