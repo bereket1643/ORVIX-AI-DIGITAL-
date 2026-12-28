@@ -103,9 +103,9 @@
       "progress": 65,
       "startedAt": "2026-12-28T08:58:33.000Z",
       "endedAt": "",
-      "durationMs": 135003,
-      "quizzesDone": 4,
-      "cacheHits": 58,
+      "durationMs": 495006,
+      "quizzesDone": 6,
+      "cacheHits": 79,
       "aiCalls": 2,
       "certs": {
         "2": "LOCKED",
@@ -184,7 +184,7 @@
       "errorCount": 0,
       "runId": "52261210802",
       "runNumber": "66",
-      "updatedAt": "2026-12-28T09:00:48.002Z",
+      "updatedAt": "2026-12-28T09:06:48.005Z",
       "runsCount": 3
     },
     {
