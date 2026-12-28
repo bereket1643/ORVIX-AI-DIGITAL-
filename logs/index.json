@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T07:57:25.099Z",
+  "updatedAt": "2026-12-28T07:58:55.099Z",
   "accounts": [
     {
       "user": "motta_sec641_@gmail.com",
@@ -10,7 +10,7 @@
       "progress": 30,
       "startedAt": "2026-12-28T07:48:25.097Z",
       "endedAt": "",
-      "durationMs": 540003,
+      "durationMs": 630002,
       "quizzesDone": 7,
       "cacheHits": 106,
       "aiCalls": 1,
@@ -44,7 +44,7 @@
       "errorCount": 0,
       "runId": "52250621351",
       "runNumber": "64",
-      "updatedAt": "2026-12-28T07:57:25.099Z",
+      "updatedAt": "2026-12-28T07:58:55.099Z",
       "runsCount": 1
     },
     {
@@ -52,14 +52,14 @@
       "file": "motta_sec524__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 3 (Course2) • Solving Final Assessment",
+      "phase": "Course 3 (Course2) • Solving 3 quiz(zes)",
       "progress": 57,
       "startedAt": "2026-12-28T07:48:25.090Z",
       "endedAt": "",
       "durationMs": 354189,
-      "quizzesDone": 16,
-      "cacheHits": 291,
-      "aiCalls": 1,
+      "quizzesDone": 26,
+      "cacheHits": 435,
+      "aiCalls": 2,
       "certs": {
         "2": "LOCKED"
       },
@@ -86,14 +86,14 @@
           "courseId": "3",
           "tag": "Course2",
           "status": "RUNNING",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 70,
+          "finalMax": 70,
+          "finalPercent": 100,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 133,
-          "quizzesLeft": 4,
+          "notesLeft": 0,
+          "quizzesLeft": 3,
           "failReason": "",
           "lastError": "",
           "pdf": "",
@@ -112,7 +112,7 @@
       "errorCount": 0,
       "runId": "52250621351",
       "runNumber": "64",
-      "updatedAt": "2026-12-28T07:57:25.097Z",
+      "updatedAt": "2026-12-28T07:58:55.097Z",
       "runsCount": 1
     },
     {
