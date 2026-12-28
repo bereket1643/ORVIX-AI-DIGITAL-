@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T08:28:48.572Z",
+  "updatedAt": "2026-12-28T08:29:33.572Z",
   "accounts": [
     {
       "user": "motta_sec641_@gmail.com",
@@ -10,10 +10,10 @@
       "progress": 30,
       "startedAt": "2026-12-28T08:27:18.572Z",
       "endedAt": "",
-      "durationMs": 90000,
-      "quizzesDone": 1,
-      "cacheHits": 30,
-      "aiCalls": 0,
+      "durationMs": 135000,
+      "quizzesDone": 4,
+      "cacheHits": 58,
+      "aiCalls": 1,
       "certs": {
         "2": "LOCKED",
         "3": "OPEN"
@@ -29,7 +29,7 @@
           "finalPercent": null,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 121,
+          "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
@@ -59,12 +59,12 @@
           "courseId": "4",
           "tag": "Course3",
           "status": "RUNNING",
-          "finalQuizName": "Final Assessment Quiz",
-          "finalScore": 70,
-          "finalMax": 70,
+          "finalQuizName": "Module 2 Knowledge Assesment Quiz",
+          "finalScore": 30,
+          "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 3,
+          "retryRounds": 2,
           "notesLeft": 0,
           "quizzesLeft": 2,
           "failReason": "",
@@ -88,7 +88,7 @@
       "errorCount": 0,
       "runId": "52256464626",
       "runNumber": "65",
-      "updatedAt": "2026-12-28T08:28:48.572Z",
+      "updatedAt": "2026-12-28T08:29:33.572Z",
       "runsCount": 2
     },
     {
@@ -100,10 +100,10 @@
       "progress": 30,
       "startedAt": "2026-12-28T08:27:18.568Z",
       "endedAt": "",
-      "durationMs": 90003,
-      "quizzesDone": 2,
-      "cacheHits": 39,
-      "aiCalls": 1,
+      "durationMs": 135002,
+      "quizzesDone": 5,
+      "cacheHits": 68,
+      "aiCalls": 2,
       "certs": {
         "2": "LOCKED",
         "3": "OPEN",
@@ -120,7 +120,7 @@
           "finalPercent": null,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 121,
+          "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
@@ -180,7 +180,7 @@
       "errorCount": 0,
       "runId": "52256464626",
       "runNumber": "65",
-      "updatedAt": "2026-12-28T08:28:48.570Z",
+      "updatedAt": "2026-12-28T08:29:33.570Z",
       "runsCount": 2
     },
     {
