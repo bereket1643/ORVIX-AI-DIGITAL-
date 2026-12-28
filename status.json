@@ -5,11 +5,9 @@
   "runId": "52290009616",
   "runNumber": "71",
   "startedAt": "2026-12-28T11:59:26.979Z",
-  "updatedAt": "2026-12-28T12:34:04.628Z",
-  "currentAccount": "motta_sec332_@gmail.com",
-  "activeAccounts": [
-    "motta_sec332_@gmail.com"
-  ],
+  "updatedAt": "2026-12-28T12:34:10.886Z",
+  "currentAccount": "",
+  "activeAccounts": [],
   "startup": {
     "id": "startup",
     "name": "Set up & AI Preflight",
@@ -155,8 +153,8 @@
       "phase": "Send to Telegram",
       "progress": 100,
       "startedAt": "2026-12-28T11:59:33.021Z",
-      "endedAt": "",
-      "durationMs": 2071599,
+      "endedAt": "2026-12-28T12:34:10.880Z",
+      "durationMs": 2077859,
       "quizzesDone": 87,
       "cacheHits": 1265,
       "aiCalls": 8,
@@ -240,7 +238,6 @@
     }
   ],
   "logs": [
-    "[12:22:44] [motta_sec332_]   [LEARN] M5 Session 1 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[12:22:56] [motta_sec332_]   [M5 Session 1 Self Check Quiz] Page 11...",
     "[12:22:58] [motta_sec332_]   [SCORE] M5 Session 1 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
     "[12:22:58] [motta_sec332_]   [SELF-HEAL] M5 Session 1 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
@@ -439,7 +436,8 @@
     "[12:34:04] [motta_sec332_] <<< Done motta_sec332_@gmail.com in 34m 32s | Quizzes: 87 | CacheHits: 1265 | AI Calls: 8",
     "[12:34:04] [motta_sec332_] Certificates: Course 2=LOCKED | Course 3=OPEN | Course 4=OPEN",
     "[12:34:04] [motta_sec332_] Diagnostics: Course 2: Final score 30/30 (100%) — needs 80% • no more attempts allowed • 121 note(s) incomplete • 21 quiz(zes) incomplete",
-    "[12:34:04] [motta_sec332_] Saved files: certificates/motta_sec332_Course2.pdf, certificates/motta_sec332_Course2.png, certificates/motta_sec332_Course3.pdf, certificates/motta_sec332_Course3.png"
+    "[12:34:04] [motta_sec332_] Saved files: certificates/motta_sec332_Course2.pdf, certificates/motta_sec332_Course2.png, certificates/motta_sec332_Course3.pdf, certificates/motta_sec332_Course3.png",
+    "[12:34:10] [motta_sec332_]   [TELEGRAM] Sent summary + 2 certificate(s) for motta_sec332_@gmail.com"
   ],
   "results": [
     {
@@ -520,6 +518,84 @@
       "durationMs": 192053,
       "file": "motta_sec628__gmail_com.json",
       "failReason": "",
+      "error": ""
+    },
+    {
+      "user": "motta_sec332_@gmail.com",
+      "fullName": "",
+      "quizzesDone": 87,
+      "cacheHits": 1265,
+      "aiCalls": 8,
+      "certs": {
+        "2": "LOCKED",
+        "3": "OPEN",
+        "4": "OPEN"
+      },
+      "courseDetails": {
+        "2": {
+          "courseId": "2",
+          "tag": "Course1",
+          "status": "LOCKED",
+          "finalQuizName": "Module Two Knowledge Assesment Quiz",
+          "finalScore": 30,
+          "finalMax": 30,
+          "finalPercent": 100,
+          "passPercent": 80,
+          "retryRounds": 4,
+          "notesLeft": 121,
+          "quizzesLeft": 21,
+          "failReason": "Final score 30/30 (100%) — needs 80% • no more attempts allowed • 121 note(s) incomplete • 21 quiz(zes) incomplete",
+          "lastError": "",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-28T12:30:10.572Z"
+        },
+        "3": {
+          "courseId": "3",
+          "tag": "Course2",
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 68,
+          "finalMax": 70,
+          "finalPercent": 97.1,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 1,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec332_Course2.pdf",
+          "png": "certificates/motta_sec332_Course2.png",
+          "updatedAt": "2026-12-28T12:32:59.398Z"
+        },
+        "4": {
+          "courseId": "4",
+          "tag": "Course3",
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 70,
+          "finalMax": 70,
+          "finalPercent": 100,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec332_Course3.pdf",
+          "png": "certificates/motta_sec332_Course3.png",
+          "updatedAt": "2026-12-28T12:34:04.614Z"
+        }
+      },
+      "files": [
+        "certificates/motta_sec332_Course2.pdf",
+        "certificates/motta_sec332_Course2.png",
+        "certificates/motta_sec332_Course3.pdf",
+        "certificates/motta_sec332_Course3.png"
+      ],
+      "durationMs": 2077859,
+      "file": "motta_sec332__gmail_com.json",
+      "failReason": "Course 2: Final score 30/30 (100%) — needs 80% • no more attempts allowed • 121 note(s) incomplete • 21 quiz(zes) incomplete",
       "error": ""
     }
   ]
