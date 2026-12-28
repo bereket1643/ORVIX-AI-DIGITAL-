@@ -5,11 +5,9 @@
   "runId": "52227811983",
   "runNumber": "59",
   "startedAt": "2026-12-28T04:58:25.922Z",
-  "updatedAt": "2026-12-28T05:00:43.850Z",
-  "currentAccount": "motta_sec309_@gmail.com",
-  "activeAccounts": [
-    "motta_sec309_@gmail.com"
-  ],
+  "updatedAt": "2026-12-28T05:00:51.974Z",
+  "currentAccount": "",
+  "activeAccounts": [],
   "startup": {
     "id": "startup",
     "name": "Set up & AI Preflight",
@@ -60,12 +58,12 @@
       "user": "motta_sec309_@gmail.com",
       "file": "motta_sec309__gmail_com.json",
       "fullName": "",
-      "status": "running",
-      "phase": "Course 4 (Course3) — Certificate (PDF + PNG)",
-      "progress": 85,
+      "status": "success",
+      "phase": "Send to Telegram",
+      "progress": 100,
       "startedAt": "2026-12-28T04:58:28.845Z",
-      "endedAt": "",
-      "durationMs": 100548,
+      "endedAt": "2026-12-28T05:00:51.970Z",
+      "durationMs": 143125,
       "quizzesDone": 0,
       "cacheHits": 0,
       "aiCalls": 0,
@@ -125,21 +123,23 @@
           "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-28T05:00:09.397Z"
+          "pdf": "certificates/motta_sec309_Course3.pdf",
+          "png": "certificates/motta_sec309_Course3.png",
+          "updatedAt": "2026-12-28T05:00:48.028Z"
         }
       },
       "files": [
         "certificates/motta_sec309_Course1.pdf",
         "certificates/motta_sec309_Course1.png",
         "certificates/motta_sec309_Course2.pdf",
-        "certificates/motta_sec309_Course2.png"
+        "certificates/motta_sec309_Course2.png",
+        "certificates/motta_sec309_Course3.pdf",
+        "certificates/motta_sec309_Course3.png"
       ],
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 7,
+      "stepCount": 9,
       "warningCount": 1,
       "errorCount": 0,
       "runId": "52227811983",
@@ -255,7 +255,94 @@
     "[05:00:25] [Course 4] Solving: Module 5 Knowledge Assessment Quiz",
     "[05:00:26] [Course 4] Solving Final: Final Assessment Quiz",
     "[05:00:27] [Course 4] Pass 2: 94 notes | 0 quizzes | Cert: OPEN",
-    "[05:00:41] [Course 4] Pass 3: 0 notes | 0 quizzes | Cert: OPEN"
+    "[05:00:41] [Course 4] Pass 3: 0 notes | 0 quizzes | Cert: OPEN",
+    "[05:00:46]   [CERT PDF SAVED] certificates/motta_sec309_Course3.pdf (5802.4 KB)",
+    "[05:00:48]   [CERT IMAGE SAVED] certificates/motta_sec309_Course3.png (1116.9 KB)",
+    "[05:00:48] <<< Done motta_sec309_@gmail.com in 2m 19s | Quizzes: 0 | CacheHits: 0 | AI Calls: 0",
+    "[05:00:48] Certificates: Course 2=OPEN | Course 3=OPEN | Course 4=OPEN",
+    "[05:00:48] Saved files: certificates/motta_sec309_Course1.pdf, certificates/motta_sec309_Course1.png, certificates/motta_sec309_Course2.pdf, certificates/motta_sec309_Course2.png, certificates/motta_sec309_Course3.pdf, certificates/motta_sec309_Course3.png",
+    "[05:00:51]   [TELEGRAM] Sent summary + 3 certificate(s) for motta_sec309_@gmail.com"
   ],
-  "results": []
+  "results": [
+    {
+      "user": "motta_sec309_@gmail.com",
+      "fullName": "",
+      "quizzesDone": 0,
+      "cacheHits": 0,
+      "aiCalls": 0,
+      "certs": {
+        "2": "OPEN",
+        "3": "OPEN",
+        "4": "OPEN"
+      },
+      "courseDetails": {
+        "2": {
+          "courseId": "2",
+          "tag": "Course1",
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 56,
+          "finalMax": 70,
+          "finalPercent": 80,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec309_Course1.pdf",
+          "png": "certificates/motta_sec309_Course1.png",
+          "updatedAt": "2026-12-28T04:59:20.544Z"
+        },
+        "3": {
+          "courseId": "3",
+          "tag": "Course2",
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 60,
+          "finalMax": 70,
+          "finalPercent": 85.7,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec309_Course2.pdf",
+          "png": "certificates/motta_sec309_Course2.png",
+          "updatedAt": "2026-12-28T05:00:09.393Z"
+        },
+        "4": {
+          "courseId": "4",
+          "tag": "Course3",
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 36,
+          "finalMax": 70,
+          "finalPercent": 51.4,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec309_Course3.pdf",
+          "png": "certificates/motta_sec309_Course3.png",
+          "updatedAt": "2026-12-28T05:00:48.028Z"
+        }
+      },
+      "files": [
+        "certificates/motta_sec309_Course1.pdf",
+        "certificates/motta_sec309_Course1.png",
+        "certificates/motta_sec309_Course2.pdf",
+        "certificates/motta_sec309_Course2.png",
+        "certificates/motta_sec309_Course3.pdf",
+        "certificates/motta_sec309_Course3.png"
+      ],
+      "durationMs": 143125,
+      "file": "motta_sec309__gmail_com.json",
+      "failReason": "",
+      "error": ""
+    }
+  ]
 }

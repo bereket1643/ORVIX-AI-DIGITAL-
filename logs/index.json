@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-28T05:00:43.846Z",
+  "updatedAt": "2026-12-28T05:00:51.970Z",
   "accounts": [
     {
       "user": "motta_sec309_@gmail.com",
       "file": "motta_sec309__gmail_com.json",
       "fullName": "",
-      "status": "running",
-      "phase": "Course 4 (Course3) — Certificate (PDF + PNG)",
-      "progress": 85,
+      "status": "success",
+      "phase": "Send to Telegram",
+      "progress": 100,
       "startedAt": "2026-12-28T04:58:28.845Z",
-      "endedAt": "",
-      "durationMs": 100548,
+      "endedAt": "2026-12-28T05:00:51.970Z",
+      "durationMs": 143125,
       "quizzesDone": 0,
       "cacheHits": 0,
       "aiCalls": 0,
@@ -70,26 +70,28 @@
           "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-28T05:00:09.397Z"
+          "pdf": "certificates/motta_sec309_Course3.pdf",
+          "png": "certificates/motta_sec309_Course3.png",
+          "updatedAt": "2026-12-28T05:00:48.028Z"
         }
       },
       "files": [
         "certificates/motta_sec309_Course1.pdf",
         "certificates/motta_sec309_Course1.png",
         "certificates/motta_sec309_Course2.pdf",
-        "certificates/motta_sec309_Course2.png"
+        "certificates/motta_sec309_Course2.png",
+        "certificates/motta_sec309_Course3.pdf",
+        "certificates/motta_sec309_Course3.png"
       ],
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 7,
+      "stepCount": 9,
       "warningCount": 1,
       "errorCount": 0,
       "runId": "52227811983",
       "runNumber": "59",
-      "updatedAt": "2026-12-28T05:00:43.846Z",
+      "updatedAt": "2026-12-28T05:00:51.970Z",
       "runsCount": 1
     },
     {
