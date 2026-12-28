@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T12:30:18.047Z",
+  "updatedAt": "2026-12-28T12:31:03.047Z",
   "accounts": [
     {
       "user": "motta_sec332_@gmail.com",
@@ -7,12 +7,12 @@
       "fullName": "",
       "status": "running",
       "phase": "Course 3 (Course2) • Reading 133 note(s)",
-      "progress": 39,
+      "progress": 57,
       "startedAt": "2026-12-28T11:59:33.021Z",
       "endedAt": "",
       "durationMs": 1837551,
-      "quizzesDone": 80,
-      "cacheHits": 1176,
+      "quizzesDone": 81,
+      "cacheHits": 1186,
       "aiCalls": 7,
       "certs": {
         "2": "LOCKED",
@@ -42,14 +42,14 @@
           "courseId": "3",
           "tag": "Course2",
           "status": "RUNNING",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 68,
+          "finalMax": 70,
+          "finalPercent": 97.1,
           "passPercent": 80,
           "retryRounds": 0,
           "notesLeft": 133,
-          "quizzesLeft": 22,
+          "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
           "pdf": "",
@@ -86,11 +86,11 @@
         "4"
       ],
       "stepCount": 4,
-      "warningCount": 5,
+      "warningCount": 6,
       "errorCount": 0,
       "runId": "52290009616",
       "runNumber": "71",
-      "updatedAt": "2026-12-28T12:30:18.047Z",
+      "updatedAt": "2026-12-28T12:31:03.047Z",
       "runsCount": 4
     },
     {
