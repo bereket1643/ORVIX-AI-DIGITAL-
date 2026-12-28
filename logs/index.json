@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T11:13:38.767Z",
+  "updatedAt": "2026-12-28T11:15:08.767Z",
   "accounts": [
     {
       "user": "motta_sec524_@gmail.com",
@@ -10,7 +10,7 @@
       "progress": 30,
       "startedAt": "2026-12-28T11:01:38.407Z",
       "endedAt": "",
-      "durationMs": 720361,
+      "durationMs": 810361,
       "quizzesDone": 6,
       "cacheHits": 81,
       "aiCalls": 0,
@@ -29,7 +29,7 @@
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 1,
+          "retryRounds": 2,
           "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
@@ -91,7 +91,7 @@
       "errorCount": 0,
       "runId": "52280873120",
       "runNumber": "70",
-      "updatedAt": "2026-12-28T11:13:38.767Z",
+      "updatedAt": "2026-12-28T11:15:08.767Z",
       "runsCount": 4
     },
     {
@@ -103,7 +103,7 @@
       "progress": 30,
       "startedAt": "2026-12-28T11:01:38.402Z",
       "endedAt": "",
-      "durationMs": 720363,
+      "durationMs": 810364,
       "quizzesDone": 4,
       "cacheHits": 61,
       "aiCalls": 1,
@@ -133,11 +133,11 @@
       "failReason": "",
       "failedCourses": [],
       "stepCount": 3,
-      "warningCount": 2,
+      "warningCount": 3,
       "errorCount": 0,
       "runId": "52280873120",
       "runNumber": "70",
-      "updatedAt": "2026-12-28T11:13:38.764Z",
+      "updatedAt": "2026-12-28T11:15:08.765Z",
       "runsCount": 3
     },
     {
