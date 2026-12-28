@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T07:53:40.097Z",
+  "updatedAt": "2026-12-28T07:54:25.100Z",
   "accounts": [
     {
       "user": "motta_sec641_@gmail.com",
@@ -10,7 +10,7 @@
       "progress": 30,
       "startedAt": "2026-12-28T07:48:25.097Z",
       "endedAt": "",
-      "durationMs": 315000,
+      "durationMs": 360003,
       "quizzesDone": 7,
       "cacheHits": 106,
       "aiCalls": 1,
@@ -25,7 +25,7 @@
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 1,
+          "retryRounds": 2,
           "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
@@ -44,7 +44,7 @@
       "errorCount": 0,
       "runId": "52250621351",
       "runNumber": "64",
-      "updatedAt": "2026-12-28T07:53:40.097Z",
+      "updatedAt": "2026-12-28T07:54:25.100Z",
       "runsCount": 1
     },
     {
@@ -52,45 +52,67 @@
       "file": "motta_sec524__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 2 (Course1) — Retry Final Assessment",
-      "progress": 30,
+      "phase": "Course 3 (Course2) • Reading 133 note(s)",
+      "progress": 39,
       "startedAt": "2026-12-28T07:48:25.090Z",
       "endedAt": "",
-      "durationMs": 315006,
-      "quizzesDone": 0,
-      "cacheHits": 0,
+      "durationMs": 354189,
+      "quizzesDone": 10,
+      "cacheHits": 132,
       "aiCalls": 0,
-      "certs": {},
+      "certs": {
+        "2": "LOCKED"
+      },
       "courseDetails": {
         "2": {
           "courseId": "2",
           "tag": "Course1",
-          "status": "RUNNING",
-          "finalQuizName": "M1 Session 3 Self Check Quiz",
+          "status": "LOCKED",
+          "finalQuizName": "M1 Session 4 Self Check Quiz",
           "finalScore": 10,
           "finalMax": 10,
           "finalPercent": 100,
           "passPercent": 80,
           "retryRounds": 4,
-          "notesLeft": 0,
-          "quizzesLeft": 0,
+          "notesLeft": 121,
+          "quizzesLeft": 5,
+          "failReason": "Final score 10/10 (100%) — needs 80% • 121 note(s) incomplete • 5 quiz(zes) incomplete",
+          "lastError": "",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-28T07:54:19.279Z"
+        },
+        "3": {
+          "courseId": "3",
+          "tag": "Course2",
+          "status": "RUNNING",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 133,
+          "quizzesLeft": 6,
           "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-28T07:48:29.467Z"
+          "updatedAt": "2026-12-28T07:54:19.283Z"
         }
       },
       "files": [],
       "error": "",
-      "failReason": "",
-      "failedCourses": [],
-      "stepCount": 3,
+      "failReason": "Course 2: Final score 10/10 (100%) — needs 80% • 121 note(s) incomplete • 5 quiz(zes) incomplete",
+      "failedCourses": [
+        "2"
+      ],
+      "stepCount": 4,
       "warningCount": 0,
       "errorCount": 0,
       "runId": "52250621351",
       "runNumber": "64",
-      "updatedAt": "2026-12-28T07:53:40.096Z",
+      "updatedAt": "2026-12-28T07:54:25.096Z",
       "runsCount": 1
     },
     {
