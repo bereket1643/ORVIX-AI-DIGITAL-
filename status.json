@@ -5,7 +5,7 @@
   "runId": "52372316675",
   "runNumber": "73",
   "startedAt": "2026-12-28T19:50:17.594Z",
-  "updatedAt": "2026-12-28T20:31:36.407Z",
+  "updatedAt": "2026-12-28T20:32:21.408Z",
   "currentAccount": "motta_sec727_@gmail.com",
   "activeAccounts": [
     "motta_sec727_@gmail.com"
@@ -146,17 +146,6 @@
     }
   ],
   "logs": [
-    "[20:19:33] [Course 4] Solving: M3-Session 6 Self Check 1 Quiz",
-    "[20:19:33] [Course 4] Solving: M5-Session 2 Self Check 1 Quiz",
-    "[20:19:45]   [M3-Session 6 Self Check 1 Quiz] Page 11...",
-    "[20:19:45]   [M5-Session 2 Self Check 1 Quiz] Page 11...",
-    "[20:19:47]   [SCORE] M5-Session 2 Self Check 1 Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
-    "[20:19:47]   [SELF-HEAL] M5-Session 2 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[20:19:47]   [SCORE] M3-Session 6 Self Check 1 Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
-    "[20:19:47]   [SELF-HEAL] M3-Session 6 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[20:19:47]   [Course 4] Cert LOCKED -> Retry Round 1/4 (Assessments: 22)",
-    "[20:19:48]   [LEARN] M1-Session1 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[20:19:58]   [M1-Session1 Self Check 1 Quiz] Page 11...",
     "[20:20:00]   [SCORE] M1-Session1 Self Check 1 Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
     "[20:20:00]   [SELF-HEAL] M1-Session1 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[20:20:01]   [LEARN] M1 Session 2 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
@@ -345,7 +334,18 @@
     "[20:31:33]   [SCORE] M4-Session 1 Self check Quiz: 9.0/10.0 (90.0%) | Pass: 80%",
     "[20:31:33]   [SELF-HEAL] M4-Session 1 Self check Quiz: +9 right, +0 verified, -0 wrong cleared",
     "[20:31:35]   [LEARN] M4-Session 2 Self check 1 Quiz: +8 right, +0 verified, -0 wrong cleared",
-    "[20:31:35]   [LEARN] M4-Session 2 Self check 1 Quiz: +8 right, +0 verified, -0 wrong cleared"
+    "[20:31:35]   [LEARN] M4-Session 2 Self check 1 Quiz: +8 right, +0 verified, -0 wrong cleared",
+    "[20:31:46]   [M4-Session 2 Self check 1 Quiz] Page 11...",
+    "[20:31:48]   [SCORE] M4-Session 2 Self check 1 Quiz: 8.0/10.0 (80.0%) | Pass: 80%",
+    "[20:31:48]   [SELF-HEAL] M4-Session 2 Self check 1 Quiz: +8 right, +0 verified, -0 wrong cleared",
+    "[20:31:49]   [LEARN] M4-Session 3 Self check 1 Quiz: +8 right, +0 verified, -0 wrong cleared",
+    "[20:31:50]   [LEARN] M4-Session 3 Self check 1 Quiz: +8 right, +0 verified, -0 wrong cleared",
+    "[20:32:00]   [M4-Session 3 Self check 1 Quiz] Page 11...",
+    "[20:32:02]   [SCORE] M4-Session 3 Self check 1 Quiz: 8.0/10.0 (80.0%) | Pass: 80%",
+    "[20:32:02]   [SELF-HEAL] M4-Session 3 Self check 1 Quiz: +8 right, +0 verified, -0 wrong cleared",
+    "[20:32:04]   [LEARN] Module 4 Knowledge Assessment Questions Quiz: +27 right, +0 verified, -0 wrong cleared",
+    "[20:32:05]   [LEARN] Module 4 Knowledge Assessment Questions Quiz: +28 right, +0 verified, -0 wrong cleared",
+    "[20:32:17]   [Module 4 Knowledge Assessment Questions Quiz] Page 11..."
   ],
   "results": []
 }
