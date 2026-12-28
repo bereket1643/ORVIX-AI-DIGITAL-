@@ -5,7 +5,7 @@
   "runId": "52290009616",
   "runNumber": "71",
   "startedAt": "2026-12-28T11:59:26.979Z",
-  "updatedAt": "2026-12-28T12:24:18.044Z",
+  "updatedAt": "2026-12-28T12:25:03.045Z",
   "currentAccount": "motta_sec332_@gmail.com",
   "activeAccounts": [
     "motta_sec332_@gmail.com"
@@ -156,7 +156,7 @@
       "progress": 30,
       "startedAt": "2026-12-28T11:59:33.021Z",
       "endedAt": "",
-      "durationMs": 1485018,
+      "durationMs": 1530018,
       "quizzesDone": 6,
       "cacheHits": 77,
       "aiCalls": 2,
@@ -196,18 +196,6 @@
     }
   ],
   "logs": [
-    "[12:10:18] [motta_sec332_]   [SELF-HEAL] M3 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[12:10:19] [motta_sec332_]   [LEARN] M3 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[12:10:20] [motta_sec332_]   [LEARN] M3 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[12:10:31] [motta_sec332_]   [M3 Session 2 Self-check Quiz] Page 11...",
-    "[12:10:33] [motta_sec332_]   [SCORE] M3 Session 2 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
-    "[12:10:33] [motta_sec332_]   [SELF-HEAL] M3 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[12:10:35] [motta_sec332_]   [LEARN] M3 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[12:10:36] [motta_sec332_]   [LEARN] M3 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[12:10:40] [motta_sec332_]   [SCORE] M3 Session 3 Self-check Quiz: 6.4/10.0 (64.3%) | Pass: 80%",
-    "[12:10:40] [motta_sec332_]   [SELF-HEAL] M3 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[12:10:42] [motta_sec332_]   [LEARN] Module 3 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[12:10:44] [motta_sec332_]   [LEARN] Module 3 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
     "[12:10:57] [motta_sec332_]   [Module 3 Knowledge Assessment Quiz] Page 11...",
     "[12:11:07] [motta_sec332_]   [Module 3 Knowledge Assessment Quiz] Page 21...",
     "[12:11:17] [motta_sec332_]   [Module 3 Knowledge Assessment Quiz] Page 31...",
@@ -395,7 +383,19 @@
     "[12:23:59] [motta_sec332_]   [SCORE] M4 Session 3 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
     "[12:23:59] [motta_sec332_]   [SELF-HEAL] M4 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[12:24:01] [motta_sec332_]   [LEARN] Module 4 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[12:24:03] [motta_sec332_]   [LEARN] Module 4 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared"
+    "[12:24:03] [motta_sec332_]   [LEARN] Module 4 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[12:24:19] [motta_sec332_]   [Module 4 Knowledge Assessment Quiz] Page 11...",
+    "[12:24:29] [motta_sec332_]   [Module 4 Knowledge Assessment Quiz] Page 21...",
+    "[12:24:38] [motta_sec332_]   [Module 4 Knowledge Assessment Quiz] Page 31...",
+    "[12:24:40] [motta_sec332_]   [SCORE] Module 4 Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
+    "[12:24:40] [motta_sec332_]   [SELF-HEAL] Module 4 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[12:24:42] [motta_sec332_]   [LEARN] M3 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[12:24:43] [motta_sec332_]   [LEARN] M3 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[12:24:54] [motta_sec332_]   [M3 Session 1 Self-check Quiz] Page 11...",
+    "[12:24:56] [motta_sec332_]   [SCORE] M3 Session 1 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[12:24:56] [motta_sec332_]   [SELF-HEAL] M3 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[12:24:57] [motta_sec332_]   [LEARN] M3 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[12:24:58] [motta_sec332_]   [LEARN] M3 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared"
   ],
   "results": [
     {
