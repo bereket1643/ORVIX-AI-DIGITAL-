@@ -5,7 +5,7 @@
   "runId": "52372316675",
   "runNumber": "73",
   "startedAt": "2026-12-28T19:50:17.594Z",
-  "updatedAt": "2026-12-28T20:18:06.402Z",
+  "updatedAt": "2026-12-28T20:18:51.402Z",
   "currentAccount": "motta_sec727_@gmail.com",
   "activeAccounts": [
     "motta_sec727_@gmail.com"
@@ -139,17 +139,13 @@
         "2"
       ],
       "stepCount": 7,
-      "warningCount": 107,
+      "warningCount": 110,
       "errorCount": 0,
       "runId": "52372316675",
       "runNumber": "73"
     }
   ],
   "logs": [
-    "[20:08:36]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
-    "[20:08:39]   [Module 5 Knowledge Assessment Quiz] Page 11...",
-    "[20:08:45]   [Module 5 Knowledge Assessment Quiz] Page 21...",
-    "[20:08:48]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
     "[20:08:48]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
     "[20:08:53]   [Module 4 Knowledge Assessment Quiz] Page 21...",
     "[20:08:55]   [Module 5 Knowledge Assessment Quiz] Page 31...",
@@ -345,7 +341,11 @@
     "[20:17:22]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
     "[20:17:34]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
     "[20:17:47] [QUIZ WARN] M1-Session 3 Self Check 1 Quiz: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
-    "[20:17:57]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s..."
+    "[20:17:57]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[20:18:10]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
+    "[20:18:23]   [Course 4] Scan retry (1/3): fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+    "[20:18:36]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[20:18:47]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s..."
   ],
   "results": []
 }
