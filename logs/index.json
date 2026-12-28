@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-28T01:58:29.909Z",
+  "updatedAt": "2026-12-28T01:58:46.486Z",
   "accounts": [
     {
       "user": "motta_sec583_@gmail.com",
       "file": "motta_sec583__gmail_com.json",
       "fullName": "",
-      "status": "running",
-      "phase": "Course 4 (Course3) • Reading 94 note(s)",
-      "progress": 85,
+      "status": "success",
+      "phase": "Send to Telegram",
+      "progress": 100,
       "startedAt": "2026-12-28T01:56:14.908Z",
-      "endedAt": "",
-      "durationMs": 107394,
+      "endedAt": "2026-12-28T01:58:46.485Z",
+      "durationMs": 151577,
       "quizzesDone": 0,
       "cacheHits": 0,
       "aiCalls": 0,
@@ -59,20 +59,20 @@
         "4": {
           "courseId": "4",
           "tag": "Course3",
-          "status": "RUNNING",
+          "status": "OPEN",
           "finalQuizName": "Final Assessment Quiz",
           "finalScore": 68,
           "finalMax": 70,
           "finalPercent": 97.1,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 94,
+          "notesLeft": 0,
           "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-28T01:58:02.306Z"
+          "pdf": "certificates/motta_sec583_Course3.pdf",
+          "png": "certificates/motta_sec583_Course3.png",
+          "updatedAt": "2026-12-28T01:58:42.077Z"
         }
       },
       "files": [
@@ -86,12 +86,12 @@
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 6,
+      "stepCount": 9,
       "warningCount": 2,
       "errorCount": 0,
       "runId": "52205593316",
       "runNumber": "57",
-      "updatedAt": "2026-12-28T01:58:29.909Z",
+      "updatedAt": "2026-12-28T01:58:46.486Z",
       "runsCount": 3
     },
     {
