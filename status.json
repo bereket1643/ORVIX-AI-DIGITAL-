@@ -5,11 +5,9 @@
   "runId": "52248243949",
   "runNumber": "63",
   "startedAt": "2026-12-28T07:31:23.034Z",
-  "updatedAt": "2026-12-28T07:35:11.016Z",
-  "currentAccount": "motta_sec312_@gmail.com",
-  "activeAccounts": [
-    "motta_sec312_@gmail.com"
-  ],
+  "updatedAt": "2026-12-28T07:35:17.791Z",
+  "currentAccount": "",
+  "activeAccounts": [],
   "startup": {
     "id": "startup",
     "name": "Set up & AI Preflight",
@@ -64,8 +62,8 @@
       "phase": "Send to Telegram",
       "progress": 100,
       "startedAt": "2026-12-28T07:31:26.011Z",
-      "endedAt": "",
-      "durationMs": 200906,
+      "endedAt": "2026-12-28T07:35:17.786Z",
+      "durationMs": 231775,
       "quizzesDone": 0,
       "cacheHits": 0,
       "aiCalls": 0,
@@ -142,7 +140,7 @@
       "failReason": "",
       "failedCourses": [],
       "stepCount": 9,
-      "warningCount": 7,
+      "warningCount": 8,
       "errorCount": 0,
       "runId": "52248243949",
       "runNumber": "63"
@@ -268,7 +266,89 @@
     "[07:34:46]   [CERT IMAGE SAVED] certificates/motta_sec312_Course3.png (1116.3 KB)",
     "[07:34:46] <<< Done motta_sec312_@gmail.com in 3m 21s | Quizzes: 0 | CacheHits: 0 | AI Calls: 0",
     "[07:34:46] Certificates: Course 2=OPEN | Course 3=OPEN | Course 4=OPEN",
-    "[07:34:46] Saved files: certificates/motta_sec312_Course1.pdf, certificates/motta_sec312_Course1.png, certificates/motta_sec312_Course2.pdf, certificates/motta_sec312_Course2.png, certificates/motta_sec312_Course3.pdf, certificates/motta_sec312_Course3.png"
+    "[07:34:46] Saved files: certificates/motta_sec312_Course1.pdf, certificates/motta_sec312_Course1.png, certificates/motta_sec312_Course2.pdf, certificates/motta_sec312_Course2.png, certificates/motta_sec312_Course3.pdf, certificates/motta_sec312_Course3.png",
+    "[07:35:17]   [TELEGRAM WARN] motta_sec312_@gmail.com: The operation was aborted due to timeout"
   ],
-  "results": []
+  "results": [
+    {
+      "user": "motta_sec312_@gmail.com",
+      "fullName": "",
+      "quizzesDone": 0,
+      "cacheHits": 0,
+      "aiCalls": 0,
+      "certs": {
+        "2": "OPEN",
+        "3": "OPEN",
+        "4": "OPEN"
+      },
+      "courseDetails": {
+        "2": {
+          "courseId": "2",
+          "tag": "Course1",
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 56,
+          "finalMax": 70,
+          "finalPercent": 80,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec312_Course1.pdf",
+          "png": "certificates/motta_sec312_Course1.png",
+          "updatedAt": "2026-12-28T07:32:54.427Z"
+        },
+        "3": {
+          "courseId": "3",
+          "tag": "Course2",
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 64,
+          "finalMax": 70,
+          "finalPercent": 91.4,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec312_Course2.pdf",
+          "png": "certificates/motta_sec312_Course2.png",
+          "updatedAt": "2026-12-28T07:33:59.423Z"
+        },
+        "4": {
+          "courseId": "4",
+          "tag": "Course3",
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 66,
+          "finalMax": 70,
+          "finalPercent": 94.3,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec312_Course3.pdf",
+          "png": "certificates/motta_sec312_Course3.png",
+          "updatedAt": "2026-12-28T07:34:46.913Z"
+        }
+      },
+      "files": [
+        "certificates/motta_sec312_Course1.pdf",
+        "certificates/motta_sec312_Course1.png",
+        "certificates/motta_sec312_Course2.pdf",
+        "certificates/motta_sec312_Course2.png",
+        "certificates/motta_sec312_Course3.pdf",
+        "certificates/motta_sec312_Course3.png"
+      ],
+      "durationMs": 231775,
+      "file": "motta_sec312__gmail_com.json",
+      "failReason": "",
+      "error": ""
+    }
+  ]
 }
