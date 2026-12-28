@@ -5,7 +5,7 @@
   "runId": "52261210802",
   "runNumber": "66",
   "startedAt": "2026-12-28T08:58:30.037Z",
-  "updatedAt": "2026-12-28T09:00:03.005Z",
+  "updatedAt": "2026-12-28T09:00:48.005Z",
   "currentAccount": "motta_sec641_@gmail.com",
   "activeAccounts": [
     "motta_sec641_@gmail.com"
@@ -65,10 +65,10 @@
       "progress": 65,
       "startedAt": "2026-12-28T08:58:33.000Z",
       "endedAt": "",
-      "durationMs": 90000,
-      "quizzesDone": 2,
-      "cacheHits": 19,
-      "aiCalls": 1,
+      "durationMs": 135001,
+      "quizzesDone": 4,
+      "cacheHits": 58,
+      "aiCalls": 2,
       "certs": {},
       "courseDetails": {
         "2": {
@@ -147,7 +147,18 @@
     "[08:59:48]   [SELF-HEAL] M5 Session 2 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[08:59:51] [Course 2] Pass 3: 0 notes | 1 quizzes | Cert: LOCKED",
     "[08:59:51] [Course 2] Solving: M5 Session 3 Self Checck Quiz",
-    "[09:00:02]   [M5 Session 3 Self Checck Quiz] Page 11..."
+    "[09:00:02]   [M5 Session 3 Self Checck Quiz] Page 11...",
+    "[09:00:05]   [SCORE] M5 Session 3 Self Checck Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[09:00:05]   [SELF-HEAL] M5 Session 3 Self Checck Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[09:00:07] [Course 2] Pass 4: 0 notes | 1 quizzes | Cert: LOCKED",
+    "[09:00:07] [Course 2] Solving: Module 5: Knowledge Assessment Quiz",
+    "[09:00:19]   [Module 5: Knowledge Assessment Quiz] Page 11...",
+    "[09:00:29]   [Module 5: Knowledge Assessment Quiz] Page 21...",
+    "[09:00:38]   [Module 5: Knowledge Assessment Quiz] Page 31...",
+    "[09:00:40]   [SCORE] Module 5: Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
+    "[09:00:40]   [SELF-HEAL] Module 5: Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[09:00:43] [Course 2] Pass 5: 0 notes | 1 quizzes | Cert: LOCKED",
+    "[09:00:43] [Course 2] Solving: M6 Session 1 Self Check Quiz"
   ],
   "results": []
 }
