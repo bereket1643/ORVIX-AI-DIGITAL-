@@ -1,53 +1,53 @@
 {
-  "state": "completed",
+  "state": "running",
   "version": "v3.1-fast-nofreeze",
   "parallel": 1,
-  "runId": "52276214752",
-  "runNumber": "68",
-  "startedAt": "2026-12-28T10:31:49.837Z",
-  "updatedAt": "2026-12-28T10:33:08.281Z",
+  "runId": "52280718799",
+  "runNumber": "69",
+  "startedAt": "2026-12-28T11:00:37.165Z",
+  "updatedAt": "2026-12-28T11:00:37.886Z",
   "currentAccount": "",
   "activeAccounts": [],
   "startup": {
     "id": "startup",
     "name": "Set up & AI Preflight",
     "status": "success",
-    "startedAt": "2026-12-28T10:31:49.837Z",
-    "endedAt": "2026-12-28T10:31:50.511Z",
-    "durationMs": 674,
+    "startedAt": "2026-12-28T11:00:37.165Z",
+    "endedAt": "2026-12-28T11:00:37.886Z",
+    "durationMs": 721,
     "lines": [
       {
-        "ts": "10:31:49",
+        "ts": "11:00:37",
         "level": "info",
         "text": "Multi-API Turbo Bot v3.1-fast-nofreeze | Students: 1 | Parallel Accounts: x1 | Courses: 2"
       },
       {
-        "ts": "10:31:49",
+        "ts": "11:00:37",
         "level": "info",
         "text": "Per-Account Concurrency: 8 notes / 3 quizzes | MaxCertRetries: 4"
       },
       {
-        "ts": "10:31:49",
+        "ts": "11:00:37",
         "level": "info",
         "text": "AI Config -> Gemini: 2 | Groq: 1 | Cerebras: 0 | OpenRouter: 0 | Ollama: ON (qwen2.5:1.5b)"
       },
       {
-        "ts": "10:31:49",
+        "ts": "11:00:37",
         "level": "info",
         "text": "Telegram Notifier: ON"
       },
       {
-        "ts": "10:31:49",
+        "ts": "11:00:37",
         "level": "ok",
         "text": "Ollama online at http://127.0.0.1:11434 | Models: qwen2.5:1.5b"
       },
       {
-        "ts": "10:31:50",
+        "ts": "11:00:37",
         "level": "ok",
         "text": "AI Preflight OK via Gemini(gemini-2.5-flash)!"
       },
       {
-        "ts": "10:31:50",
+        "ts": "11:00:37",
         "level": "info",
         "text": "Loaded 1760 cached answers."
       }
@@ -55,146 +55,39 @@
   },
   "accounts": [
     {
-      "user": "motta_sec334_@gmail.com",
-      "file": "motta_sec334__gmail_com.json",
+      "user": "motta_sec332_@gmail.com",
+      "file": "motta_sec332__gmail_com.json",
       "fullName": "",
-      "status": "success",
-      "phase": "Send to Telegram",
-      "progress": 100,
-      "startedAt": "2026-12-28T10:31:51.771Z",
-      "endedAt": "2026-12-28T10:33:05.906Z",
-      "durationMs": 74135,
-      "quizzesDone": 1,
-      "cacheHits": 15,
+      "status": "queued",
+      "phase": "Queued...",
+      "progress": 0,
+      "startedAt": "",
+      "endedAt": "",
+      "durationMs": 0,
+      "quizzesDone": 0,
+      "cacheHits": 0,
       "aiCalls": 0,
-      "certs": {
-        "2": "OPEN"
-      },
-      "courseDetails": {
-        "2": {
-          "courseId": "2",
-          "tag": "Course1",
-          "status": "OPEN",
-          "finalQuizName": "Final Assessment Quiz",
-          "finalScore": 56,
-          "finalMax": 70,
-          "finalPercent": 80,
-          "passPercent": 80,
-          "retryRounds": 0,
-          "notesLeft": 0,
-          "quizzesLeft": 0,
-          "failReason": "",
-          "lastError": "",
-          "pdf": "certificates/motta_sec334_Course1.pdf",
-          "png": "certificates/motta_sec334_Course1.png",
-          "updatedAt": "2026-12-28T10:33:03.556Z"
-        }
-      },
-      "files": [
-        "certificates/motta_sec334_Course1.pdf",
-        "certificates/motta_sec334_Course1.png"
-      ],
+      "certs": {},
+      "courseDetails": {},
+      "files": [],
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 5,
+      "stepCount": 0,
       "warningCount": 0,
       "errorCount": 0,
-      "runId": "52276214752",
-      "runNumber": "68"
+      "runId": "52280718799",
+      "runNumber": "69"
     }
   ],
   "logs": [
-    "[10:31:49] Multi-API Turbo Bot v3.1-fast-nofreeze | Students: 1 | Parallel Accounts: x1 | Courses: 2",
-    "[10:31:49] Per-Account Concurrency: 8 notes / 3 quizzes | MaxCertRetries: 4",
-    "[10:31:49] AI Config -> Gemini: 2 | Groq: 1 | Cerebras: 0 | OpenRouter: 0 | Ollama: ON (qwen2.5:1.5b)",
-    "[10:31:49] Telegram Notifier: ON",
-    "[10:31:49] Ollama online at http://127.0.0.1:11434 | Models: qwen2.5:1.5b",
-    "[10:31:50] AI Preflight OK via Gemini(gemini-2.5-flash)!",
-    "[10:31:50] Loaded 1760 cached answers.",
-    "[10:31:51] Starting student: motta_sec334_@gmail.com",
-    "[10:31:55] Logged in successfully (motta_sec334_@gmail.com)",
-    "[10:31:57] [Course 2] Pass 1: 121 notes | 30 quizzes | Cert: OPEN",
-    "[10:32:15] [Course 2] Solving: M2 Session 1 Self-check Quiz",
-    "[10:32:15] [Course 2] Solving: M2 Session 2 Self-check Quiz",
-    "[10:32:15] [Course 2] Solving: M2 Session 3 Self-check Quiz",
-    "[10:32:15] [Course 2] Solving: M2 Session 4 Self-check Quiz",
-    "[10:32:15] [Course 2] Solving: M2 Session 5 Self-check Quiz",
-    "[10:32:16] [Course 2] Solving: Module Two Knowledge Assesment Quiz",
-    "[10:32:16] [Course 2] Solving: M1 Session 2 Self Check Quiz",
-    "[10:32:16] [Course 2] Solving: M1 Session 3 Self Check Quiz",
-    "[10:32:16] [Course 2] Solving: M1 Session 4 Self Check Quiz",
-    "[10:32:17] [Course 2] Solving: Module 1 Knowledge Assessment Quiz",
-    "[10:32:17] [Course 2] Solving: M4 Session 1 Self Check Quiz",
-    "[10:32:17] [Course 2] Solving: M4 Session 2 Self-check Quiz",
-    "[10:32:17] [Course 2] Solving: M4 Session 3 Self-check Quiz",
-    "[10:32:17] [Course 2] Solving: Module 4 Knowledge Assessment Quiz",
-    "[10:32:17] [Course 2] Solving: M7 Session 1 Self-check Quiz",
-    "[10:32:18] [Course 2] Solving: M7 Session 2 Self-Check Quiz",
-    "[10:32:18] [Course 2] Solving: Module 7 Knowledge Assessment Quiz",
-    "[10:32:18] [Course 2] Solving: M3 Session 1 Self-check Quiz",
-    "[10:32:18] [Course 2] Solving: M3 Session 2 Self-check Quiz",
-    "[10:32:19] [Course 2] Solving: M3 Session 3 Self-check Quiz",
-    "[10:32:19] [Course 2] Solving: Module 3 Knowledge Assessment Quiz",
-    "[10:32:19] [Course 2] Solving: M6 Session 1 Self Check Quiz",
-    "[10:32:19] [Course 2] Solving: M6 Session 2 Self Check Quiz",
-    "[10:32:20] [Course 2] Solving: M6 Session 3 Self Check Quiz",
-    "[10:32:20] [Course 2] Solving: Module 6 Knowledge Assessment Quiz",
-    "[10:32:20] [Course 2] Solving: M5 Session 1 Self Check Quiz",
-    "[10:32:20] [Course 2] Solving: M5 Session 2 Self Check Quiz",
-    "[10:32:20] [Course 2] Solving: M5 Session 3 Self Checck Quiz",
-    "[10:32:21] [Course 2] Solving: Module 5: Knowledge Assessment Quiz",
-    "[10:32:28]   [M1 Session 2 Self Check Quiz] Page 11...",
-    "[10:32:35]   [SCORE] M1 Session 2 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
-    "[10:32:35]   [SELF-HEAL] M1 Session 2 Self Check Quiz: +15 right, +0 verified, -0 wrong cleared",
-    "[10:32:35] [Course 2] Solving Final: Final Assessment Quiz",
-    "[10:32:38] [Course 2] Pass 2: 121 notes | 0 quizzes | Cert: OPEN",
-    "[10:32:58] [Course 2] Pass 3: 0 notes | 0 quizzes | Cert: OPEN",
-    "[10:33:01]   [CERT PDF SAVED] certificates/motta_sec334_Course1.pdf (5802.1 KB)",
-    "[10:33:03]   [CERT IMAGE SAVED] certificates/motta_sec334_Course1.png (1112.2 KB)",
-    "[10:33:03] <<< Done motta_sec334_@gmail.com in 1m 12s | Quizzes: 1 | CacheHits: 15 | AI Calls: 0",
-    "[10:33:03] Certificates: Course 2=OPEN",
-    "[10:33:03] Saved files: certificates/motta_sec334_Course1.pdf, certificates/motta_sec334_Course1.png",
-    "[10:33:05]   [TELEGRAM] Sent summary + 1 certificate(s) for motta_sec334_@gmail.com"
+    "[11:00:37] Multi-API Turbo Bot v3.1-fast-nofreeze | Students: 1 | Parallel Accounts: x1 | Courses: 2",
+    "[11:00:37] Per-Account Concurrency: 8 notes / 3 quizzes | MaxCertRetries: 4",
+    "[11:00:37] AI Config -> Gemini: 2 | Groq: 1 | Cerebras: 0 | OpenRouter: 0 | Ollama: ON (qwen2.5:1.5b)",
+    "[11:00:37] Telegram Notifier: ON",
+    "[11:00:37] Ollama online at http://127.0.0.1:11434 | Models: qwen2.5:1.5b",
+    "[11:00:37] AI Preflight OK via Gemini(gemini-2.5-flash)!",
+    "[11:00:37] Loaded 1760 cached answers."
   ],
-  "results": [
-    {
-      "user": "motta_sec334_@gmail.com",
-      "fullName": "",
-      "quizzesDone": 1,
-      "cacheHits": 15,
-      "aiCalls": 0,
-      "certs": {
-        "2": "OPEN"
-      },
-      "courseDetails": {
-        "2": {
-          "courseId": "2",
-          "tag": "Course1",
-          "status": "OPEN",
-          "finalQuizName": "Final Assessment Quiz",
-          "finalScore": 56,
-          "finalMax": 70,
-          "finalPercent": 80,
-          "passPercent": 80,
-          "retryRounds": 0,
-          "notesLeft": 0,
-          "quizzesLeft": 0,
-          "failReason": "",
-          "lastError": "",
-          "pdf": "certificates/motta_sec334_Course1.pdf",
-          "png": "certificates/motta_sec334_Course1.png",
-          "updatedAt": "2026-12-28T10:33:03.556Z"
-        }
-      },
-      "files": [
-        "certificates/motta_sec334_Course1.pdf",
-        "certificates/motta_sec334_Course1.png"
-      ],
-      "durationMs": 74135,
-      "file": "motta_sec334__gmail_com.json",
-      "failReason": "",
-      "error": ""
-    }
-  ]
+  "results": []
 }
