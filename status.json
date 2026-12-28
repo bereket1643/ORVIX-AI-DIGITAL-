@@ -5,10 +5,10 @@
   "runId": "52261210802",
   "runNumber": "66",
   "startedAt": "2026-12-28T08:58:30.037Z",
-  "updatedAt": "2026-12-28T09:06:48.009Z",
+  "updatedAt": "2026-12-28T09:07:33.009Z",
   "currentAccount": "motta_sec641_@gmail.com",
   "activeAccounts": [
-    "motta_sec524_@gmail.com"
+    "motta_sec641_@gmail.com"
   ],
   "startup": {
     "id": "startup",
@@ -65,7 +65,7 @@
       "progress": 65,
       "startedAt": "2026-12-28T08:58:33.000Z",
       "endedAt": "",
-      "durationMs": 495004,
+      "durationMs": 540004,
       "quizzesDone": 6,
       "cacheHits": 79,
       "aiCalls": 2,
@@ -75,32 +75,32 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
+          "finalQuizName": "Module 3 Knowledge Assessment Quiz",
+          "finalScore": 30,
+          "finalMax": 30,
+          "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 0,
+          "retryRounds": 1,
           "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-28T09:02:48.078Z"
+          "updatedAt": "2026-12-28T08:58:38.337Z"
         }
       },
       "files": [
-        "certificates/motta_sec524_Course2.pdf",
-        "certificates/motta_sec524_Course2.png",
-        "certificates/motta_sec524_Course3.pdf",
-        "certificates/motta_sec524_Course3.png"
+        "certificates/motta_sec641_Course2.pdf",
+        "certificates/motta_sec641_Course2.png",
+        "certificates/motta_sec641_Course3.pdf",
+        "certificates/motta_sec641_Course3.png"
       ],
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 2,
-      "warningCount": 4,
+      "stepCount": 3,
+      "warningCount": 2,
       "errorCount": 0,
       "runId": "52261210802",
       "runNumber": "66"
@@ -260,7 +260,16 @@
     "[09:06:30]   [SELF-HEAL] M3 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[09:06:32]   [LEARN] Module 3 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
     "[09:06:33]   [LEARN] Module 3 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[09:06:45]   [Module 3 Knowledge Assessment Quiz] Page 11..."
+    "[09:06:45]   [Module 3 Knowledge Assessment Quiz] Page 11...",
+    "[09:06:56]   [Module 3 Knowledge Assessment Quiz] Page 21...",
+    "[09:07:06]   [Module 3 Knowledge Assessment Quiz] Page 31...",
+    "[09:07:08]   [SCORE] Module 3 Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
+    "[09:07:08]   [SELF-HEAL] Module 3 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[09:07:09]   [LEARN] M6 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared",
+    "[09:07:19]   [M6 Session 1 Self Check Quiz] Page 11...",
+    "[09:07:22]   [SCORE] M6 Session 1 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[09:07:22]   [SELF-HEAL] M6 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared",
+    "[09:07:23]   [LEARN] M6 Session 2 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared"
   ],
   "results": []
 }
