@@ -5,10 +5,9 @@
   "runId": "52250621351",
   "runNumber": "64",
   "startedAt": "2026-12-28T07:48:18.480Z",
-  "updatedAt": "2026-12-28T08:21:06.561Z",
-  "currentAccount": "motta_sec524_@gmail.com",
+  "updatedAt": "2026-12-28T08:21:10.445Z",
+  "currentAccount": "motta_sec641_@gmail.com",
   "activeAccounts": [
-    "motta_sec524_@gmail.com",
     "motta_sec641_@gmail.com"
   ],
   "startup": {
@@ -61,12 +60,12 @@
       "user": "motta_sec524_@gmail.com",
       "file": "motta_sec524__gmail_com.json",
       "fullName": "",
-      "status": "running",
-      "phase": "Course 4 (Course3) — Retry Final Assessment",
-      "progress": 94,
+      "status": "warning",
+      "phase": "Send to Telegram",
+      "progress": 100,
       "startedAt": "2026-12-28T07:48:25.090Z",
-      "endedAt": "",
-      "durationMs": 1961466,
+      "endedAt": "2026-12-28T08:21:10.439Z",
+      "durationMs": 1965349,
       "quizzesDone": 104,
       "cacheHits": 1577,
       "aiCalls": 15,
@@ -136,13 +135,13 @@
         "certificates/motta_sec524_Course2.png"
       ],
       "error": "",
-      "failReason": "Course 2: Final score 10/10 (100%) — needs 80% • 121 note(s) incomplete • 5 quiz(zes) incomplete",
+      "failReason": "Course 2: Final score 10/10 (100%) — needs 80% • 121 note(s) incomplete • 5 quiz(zes) incomplete | Course 4: Final score 70/70 (100%) — needs 80% • 94 note(s) incomplete • 26 quiz(zes) incomplete",
       "failedCourses": [
         "2",
         "4"
       ],
-      "stepCount": 8,
-      "warningCount": 0,
+      "stepCount": 10,
+      "warningCount": 1,
       "errorCount": 0,
       "runId": "52250621351",
       "runNumber": "64"
@@ -328,12 +327,6 @@
     }
   ],
   "logs": [
-    "[08:14:08] [motta_sec641_]   [SCORE] M2-Session 1 Self Check1 Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
-    "[08:14:08] [motta_sec641_]   [SELF-HEAL] M2-Session 1 Self Check1 Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[08:14:09] [motta_sec524_]   [LEARN] M3-Session 5 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[08:14:09] [motta_sec641_]   [LEARN] M2-Session 2 Self check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[08:14:10] [motta_sec524_]   [LEARN] M3-Session 5 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[08:14:17] [motta_sec641_]   [M2-Session 2 Self check 1 Quiz] Page 11...",
     "[08:14:19] [motta_sec524_]   [M3-Session 5 Self Check 1 Quiz] Page 11...",
     "[08:14:19] [motta_sec641_]   [SCORE] M2-Session 2 Self check 1 Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
     "[08:14:19] [motta_sec641_]   [SELF-HEAL] M2-Session 2 Self check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
@@ -527,7 +520,13 @@
     "[08:21:02] [motta_sec641_]   [M2-Session 1 Self Check1 Quiz] Page 11...",
     "[08:21:04] [motta_sec641_]   [SCORE] M2-Session 1 Self Check1 Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
     "[08:21:04] [motta_sec641_]   [SELF-HEAL] M2-Session 1 Self Check1 Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[08:21:05] [motta_sec641_]   [LEARN] M2-Session 2 Self check 1 Quiz: +10 right, +0 verified, -0 wrong cleared"
+    "[08:21:05] [motta_sec641_]   [LEARN] M2-Session 2 Self check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[08:21:06] [motta_sec524_] <<< Done motta_sec524_@gmail.com in 32m 41s | Quizzes: 104 | CacheHits: 1577 | AI Calls: 15",
+    "[08:21:06] [motta_sec524_] Certificates: Course 2=LOCKED | Course 3=OPEN | Course 4=LOCKED",
+    "[08:21:06] [motta_sec524_] Diagnostics: Course 2: Final score 10/10 (100%) — needs 80% • 121 note(s) incomplete • 5 quiz(zes) incomplete | Course 4: Final score 70/70 (100%) — needs 80% • 94 note(s) incomplete • 26 quiz(zes) incomplete",
+    "[08:21:06] [motta_sec524_] Saved files: certificates/motta_sec524_Course2.pdf, certificates/motta_sec524_Course2.png",
+    "[08:21:08] [motta_sec641_]   [LEARN] M2-Session 2 Self check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[08:21:10] [motta_sec524_]   [TELEGRAM] Sent summary + 1 certificate(s) for motta_sec524_@gmail.com"
   ],
   "results": [
     {
@@ -608,6 +607,82 @@
       "durationMs": 202935,
       "file": "motta_sec628__gmail_com.json",
       "failReason": "",
+      "error": ""
+    },
+    {
+      "user": "motta_sec524_@gmail.com",
+      "fullName": "",
+      "quizzesDone": 104,
+      "cacheHits": 1577,
+      "aiCalls": 15,
+      "certs": {
+        "2": "LOCKED",
+        "3": "OPEN",
+        "4": "LOCKED"
+      },
+      "courseDetails": {
+        "2": {
+          "courseId": "2",
+          "tag": "Course1",
+          "status": "LOCKED",
+          "finalQuizName": "M1 Session 4 Self Check Quiz",
+          "finalScore": 10,
+          "finalMax": 10,
+          "finalPercent": 100,
+          "passPercent": 80,
+          "retryRounds": 4,
+          "notesLeft": 121,
+          "quizzesLeft": 5,
+          "failReason": "Final score 10/10 (100%) — needs 80% • 121 note(s) incomplete • 5 quiz(zes) incomplete",
+          "lastError": "",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-28T07:54:19.279Z"
+        },
+        "3": {
+          "courseId": "3",
+          "tag": "Course2",
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 70,
+          "finalMax": 70,
+          "finalPercent": 100,
+          "passPercent": 80,
+          "retryRounds": 1,
+          "notesLeft": 0,
+          "quizzesLeft": 2,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec524_Course2.pdf",
+          "png": "certificates/motta_sec524_Course2.png",
+          "updatedAt": "2026-12-28T08:00:14.486Z"
+        },
+        "4": {
+          "courseId": "4",
+          "tag": "Course3",
+          "status": "LOCKED",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 70,
+          "finalMax": 70,
+          "finalPercent": 100,
+          "passPercent": 80,
+          "retryRounds": 4,
+          "notesLeft": 94,
+          "quizzesLeft": 26,
+          "failReason": "Final score 70/70 (100%) — needs 80% • 94 note(s) incomplete • 26 quiz(zes) incomplete",
+          "lastError": "",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-28T08:21:06.556Z"
+        }
+      },
+      "files": [
+        "certificates/motta_sec524_Course2.pdf",
+        "certificates/motta_sec524_Course2.png"
+      ],
+      "durationMs": 1965349,
+      "file": "motta_sec524__gmail_com.json",
+      "failReason": "Course 2: Final score 10/10 (100%) — needs 80% • 121 note(s) incomplete • 5 quiz(zes) incomplete | Course 4: Final score 70/70 (100%) — needs 80% • 94 note(s) incomplete • 26 quiz(zes) incomplete",
       "error": ""
     }
   ]
