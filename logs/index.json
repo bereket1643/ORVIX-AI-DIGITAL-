@@ -1,99 +1,6 @@
 {
-  "updatedAt": "2026-12-28T11:11:09.539Z",
+  "updatedAt": "2026-12-28T11:11:54.540Z",
   "accounts": [
-    {
-      "user": "motta_sec524_@gmail.com",
-      "file": "motta_sec524__gmail_com.json",
-      "fullName": "",
-      "status": "running",
-      "phase": "Course 2 (Course1) — Retry Final Assessment",
-      "progress": 30,
-      "startedAt": "2026-12-28T11:01:38.407Z",
-      "endedAt": "",
-      "durationMs": 540359,
-      "quizzesDone": 6,
-      "cacheHits": 81,
-      "aiCalls": 0,
-      "certs": {
-        "2": "LOCKED",
-        "3": "OPEN",
-        "4": "OPEN"
-      },
-      "courseDetails": {
-        "2": {
-          "courseId": "2",
-          "tag": "Course1",
-          "status": "RUNNING",
-          "finalQuizName": "Module 6 Knowledge Assessment Quiz",
-          "finalScore": 30,
-          "finalMax": 30,
-          "finalPercent": 100,
-          "passPercent": 80,
-          "retryRounds": 1,
-          "notesLeft": 0,
-          "quizzesLeft": 1,
-          "failReason": "",
-          "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-28T11:01:41.378Z"
-        },
-        "3": {
-          "courseId": "3",
-          "tag": "Course2",
-          "status": "OPEN",
-          "finalQuizName": "Final Assessment Quiz",
-          "finalScore": 70,
-          "finalMax": 70,
-          "finalPercent": 100,
-          "passPercent": 80,
-          "retryRounds": 0,
-          "notesLeft": 0,
-          "quizzesLeft": 1,
-          "failReason": "",
-          "lastError": "",
-          "pdf": "certificates/motta_sec524_Course2.pdf",
-          "png": "certificates/motta_sec524_Course2.png",
-          "updatedAt": "2026-12-28T08:48:31.879Z"
-        },
-        "4": {
-          "courseId": "4",
-          "tag": "Course3",
-          "status": "OPEN",
-          "finalQuizName": "Final Assessment Quiz",
-          "finalScore": 70,
-          "finalMax": 70,
-          "finalPercent": 100,
-          "passPercent": 80,
-          "retryRounds": 0,
-          "notesLeft": 0,
-          "quizzesLeft": 0,
-          "failReason": "",
-          "lastError": "",
-          "pdf": "certificates/motta_sec524_Course3.pdf",
-          "png": "certificates/motta_sec524_Course3.png",
-          "updatedAt": "2026-12-28T08:49:22.744Z"
-        }
-      },
-      "files": [
-        "certificates/motta_sec524_Course2.pdf",
-        "certificates/motta_sec524_Course2.png",
-        "certificates/motta_sec524_Course3.pdf",
-        "certificates/motta_sec524_Course3.png"
-      ],
-      "error": "",
-      "failReason": "",
-      "failedCourses": [
-        "2"
-      ],
-      "stepCount": 3,
-      "warningCount": 2,
-      "errorCount": 0,
-      "runId": "52280873120",
-      "runNumber": "70",
-      "updatedAt": "2026-12-28T11:10:38.765Z",
-      "runsCount": 4
-    },
     {
       "user": "motta_sec332_@gmail.com",
       "file": "motta_sec332__gmail_com.json",
@@ -103,7 +10,7 @@
       "progress": 65,
       "startedAt": "2026-12-28T11:00:39.533Z",
       "endedAt": "",
-      "durationMs": 630007,
+      "durationMs": 675007,
       "quizzesDone": 4,
       "cacheHits": 59,
       "aiCalls": 0,
@@ -137,7 +44,7 @@
       "errorCount": 0,
       "runId": "52280718799",
       "runNumber": "69",
-      "updatedAt": "2026-12-28T11:11:09.539Z",
+      "updatedAt": "2026-12-28T11:11:54.540Z",
       "runsCount": 2
     },
     {
