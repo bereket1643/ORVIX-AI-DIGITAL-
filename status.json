@@ -5,10 +5,10 @@
   "runId": "52261822819",
   "runNumber": "67",
   "startedAt": "2026-12-28T09:02:40.395Z",
-  "updatedAt": "2026-12-28T09:13:14.015Z",
+  "updatedAt": "2026-12-28T09:13:59.014Z",
   "currentAccount": "motta_sec524_@gmail.com",
   "activeAccounts": [
-    "motta_sec641_@gmail.com"
+    "motta_sec524_@gmail.com"
   ],
   "startup": {
     "id": "startup",
@@ -65,7 +65,7 @@
       "progress": 65,
       "startedAt": "2026-12-28T09:02:44.001Z",
       "endedAt": "",
-      "durationMs": 630010,
+      "durationMs": 675009,
       "quizzesDone": 6,
       "cacheHits": 98,
       "aiCalls": 2,
@@ -80,27 +80,27 @@
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 1,
+          "retryRounds": 2,
           "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-28T08:58:38.337Z"
+          "updatedAt": "2026-12-28T09:02:48.078Z"
         }
       },
       "files": [
-        "certificates/motta_sec641_Course2.pdf",
-        "certificates/motta_sec641_Course2.png",
-        "certificates/motta_sec641_Course3.pdf",
-        "certificates/motta_sec641_Course3.png"
+        "certificates/motta_sec524_Course2.pdf",
+        "certificates/motta_sec524_Course2.png",
+        "certificates/motta_sec524_Course3.pdf",
+        "certificates/motta_sec524_Course3.png"
       ],
       "error": "",
       "failReason": "",
       "failedCourses": [],
       "stepCount": 3,
-      "warningCount": 3,
+      "warningCount": 6,
       "errorCount": 0,
       "runId": "52261822819",
       "runNumber": "67"
@@ -261,7 +261,17 @@
     "[09:13:02]   [Module 3 Knowledge Assessment Quiz] Page 31...",
     "[09:13:04]   [SCORE] Module 3 Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
     "[09:13:04]   [SELF-HEAL] Module 3 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[09:13:06]   [LEARN] M5 Session 1 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared"
+    "[09:13:06]   [LEARN] M5 Session 1 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[09:13:19]   [M5 Session 1 Self Check Quiz] Page 11...",
+    "[09:13:21]   [SCORE] M5 Session 1 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[09:13:21]   [SELF-HEAL] M5 Session 1 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[09:13:23]   [Course 2] Completing 121 newly unlocked note(s)...",
+    "[09:13:42]   [Course 2] Cert LOCKED -> Retry Round 2/4 (Assessments: 21)",
+    "[09:13:44]   [LEARN] M5 Session 1 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[09:13:45]   [LEARN] M5 Session 1 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[09:13:56]   [M5 Session 1 Self Check Quiz] Page 11...",
+    "[09:13:58]   [SCORE] M5 Session 1 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[09:13:58]   [SELF-HEAL] M5 Session 1 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared"
   ],
   "results": []
 }
