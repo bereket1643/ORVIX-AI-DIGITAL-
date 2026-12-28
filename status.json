@@ -5,10 +5,10 @@
   "runId": "52261210802",
   "runNumber": "66",
   "startedAt": "2026-12-28T08:58:30.037Z",
-  "updatedAt": "2026-12-28T09:23:18.016Z",
+  "updatedAt": "2026-12-28T09:24:03.017Z",
   "currentAccount": "motta_sec641_@gmail.com",
   "activeAccounts": [
-    "motta_sec524_@gmail.com"
+    "motta_sec641_@gmail.com"
   ],
   "startup": {
     "id": "startup",
@@ -65,7 +65,7 @@
       "progress": 65,
       "startedAt": "2026-12-28T08:58:33.000Z",
       "endedAt": "",
-      "durationMs": 1485011,
+      "durationMs": 1530012,
       "quizzesDone": 6,
       "cacheHits": 79,
       "aiCalls": 2,
@@ -75,7 +75,7 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "Module 3 Knowledge Assessment Quiz",
+          "finalQuizName": "Module 6 Knowledge Assessment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
@@ -87,40 +87,26 @@
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-28T09:02:48.078Z"
+          "updatedAt": "2026-12-28T08:58:38.337Z"
         }
       },
       "files": [
-        "certificates/motta_sec524_Course2.pdf",
-        "certificates/motta_sec524_Course2.png",
-        "certificates/motta_sec524_Course3.pdf",
-        "certificates/motta_sec524_Course3.png"
+        "certificates/motta_sec641_Course2.pdf",
+        "certificates/motta_sec641_Course2.png",
+        "certificates/motta_sec641_Course3.pdf",
+        "certificates/motta_sec641_Course3.png"
       ],
       "error": "",
       "failReason": "",
       "failedCourses": [],
       "stepCount": 3,
-      "warningCount": 3,
+      "warningCount": 4,
       "errorCount": 0,
       "runId": "52261210802",
       "runNumber": "66"
     }
   ],
   "logs": [
-    "[09:10:37]   [LEARN] Module 1 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[09:10:38]   [LEARN] Module 1 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[09:10:50]   [Module 1 Knowledge Assessment Quiz] Page 11...",
-    "[09:11:00]   [Module 1 Knowledge Assessment Quiz] Page 21...",
-    "[09:11:09]   [Module 1 Knowledge Assessment Quiz] Page 31...",
-    "[09:11:11]   [SCORE] Module 1 Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
-    "[09:11:11]   [SELF-HEAL] Module 1 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[09:11:12]   [LEARN] M2 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[09:11:13]   [LEARN] M2 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[09:11:13]   [QUIZ BLOCKED] M2 Session 1 Self-check Quiz: No more attempts allowed.",
-    "[09:11:14]   [LEARN] M2 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[09:11:15]   [LEARN] M2 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[09:11:30]   [M2 Session 2 Self-check Quiz] Page 11...",
-    "[09:11:31]   [SCORE] M2 Session 2 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
     "[09:11:31]   [SELF-HEAL] M2 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[09:11:33]   [LEARN] M2 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[09:11:33]   [LEARN] M2 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
@@ -306,7 +292,21 @@
     "[09:22:58]   [M6 Session 3 Self Check Quiz] Page 11...",
     "[09:22:59]   [SCORE] M6 Session 3 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
     "[09:22:59]   [SELF-HEAL] M6 Session 3 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[09:23:10]   [Module 6 Knowledge Assessment Quiz] Page 11..."
+    "[09:23:10]   [Module 6 Knowledge Assessment Quiz] Page 11...",
+    "[09:23:21]   [Module 6 Knowledge Assessment Quiz] Page 21...",
+    "[09:23:31]   [Module 6 Knowledge Assessment Quiz] Page 31...",
+    "[09:23:33]   [SCORE] Module 6 Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
+    "[09:23:33]   [SELF-HEAL] Module 6 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[09:23:34]   [LEARN] M2 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[09:23:35]   [LEARN] M2 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[09:23:35]   [QUIZ BLOCKED] M2 Session 1 Self-check Quiz: No more attempts allowed.",
+    "[09:23:36]   [LEARN] M2 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[09:23:37]   [LEARN] M2 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[09:23:50]   [M2 Session 2 Self-check Quiz] Page 11...",
+    "[09:23:52]   [SCORE] M2 Session 2 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[09:23:52]   [SELF-HEAL] M2 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[09:23:53]   [LEARN] M2 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[09:23:54]   [LEARN] M2 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared"
   ],
   "results": []
 }
