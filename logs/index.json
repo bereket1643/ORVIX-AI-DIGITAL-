@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T09:03:03.003Z",
+  "updatedAt": "2026-12-28T09:03:48.005Z",
   "accounts": [
     {
       "user": "motta_sec641_@gmail.com",
@@ -10,7 +10,7 @@
       "progress": 65,
       "startedAt": "2026-12-28T08:58:33.000Z",
       "endedAt": "",
-      "durationMs": 270004,
+      "durationMs": 315005,
       "quizzesDone": 6,
       "cacheHits": 79,
       "aiCalls": 2,
@@ -24,9 +24,9 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "M1 Session 4 Self Check Quiz",
-          "finalScore": 10,
-          "finalMax": 10,
+          "finalQuizName": "Module 1 Knowledge Assessment Quiz",
+          "finalScore": 30,
+          "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
           "retryRounds": 1,
@@ -87,11 +87,11 @@
         "2"
       ],
       "stepCount": 3,
-      "warningCount": 1,
+      "warningCount": 2,
       "errorCount": 0,
       "runId": "52261210802",
       "runNumber": "66",
-      "updatedAt": "2026-12-28T09:03:03.003Z",
+      "updatedAt": "2026-12-28T09:03:48.005Z",
       "runsCount": 3
     },
     {
