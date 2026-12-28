@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T08:13:10.131Z",
+  "updatedAt": "2026-12-28T08:14:40.112Z",
   "accounts": [
     {
       "user": "motta_sec641_@gmail.com",
@@ -59,9 +59,9 @@
           "courseId": "4",
           "tag": "Course3",
           "status": "RUNNING",
-          "finalQuizName": "M1 Session 2 Self Check 1 Quiz",
-          "finalScore": 10,
-          "finalMax": 10,
+          "finalQuizName": "Module 1 Knowledge Assessment Question Quiz",
+          "finalScore": 30,
+          "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
           "retryRounds": 1,
@@ -88,7 +88,7 @@
       "errorCount": 0,
       "runId": "52250621351",
       "runNumber": "64",
-      "updatedAt": "2026-12-28T08:13:10.131Z",
+      "updatedAt": "2026-12-28T08:14:40.112Z",
       "runsCount": 1
     },
     {
@@ -149,7 +149,7 @@
           "courseId": "4",
           "tag": "Course3",
           "status": "RUNNING",
-          "finalQuizName": "Module 1 Knowledge Assessment Question Quiz",
+          "finalQuizName": "Module 2 Knowledge Assesment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
@@ -178,7 +178,7 @@
       "errorCount": 0,
       "runId": "52250621351",
       "runNumber": "64",
-      "updatedAt": "2026-12-28T08:13:10.108Z",
+      "updatedAt": "2026-12-28T08:14:40.109Z",
       "runsCount": 1
     },
     {
