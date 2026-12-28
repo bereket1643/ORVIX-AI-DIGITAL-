@@ -5,7 +5,7 @@
   "runId": "52296116847",
   "runNumber": "72",
   "startedAt": "2026-12-28T12:36:36.361Z",
-  "updatedAt": "2026-12-28T12:38:53.530Z",
+  "updatedAt": "2026-12-28T12:39:38.529Z",
   "currentAccount": "motta_sec332_@gmail.com",
   "activeAccounts": [
     "motta_sec332_@gmail.com"
@@ -65,9 +65,9 @@
       "progress": 65,
       "startedAt": "2026-12-28T12:36:38.525Z",
       "endedAt": "",
-      "durationMs": 135000,
-      "quizzesDone": 3,
-      "cacheHits": 50,
+      "durationMs": 179999,
+      "quizzesDone": 5,
+      "cacheHits": 70,
       "aiCalls": 1,
       "certs": {},
       "courseDetails": {
@@ -155,7 +155,17 @@
     "[12:38:41]   [SCORE] M6 Session 1 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
     "[12:38:41]   [SELF-HEAL] M6 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared",
     "[12:38:53] [Course 2] Pass 4: 0 notes | 1 quizzes | Cert: LOCKED",
-    "[12:38:53] [Course 2] Solving: M6 Session 2 Self Check Quiz"
+    "[12:38:53] [Course 2] Solving: M6 Session 2 Self Check Quiz",
+    "[12:39:07]   [M6 Session 2 Self Check Quiz] Page 11...",
+    "[12:39:09]   [SCORE] M6 Session 2 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[12:39:09]   [SELF-HEAL] M6 Session 2 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[12:39:14] [Course 2] Pass 5: 0 notes | 1 quizzes | Cert: LOCKED",
+    "[12:39:14] [Course 2] Solving: M6 Session 3 Self Check Quiz",
+    "[12:39:25]   [M6 Session 3 Self Check Quiz] Page 11...",
+    "[12:39:27]   [SCORE] M6 Session 3 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[12:39:27]   [SELF-HEAL] M6 Session 3 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[12:39:31] [Course 2] Pass 6: 0 notes | 1 quizzes | Cert: LOCKED",
+    "[12:39:31] [Course 2] Solving: Module 6 Knowledge Assessment Quiz"
   ],
   "results": []
 }
