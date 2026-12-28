@@ -8,7 +8,7 @@
   "updatedAt": "2026-12-28T09:03:48.008Z",
   "currentAccount": "motta_sec641_@gmail.com",
   "activeAccounts": [
-    "motta_sec641_@gmail.com"
+    "motta_sec524_@gmail.com"
   ],
   "startup": {
     "id": "startup",
@@ -80,24 +80,24 @@
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 1,
-          "notesLeft": 0,
-          "quizzesLeft": 1,
+          "retryRounds": 0,
+          "notesLeft": 121,
+          "quizzesLeft": 14,
           "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-28T08:58:38.337Z"
+          "updatedAt": "2026-12-28T09:02:48.078Z"
         }
       },
       "files": [
-        "certificates/motta_sec641_Course2.pdf",
-        "certificates/motta_sec641_Course2.png",
-        "certificates/motta_sec641_Course3.pdf",
-        "certificates/motta_sec641_Course3.png"
+        "certificates/motta_sec524_Course2.pdf",
+        "certificates/motta_sec524_Course2.png",
+        "certificates/motta_sec524_Course3.pdf",
+        "certificates/motta_sec524_Course3.png"
       ],
       "error": "",
-      "failReason": "",
+      "failReason": "Course 2: Final score 30/30 (100%) — needs 80% • no more attempts allowed • 121 note(s) incomplete • 14 quiz(zes) incomplete",
       "failedCourses": [],
       "stepCount": 3,
       "warningCount": 2,
