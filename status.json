@@ -5,7 +5,7 @@
   "runId": "52296116847",
   "runNumber": "72",
   "startedAt": "2026-12-28T12:36:36.361Z",
-  "updatedAt": "2026-12-28T12:48:38.534Z",
+  "updatedAt": "2026-12-28T12:49:23.536Z",
   "currentAccount": "motta_sec332_@gmail.com",
   "activeAccounts": [
     "motta_sec332_@gmail.com"
@@ -65,7 +65,7 @@
       "progress": 65,
       "startedAt": "2026-12-28T12:36:38.525Z",
       "endedAt": "",
-      "durationMs": 720004,
+      "durationMs": 765004,
       "quizzesDone": 6,
       "cacheHits": 100,
       "aiCalls": 1,
@@ -75,7 +75,7 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "Module 5: Knowledge Assessment Quiz",
+          "finalQuizName": "Module 6 Knowledge Assessment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
@@ -107,7 +107,6 @@
     }
   ],
   "logs": [
-    "[12:36:36] Multi-API Turbo Bot v3.1-fast-nofreeze | Students: 1 | Parallel Accounts: x1 | Courses: 2",
     "[12:36:36] Per-Account Concurrency: 8 notes / 3 quizzes | MaxCertRetries: 4",
     "[12:36:36] AI Config -> Gemini: 2 | Groq: 1 | Cerebras: 0 | OpenRouter: 0 | Ollama: ON (qwen2.5:1.5b)",
     "[12:36:36] Telegram Notifier: ON",
@@ -300,7 +299,14 @@
     "[12:48:24]   [LEARN] M6 Session 3 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[12:48:34]   [M6 Session 3 Self Check Quiz] Page 11...",
     "[12:48:36]   [SCORE] M6 Session 3 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
-    "[12:48:36]   [SELF-HEAL] M6 Session 3 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared"
+    "[12:48:36]   [SELF-HEAL] M6 Session 3 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[12:48:39]   [LEARN] Module 6 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[12:48:51]   [Module 6 Knowledge Assessment Quiz] Page 11...",
+    "[12:49:01]   [Module 6 Knowledge Assessment Quiz] Page 21...",
+    "[12:49:11]   [Module 6 Knowledge Assessment Quiz] Page 31...",
+    "[12:49:13]   [SCORE] Module 6 Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
+    "[12:49:13]   [SELF-HEAL] Module 6 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[12:49:18]   [Course 2] Completing 121 newly unlocked note(s)..."
   ],
   "results": []
 }
