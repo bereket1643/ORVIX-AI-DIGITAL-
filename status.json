@@ -5,7 +5,7 @@
   "runId": "52247138284",
   "runNumber": "62",
   "startedAt": "2026-12-28T07:22:59.969Z",
-  "updatedAt": "2026-12-28T07:26:50.598Z",
+  "updatedAt": "2026-12-28T07:27:35.598Z",
   "currentAccount": "motta_sec775_@gmail.com",
   "activeAccounts": [
     "motta_sec775_@gmail.com"
@@ -61,16 +61,17 @@
       "file": "motta_sec775__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 3 (Course2) • Solving 1 quiz(zes)",
-      "progress": 57,
+      "phase": "Course 4 (Course3) • Reading 94 note(s)",
+      "progress": 85,
       "startedAt": "2026-12-28T07:23:05.587Z",
       "endedAt": "",
-      "durationMs": 67830,
-      "quizzesDone": 5,
-      "cacheHits": 69,
+      "durationMs": 242051,
+      "quizzesDone": 6,
+      "cacheHits": 79,
       "aiCalls": 1,
       "certs": {
-        "2": "OPEN"
+        "2": "OPEN",
+        "3": "OPEN"
       },
       "courseDetails": {
         "2": {
@@ -94,7 +95,7 @@
         "3": {
           "courseId": "3",
           "tag": "Course2",
-          "status": "RUNNING",
+          "status": "OPEN",
           "finalQuizName": "Final Assessment Quiz",
           "finalScore": 50,
           "finalMax": 70,
@@ -105,19 +106,39 @@
           "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
+          "pdf": "certificates/motta_sec775_Course2.pdf",
+          "png": "certificates/motta_sec775_Course2.png",
+          "updatedAt": "2026-12-28T07:27:07.638Z"
+        },
+        "4": {
+          "courseId": "4",
+          "tag": "Course3",
+          "status": "RUNNING",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 52,
+          "finalMax": 70,
+          "finalPercent": 74.3,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 94,
+          "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-28T07:24:13.420Z"
+          "updatedAt": "2026-12-28T07:27:07.646Z"
         }
       },
       "files": [
         "certificates/motta_sec775_Course1.pdf",
-        "certificates/motta_sec775_Course1.png"
+        "certificates/motta_sec775_Course1.png",
+        "certificates/motta_sec775_Course2.pdf",
+        "certificates/motta_sec775_Course2.png"
       ],
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 4,
+      "stepCount": 6,
       "warningCount": 2,
       "errorCount": 0,
       "runId": "52247138284",
@@ -222,7 +243,40 @@
     "[07:26:47]   [SCORE] Module 4 - Session 1 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
     "[07:26:47]   [SELF-HEAL] Module 4 - Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[07:26:48] [Course 3] Pass 6: 0 notes | 1 quizzes | Cert: OPEN",
-    "[07:26:48] [Course 3] Solving: Module 4 - Session 2 Self-check Quiz"
+    "[07:26:48] [Course 3] Solving: Module 4 - Session 2 Self-check Quiz",
+    "[07:27:00]   [Module 4 - Session 2 Self-check Quiz] Page 11...",
+    "[07:27:02]   [SCORE] Module 4 - Session 2 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[07:27:02]   [SELF-HEAL] Module 4 - Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[07:27:05]   [CERT PDF SAVED] certificates/motta_sec775_Course2.pdf (5802.1 KB)",
+    "[07:27:07]   [CERT IMAGE SAVED] certificates/motta_sec775_Course2.png (1114.6 KB)",
+    "[07:27:08] [Course 4] Pass 1: 94 notes | 26 quizzes | Cert: OPEN",
+    "[07:27:24] [Course 4] Solving: M1-Session1 Self Check 1 Quiz",
+    "[07:27:24] [Course 4] Solving: M1 Session 2 Self Check 1 Quiz",
+    "[07:27:24] [Course 4] Solving: M1-Session 3 Self Check 1 Quiz",
+    "[07:27:25] [Course 4] Solving: Module 1 Knowledge Assessment Question Quiz",
+    "[07:27:25] [Course 4] Solving: M2-Session 1 Self Check1 Quiz",
+    "[07:27:25] [Course 4] Solving: M2-Session 2 Self check 1 Quiz",
+    "[07:27:26] [Course 4] Solving: M2-Session 3 Self Check 1 Quiz",
+    "[07:27:26] [Course 4] Solving: Module 2 Knowledge Assesment Quiz",
+    "[07:27:26] [Course 4] Solving: M3-Session 1 Self Check 1 Quiz",
+    "[07:27:26] [Course 4] Solving: M3-Session 2 Self Check 1 Quiz",
+    "[07:27:26] [Course 4] Solving: M3-Session 3 Self Check 1 Quiz",
+    "[07:27:27] [Course 4] Solving: M3-Session 4 Self Check 1 Quiz",
+    "[07:27:27] [Course 4] Solving: M3-Session 5 Self Check 1 Quiz",
+    "[07:27:27] [Course 4] Solving: M3-Session 6 Self Check 1 Quiz",
+    "[07:27:27] [Course 4] Solving: M3-Session 7 Self Check 1 Quiz",
+    "[07:27:27] [Course 4] Solving: Module 3 Knowldge Assesment Quiz",
+    "[07:27:27] [Course 4] Solving: M4-Session 1 Self check Quiz",
+    "[07:27:27] [Course 4] Solving: M4-Session 2 Self check 1 Quiz",
+    "[07:27:27] [Course 4] Solving: M4-Session 3 Self check 1 Quiz",
+    "[07:27:28] [Course 4] Solving: Module 4 Knowledge Assessment Questions Quiz",
+    "[07:27:28] [Course 4] Solving: M5-Session 1 Self Check 1 Quiz",
+    "[07:27:28] [Course 4] Solving: M5-Session 2 Self Check 1 Quiz",
+    "[07:27:28] [Course 4] Solving: M5-Session 3 Self Check 1 Quiz",
+    "[07:27:28] [Course 4] Solving: M5-Session 4 Self Check 1 Quiz",
+    "[07:27:28] [Course 4] Solving: Module 5 Knowledge Assessment Quiz",
+    "[07:27:29] [Course 4] Solving Final: Final Assessment Quiz",
+    "[07:27:31] [Course 4] Pass 2: 94 notes | 0 quizzes | Cert: OPEN"
   ],
   "results": []
 }
