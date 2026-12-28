@@ -16,7 +16,8 @@
       "aiCalls": 3,
       "certs": {
         "2": "LOCKED",
-        "3": "OPEN"
+        "3": "OPEN",
+        "4": "LOCKED"
       },
       "courseDetails": {
         "2": {
@@ -58,10 +59,10 @@
         "4": {
           "courseId": "4",
           "tag": "Course3",
-          "status": "RUNNING",
-          "finalQuizName": "Module 2 Knowledge Assesment Quiz",
-          "finalScore": 30,
-          "finalMax": 30,
+          "status": "LOCKED",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 70,
+          "finalMax": 70,
           "finalPercent": 100,
           "passPercent": 80,
           "retryRounds": 2,
@@ -71,7 +72,7 @@
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-28T08:08:53.814Z"
+          "updatedAt": "2026-12-28T08:30:32.590Z"
         }
       },
       "files": [
@@ -81,7 +82,8 @@
       "error": "",
       "failReason": "",
       "failedCourses": [
-        "2"
+        "2",
+        "4"
       ],
       "stepCount": 3,
       "warningCount": 2,
