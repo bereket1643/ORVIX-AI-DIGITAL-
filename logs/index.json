@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T09:15:29.013Z",
+  "updatedAt": "2026-12-28T09:16:14.013Z",
   "accounts": [
     {
       "user": "motta_sec524_@gmail.com",
@@ -10,7 +10,7 @@
       "progress": 65,
       "startedAt": "2026-12-28T09:02:44.001Z",
       "endedAt": "",
-      "durationMs": 765012,
+      "durationMs": 810013,
       "quizzesDone": 6,
       "cacheHits": 98,
       "aiCalls": 2,
@@ -91,7 +91,7 @@
       "errorCount": 0,
       "runId": "52261822819",
       "runNumber": "67",
-      "updatedAt": "2026-12-28T09:15:29.013Z",
+      "updatedAt": "2026-12-28T09:16:14.013Z",
       "runsCount": 3
     },
     {
@@ -99,13 +99,13 @@
       "file": "motta_sec641__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 2 (Course1) — Retry Final Assessment",
+      "phase": "Course 2 (Course1) • Solving 1 quiz(zes)",
       "progress": 65,
       "startedAt": "2026-12-28T08:58:33.000Z",
       "endedAt": "",
-      "durationMs": 990010,
-      "quizzesDone": 6,
-      "cacheHits": 79,
+      "durationMs": 135003,
+      "quizzesDone": 4,
+      "cacheHits": 58,
       "aiCalls": 2,
       "certs": {
         "2": "LOCKED",
@@ -184,101 +184,8 @@
       "errorCount": 0,
       "runId": "52261210802",
       "runNumber": "66",
-      "updatedAt": "2026-12-28T09:15:03.009Z",
+      "updatedAt": "2026-12-28T09:00:48.002Z",
       "runsCount": 3
-    },
-    {
-      "user": "motta_sec524_@gmail.com",
-      "file": "motta_sec524__gmail_com.json",
-      "fullName": "",
-      "status": "warning",
-      "phase": "Send to Telegram",
-      "progress": 100,
-      "startedAt": "2026-12-28T08:27:18.568Z",
-      "endedAt": "2026-12-28T08:49:25.725Z",
-      "durationMs": 1327157,
-      "quizzesDone": 62,
-      "cacheHits": 899,
-      "aiCalls": 8,
-      "certs": {
-        "2": "LOCKED",
-        "3": "OPEN",
-        "4": "OPEN"
-      },
-      "courseDetails": {
-        "2": {
-          "courseId": "2",
-          "tag": "Course1",
-          "status": "LOCKED",
-          "finalQuizName": "Module Two Knowledge Assesment Quiz",
-          "finalScore": 30,
-          "finalMax": 30,
-          "finalPercent": 100,
-          "passPercent": 80,
-          "retryRounds": 4,
-          "notesLeft": 121,
-          "quizzesLeft": 14,
-          "failReason": "Final score 30/30 (100%) — needs 80% • no more attempts allowed • 121 note(s) incomplete • 14 quiz(zes) incomplete",
-          "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-28T08:46:03.322Z"
-        },
-        "3": {
-          "courseId": "3",
-          "tag": "Course2",
-          "status": "OPEN",
-          "finalQuizName": "Final Assessment Quiz",
-          "finalScore": 70,
-          "finalMax": 70,
-          "finalPercent": 100,
-          "passPercent": 80,
-          "retryRounds": 0,
-          "notesLeft": 0,
-          "quizzesLeft": 1,
-          "failReason": "",
-          "lastError": "",
-          "pdf": "certificates/motta_sec524_Course2.pdf",
-          "png": "certificates/motta_sec524_Course2.png",
-          "updatedAt": "2026-12-28T08:48:31.879Z"
-        },
-        "4": {
-          "courseId": "4",
-          "tag": "Course3",
-          "status": "OPEN",
-          "finalQuizName": "Final Assessment Quiz",
-          "finalScore": 70,
-          "finalMax": 70,
-          "finalPercent": 100,
-          "passPercent": 80,
-          "retryRounds": 0,
-          "notesLeft": 0,
-          "quizzesLeft": 0,
-          "failReason": "",
-          "lastError": "",
-          "pdf": "certificates/motta_sec524_Course3.pdf",
-          "png": "certificates/motta_sec524_Course3.png",
-          "updatedAt": "2026-12-28T08:49:22.744Z"
-        }
-      },
-      "files": [
-        "certificates/motta_sec524_Course2.pdf",
-        "certificates/motta_sec524_Course2.png",
-        "certificates/motta_sec524_Course3.pdf",
-        "certificates/motta_sec524_Course3.png"
-      ],
-      "error": "",
-      "failReason": "Course 2: Final score 30/30 (100%) — needs 80% • no more attempts allowed • 121 note(s) incomplete • 14 quiz(zes) incomplete",
-      "failedCourses": [
-        "2"
-      ],
-      "stepCount": 9,
-      "warningCount": 4,
-      "errorCount": 0,
-      "runId": "52256464626",
-      "runNumber": "65",
-      "updatedAt": "2026-12-28T08:49:25.726Z",
-      "runsCount": 2
     },
     {
       "user": "motta_sec628_@gmail.com",
