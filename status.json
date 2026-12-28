@@ -5,7 +5,7 @@
   "runId": "52247138284",
   "runNumber": "62",
   "startedAt": "2026-12-28T07:22:59.969Z",
-  "updatedAt": "2026-12-28T07:25:20.597Z",
+  "updatedAt": "2026-12-28T07:26:05.596Z",
   "currentAccount": "motta_sec775_@gmail.com",
   "activeAccounts": [
     "motta_sec775_@gmail.com"
@@ -66,8 +66,8 @@
       "startedAt": "2026-12-28T07:23:05.587Z",
       "endedAt": "",
       "durationMs": 67830,
-      "quizzesDone": 1,
-      "cacheHits": 10,
+      "quizzesDone": 3,
+      "cacheHits": 30,
       "aiCalls": 0,
       "certs": {
         "2": "OPEN"
@@ -101,7 +101,7 @@
           "finalPercent": 71.4,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 133,
+          "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
@@ -200,7 +200,18 @@
     "[07:24:53]   [SELF-HEAL] Module 3 - Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[07:24:53] [Course 3] Solving Final: Final Assessment Quiz",
     "[07:24:55] [Course 3] Pass 2: 133 notes | 1 quizzes | Cert: OPEN",
-    "[07:25:18] [Course 3] Solving: Module 3 - Session 3 Self-check Quiz"
+    "[07:25:18] [Course 3] Solving: Module 3 - Session 3 Self-check Quiz",
+    "[07:25:30]   [Module 3 - Session 3 Self-check Quiz] Page 11...",
+    "[07:25:32]   [SCORE] Module 3 - Session 3 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[07:25:32]   [SELF-HEAL] Module 3 - Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[07:25:33] [Course 3] Pass 3: 0 notes | 1 quizzes | Cert: OPEN",
+    "[07:25:33] [Course 3] Solving: Module 3 - Session 4 Self-check Quiz",
+    "[07:25:45]   [Module 3 - Session 4 Self-check Quiz] Page 11...",
+    "[07:25:47]   [SCORE] Module 3 - Session 4 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[07:25:47]   [SELF-HEAL] Module 3 - Session 4 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[07:25:48] [Course 3] Pass 4: 0 notes | 1 quizzes | Cert: OPEN",
+    "[07:25:48] [Course 3] Solving: Module 3 Knowledge Assessment Quiz",
+    "[07:25:59]   [Module 3 Knowledge Assessment Quiz] Page 11..."
   ],
   "results": []
 }
