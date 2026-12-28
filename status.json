@@ -5,11 +5,9 @@
   "runId": "52276214752",
   "runNumber": "68",
   "startedAt": "2026-12-28T10:31:49.837Z",
-  "updatedAt": "2026-12-28T10:32:36.774Z",
-  "currentAccount": "motta_sec334_@gmail.com",
-  "activeAccounts": [
-    "motta_sec334_@gmail.com"
-  ],
+  "updatedAt": "2026-12-28T10:33:05.909Z",
+  "currentAccount": "",
+  "activeAccounts": [],
   "startup": {
     "id": "startup",
     "name": "Set up & AI Preflight",
@@ -60,41 +58,46 @@
       "user": "motta_sec334_@gmail.com",
       "file": "motta_sec334__gmail_com.json",
       "fullName": "",
-      "status": "running",
-      "phase": "Course 2 (Course1) • Solving Final Assessment",
-      "progress": 65,
+      "status": "success",
+      "phase": "Send to Telegram",
+      "progress": 100,
       "startedAt": "2026-12-28T10:31:51.771Z",
-      "endedAt": "",
-      "durationMs": 45000,
+      "endedAt": "2026-12-28T10:33:05.906Z",
+      "durationMs": 74135,
       "quizzesDone": 1,
       "cacheHits": 15,
       "aiCalls": 0,
-      "certs": {},
+      "certs": {
+        "2": "OPEN"
+      },
       "courseDetails": {
         "2": {
           "courseId": "2",
           "tag": "Course1",
-          "status": "RUNNING",
+          "status": "OPEN",
           "finalQuizName": "Final Assessment Quiz",
           "finalScore": 56,
           "finalMax": 70,
           "finalPercent": 80,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 121,
-          "quizzesLeft": 30,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-28T10:31:55.169Z"
+          "pdf": "certificates/motta_sec334_Course1.pdf",
+          "png": "certificates/motta_sec334_Course1.png",
+          "updatedAt": "2026-12-28T10:33:03.556Z"
         }
       },
-      "files": [],
+      "files": [
+        "certificates/motta_sec334_Course1.pdf",
+        "certificates/motta_sec334_Course1.png"
+      ],
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 2,
+      "stepCount": 5,
       "warningCount": 0,
       "errorCount": 0,
       "runId": "52276214752",
@@ -144,7 +147,54 @@
     "[10:32:28]   [M1 Session 2 Self Check Quiz] Page 11...",
     "[10:32:35]   [SCORE] M1 Session 2 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
     "[10:32:35]   [SELF-HEAL] M1 Session 2 Self Check Quiz: +15 right, +0 verified, -0 wrong cleared",
-    "[10:32:35] [Course 2] Solving Final: Final Assessment Quiz"
+    "[10:32:35] [Course 2] Solving Final: Final Assessment Quiz",
+    "[10:32:38] [Course 2] Pass 2: 121 notes | 0 quizzes | Cert: OPEN",
+    "[10:32:58] [Course 2] Pass 3: 0 notes | 0 quizzes | Cert: OPEN",
+    "[10:33:01]   [CERT PDF SAVED] certificates/motta_sec334_Course1.pdf (5802.1 KB)",
+    "[10:33:03]   [CERT IMAGE SAVED] certificates/motta_sec334_Course1.png (1112.2 KB)",
+    "[10:33:03] <<< Done motta_sec334_@gmail.com in 1m 12s | Quizzes: 1 | CacheHits: 15 | AI Calls: 0",
+    "[10:33:03] Certificates: Course 2=OPEN",
+    "[10:33:03] Saved files: certificates/motta_sec334_Course1.pdf, certificates/motta_sec334_Course1.png",
+    "[10:33:05]   [TELEGRAM] Sent summary + 1 certificate(s) for motta_sec334_@gmail.com"
   ],
-  "results": []
+  "results": [
+    {
+      "user": "motta_sec334_@gmail.com",
+      "fullName": "",
+      "quizzesDone": 1,
+      "cacheHits": 15,
+      "aiCalls": 0,
+      "certs": {
+        "2": "OPEN"
+      },
+      "courseDetails": {
+        "2": {
+          "courseId": "2",
+          "tag": "Course1",
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 56,
+          "finalMax": 70,
+          "finalPercent": 80,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec334_Course1.pdf",
+          "png": "certificates/motta_sec334_Course1.png",
+          "updatedAt": "2026-12-28T10:33:03.556Z"
+        }
+      },
+      "files": [
+        "certificates/motta_sec334_Course1.pdf",
+        "certificates/motta_sec334_Course1.png"
+      ],
+      "durationMs": 74135,
+      "file": "motta_sec334__gmail_com.json",
+      "failReason": "",
+      "error": ""
+    }
+  ]
 }
