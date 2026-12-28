@@ -5,7 +5,7 @@
   "runId": "52296116847",
   "runNumber": "72",
   "startedAt": "2026-12-28T12:36:36.361Z",
-  "updatedAt": "2026-12-28T13:09:38.544Z",
+  "updatedAt": "2026-12-28T13:10:23.548Z",
   "currentAccount": "motta_sec332_@gmail.com",
   "activeAccounts": [
     "motta_sec332_@gmail.com"
@@ -65,7 +65,7 @@
       "progress": 65,
       "startedAt": "2026-12-28T12:36:38.525Z",
       "endedAt": "",
-      "durationMs": 1980013,
+      "durationMs": 2025015,
       "quizzesDone": 6,
       "cacheHits": 100,
       "aiCalls": 1,
@@ -107,17 +107,6 @@
     }
   ],
   "logs": [
-    "[12:56:04]   [SELF-HEAL] M1 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared",
-    "[12:56:05]   [LEARN] M1 Session 2 Self Check Quiz: +15 right, +0 verified, -0 wrong cleared",
-    "[12:56:06]   [LEARN] M1 Session 2 Self Check Quiz: +15 right, +0 verified, -0 wrong cleared",
-    "[12:56:18]   [M1 Session 2 Self Check Quiz] Page 11...",
-    "[12:56:25]   [SCORE] M1 Session 2 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
-    "[12:56:25]   [SELF-HEAL] M1 Session 2 Self Check Quiz: +15 right, +0 verified, -0 wrong cleared",
-    "[12:56:27]   [LEARN] M1 Session 3 Self Check Quiz: +14 right, +0 verified, -0 wrong cleared",
-    "[12:56:28]   [LEARN] M1 Session 3 Self Check Quiz: +14 right, +0 verified, -0 wrong cleared",
-    "[12:56:40]   [M1 Session 3 Self Check Quiz] Page 11...",
-    "[12:56:46]   [SCORE] M1 Session 3 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
-    "[12:56:46]   [SELF-HEAL] M1 Session 3 Self Check Quiz: +14 right, +0 verified, -0 wrong cleared",
     "[12:56:48]   [LEARN] M1 Session 4 Self Check Quiz: +17 right, +0 verified, -0 wrong cleared",
     "[12:56:49]   [LEARN] M1 Session 4 Self Check Quiz: +17 right, +0 verified, -0 wrong cleared",
     "[12:57:00]   [M1 Session 4 Self Check Quiz] Page 11...",
@@ -306,7 +295,18 @@
     "[13:09:08]   [Course 2] Completing 121 newly unlocked note(s)...",
     "[13:09:30]   [Course 2] Cert LOCKED -> Retry Round 4/4 (Assessments: 30)",
     "[13:09:32]   [LEARN] M1 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared",
-    "[13:09:33]   [LEARN] M1 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared"
+    "[13:09:33]   [LEARN] M1 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared",
+    "[13:09:45]   [M1 Session 1 Self Check Quiz] Page 11...",
+    "[13:09:48]   [SCORE] M1 Session 1 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[13:09:48]   [SELF-HEAL] M1 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared",
+    "[13:09:50]   [LEARN] M1 Session 2 Self Check Quiz: +15 right, +0 verified, -0 wrong cleared",
+    "[13:09:51]   [LEARN] M1 Session 2 Self Check Quiz: +15 right, +0 verified, -0 wrong cleared",
+    "[13:10:01]   [M1 Session 2 Self Check Quiz] Page 11...",
+    "[13:10:08]   [SCORE] M1 Session 2 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[13:10:08]   [SELF-HEAL] M1 Session 2 Self Check Quiz: +15 right, +0 verified, -0 wrong cleared",
+    "[13:10:10]   [LEARN] M1 Session 3 Self Check Quiz: +14 right, +0 verified, -0 wrong cleared",
+    "[13:10:11]   [LEARN] M1 Session 3 Self Check Quiz: +14 right, +0 verified, -0 wrong cleared",
+    "[13:10:23]   [M1 Session 3 Self Check Quiz] Page 11..."
   ],
   "results": []
 }
