@@ -5,7 +5,7 @@
   "runId": "52247138284",
   "runNumber": "62",
   "startedAt": "2026-12-28T07:22:59.969Z",
-  "updatedAt": "2026-12-28T07:23:50.595Z",
+  "updatedAt": "2026-12-28T07:24:35.596Z",
   "currentAccount": "motta_sec775_@gmail.com",
   "activeAccounts": [
     "motta_sec775_@gmail.com"
@@ -61,40 +61,63 @@
       "file": "motta_sec775__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 2 (Course1) • Reading 121 note(s)",
-      "progress": 30,
+      "phase": "Course 3 (Course2) • Reading 133 note(s)",
+      "progress": 39,
       "startedAt": "2026-12-28T07:23:05.587Z",
       "endedAt": "",
-      "durationMs": 45005,
+      "durationMs": 67830,
       "quizzesDone": 0,
       "cacheHits": 0,
       "aiCalls": 0,
-      "certs": {},
+      "certs": {
+        "2": "OPEN"
+      },
       "courseDetails": {
         "2": {
           "courseId": "2",
           "tag": "Course1",
-          "status": "RUNNING",
+          "status": "OPEN",
           "finalQuizName": "Final Assessment Quiz",
           "finalScore": 56,
           "finalMax": 70,
           "finalPercent": 80,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 121,
+          "notesLeft": 0,
           "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec775_Course1.pdf",
+          "png": "certificates/motta_sec775_Course1.png",
+          "updatedAt": "2026-12-28T07:24:13.417Z"
+        },
+        "3": {
+          "courseId": "3",
+          "tag": "Course2",
+          "status": "RUNNING",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 133,
+          "quizzesLeft": 24,
           "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-28T07:23:10.036Z"
+          "updatedAt": "2026-12-28T07:24:13.420Z"
         }
       },
-      "files": [],
+      "files": [
+        "certificates/motta_sec775_Course1.pdf",
+        "certificates/motta_sec775_Course1.png"
+      ],
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 2,
+      "stepCount": 4,
       "warningCount": 1,
       "errorCount": 0,
       "runId": "52247138284",
@@ -143,7 +166,11 @@
     "[07:23:38] [Course 2] Solving: M7 Session 2 Self-Check Quiz",
     "[07:23:38] [Course 2] Solving: Module 7 Knowledge Assessment Quiz",
     "[07:23:39] [Course 2] Solving Final: Final Assessment Quiz",
-    "[07:23:45] [Course 2] Pass 2: 121 notes | 0 quizzes | Cert: OPEN"
+    "[07:23:45] [Course 2] Pass 2: 121 notes | 0 quizzes | Cert: OPEN",
+    "[07:24:08] [Course 2] Pass 3: 0 notes | 0 quizzes | Cert: OPEN",
+    "[07:24:11]   [CERT PDF SAVED] certificates/motta_sec775_Course1.pdf (5801.8 KB)",
+    "[07:24:13]   [CERT IMAGE SAVED] certificates/motta_sec775_Course1.png (1111.9 KB)",
+    "[07:24:15] [Course 3] Pass 1: 133 notes | 24 quizzes | Cert: OPEN"
   ],
   "results": []
 }
