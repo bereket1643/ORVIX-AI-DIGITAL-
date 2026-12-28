@@ -8,7 +8,7 @@
   "updatedAt": "2026-12-28T09:16:33.013Z",
   "currentAccount": "motta_sec641_@gmail.com",
   "activeAccounts": [
-    "motta_sec641_@gmail.com"
+    "motta_sec524_@gmail.com"
   ],
   "startup": {
     "id": "startup",
@@ -87,20 +87,20 @@
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-28T08:58:38.337Z"
+          "updatedAt": "2026-12-28T09:02:48.078Z"
         }
       },
       "files": [
-        "certificates/motta_sec641_Course2.pdf",
-        "certificates/motta_sec641_Course2.png",
-        "certificates/motta_sec641_Course3.pdf",
-        "certificates/motta_sec641_Course3.png"
+        "certificates/motta_sec524_Course2.pdf",
+        "certificates/motta_sec524_Course2.png",
+        "certificates/motta_sec524_Course3.pdf",
+        "certificates/motta_sec524_Course3.png"
       ],
       "error": "",
       "failReason": "",
       "failedCourses": [],
       "stepCount": 3,
-      "warningCount": 3,
+      "warningCount": 6,
       "errorCount": 0,
       "runId": "52261210802",
       "runNumber": "66"
