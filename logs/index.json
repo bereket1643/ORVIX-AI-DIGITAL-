@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-28T08:04:10.103Z",
+  "updatedAt": "2026-12-28T08:05:40.105Z",
   "accounts": [
     {
       "user": "motta_sec641_@gmail.com",
       "file": "motta_sec641__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 3 (Course2) • Solving 6 quiz(zes)",
-      "progress": 39,
+      "phase": "Course 3 (Course2) • Solving 3 quiz(zes)",
+      "progress": 57,
       "startedAt": "2026-12-28T07:48:25.097Z",
       "endedAt": "",
       "durationMs": 891166,
-      "quizzesDone": 39,
-      "cacheHits": 570,
-      "aiCalls": 5,
+      "quizzesDone": 45,
+      "cacheHits": 729,
+      "aiCalls": 6,
       "certs": {
         "2": "LOCKED"
       },
@@ -47,7 +47,7 @@
           "passPercent": 80,
           "retryRounds": 0,
           "notesLeft": 133,
-          "quizzesLeft": 6,
+          "quizzesLeft": 4,
           "failReason": "",
           "lastError": "",
           "pdf": "",
@@ -66,7 +66,7 @@
       "errorCount": 0,
       "runId": "52250621351",
       "runNumber": "64",
-      "updatedAt": "2026-12-28T08:04:10.103Z",
+      "updatedAt": "2026-12-28T08:05:40.105Z",
       "runsCount": 1
     },
     {
@@ -127,10 +127,10 @@
           "courseId": "4",
           "tag": "Course3",
           "status": "RUNNING",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
+          "finalQuizName": "Module 1 Knowledge Assessment Question Quiz",
+          "finalScore": 30,
+          "finalMax": 30,
+          "finalPercent": 100,
           "passPercent": 80,
           "retryRounds": 1,
           "notesLeft": 0,
@@ -156,7 +156,7 @@
       "errorCount": 0,
       "runId": "52250621351",
       "runNumber": "64",
-      "updatedAt": "2026-12-28T08:04:10.101Z",
+      "updatedAt": "2026-12-28T08:05:40.103Z",
       "runsCount": 1
     },
     {
