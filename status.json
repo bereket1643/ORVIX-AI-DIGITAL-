@@ -5,7 +5,7 @@
   "runId": "52290009616",
   "runNumber": "71",
   "startedAt": "2026-12-28T11:59:26.979Z",
-  "updatedAt": "2026-12-28T12:04:48.028Z",
+  "updatedAt": "2026-12-28T12:05:33.030Z",
   "currentAccount": "motta_sec332_@gmail.com",
   "activeAccounts": [
     "motta_sec332_@gmail.com"
@@ -156,7 +156,7 @@
       "progress": 30,
       "startedAt": "2026-12-28T11:59:33.021Z",
       "endedAt": "",
-      "durationMs": 315002,
+      "durationMs": 360003,
       "quizzesDone": 6,
       "cacheHits": 77,
       "aiCalls": 2,
@@ -189,18 +189,13 @@
       "failReason": "Course 4: Final score 70/70 (100%) — needs 80% • 94 note(s) incomplete • 26 quiz(zes) incomplete",
       "failedCourses": [],
       "stepCount": 3,
-      "warningCount": 1,
+      "warningCount": 2,
       "errorCount": 0,
       "runId": "52290009616",
       "runNumber": "71"
     }
   ],
   "logs": [
-    "[11:59:26] Multi-API Turbo Bot v3.1-fast-nofreeze | Students: 2 | Parallel Accounts: x2 | Courses: 2,3,4",
-    "[11:59:26] Per-Account Concurrency: 7 notes / 3 quizzes | MaxCertRetries: 4",
-    "[11:59:26] AI Config -> Gemini: 2 | Groq: 1 | Cerebras: 0 | OpenRouter: 0 | Ollama: ON (qwen2.5:1.5b)",
-    "[11:59:26] Telegram Notifier: ON",
-    "[11:59:27] Ollama online at http://127.0.0.1:11434 | Models: qwen2.5:1.5b",
     "[11:59:30] AI Preflight OK via Gemini(gemini-2.5-flash)!",
     "[11:59:30] Loaded 1766 cached answers.",
     "[11:59:33] [motta_sec628_] Starting student: motta_sec628_@gmail.com",
@@ -384,7 +379,23 @@
     "[12:04:35] [motta_sec332_]   [Module 1 Knowledge Assessment Quiz] Page 31...",
     "[12:04:37] [motta_sec332_]   [SCORE] Module 1 Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
     "[12:04:37] [motta_sec332_]   [SELF-HEAL] Module 1 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[12:04:39] [motta_sec332_]   [LEARN] M4 Session 1 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared"
+    "[12:04:39] [motta_sec332_]   [LEARN] M4 Session 1 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[12:04:51] [motta_sec332_]   [M4 Session 1 Self Check Quiz] Page 11...",
+    "[12:04:52] [motta_sec332_]   [SCORE] M4 Session 1 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[12:04:52] [motta_sec332_]   [SELF-HEAL] M4 Session 1 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[12:04:54] [motta_sec332_]   [LEARN] M4 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[12:05:05] [motta_sec332_]   [M4 Session 2 Self-check Quiz] Page 11...",
+    "[12:05:07] [motta_sec332_]   [SCORE] M4 Session 2 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[12:05:07] [motta_sec332_]   [SELF-HEAL] M4 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[12:05:08] [motta_sec332_]   [LEARN] M4 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[12:05:19] [motta_sec332_]   [M4 Session 3 Self-check Quiz] Page 11...",
+    "[12:05:21] [motta_sec332_]   [SCORE] M4 Session 3 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[12:05:21] [motta_sec332_]   [SELF-HEAL] M4 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[12:05:22] [motta_sec332_]   [LEARN] M2 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[12:05:23] [motta_sec332_]   [LEARN] M2 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[12:05:23] [motta_sec332_]   [QUIZ BLOCKED] M2 Session 1 Self-check Quiz: No more attempts allowed.",
+    "[12:05:25] [motta_sec332_]   [LEARN] M2 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[12:05:26] [motta_sec332_]   [LEARN] M2 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared"
   ],
   "results": [
     {
