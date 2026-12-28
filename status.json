@@ -5,7 +5,7 @@
   "runId": "52372316675",
   "runNumber": "73",
   "startedAt": "2026-12-28T19:50:17.594Z",
-  "updatedAt": "2026-12-28T20:22:36.402Z",
+  "updatedAt": "2026-12-28T20:23:21.402Z",
   "currentAccount": "motta_sec727_@gmail.com",
   "activeAccounts": [
     "motta_sec727_@gmail.com"
@@ -146,21 +146,6 @@
     }
   ],
   "logs": [
-    "[20:12:09] [Course 3] Pass 5: 0 notes | 3 quizzes | Cert: LOCKED",
-    "[20:12:09] [Course 3] Solving: Module 2 - Session 1 Self-check Quiz",
-    "[20:12:09] [Course 3] Solving: Module 5 - Session 4 Self-check Quiz",
-    "[20:12:09] [Course 3] Solving: Module 7 - Session 2 Self-check Quiz",
-    "[20:12:18]   [Module 5 - Session 4 Self-check Quiz] Page 11...",
-    "[20:12:20]   [Module 7 - Session 2 Self-check Quiz] Page 11...",
-    "[20:12:20]   [SCORE] Module 5 - Session 4 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
-    "[20:12:20]   [SELF-HEAL] Module 5 - Session 4 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[20:12:21]   [SCORE] Module 7 - Session 2 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
-    "[20:12:21]   [SELF-HEAL] Module 7 - Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[20:12:24]   [Module 2 - Session 1 Self-check Quiz] Page 11...",
-    "[20:12:26]   [SCORE] Module 2 - Session 1 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
-    "[20:12:26]   [SELF-HEAL] Module 2 - Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[20:12:27] [Course 3] Pass 6: 0 notes | 2 quizzes | Cert: LOCKED",
-    "[20:12:27] [Course 3] Solving: Module2 - Session 2 Self-check Quiz",
     "[20:12:27] [Course 3] Solving: Module 7 - Session 3 Self-check Quiz",
     "[20:12:37]   [Module 7 - Session 3 Self-check Quiz] Page 11...",
     "[20:12:38]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
@@ -345,7 +330,22 @@
     "[20:22:24]   [SCORE] M3-Session 1 Self Check 1 Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
     "[20:22:24]   [SELF-HEAL] M3-Session 1 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[20:22:25]   [LEARN] M3-Session 2 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[20:22:35]   [M3-Session 2 Self Check 1 Quiz] Page 11..."
+    "[20:22:35]   [M3-Session 2 Self Check 1 Quiz] Page 11...",
+    "[20:22:38]   [SCORE] M3-Session 2 Self Check 1 Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[20:22:38]   [SELF-HEAL] M3-Session 2 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[20:22:39]   [LEARN] M3-Session 3 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[20:22:50]   [M3-Session 3 Self Check 1 Quiz] Page 11...",
+    "[20:22:52]   [SCORE] M3-Session 3 Self Check 1 Quiz: 9.0/10.0 (90.0%) | Pass: 80%",
+    "[20:22:52]   [SELF-HEAL] M3-Session 3 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[20:22:53]   [LEARN] M3-Session 4 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[20:23:03]   [M3-Session 4 Self Check 1 Quiz] Page 11...",
+    "[20:23:05]   [SCORE] M3-Session 4 Self Check 1 Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[20:23:05]   [SELF-HEAL] M3-Session 4 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[20:23:06]   [LEARN] M3-Session 5 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[20:23:16]   [M3-Session 5 Self Check 1 Quiz] Page 11...",
+    "[20:23:17]   [SCORE] M3-Session 5 Self Check 1 Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[20:23:17]   [SELF-HEAL] M3-Session 5 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[20:23:19]   [LEARN] M3-Session 6 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared"
   ],
   "results": []
 }
