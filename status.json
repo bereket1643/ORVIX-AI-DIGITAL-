@@ -5,7 +5,7 @@
   "runId": "52290009616",
   "runNumber": "71",
   "startedAt": "2026-12-28T11:59:26.979Z",
-  "updatedAt": "2026-12-28T12:32:33.053Z",
+  "updatedAt": "2026-12-28T12:33:18.053Z",
   "currentAccount": "motta_sec332_@gmail.com",
   "activeAccounts": [
     "motta_sec332_@gmail.com"
@@ -152,16 +152,17 @@
       "file": "motta_sec332__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 3 (Course2) • Solving 1 quiz(zes)",
-      "progress": 57,
+      "phase": "Course 4 (Course3) • Reading 94 note(s)",
+      "progress": 67,
       "startedAt": "2026-12-28T11:59:33.021Z",
       "endedAt": "",
-      "durationMs": 1837551,
-      "quizzesDone": 85,
-      "cacheHits": 1226,
-      "aiCalls": 7,
+      "durationMs": 2006377,
+      "quizzesDone": 86,
+      "cacheHits": 1255,
+      "aiCalls": 8,
       "certs": {
-        "2": "LOCKED"
+        "2": "LOCKED",
+        "3": "OPEN"
       },
       "courseDetails": {
         "2": {
@@ -185,7 +186,7 @@
         "3": {
           "courseId": "3",
           "tag": "Course2",
-          "status": "RUNNING",
+          "status": "OPEN",
           "finalQuizName": "Final Assessment Quiz",
           "finalScore": 68,
           "finalMax": 70,
@@ -196,9 +197,27 @@
           "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
+          "pdf": "certificates/motta_sec332_Course2.pdf",
+          "png": "certificates/motta_sec332_Course2.png",
+          "updatedAt": "2026-12-28T12:32:59.398Z"
+        },
+        "4": {
+          "courseId": "4",
+          "tag": "Course3",
+          "status": "RUNNING",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 94,
+          "quizzesLeft": 26,
+          "failReason": "",
+          "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-28T12:30:10.578Z"
+          "updatedAt": "2026-12-28T12:32:59.404Z"
         }
       },
       "files": [
@@ -210,7 +229,7 @@
       "failedCourses": [
         "2"
       ],
-      "stepCount": 4,
+      "stepCount": 6,
       "warningCount": 6,
       "errorCount": 0,
       "runId": "52290009616",
@@ -218,13 +237,6 @@
     }
   ],
   "logs": [
-    "[12:19:42] [motta_sec332_]   [SELF-HEAL] M2 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[12:19:43] [motta_sec332_]   [LEARN] M2 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[12:19:44] [motta_sec332_]   [LEARN] M2 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[12:19:55] [motta_sec332_]   [M2 Session 3 Self-check Quiz] Page 11...",
-    "[12:19:57] [motta_sec332_]   [SCORE] M2 Session 3 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
-    "[12:19:57] [motta_sec332_]   [SELF-HEAL] M2 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[12:19:58] [motta_sec332_]   [LEARN] M2 Session 4 Self-check Quiz: +12 right, +0 verified, -0 wrong cleared",
     "[12:19:59] [motta_sec332_]   [LEARN] M2 Session 4 Self-check Quiz: +12 right, +0 verified, -0 wrong cleared",
     "[12:20:05] [motta_sec332_]   [SCORE] M2 Session 4 Self-check Quiz: 7.8/10.0 (78.0%) | Pass: 80%",
     "[12:20:05] [motta_sec332_]   [SELF-HEAL] M2 Session 4 Self-check Quiz: +12 right, +0 verified, -0 wrong cleared",
@@ -417,7 +429,14 @@
     "[12:32:16] [motta_sec332_]   [SELF-HEAL] Module 3 - Session 4 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[12:32:17] [motta_sec332_] [Course 3] Pass 6: 0 notes | 1 quizzes | Cert: OPEN",
     "[12:32:17] [motta_sec332_] [Course 3] Solving: Module 3 Knowledge Assessment Quiz",
-    "[12:32:29] [motta_sec332_]   [Module 3 Knowledge Assessment Quiz] Page 11..."
+    "[12:32:29] [motta_sec332_]   [Module 3 Knowledge Assessment Quiz] Page 11...",
+    "[12:32:40] [motta_sec332_]   [Module 3 Knowledge Assessment Quiz] Page 21...",
+    "[12:32:51] [motta_sec332_]   [Module 3 Knowledge Assessment Quiz] Page 31...",
+    "[12:32:53] [motta_sec332_]   [SCORE] Module 3 Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
+    "[12:32:53] [motta_sec332_]   [SELF-HEAL] Module 3 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[12:32:57] [motta_sec332_]   [CERT PDF SAVED] certificates/motta_sec332_Course2.pdf (5802.1 KB)",
+    "[12:32:59] [motta_sec332_]   [CERT IMAGE SAVED] certificates/motta_sec332_Course2.png (1119.9 KB)",
+    "[12:33:04] [motta_sec332_] [Course 4] Pass 1: 94 notes | 26 quizzes | Cert: LOCKED"
   ],
   "results": [
     {
