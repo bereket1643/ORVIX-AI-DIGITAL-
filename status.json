@@ -5,7 +5,7 @@
   "runId": "52280718799",
   "runNumber": "69",
   "startedAt": "2026-12-28T11:00:37.165Z",
-  "updatedAt": "2026-12-28T11:08:54.541Z",
+  "updatedAt": "2026-12-28T11:09:39.542Z",
   "currentAccount": "motta_sec332_@gmail.com",
   "activeAccounts": [
     "motta_sec332_@gmail.com"
@@ -65,7 +65,7 @@
       "progress": 65,
       "startedAt": "2026-12-28T11:00:39.533Z",
       "endedAt": "",
-      "durationMs": 495004,
+      "durationMs": 540005,
       "quizzesDone": 4,
       "cacheHits": 59,
       "aiCalls": 0,
@@ -214,7 +214,19 @@
     "[11:08:40]   [LEARN] M1 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared",
     "[11:08:51]   [M1 Session 1 Self Check Quiz] Page 11...",
     "[11:08:53]   [SCORE] M1 Session 1 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
-    "[11:08:53]   [SELF-HEAL] M1 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared"
+    "[11:08:53]   [SELF-HEAL] M1 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared",
+    "[11:08:56]   [LEARN] M1 Session 2 Self Check Quiz: +15 right, +0 verified, -0 wrong cleared",
+    "[11:08:57]   [LEARN] M1 Session 2 Self Check Quiz: +15 right, +0 verified, -0 wrong cleared",
+    "[11:09:09]   [M1 Session 2 Self Check Quiz] Page 11...",
+    "[11:09:16]   [SCORE] M1 Session 2 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[11:09:16]   [SELF-HEAL] M1 Session 2 Self Check Quiz: +15 right, +0 verified, -0 wrong cleared",
+    "[11:09:18]   [LEARN] M1 Session 3 Self Check Quiz: +14 right, +0 verified, -0 wrong cleared",
+    "[11:09:18]   [LEARN] M1 Session 3 Self Check Quiz: +14 right, +0 verified, -0 wrong cleared",
+    "[11:09:29]   [M1 Session 3 Self Check Quiz] Page 11...",
+    "[11:09:35]   [SCORE] M1 Session 3 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[11:09:35]   [SELF-HEAL] M1 Session 3 Self Check Quiz: +14 right, +0 verified, -0 wrong cleared",
+    "[11:09:36]   [LEARN] M1 Session 4 Self Check Quiz: +17 right, +0 verified, -0 wrong cleared",
+    "[11:09:37]   [LEARN] M1 Session 4 Self Check Quiz: +17 right, +0 verified, -0 wrong cleared"
   ],
   "results": []
 }
