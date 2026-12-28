@@ -5,7 +5,7 @@
   "runId": "52372316675",
   "runNumber": "73",
   "startedAt": "2026-12-28T19:50:17.594Z",
-  "updatedAt": "2026-12-28T19:56:21.387Z",
+  "updatedAt": "2026-12-28T19:57:51.389Z",
   "currentAccount": "motta_sec727_@gmail.com",
   "activeAccounts": [
     "motta_sec727_@gmail.com"
@@ -65,7 +65,7 @@
       "progress": 30,
       "startedAt": "2026-12-28T19:50:21.380Z",
       "endedAt": "",
-      "durationMs": 360002,
+      "durationMs": 450002,
       "quizzesDone": 6,
       "cacheHits": 97,
       "aiCalls": 0,
@@ -84,7 +84,7 @@
           "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
-          "lastError": "",
+          "lastError": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
           "pdf": "",
           "png": "",
           "updatedAt": "2026-12-28T19:50:25.602Z"
@@ -95,7 +95,7 @@
       "failReason": "",
       "failedCourses": [],
       "stepCount": 3,
-      "warningCount": 22,
+      "warningCount": 28,
       "errorCount": 0,
       "runId": "52372316675",
       "runNumber": "73"
@@ -167,7 +167,14 @@
     "[19:55:39]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
     "[19:55:51]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
     "[19:56:07]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
-    "[19:56:20]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s..."
+    "[19:56:20]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[19:56:32]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
+    "[19:56:50]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[19:57:01]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
+    "[19:57:14]   [RETRY QUIZ WARN] M1 Session 1 Self Check Quiz: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+    "[19:57:17]   [LEARN] M1 Session 2 Self Check Quiz: +15 right, +0 verified, -0 wrong cleared",
+    "[19:57:28]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[19:57:41]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s..."
   ],
   "results": []
 }
