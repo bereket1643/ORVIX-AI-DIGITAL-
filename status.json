@@ -5,7 +5,7 @@
   "runId": "52250621351",
   "runNumber": "64",
   "startedAt": "2026-12-28T07:48:18.480Z",
-  "updatedAt": "2026-12-28T08:21:10.445Z",
+  "updatedAt": "2026-12-28T08:22:10.118Z",
   "currentAccount": "motta_sec641_@gmail.com",
   "activeAccounts": [
     "motta_sec641_@gmail.com"
@@ -327,19 +327,6 @@
     }
   ],
   "logs": [
-    "[08:14:19] [motta_sec524_]   [M3-Session 5 Self Check 1 Quiz] Page 11...",
-    "[08:14:19] [motta_sec641_]   [SCORE] M2-Session 2 Self check 1 Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
-    "[08:14:19] [motta_sec641_]   [SELF-HEAL] M2-Session 2 Self check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[08:14:20] [motta_sec524_]   [SCORE] M3-Session 5 Self Check 1 Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
-    "[08:14:20] [motta_sec524_]   [SELF-HEAL] M3-Session 5 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[08:14:21] [motta_sec641_]   [LEARN] M2-Session 3 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[08:14:22] [motta_sec524_]   [LEARN] M3-Session 6 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[08:14:23] [motta_sec524_]   [LEARN] M3-Session 6 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[08:14:29] [motta_sec641_]   [M2-Session 3 Self Check 1 Quiz] Page 11...",
-    "[08:14:31] [motta_sec641_]   [SCORE] M2-Session 3 Self Check 1 Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
-    "[08:14:31] [motta_sec641_]   [SELF-HEAL] M2-Session 3 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[08:14:32] [motta_sec524_]   [M3-Session 6 Self Check 1 Quiz] Page 11...",
-    "[08:14:33] [motta_sec641_]   [LEARN] Module 2 Knowledge Assesment Quiz: +30 right, +0 verified, -0 wrong cleared",
     "[08:14:33] [motta_sec524_]   [SCORE] M3-Session 6 Self Check 1 Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
     "[08:14:33] [motta_sec524_]   [SELF-HEAL] M3-Session 6 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[08:14:44] [motta_sec641_]   [Module 2 Knowledge Assesment Quiz] Page 11...",
@@ -526,7 +513,20 @@
     "[08:21:06] [motta_sec524_] Diagnostics: Course 2: Final score 10/10 (100%) — needs 80% • 121 note(s) incomplete • 5 quiz(zes) incomplete | Course 4: Final score 70/70 (100%) — needs 80% • 94 note(s) incomplete • 26 quiz(zes) incomplete",
     "[08:21:06] [motta_sec524_] Saved files: certificates/motta_sec524_Course2.pdf, certificates/motta_sec524_Course2.png",
     "[08:21:08] [motta_sec641_]   [LEARN] M2-Session 2 Self check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[08:21:10] [motta_sec524_]   [TELEGRAM] Sent summary + 1 certificate(s) for motta_sec524_@gmail.com"
+    "[08:21:10] [motta_sec524_]   [TELEGRAM] Sent summary + 1 certificate(s) for motta_sec524_@gmail.com",
+    "[08:21:19] [motta_sec641_]   [M2-Session 2 Self check 1 Quiz] Page 11...",
+    "[08:21:21] [motta_sec641_]   [SCORE] M2-Session 2 Self check 1 Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[08:21:21] [motta_sec641_]   [SELF-HEAL] M2-Session 2 Self check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[08:21:22] [motta_sec641_]   [LEARN] M2-Session 3 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[08:21:23] [motta_sec641_]   [LEARN] M2-Session 3 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[08:21:33] [motta_sec641_]   [M2-Session 3 Self Check 1 Quiz] Page 11...",
+    "[08:21:34] [motta_sec641_]   [SCORE] M2-Session 3 Self Check 1 Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[08:21:34] [motta_sec641_]   [SELF-HEAL] M2-Session 3 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[08:21:36] [motta_sec641_]   [LEARN] Module 2 Knowledge Assesment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[08:21:38] [motta_sec641_]   [LEARN] Module 2 Knowledge Assesment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[08:21:50] [motta_sec641_]   [Module 2 Knowledge Assesment Quiz] Page 11...",
+    "[08:21:59] [motta_sec641_]   [Module 2 Knowledge Assesment Quiz] Page 21...",
+    "[08:22:09] [motta_sec641_]   [Module 2 Knowledge Assesment Quiz] Page 31..."
   ],
   "results": [
     {
