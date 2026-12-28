@@ -8,7 +8,9 @@
   "updatedAt": "2026-12-28T11:02:54.538Z",
   "currentAccount": "motta_sec332_@gmail.com",
   "activeAccounts": [
-    "motta_sec332_@gmail.com"
+    "motta_sec332_@gmail.com",
+    "motta_sec641_@gmail.com",
+    "motta_sec524_@gmail.com"
   ],
   "startup": {
     "id": "startup",
@@ -87,7 +89,7 @@
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-28T11:00:43.493Z"
+          "updatedAt": "2026-12-28T11:01:41.195Z"
         }
       },
       "files": [],

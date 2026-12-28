@@ -2,8 +2,8 @@
   "updatedAt": "2026-12-28T11:02:54.534Z",
   "accounts": [
     {
-      "user": "motta_sec332_@gmail.com",
-      "file": "motta_sec332__gmail_com.json",
+      "user": "motta_sec524_@gmail.com",
+      "file": "motta_sec524__gmail_com.json",
       "fullName": "",
       "status": "running",
       "phase": "Course 2 (Course1) • Solving 2 quiz(zes)",
@@ -14,7 +14,11 @@
       "quizzesDone": 4,
       "cacheHits": 59,
       "aiCalls": 0,
-      "certs": {},
+      "certs": {
+        "2": "LOCKED",
+        "3": "OPEN",
+        "4": "OPEN"
+      },
       "courseDetails": {
         "2": {
           "courseId": "2",
@@ -129,11 +133,11 @@
           "retryRounds": 4,
           "notesLeft": 121,
           "quizzesLeft": 23,
-          "failReason": "Final score 30/30 (100%) — needs 80% • no more attempts allowed • 121 note(s) incomplete • 23 quiz(zes) incomplete",
+          "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-28T09:45:30.485Z"
+          "updatedAt": "2026-12-28T11:01:41.378Z"
         },
         "3": {
           "courseId": "3",
@@ -179,31 +183,31 @@
         "certificates/motta_sec524_Course3.png"
       ],
       "error": "",
-      "failReason": "Course 2: Final score 30/30 (100%) — needs 80% • no more attempts allowed • 121 note(s) incomplete • 23 quiz(zes) incomplete",
+      "failReason": "",
       "failedCourses": [
         "2"
       ],
-      "stepCount": 5,
-      "warningCount": 24,
+      "stepCount": 2,
+      "warningCount": 1,
       "errorCount": 0,
-      "runId": "52261822819",
-      "runNumber": "67",
-      "updatedAt": "2026-12-28T09:45:31.370Z",
-      "runsCount": 3
+      "runId": "52280873120",
+      "runNumber": "70",
+      "updatedAt": "2026-12-28T11:02:23.406Z",
+      "runsCount": 4
     },
     {
       "user": "motta_sec641_@gmail.com",
       "file": "motta_sec641__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 2 (Course1) • Solving 1 quiz(zes)",
-      "progress": 65,
-      "startedAt": "2026-12-28T08:58:33.000Z",
+      "phase": "Course 2 (Course1) • Solving 28 quiz(zes)",
+      "progress": 12,
+      "startedAt": "2026-12-28T11:01:38.405Z",
       "endedAt": "",
-      "durationMs": 135003,
-      "quizzesDone": 4,
-      "cacheHits": 58,
-      "aiCalls": 2,
+      "durationMs": 45000,
+      "quizzesDone": 0,
+      "cacheHits": 0,
+      "aiCalls": 0,
       "certs": {
         "2": "LOCKED",
         "3": "OPEN",
@@ -220,13 +224,13 @@
           "finalPercent": null,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 0,
-          "quizzesLeft": 1,
+          "notesLeft": 121,
+          "quizzesLeft": 28,
           "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-28T08:58:38.337Z"
+          "updatedAt": "2026-12-28T11:01:41.518Z"
         },
         "3": {
           "courseId": "3",
@@ -279,10 +283,107 @@
       "stepCount": 2,
       "warningCount": 1,
       "errorCount": 0,
-      "runId": "52261210802",
-      "runNumber": "66",
-      "updatedAt": "2026-12-28T09:00:48.002Z",
+      "runId": "52280873120",
+      "runNumber": "70",
+      "updatedAt": "2026-12-28T11:02:23.404Z",
+      "runsCount": 4
+    },
+    {
+      "user": "motta_sec332_@gmail.com",
+      "file": "motta_sec332__gmail_com.json",
+      "fullName": "",
+      "status": "running",
+      "phase": "Course 2 (Course1) • Reading 121 note(s)",
+      "progress": 30,
+      "startedAt": "2026-12-28T11:01:38.402Z",
+      "endedAt": "",
+      "durationMs": 45001,
+      "quizzesDone": 0,
+      "cacheHits": 0,
+      "aiCalls": 0,
+      "certs": {},
+      "courseDetails": {
+        "2": {
+          "courseId": "2",
+          "tag": "Course1",
+          "status": "RUNNING",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 121,
+          "quizzesLeft": 1,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-28T11:01:41.195Z"
+        }
+      },
+      "files": [],
+      "error": "",
+      "failReason": "",
+      "failedCourses": [],
+      "stepCount": 2,
+      "warningCount": 0,
+      "errorCount": 0,
+      "runId": "52280873120",
+      "runNumber": "70",
+      "updatedAt": "2026-12-28T11:02:23.403Z",
       "runsCount": 3
+    },
+    {
+      "user": "motta_sec334_@gmail.com",
+      "file": "motta_sec334__gmail_com.json",
+      "fullName": "",
+      "status": "success",
+      "phase": "Send to Telegram",
+      "progress": 100,
+      "startedAt": "2026-12-28T10:31:51.771Z",
+      "endedAt": "2026-12-28T10:33:05.906Z",
+      "durationMs": 74135,
+      "quizzesDone": 1,
+      "cacheHits": 15,
+      "aiCalls": 0,
+      "certs": {
+        "2": "OPEN"
+      },
+      "courseDetails": {
+        "2": {
+          "courseId": "2",
+          "tag": "Course1",
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 56,
+          "finalMax": 70,
+          "finalPercent": 80,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec334_Course1.pdf",
+          "png": "certificates/motta_sec334_Course1.png",
+          "updatedAt": "2026-12-28T10:33:03.556Z"
+        }
+      },
+      "files": [
+        "certificates/motta_sec334_Course1.pdf",
+        "certificates/motta_sec334_Course1.png"
+      ],
+      "error": "",
+      "failReason": "",
+      "failedCourses": [],
+      "stepCount": 5,
+      "warningCount": 0,
+      "errorCount": 0,
+      "runId": "52276214752",
+      "runNumber": "68",
+      "updatedAt": "2026-12-28T10:33:05.906Z",
+      "runsCount": 1
     },
     {
       "user": "motta_sec628_@gmail.com",
