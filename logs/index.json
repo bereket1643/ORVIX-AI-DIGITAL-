@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T11:34:38.790Z",
+  "updatedAt": "2026-12-28T11:35:23.791Z",
   "accounts": [
     {
       "user": "motta_sec332_@gmail.com",
@@ -64,7 +64,7 @@
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 1,
+          "retryRounds": 2,
           "notesLeft": 0,
           "quizzesLeft": 2,
           "failReason": "",
@@ -88,7 +88,7 @@
       "errorCount": 0,
       "runId": "52280873120",
       "runNumber": "70",
-      "updatedAt": "2026-12-28T11:34:38.790Z",
+      "updatedAt": "2026-12-28T11:35:23.791Z",
       "runsCount": 3
     },
     {
