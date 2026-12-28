@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T09:07:14.007Z",
+  "updatedAt": "2026-12-28T09:07:59.008Z",
   "accounts": [
     {
       "user": "motta_sec524_@gmail.com",
@@ -10,7 +10,7 @@
       "progress": 65,
       "startedAt": "2026-12-28T09:02:44.001Z",
       "endedAt": "",
-      "durationMs": 270007,
+      "durationMs": 315008,
       "quizzesDone": 6,
       "cacheHits": 98,
       "aiCalls": 2,
@@ -24,7 +24,7 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "M2 Session 3 Self-check Quiz",
+          "finalQuizName": "M2 Session 5 Self-check Quiz",
           "finalScore": 10,
           "finalMax": 10,
           "finalPercent": 100,
@@ -91,7 +91,7 @@
       "errorCount": 0,
       "runId": "52261822819",
       "runNumber": "67",
-      "updatedAt": "2026-12-28T09:07:14.007Z",
+      "updatedAt": "2026-12-28T09:07:59.008Z",
       "runsCount": 3
     },
     {
@@ -103,9 +103,9 @@
       "progress": 65,
       "startedAt": "2026-12-28T08:58:33.000Z",
       "endedAt": "",
-      "durationMs": 495006,
-      "quizzesDone": 6,
-      "cacheHits": 79,
+      "durationMs": 135003,
+      "quizzesDone": 4,
+      "cacheHits": 58,
       "aiCalls": 2,
       "certs": {
         "2": "LOCKED",
@@ -184,7 +184,7 @@
       "errorCount": 0,
       "runId": "52261210802",
       "runNumber": "66",
-      "updatedAt": "2026-12-28T09:06:48.005Z",
+      "updatedAt": "2026-12-28T09:00:48.002Z",
       "runsCount": 3
     },
     {
