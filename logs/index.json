@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T11:07:24.537Z",
+  "updatedAt": "2026-12-28T11:08:09.538Z",
   "accounts": [
     {
       "user": "motta_sec332_@gmail.com",
@@ -10,7 +10,7 @@
       "progress": 65,
       "startedAt": "2026-12-28T11:00:39.533Z",
       "endedAt": "",
-      "durationMs": 405005,
+      "durationMs": 450005,
       "quizzesDone": 4,
       "cacheHits": 59,
       "aiCalls": 0,
@@ -44,7 +44,7 @@
       "errorCount": 0,
       "runId": "52280718799",
       "runNumber": "69",
-      "updatedAt": "2026-12-28T11:07:24.537Z",
+      "updatedAt": "2026-12-28T11:08:09.538Z",
       "runsCount": 2
     },
     {
@@ -54,16 +54,14 @@
       "status": "success",
       "phase": "Send to Telegram",
       "progress": 100,
-      "startedAt": "2026-12-28T11:01:38.405Z",
-      "endedAt": "2026-12-28T11:06:50.993Z",
-      "durationMs": 312588,
-      "quizzesDone": 6,
-      "cacheHits": 104,
+      "startedAt": "2026-12-28T10:31:51.771Z",
+      "endedAt": "2026-12-28T10:33:05.906Z",
+      "durationMs": 74135,
+      "quizzesDone": 1,
+      "cacheHits": 15,
       "aiCalls": 0,
       "certs": {
-        "2": "OPEN",
-        "3": "OPEN",
-        "4": "OPEN"
+        "2": "OPEN"
       },
       "courseDetails": {
         "2": {
@@ -80,65 +78,25 @@
           "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
-          "pdf": "certificates/motta_sec641_Course1.pdf",
-          "png": "certificates/motta_sec641_Course1.png",
-          "updatedAt": "2026-12-28T11:04:11.968Z"
-        },
-        "3": {
-          "courseId": "3",
-          "tag": "Course2",
-          "status": "OPEN",
-          "finalQuizName": "Final Assessment Quiz",
-          "finalScore": 70,
-          "finalMax": 70,
-          "finalPercent": 100,
-          "passPercent": 80,
-          "retryRounds": 0,
-          "notesLeft": 0,
-          "quizzesLeft": 0,
-          "failReason": "",
-          "lastError": "",
-          "pdf": "certificates/motta_sec641_Course2.pdf",
-          "png": "certificates/motta_sec641_Course2.png",
-          "updatedAt": "2026-12-28T11:05:53.082Z"
-        },
-        "4": {
-          "courseId": "4",
-          "tag": "Course3",
-          "status": "OPEN",
-          "finalQuizName": "Final Assessment Quiz",
-          "finalScore": 70,
-          "finalMax": 70,
-          "finalPercent": 100,
-          "passPercent": 80,
-          "retryRounds": 0,
-          "notesLeft": 0,
-          "quizzesLeft": 0,
-          "failReason": "",
-          "lastError": "",
-          "pdf": "certificates/motta_sec641_Course3.pdf",
-          "png": "certificates/motta_sec641_Course3.png",
-          "updatedAt": "2026-12-28T11:06:46.600Z"
+          "pdf": "certificates/motta_sec334_Course1.pdf",
+          "png": "certificates/motta_sec334_Course1.png",
+          "updatedAt": "2026-12-28T10:33:03.556Z"
         }
       },
       "files": [
-        "certificates/motta_sec641_Course2.pdf",
-        "certificates/motta_sec641_Course2.png",
-        "certificates/motta_sec641_Course3.pdf",
-        "certificates/motta_sec641_Course3.png",
-        "certificates/motta_sec641_Course1.pdf",
-        "certificates/motta_sec641_Course1.png"
+        "certificates/motta_sec334_Course1.pdf",
+        "certificates/motta_sec334_Course1.png"
       ],
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 9,
-      "warningCount": 2,
+      "stepCount": 5,
+      "warningCount": 0,
       "errorCount": 0,
-      "runId": "52280873120",
-      "runNumber": "70",
-      "updatedAt": "2026-12-28T11:06:50.994Z",
-      "runsCount": 4
+      "runId": "52276214752",
+      "runNumber": "68",
+      "updatedAt": "2026-12-28T10:33:05.906Z",
+      "runsCount": 1
     },
     {
       "user": "motta_sec524_@gmail.com",
@@ -228,10 +186,10 @@
       "stepCount": 5,
       "warningCount": 24,
       "errorCount": 0,
-      "runId": "52280873120",
-      "runNumber": "70",
-      "updatedAt": "2026-12-28T11:06:08.410Z",
-      "runsCount": 4
+      "runId": "52261822819",
+      "runNumber": "67",
+      "updatedAt": "2026-12-28T09:45:31.370Z",
+      "runsCount": 3
     },
     {
       "user": "motta_sec641_@gmail.com",
@@ -256,10 +214,10 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "Module 1 Knowledge Assessment Quiz",
-          "finalScore": 30,
-          "finalMax": 30,
-          "finalPercent": 100,
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
           "passPercent": 80,
           "retryRounds": 0,
           "notesLeft": 0,
