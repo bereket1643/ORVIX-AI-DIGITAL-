@@ -5,10 +5,10 @@
   "runId": "52261210802",
   "runNumber": "66",
   "startedAt": "2026-12-28T08:58:30.037Z",
-  "updatedAt": "2026-12-28T09:19:33.015Z",
+  "updatedAt": "2026-12-28T09:21:03.016Z",
   "currentAccount": "motta_sec641_@gmail.com",
   "activeAccounts": [
-    "motta_sec524_@gmail.com"
+    "motta_sec641_@gmail.com"
   ],
   "startup": {
     "id": "startup",
@@ -65,7 +65,7 @@
       "progress": 65,
       "startedAt": "2026-12-28T08:58:33.000Z",
       "endedAt": "",
-      "durationMs": 1260010,
+      "durationMs": 1350011,
       "quizzesDone": 6,
       "cacheHits": 79,
       "aiCalls": 2,
@@ -87,44 +87,26 @@
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-28T09:02:48.078Z"
+          "updatedAt": "2026-12-28T08:58:38.337Z"
         }
       },
       "files": [
-        "certificates/motta_sec524_Course2.pdf",
-        "certificates/motta_sec524_Course2.png",
-        "certificates/motta_sec524_Course3.pdf",
-        "certificates/motta_sec524_Course3.png"
+        "certificates/motta_sec641_Course2.pdf",
+        "certificates/motta_sec641_Course2.png",
+        "certificates/motta_sec641_Course3.pdf",
+        "certificates/motta_sec641_Course3.png"
       ],
       "error": "",
       "failReason": "",
       "failedCourses": [],
       "stepCount": 3,
-      "warningCount": 6,
+      "warningCount": 3,
       "errorCount": 0,
       "runId": "52261210802",
       "runNumber": "66"
     }
   ],
   "logs": [
-    "[09:06:30]   [SELF-HEAL] M3 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[09:06:32]   [LEARN] Module 3 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[09:06:33]   [LEARN] Module 3 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[09:06:45]   [Module 3 Knowledge Assessment Quiz] Page 11...",
-    "[09:06:56]   [Module 3 Knowledge Assessment Quiz] Page 21...",
-    "[09:07:06]   [Module 3 Knowledge Assessment Quiz] Page 31...",
-    "[09:07:08]   [SCORE] Module 3 Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
-    "[09:07:08]   [SELF-HEAL] Module 3 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[09:07:09]   [LEARN] M6 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared",
-    "[09:07:19]   [M6 Session 1 Self Check Quiz] Page 11...",
-    "[09:07:22]   [SCORE] M6 Session 1 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
-    "[09:07:22]   [SELF-HEAL] M6 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared",
-    "[09:07:23]   [LEARN] M6 Session 2 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[09:07:35]   [M6 Session 2 Self Check Quiz] Page 11...",
-    "[09:07:37]   [SCORE] M6 Session 2 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
-    "[09:07:37]   [SELF-HEAL] M6 Session 2 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[09:07:38]   [LEARN] M5 Session 1 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[09:07:48]   [M5 Session 1 Self Check Quiz] Page 11...",
     "[09:07:50]   [SCORE] M5 Session 1 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
     "[09:07:50]   [SELF-HEAL] M5 Session 1 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[09:07:51]   [LEARN] M5 Session 2 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
@@ -306,7 +288,25 @@
     "[09:19:25]   [SCORE] M1 Session 1 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
     "[09:19:25]   [SELF-HEAL] M1 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared",
     "[09:19:26]   [LEARN] M1 Session 2 Self Check Quiz: +15 right, +0 verified, -0 wrong cleared",
-    "[09:19:27]   [LEARN] M1 Session 2 Self Check Quiz: +15 right, +0 verified, -0 wrong cleared"
+    "[09:19:27]   [LEARN] M1 Session 2 Self Check Quiz: +15 right, +0 verified, -0 wrong cleared",
+    "[09:19:41]   [M1 Session 2 Self Check Quiz] Page 11...",
+    "[09:19:47]   [SCORE] M1 Session 2 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[09:19:47]   [SELF-HEAL] M1 Session 2 Self Check Quiz: +15 right, +0 verified, -0 wrong cleared",
+    "[09:19:48]   [LEARN] M1 Session 3 Self Check Quiz: +14 right, +0 verified, -0 wrong cleared",
+    "[09:19:49]   [LEARN] M1 Session 3 Self Check Quiz: +14 right, +0 verified, -0 wrong cleared",
+    "[09:20:00]   [M1 Session 3 Self Check Quiz] Page 11...",
+    "[09:20:05]   [SCORE] M1 Session 3 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[09:20:05]   [SELF-HEAL] M1 Session 3 Self Check Quiz: +14 right, +0 verified, -0 wrong cleared",
+    "[09:20:06]   [LEARN] M1 Session 4 Self Check Quiz: +17 right, +0 verified, -0 wrong cleared",
+    "[09:20:07]   [LEARN] M1 Session 4 Self Check Quiz: +17 right, +0 verified, -0 wrong cleared",
+    "[09:20:18]   [M1 Session 4 Self Check Quiz] Page 11...",
+    "[09:20:26]   [SCORE] M1 Session 4 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[09:20:26]   [SELF-HEAL] M1 Session 4 Self Check Quiz: +17 right, +0 verified, -0 wrong cleared",
+    "[09:20:28]   [LEARN] Module 1 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[09:20:29]   [LEARN] Module 1 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[09:20:41]   [Module 1 Knowledge Assessment Quiz] Page 11...",
+    "[09:20:50]   [Module 1 Knowledge Assessment Quiz] Page 21...",
+    "[09:20:59]   [Module 1 Knowledge Assessment Quiz] Page 31..."
   ],
   "results": []
 }
