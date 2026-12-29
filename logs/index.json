@@ -15,7 +15,7 @@
       "cacheHits": 0,
       "aiCalls": 0,
       "certs": {
-        "2": "ERROR",
+        "2": "OPEN",
         "3": "OPEN",
         "4": "OPEN"
       },
@@ -23,7 +23,7 @@
         "2": {
           "courseId": "2",
           "tag": "Course1",
-          "status": "RUNNING",
+          "status": "OPEN",
           "finalQuizName": "Final Assessment Quiz",
           "finalScore": 56,
           "finalMax": 70,
@@ -52,9 +52,27 @@
           "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
-          "pdf": "certificates/motta_sec237_Course2.pdf",
-          "png": "certificates/motta_sec237_Course2.png",
-          "updatedAt": "2026-12-29T08:33:44.911Z"
+          "pdf": "certificates/motta_sec237_Course1.pdf",
+          "png": "certificates/motta_sec237_Course1.png",
+          "updatedAt": "2026-12-29T08:44:52.438Z"
+        },
+        "3": {
+          "courseId": "3",
+          "tag": "Course2",
+          "status": "RUNNING",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 133,
+          "quizzesLeft": 30,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-29T08:44:52.443Z"
         },
         "4": {
           "courseId": "4",
@@ -79,7 +97,9 @@
         "certificates/motta_sec237_Course2.pdf",
         "certificates/motta_sec237_Course2.png",
         "certificates/motta_sec237_Course3.pdf",
-        "certificates/motta_sec237_Course3.png"
+        "certificates/motta_sec237_Course3.png",
+        "certificates/motta_sec237_Course1.pdf",
+        "certificates/motta_sec237_Course1.png"
       ],
       "error": "",
       "failReason": "",
