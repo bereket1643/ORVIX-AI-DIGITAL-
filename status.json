@@ -5,7 +5,7 @@
   "runId": "52561471847",
   "runNumber": "89",
   "startedAt": "2026-12-29T16:16:51.104Z",
-  "updatedAt": "2026-12-29T16:39:26.060Z",
+  "updatedAt": "2026-12-29T16:40:11.061Z",
   "currentAccount": "motta_sec1056_@gmail.com",
   "activeAccounts": [
     "motta_sec1056_@gmail.com"
@@ -66,8 +66,8 @@
       "startedAt": "2026-12-29T16:16:56.044Z",
       "endedAt": "",
       "durationMs": 1281129,
-      "quizzesDone": 56,
-      "cacheHits": 820,
+      "quizzesDone": 59,
+      "cacheHits": 850,
       "aiCalls": 7,
       "certs": {
         "2": "LOCKED"
@@ -101,7 +101,7 @@
           "finalPercent": 100,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 133,
+          "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
@@ -127,21 +127,6 @@
     }
   ],
   "logs": [
-    "[16:25:43]   [SELF-HEAL] M1 Session 4 Self Check Quiz: +17 right, +0 verified, -0 wrong cleared",
-    "[16:25:45]   [LEARN] Module 1 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[16:25:47]   [LEARN] Module 1 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[16:26:01]   [Module 1 Knowledge Assessment Quiz] Page 11...",
-    "[16:26:11]   [Module 1 Knowledge Assessment Quiz] Page 21...",
-    "[16:26:21]   [Module 1 Knowledge Assessment Quiz] Page 31...",
-    "[16:26:23]   [SCORE] Module 1 Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
-    "[16:26:23]   [SELF-HEAL] Module 1 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[16:26:25]   [LEARN] M2 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[16:26:26]   [LEARN] M2 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[16:26:37]   [M2 Session 1 Self-check Quiz] Page 11...",
-    "[16:26:39]   [SCORE] M2 Session 1 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
-    "[16:26:39]   [SELF-HEAL] M2 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[16:26:40]   [LEARN] M2 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[16:26:43]   [LEARN] M2 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[16:26:56]   [M2 Session 2 Self-check Quiz] Page 11...",
     "[16:26:58]   [SCORE] M2 Session 2 Self-check Quiz: 9.0/10.0 (90.0%) | Pass: 80%",
     "[16:26:58]   [SELF-HEAL] M2 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
@@ -326,7 +311,22 @@
     "[16:38:55]   [SELF-HEAL] Module 2 - Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[16:38:55] [Course 3] Solving Final: Final Assessment Quiz",
     "[16:38:57] [Course 3] Pass 2: 133 notes | 1 quizzes | Cert: OPEN",
-    "[16:39:19] [Course 3] Solving: Module 3 -Session 1 Self-check Quiz"
+    "[16:39:19] [Course 3] Solving: Module 3 -Session 1 Self-check Quiz",
+    "[16:39:32]   [Module 3 -Session 1 Self-check Quiz] Page 11...",
+    "[16:39:34]   [SCORE] Module 3 -Session 1 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[16:39:34]   [SELF-HEAL] Module 3 -Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[16:39:35] [Course 3] Pass 3: 0 notes | 1 quizzes | Cert: OPEN",
+    "[16:39:35] [Course 3] Solving: Module 3 - Session 2 Self-check Quiz",
+    "[16:39:47]   [Module 3 - Session 2 Self-check Quiz] Page 11...",
+    "[16:39:49]   [SCORE] Module 3 - Session 2 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[16:39:49]   [SELF-HEAL] Module 3 - Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[16:39:50] [Course 3] Pass 4: 0 notes | 1 quizzes | Cert: OPEN",
+    "[16:39:50] [Course 3] Solving: Module 3 - Session 3 Self-check Quiz",
+    "[16:40:01]   [Module 3 - Session 3 Self-check Quiz] Page 11...",
+    "[16:40:03]   [SCORE] Module 3 - Session 3 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[16:40:03]   [SELF-HEAL] Module 3 - Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[16:40:05] [Course 3] Pass 5: 0 notes | 1 quizzes | Cert: OPEN",
+    "[16:40:05] [Course 3] Solving: Module 3 - Session 4 Self-check Quiz"
   ],
   "results": []
 }
