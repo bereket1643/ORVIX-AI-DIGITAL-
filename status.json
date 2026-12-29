@@ -5,7 +5,7 @@
   "runId": "52502260818",
   "runNumber": "85",
   "startedAt": "2026-12-29T10:36:57.801Z",
-  "updatedAt": "2026-12-29T10:55:00.890Z",
+  "updatedAt": "2026-12-29T10:56:30.889Z",
   "currentAccount": "motta_sec231_@gmail.com",
   "activeAccounts": [
     "motta_sec231_@gmail.com"
@@ -65,7 +65,7 @@
       "progress": 39,
       "startedAt": "2026-12-29T10:37:00.864Z",
       "endedAt": "",
-      "durationMs": 1080018,
+      "durationMs": 1170019,
       "quizzesDone": 6,
       "cacheHits": 96,
       "aiCalls": 3,
@@ -98,22 +98,13 @@
       "failReason": "Course 4: Final score 70/70 (100%) — needs 80% • 94 note(s) incomplete • 26 quiz(zes) incomplete",
       "failedCourses": [],
       "stepCount": 3,
-      "warningCount": 16,
+      "warningCount": 22,
       "errorCount": 0,
       "runId": "52502260818",
       "runNumber": "85"
     }
   ],
   "logs": [
-    "[10:39:45]   [SCORE] M4 Session 1 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
-    "[10:39:45]   [SELF-HEAL] M4 Session 1 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[10:39:45]   [Course 2] Cert LOCKED -> Retry Round 1/4 (Assessments: 16)",
-    "[10:39:47]   [LEARN] M1 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared",
-    "[10:39:48]   [LEARN] M1 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared",
-    "[10:39:58]   [M1 Session 1 Self Check Quiz] Page 11...",
-    "[10:40:02]   [SCORE] M1 Session 1 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
-    "[10:40:02]   [SELF-HEAL] M1 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared",
-    "[10:40:04]   [LEARN] M1 Session 2 Self Check Quiz: +15 right, +0 verified, -0 wrong cleared",
     "[10:40:05]   [LEARN] M1 Session 2 Self Check Quiz: +15 right, +0 verified, -0 wrong cleared",
     "[10:40:17]   [M1 Session 2 Self Check Quiz] Page 11...",
     "[10:40:24]   [SCORE] M1 Session 2 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
@@ -304,7 +295,16 @@
     "[10:54:25]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
     "[10:54:38]   [RETRY QUIZ WARN] M2 Session 1 Self-check Quiz: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
     "[10:54:48]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
-    "[10:55:00]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s..."
+    "[10:55:00]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
+    "[10:55:14]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[10:55:26]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
+    "[10:55:39]   [REVIEW WARN] fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+    "[10:55:50]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[10:56:01]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
+    "[10:56:14]   [REVIEW WARN] fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+    "[10:56:28]   [M2 Session 2 Self-check Quiz] Page 11...",
+    "[10:56:30]   [SCORE] M2 Session 2 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[10:56:30]   [SELF-HEAL] M2 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared"
   ],
   "results": []
 }
