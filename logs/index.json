@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T20:01:06.735Z",
+  "updatedAt": "2026-12-29T20:01:51.736Z",
   "accounts": [
     {
       "user": "motta_sec1121_@gmail.com",
@@ -10,9 +10,9 @@
       "progress": 29,
       "startedAt": "2026-12-29T19:59:36.734Z",
       "endedAt": "",
-      "durationMs": 90001,
-      "quizzesDone": 2,
-      "cacheHits": 26,
+      "durationMs": 135002,
+      "quizzesDone": 4,
+      "cacheHits": 57,
       "aiCalls": 0,
       "certs": {},
       "courseDetails": {
@@ -27,7 +27,7 @@
           "passPercent": 80,
           "retryRounds": 0,
           "notesLeft": 0,
-          "quizzesLeft": 1,
+          "quizzesLeft": 2,
           "failReason": "",
           "lastError": "",
           "pdf": "",
@@ -37,7 +37,7 @@
       },
       "courseStates": {
         "2": {
-          "badge": "⏳ Q 0/1",
+          "badge": "⏳ Q 0/2",
           "pct": 76
         },
         "3": {
@@ -58,7 +58,7 @@
       "errorCount": 0,
       "runId": "52601841492",
       "runNumber": "98",
-      "updatedAt": "2026-12-29T20:01:06.735Z",
+      "updatedAt": "2026-12-29T20:01:51.736Z",
       "runsCount": 1
     },
     {
