@@ -5,7 +5,7 @@
   "runId": "52452011469",
   "runNumber": "76",
   "startedAt": "2026-12-29T04:54:00.489Z",
-  "updatedAt": "2026-12-29T05:07:38.160Z",
+  "updatedAt": "2026-12-29T05:08:23.160Z",
   "currentAccount": "motta_sec727_@gmail.com",
   "activeAccounts": [
     "motta_sec727_@gmail.com"
@@ -65,7 +65,7 @@
       "progress": 65,
       "startedAt": "2026-12-29T04:54:08.144Z",
       "endedAt": "",
-      "durationMs": 810011,
+      "durationMs": 855011,
       "quizzesDone": 6,
       "cacheHits": 100,
       "aiCalls": 0,
@@ -75,7 +75,7 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "Module 5: Knowledge Assessment Quiz",
+          "finalQuizName": "Module 3 Knowledge Assessment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
@@ -100,20 +100,13 @@
       "failReason": "",
       "failedCourses": [],
       "stepCount": 3,
-      "warningCount": 13,
+      "warningCount": 15,
       "errorCount": 0,
       "runId": "52452011469",
       "runNumber": "76"
     }
   ],
   "logs": [
-    "[04:55:10] [Course 2] Solving: M4 Session 1 Self Check Quiz",
-    "[04:55:10] [Course 2] Solving: M4 Session 2 Self-check Quiz",
-    "[04:55:11] [Course 2] Solving: M4 Session 3 Self-check Quiz",
-    "[04:55:11] [Course 2] Solving: Module 4 Knowledge Assessment Quiz",
-    "[04:55:11] [Course 2] Solving: M5 Session 1 Self Check Quiz",
-    "[04:55:11] [Course 2] Solving: M5 Session 2 Self Check Quiz",
-    "[04:55:11] [Course 2] Solving: M5 Session 3 Self Checck Quiz",
     "[04:55:12] [Course 2] Solving: Module 5: Knowledge Assessment Quiz",
     "[04:55:12] [Course 2] Solving: M3 Session 1 Self-check Quiz",
     "[04:55:12] [Course 2] Solving: M3 Session 2 Self-check Quiz",
@@ -306,7 +299,14 @@
     "[05:07:24]   [SCORE] M3 Session 3 Self-check Quiz: 6.4/10.0 (64.3%) | Pass: 80%",
     "[05:07:24]   [SELF-HEAL] M3 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[05:07:26]   [LEARN] Module 3 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[05:07:27]   [LEARN] Module 3 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared"
+    "[05:07:27]   [LEARN] Module 3 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[05:07:39]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[05:07:53]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[05:08:04]   [Module 3 Knowledge Assessment Quiz] Page 11...",
+    "[05:08:11]   [Module 3 Knowledge Assessment Quiz] Page 21...",
+    "[05:08:18]   [Module 3 Knowledge Assessment Quiz] Page 31...",
+    "[05:08:20]   [SCORE] Module 3 Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
+    "[05:08:20]   [SELF-HEAL] Module 3 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared"
   ],
   "results": []
 }
