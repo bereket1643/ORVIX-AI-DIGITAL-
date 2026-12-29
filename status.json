@@ -5,7 +5,7 @@
   "runId": "52492486881",
   "runNumber": "84",
   "startedAt": "2026-12-29T09:37:33.537Z",
-  "updatedAt": "2026-12-29T09:52:37.104Z",
+  "updatedAt": "2026-12-29T09:53:22.105Z",
   "currentAccount": "motta_sec231_@gmail.com",
   "activeAccounts": [
     "motta_sec231_@gmail.com"
@@ -65,7 +65,7 @@
       "progress": 30,
       "startedAt": "2026-12-29T09:37:37.086Z",
       "endedAt": "",
-      "durationMs": 900015,
+      "durationMs": 945015,
       "quizzesDone": 7,
       "cacheHits": 106,
       "aiCalls": 1,
@@ -102,15 +102,6 @@
     }
   ],
   "logs": [
-    "[09:37:33] Multi-API Turbo Bot v3.4-grouped-img | Students: 1 | Parallel Accounts: x1 | Courses: 2,3,4",
-    "[09:37:33] Per-Account Concurrency: 8 notes / 3 quizzes | MaxCertRetries: 4",
-    "[09:37:33] Telegram Auto-Delivery: ON (Grouped Images Only -> Admin 8198876779)",
-    "[09:37:33] AI Config -> Gemini: 2 | Groq: 1 | Cerebras: 0 | OpenRouter: 0 | Ollama: ON (qwen2.5:1.5b)",
-    "[09:37:33] Ollama online at http://127.0.0.1:11434 | Models: qwen2.5:1.5b",
-    "[09:37:34] AI Preflight OK via Gemini(gemini-2.5-flash)!",
-    "[09:37:34] Loaded 1781 cached answers.",
-    "[09:37:37] Starting student: motta_sec231_@gmail.com",
-    "[09:37:41] Logged in successfully (motta_sec231_@gmail.com)",
     "[09:37:46] [Course 2] Pass 1: 125 notes | 1 quizzes | Cert: LOCKED",
     "[09:38:04] [Course 2] Solving: M1 Session 1 Self Check Quiz",
     "[09:38:15]   [M1 Session 1 Self Check Quiz] Page 11...",
@@ -301,7 +292,16 @@
     "[09:52:25]   [SCORE] M2 Session 2 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
     "[09:52:25]   [SELF-HEAL] M2 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[09:52:26]   [LEARN] M2 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[09:52:27]   [LEARN] M2 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared"
+    "[09:52:27]   [LEARN] M2 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[09:52:39]   [M2 Session 3 Self-check Quiz] Page 11...",
+    "[09:52:41]   [SCORE] M2 Session 3 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[09:52:41]   [SELF-HEAL] M2 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[09:52:42]   [LEARN] M2 Session 4 Self-check Quiz: +12 right, +0 verified, -0 wrong cleared",
+    "[09:53:08]   [SCORE] M2 Session 4 Self-check Quiz: 7.9/10.0 (79.1%) | Pass: 80%",
+    "[09:53:08]   [SELF-HEAL] M2 Session 4 Self-check Quiz: +12 right, +0 verified, -0 wrong cleared",
+    "[09:53:19]   [M2 Session 5 Self-check Quiz] Page 11...",
+    "[09:53:21]   [SCORE] M2 Session 5 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[09:53:21]   [SELF-HEAL] M2 Session 5 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared"
   ],
   "results": []
 }
