@@ -5,7 +5,7 @@
   "runId": "52502260818",
   "runNumber": "85",
   "startedAt": "2026-12-29T10:36:57.801Z",
-  "updatedAt": "2026-12-29T10:49:45.876Z",
+  "updatedAt": "2026-12-29T10:50:30.880Z",
   "currentAccount": "motta_sec231_@gmail.com",
   "activeAccounts": [
     "motta_sec231_@gmail.com"
@@ -65,7 +65,7 @@
       "progress": 39,
       "startedAt": "2026-12-29T10:37:00.864Z",
       "endedAt": "",
-      "durationMs": 765006,
+      "durationMs": 810010,
       "quizzesDone": 6,
       "cacheHits": 96,
       "aiCalls": 3,
@@ -75,7 +75,7 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "Module 3 Knowledge Assessment Quiz",
+          "finalQuizName": "Module 1 Knowledge Assessment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
@@ -105,13 +105,6 @@
     }
   ],
   "logs": [
-    "[10:36:57] Multi-API Turbo Bot v3.4-grouped-img | Students: 1 | Parallel Accounts: x1 | Courses: 2,4",
-    "[10:36:57] Per-Account Concurrency: 8 notes / 3 quizzes | MaxCertRetries: 4",
-    "[10:36:57] Telegram Auto-Delivery: ON (Grouped Images Only -> Admin 8198876779)",
-    "[10:36:57] AI Config -> Gemini: 2 | Groq: 1 | Cerebras: 0 | OpenRouter: 0 | Ollama: ON (qwen2.5:1.5b)",
-    "[10:36:57] Ollama online at http://127.0.0.1:11434 | Models: qwen2.5:1.5b",
-    "[10:36:58] AI Preflight OK via Gemini(gemini-2.5-flash)!",
-    "[10:36:58] Loaded 1783 cached answers.",
     "[10:37:00] Starting student: motta_sec231_@gmail.com",
     "[10:37:04] Logged in successfully (motta_sec231_@gmail.com)",
     "[10:37:07] [Course 2] Pass 1: 121 notes | 10 quizzes | Cert: LOCKED",
@@ -304,7 +297,14 @@
     "[10:49:20]   [SELF-HEAL] M1 Session 4 Self Check Quiz: +17 right, +0 verified, -0 wrong cleared",
     "[10:49:22]   [LEARN] Module 1 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
     "[10:49:24]   [LEARN] Module 1 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[10:49:36]   [Module 1 Knowledge Assessment Quiz] Page 11..."
+    "[10:49:36]   [Module 1 Knowledge Assessment Quiz] Page 11...",
+    "[10:49:47]   [Module 1 Knowledge Assessment Quiz] Page 21...",
+    "[10:50:03]   [Module 1 Knowledge Assessment Quiz] Page 31...",
+    "[10:50:09]   [SCORE] Module 1 Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
+    "[10:50:09]   [SELF-HEAL] Module 1 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[10:50:11]   [LEARN] M4 Session 1 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[10:50:11]   [LEARN] M4 Session 1 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[10:50:29]   [M4 Session 1 Self Check Quiz] Page 11..."
   ],
   "results": []
 }
