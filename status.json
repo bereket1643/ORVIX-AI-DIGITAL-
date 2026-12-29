@@ -12,7 +12,7 @@
   "runId": "52586469094",
   "runNumber": "91",
   "startedAt": "2026-12-29T18:32:00.764Z",
-  "updatedAt": "2026-12-29T18:32:49.190Z",
+  "updatedAt": "2026-12-29T18:33:34.188Z",
   "currentAccount": "motta_sec1056_@gmail.com",
   "activeAccounts": [
     "motta_sec1056_@gmail.com"
@@ -54,13 +54,13 @@
       "fullName": "",
       "status": "running",
       "phase": "C1 Checking cert",
-      "progress": 28,
+      "progress": 29,
       "startedAt": "2026-12-29T18:32:04.178Z",
       "endedAt": "",
-      "durationMs": 45000,
-      "quizzesDone": 0,
-      "cacheHits": 0,
-      "aiCalls": 0,
+      "durationMs": 90001,
+      "quizzesDone": 1,
+      "cacheHits": 28,
+      "aiCalls": 2,
       "certs": {},
       "courseDetails": {
         "2": {
@@ -74,7 +74,7 @@
           "passPercent": 80,
           "retryRounds": 0,
           "notesLeft": 121,
-          "quizzesLeft": 14,
+          "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
           "pdf": "",
@@ -84,8 +84,8 @@
       },
       "courseStates": {
         "2": {
-          "badge": "⏳ Q 13/14",
-          "pct": 74
+          "badge": "⏳ N 10/121",
+          "pct": 76
         },
         "3": {
           "badge": "⬜",
@@ -96,7 +96,12 @@
           "pct": 0
         }
       },
-      "files": [],
+      "files": [
+        "certificates/motta_sec1056_Course2.pdf",
+        "certificates/motta_sec1056_Course2.png",
+        "certificates/motta_sec1056_Course3.pdf",
+        "certificates/motta_sec1056_Course3.png"
+      ],
       "error": "",
       "failReason": "",
       "failedCourses": [],
@@ -128,7 +133,10 @@
     "[18:32:37] [C1] Quiz: M3 Session 1 Self-check Quiz",
     "[18:32:37] [C1] Quiz: M3 Session 2 Self-check Quiz",
     "[18:32:37] [C1] Quiz: M3 Session 3 Self-check Quiz",
-    "[18:32:37] [C1] Quiz: Module 3 Knowledge Assessment Quiz"
+    "[18:32:37] [C1] Quiz: Module 3 Knowledge Assessment Quiz",
+    "[18:33:27]   [SCORE] Module 3 Knowledge Assessment Quiz: 30.0/30.0 (100.0%)",
+    "[18:33:27]   [SELF-HEAL] Module 3 Knowledge Assessment Quiz: +30R +0V -0W",
+    "[18:33:31] [C1] Pass 2: 121 notes | 1 quizzes"
   ],
   "results": []
 }
