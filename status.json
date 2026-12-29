@@ -5,7 +5,7 @@
   "runId": "52483775285",
   "runNumber": "81",
   "startedAt": "2026-12-29T08:42:20.498Z",
-  "updatedAt": "2026-12-29T08:47:37.846Z",
+  "updatedAt": "2026-12-29T08:48:22.846Z",
   "currentAccount": "motta_sec237_@gmail.com",
   "activeAccounts": [
     "motta_sec237_@gmail.com"
@@ -62,7 +62,7 @@
       "fullName": "",
       "status": "running",
       "phase": "Course 3 (Course2) • Solving Final Assessment",
-      "progress": 39,
+      "progress": 57,
       "startedAt": "2026-12-29T08:42:22.841Z",
       "endedAt": "",
       "durationMs": 149597,
@@ -104,7 +104,7 @@
           "notesLeft": 133,
           "quizzesLeft": 30,
           "failReason": "",
-          "lastError": "",
+          "lastError": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
           "pdf": "",
           "png": "",
           "updatedAt": "2026-12-29T08:44:52.443Z"
@@ -122,7 +122,7 @@
       "failReason": "",
       "failedCourses": [],
       "stepCount": 4,
-      "warningCount": 23,
+      "warningCount": 27,
       "errorCount": 0,
       "runId": "52483775285",
       "runNumber": "81"
@@ -226,7 +226,11 @@
     "[08:47:09]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
     "[08:47:22] [QUIZ WARN] Module1 Session 1 Self-check Quiz: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
     "[08:47:22] [Course 3] Solving Final: Final Assessment Quiz",
-    "[08:47:33]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s..."
+    "[08:47:33]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[08:47:46]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
+    "[08:47:59] [QUIZ WARN] Final Assessment Quiz: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+    "[08:48:09]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[08:48:21]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s..."
   ],
   "results": []
 }
