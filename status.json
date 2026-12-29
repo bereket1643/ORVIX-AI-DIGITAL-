@@ -5,7 +5,7 @@
   "runId": "52553050400",
   "runNumber": "88",
   "startedAt": "2026-12-29T15:32:26.313Z",
-  "updatedAt": "2026-12-29T15:58:49.780Z",
+  "updatedAt": "2026-12-29T15:59:34.780Z",
   "currentAccount": "motta_sec1056_@gmail.com",
   "activeAccounts": [
     "motta_sec1056_@gmail.com"
@@ -146,11 +146,6 @@
     }
   ],
   "logs": [
-    "[15:45:30]   [SELF-HEAL] M2-Session 1 Self Check1 Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[15:45:31]   [LEARN] M2-Session 2 Self check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[15:45:32]   [LEARN] M2-Session 2 Self check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[15:45:43]   [M2-Session 2 Self check 1 Quiz] Page 11...",
-    "[15:45:44]   [SCORE] M2-Session 2 Self check 1 Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
     "[15:45:44]   [SELF-HEAL] M2-Session 2 Self check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[15:45:46]   [LEARN] M2-Session 3 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[15:45:47]   [LEARN] M2-Session 3 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
@@ -345,7 +340,12 @@
     "[15:58:42]   [SCORE] M4-Session 1 Self check Quiz: 7.0/10.0 (70.0%) | Pass: 80%",
     "[15:58:42]   [SELF-HEAL] M4-Session 1 Self check Quiz: +7 right, +0 verified, -0 wrong cleared",
     "[15:58:46]   [Course 4] Cert LOCKED -> Retry Round 4/4 (Final Assessment: 1)",
-    "[15:58:48]   [LEARN] Final Assessment Quiz: +35 right, +0 verified, -0 wrong cleared"
+    "[15:58:48]   [LEARN] Final Assessment Quiz: +35 right, +0 verified, -0 wrong cleared",
+    "[15:59:04]   [Final Assessment Quiz] Page 11...",
+    "[15:59:14]   [Final Assessment Quiz] Page 21...",
+    "[15:59:23]   [SCORE] Final Assessment Quiz: 70.0/70.0 (100.0%) | Pass: 80%",
+    "[15:59:23]   [SELF-HEAL] Final Assessment Quiz: +35 right, +0 verified, -0 wrong cleared",
+    "[15:59:24]   [Course 4] Completing 94 newly unlocked note(s)..."
   ],
   "results": []
 }
