@@ -1,11 +1,11 @@
 {
-  "state": "running",
+  "state": "completed",
   "version": "v3.1-fast-nofreeze",
   "parallel": 1,
   "runId": "52457189602",
   "runNumber": "77",
   "startedAt": "2026-12-29T05:34:23.867Z",
-  "updatedAt": "2026-12-29T05:38:46.619Z",
+  "updatedAt": "2026-12-29T05:38:49.167Z",
   "currentAccount": "",
   "activeAccounts": [],
   "startup": {
