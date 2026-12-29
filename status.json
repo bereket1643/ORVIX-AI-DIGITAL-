@@ -12,7 +12,7 @@
   "runId": "52586469094",
   "runNumber": "91",
   "startedAt": "2026-12-29T18:32:00.764Z",
-  "updatedAt": "2026-12-29T18:40:19.191Z",
+  "updatedAt": "2026-12-29T18:41:49.193Z",
   "currentAccount": "motta_sec1056_@gmail.com",
   "activeAccounts": [
     "motta_sec1056_@gmail.com"
@@ -53,11 +53,11 @@
       "file": "motta_sec1056__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Retry 1 p15",
+      "phase": "C1 Retry 1 p20",
       "progress": 34,
       "startedAt": "2026-12-29T18:32:04.178Z",
       "endedAt": "",
-      "durationMs": 495007,
+      "durationMs": 585009,
       "quizzesDone": 6,
       "cacheHits": 97,
       "aiCalls": 3,
@@ -84,7 +84,7 @@
       },
       "courseStates": {
         "2": {
-          "badge": "🔁 1/4 p15",
+          "badge": "🔁 1/4 p20",
           "pct": 90
         },
         "3": {
@@ -201,7 +201,17 @@
     "[18:39:53]   [LEARN] M1 Session 2 Self Check Quiz: +15R +0V -0W",
     "[18:39:55]   [LEARN] M1 Session 2 Self Check Quiz: +15R +0V -0W",
     "[18:40:18]   [SCORE] M1 Session 2 Self Check Quiz: 10.0/10.0 (100.0%)",
-    "[18:40:18]   [SELF-HEAL] M1 Session 2 Self Check Quiz: +15R +0V -0W"
+    "[18:40:18]   [SELF-HEAL] M1 Session 2 Self Check Quiz: +15R +0V -0W",
+    "[18:40:22]   [LEARN] M1 Session 3 Self Check Quiz: +14R +0V -0W",
+    "[18:40:24]   [LEARN] M1 Session 3 Self Check Quiz: +14R +0V -0W",
+    "[18:40:46]   [SCORE] M1 Session 3 Self Check Quiz: 10.0/10.0 (100.0%)",
+    "[18:40:46]   [SELF-HEAL] M1 Session 3 Self Check Quiz: +14R +0V -0W",
+    "[18:40:49]   [LEARN] M1 Session 4 Self Check Quiz: +17R +0V -0W",
+    "[18:40:51]   [LEARN] M1 Session 4 Self Check Quiz: +17R +0V -0W",
+    "[18:41:12]   [SCORE] M1 Session 4 Self Check Quiz: 10.0/10.0 (100.0%)",
+    "[18:41:12]   [SELF-HEAL] M1 Session 4 Self Check Quiz: +17R +0V -0W",
+    "[18:41:16]   [LEARN] Module 1 Knowledge Assessment Quiz: +30R +0V -0W",
+    "[18:41:19]   [LEARN] Module 1 Knowledge Assessment Quiz: +30R +0V -0W"
   ],
   "results": []
 }
