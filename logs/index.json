@@ -8,11 +8,11 @@
       "status": "running",
       "phase": "Course 4 (Course3) • Solving 6 quiz(zes)",
       "progress": 67,
-      "startedAt": "2026-12-29T15:32:12.794Z",
+      "startedAt": "2026-12-29T15:32:31.042Z",
       "endedAt": "",
-      "durationMs": 532906,
-      "quizzesDone": 20,
-      "cacheHits": 309,
+      "durationMs": 538719,
+      "quizzesDone": 18,
+      "cacheHits": 349,
       "aiCalls": 1,
       "certs": {
         "2": "LOCKED",
@@ -53,25 +53,7 @@
           "lastError": "",
           "pdf": "certificates/motta_sec1056_Course2.pdf",
           "png": "certificates/motta_sec1056_Course2.png",
-          "updatedAt": "2026-12-29T15:41:05.700Z"
-        },
-        "4": {
-          "courseId": "4",
-          "tag": "Course3",
-          "status": "RUNNING",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
-          "passPercent": 80,
-          "retryRounds": 0,
-          "notesLeft": 94,
-          "quizzesLeft": 6,
-          "failReason": "",
-          "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-29T15:41:05.704Z"
+          "updatedAt": "2026-12-29T15:41:29.761Z"
         }
       },
       "files": [
@@ -83,7 +65,7 @@
       "failedCourses": [
         "2"
       ],
-      "stepCount": 7,
+      "stepCount": 6,
       "warningCount": 0,
       "errorCount": 0,
       "runId": "52553049100",
