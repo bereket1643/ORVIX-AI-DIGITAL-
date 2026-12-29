@@ -5,7 +5,7 @@
   "runId": "52508706937",
   "runNumber": "86",
   "startedAt": "2026-12-29T11:16:03.071Z",
-  "updatedAt": "2026-12-29T11:31:51.936Z",
+  "updatedAt": "2026-12-29T11:32:36.937Z",
   "currentAccount": "motta_sec231_@gmail.com",
   "activeAccounts": [
     "motta_sec231_@gmail.com"
@@ -65,7 +65,7 @@
       "progress": 65,
       "startedAt": "2026-12-29T11:16:06.924Z",
       "endedAt": "",
-      "durationMs": 945007,
+      "durationMs": 990008,
       "quizzesDone": 6,
       "cacheHits": 79,
       "aiCalls": 2,
@@ -107,11 +107,6 @@
     }
   ],
   "logs": [
-    "[11:16:03] Multi-API Turbo Bot v3.4-grouped-img | Students: 1 | Parallel Accounts: x1 | Courses: 2",
-    "[11:16:03] Per-Account Concurrency: 8 notes / 3 quizzes | MaxCertRetries: 4",
-    "[11:16:03] Telegram Auto-Delivery: ON (Grouped Images Only -> Admin 8198876779)",
-    "[11:16:03] AI Config -> Gemini: 2 | Groq: 1 | Cerebras: 0 | OpenRouter: 0 | Ollama: ON (qwen2.5:1.5b)",
-    "[11:16:03] Ollama online at http://127.0.0.1:11434 | Models: qwen2.5:1.5b",
     "[11:16:04] AI Preflight OK via Gemini(gemini-2.5-flash)!",
     "[11:16:04] Loaded 1786 cached answers.",
     "[11:16:06] Starting student: motta_sec231_@gmail.com",
@@ -304,7 +299,14 @@
     "[11:31:35]   [SCORE] M5 Session 2 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
     "[11:31:35]   [SELF-HEAL] M5 Session 2 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[11:31:38]   [LEARN] M5 Session 3 Self Checck Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[11:31:40]   [LEARN] M5 Session 3 Self Checck Quiz: +10 right, +0 verified, -0 wrong cleared"
+    "[11:31:40]   [LEARN] M5 Session 3 Self Checck Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[11:31:55]   [M5 Session 3 Self Checck Quiz] Page 11...",
+    "[11:31:57]   [SCORE] M5 Session 3 Self Checck Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[11:31:57]   [SELF-HEAL] M5 Session 3 Self Checck Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[11:32:00]   [LEARN] Module 5: Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[11:32:03]   [LEARN] Module 5: Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[11:32:17]   [Module 5: Knowledge Assessment Quiz] Page 11...",
+    "[11:32:28]   [Module 5: Knowledge Assessment Quiz] Page 21..."
   ],
   "results": []
 }
