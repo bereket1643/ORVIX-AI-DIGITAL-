@@ -5,7 +5,7 @@
   "runId": "52553049100",
   "runNumber": "87",
   "startedAt": "2026-12-29T15:32:09.937Z",
-  "updatedAt": "2026-12-29T15:59:57.816Z",
+  "updatedAt": "2026-12-29T16:00:42.816Z",
   "currentAccount": "motta_sec1056_@gmail.com",
   "activeAccounts": [
     "motta_sec1056_@gmail.com"
@@ -119,7 +119,7 @@
           "finalMax": 70,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 3,
+          "retryRounds": 4,
           "notesLeft": 0,
           "quizzesLeft": 2,
           "failReason": "",
@@ -146,13 +146,6 @@
     }
   ],
   "logs": [
-    "[15:45:15]   [M2-Session 2 Self check 1 Quiz] Page 11...",
-    "[15:45:17]   [SCORE] M2-Session 2 Self check 1 Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
-    "[15:45:17]   [SELF-HEAL] M2-Session 2 Self check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[15:45:18]   [LEARN] M2-Session 3 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[15:45:28]   [M2-Session 3 Self Check 1 Quiz] Page 11...",
-    "[15:45:30]   [SCORE] M2-Session 3 Self Check 1 Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
-    "[15:45:30]   [SELF-HEAL] M2-Session 3 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[15:45:32]   [LEARN] Module 2 Knowledge Assesment Quiz: +30 right, +0 verified, -0 wrong cleared",
     "[15:45:46]   [Module 2 Knowledge Assesment Quiz] Page 11...",
     "[15:45:55]   [Module 2 Knowledge Assesment Quiz] Page 21...",
@@ -345,7 +338,14 @@
     "[15:59:44]   [Course 4] Final Assessment passed — checking other module assessments...",
     "[15:59:51]   [Course 4] Low score on M4-Session 1 Self check Quiz (60.0%) — retrying...",
     "[15:59:52]   [LEARN] M4-Session 1 Self check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[15:59:53]   [LEARN] M4-Session 1 Self check Quiz: +6 right, +0 verified, -0 wrong cleared"
+    "[15:59:53]   [LEARN] M4-Session 1 Self check Quiz: +6 right, +0 verified, -0 wrong cleared",
+    "[16:00:16]   [M4-Session 1 Self check Quiz] Page 11...",
+    "[16:00:18]   [SCORE] M4-Session 1 Self check Quiz: 9.0/10.0 (90.0%) | Pass: 80%",
+    "[16:00:18]   [SELF-HEAL] M4-Session 1 Self check Quiz: +9 right, +0 verified, -0 wrong cleared",
+    "[16:00:23]   [Course 4] Cert LOCKED -> Retry Round 4/4 (Final Assessment: 1)",
+    "[16:00:25]   [LEARN] Final Assessment Quiz: +35 right, +0 verified, -0 wrong cleared",
+    "[16:00:26]   [LEARN] Final Assessment Quiz: +35 right, +0 verified, -0 wrong cleared",
+    "[16:00:38]   [Final Assessment Quiz] Page 11..."
   ],
   "results": []
 }
