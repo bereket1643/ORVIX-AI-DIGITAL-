@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-29T19:26:51.510Z",
+  "updatedAt": "2026-12-29T19:27:17.474Z",
   "accounts": [
     {
       "user": "motta_sec1056_@gmail.com",
       "file": "motta_sec1056__gmail_com.json",
       "fullName": "",
-      "status": "running",
-      "phase": "C1 Retry 4 p20",
-      "progress": 96,
+      "status": "success",
+      "phase": "Done",
+      "progress": 100,
       "startedAt": "2026-12-29T18:53:51.488Z",
-      "endedAt": "",
-      "durationMs": 1980023,
-      "quizzesDone": 7,
-      "cacheHits": 107,
-      "aiCalls": 2,
+      "endedAt": "2026-12-29T19:27:17.473Z",
+      "durationMs": 2005985,
+      "quizzesDone": 92,
+      "cacheHits": 1404,
+      "aiCalls": 5,
       "certs": {
-        "2": "LOCKED",
+        "2": "OPEN",
         "3": "OPEN",
         "4": "OPEN"
       },
@@ -23,20 +23,20 @@
         "2": {
           "courseId": "2",
           "tag": "Course1",
-          "status": "RUNNING",
-          "finalQuizName": "Module 4 Knowledge Assessment Quiz",
-          "finalScore": 30,
-          "finalMax": 30,
-          "finalPercent": 100,
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 56,
+          "finalMax": 70,
+          "finalPercent": 80,
           "passPercent": 80,
           "retryRounds": 4,
           "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-29T18:53:55.988Z"
+          "pdf": "certificates/motta_sec1056_Course1.pdf",
+          "png": "certificates/motta_sec1056_Course1.png",
+          "updatedAt": "2026-12-29T19:27:17.468Z"
         },
         "3": {
           "courseId": "3",
@@ -77,27 +77,27 @@
       },
       "courseStates": {
         "2": {
-          "badge": "🔁 4/4 p20",
-          "pct": 96
+          "badge": "✅",
+          "pct": 100
         }
       },
       "files": [
         "certificates/motta_sec1056_Course2.pdf",
         "certificates/motta_sec1056_Course2.png",
         "certificates/motta_sec1056_Course3.pdf",
-        "certificates/motta_sec1056_Course3.png"
+        "certificates/motta_sec1056_Course3.png",
+        "certificates/motta_sec1056_Course1.pdf",
+        "certificates/motta_sec1056_Course1.png"
       ],
       "error": "",
       "failReason": "",
-      "failedCourses": [
-        "2"
-      ],
-      "stepCount": 3,
+      "failedCourses": [],
+      "stepCount": 4,
       "warningCount": 9,
       "errorCount": 0,
       "runId": "52590363213",
       "runNumber": "93",
-      "updatedAt": "2026-12-29T19:26:51.510Z",
+      "updatedAt": "2026-12-29T19:27:17.474Z",
       "runsCount": 4
     },
     {
