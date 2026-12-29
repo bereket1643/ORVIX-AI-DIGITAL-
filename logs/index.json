@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T08:44:37.840Z",
+  "updatedAt": "2026-12-29T08:45:27.031Z",
   "accounts": [
     {
       "user": "motta_sec237_@gmail.com",
@@ -7,10 +7,10 @@
       "fullName": "",
       "status": "running",
       "phase": "Course 2 (Course1) • Reading 121 note(s)",
-      "progress": 30,
-      "startedAt": "2026-12-29T08:42:22.841Z",
+      "progress": 65,
+      "startedAt": "2026-12-29T08:44:42.031Z",
       "endedAt": "",
-      "durationMs": 135000,
+      "durationMs": 45001,
       "quizzesDone": 0,
       "cacheHits": 0,
       "aiCalls": 0,
@@ -36,7 +36,7 @@
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-29T08:42:27.030Z"
+          "updatedAt": "2026-12-29T08:44:49.352Z"
         },
         "3": {
           "courseId": "3",
@@ -87,12 +87,12 @@
         "2"
       ],
       "stepCount": 2,
-      "warningCount": 6,
+      "warningCount": 0,
       "errorCount": 0,
-      "runId": "52483775285",
-      "runNumber": "81",
-      "updatedAt": "2026-12-29T08:44:37.840Z",
-      "runsCount": 2
+      "runId": "52484030577",
+      "runNumber": "82",
+      "updatedAt": "2026-12-29T08:45:27.031Z",
+      "runsCount": 3
     },
     {
       "user": "motta_sec285_@gmail.com",
