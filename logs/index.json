@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-29T04:15:51.113Z",
+  "updatedAt": "2026-12-29T04:15:55.904Z",
   "accounts": [
     {
       "user": "motta_sec727_@gmail.com",
       "file": "motta_sec727__gmail_com.json",
       "fullName": "",
-      "status": "running",
-      "phase": "Course 4 (Course3) — Certificate (PDF + PNG)",
-      "progress": 94,
+      "status": "warning",
+      "phase": "Send to Telegram",
+      "progress": 100,
       "startedAt": "2026-12-29T03:54:56.374Z",
-      "endedAt": "",
-      "durationMs": 1254735,
+      "endedAt": "2026-12-29T04:15:55.903Z",
+      "durationMs": 1259529,
       "quizzesDone": 61,
       "cacheHits": 891,
       "aiCalls": 8,
@@ -86,12 +86,12 @@
       "failedCourses": [
         "2"
       ],
-      "stepCount": 5,
-      "warningCount": 2,
+      "stepCount": 7,
+      "warningCount": 3,
       "errorCount": 0,
       "runId": "52444461716",
       "runNumber": "74",
-      "updatedAt": "2026-12-29T04:15:51.113Z",
+      "updatedAt": "2026-12-29T04:15:55.904Z",
       "runsCount": 2
     },
     {
