@@ -10,7 +10,7 @@
   "runId": "52597475733",
   "runNumber": "96",
   "startedAt": "2026-12-29T19:33:36.407Z",
-  "updatedAt": "2026-12-29T19:37:25.437Z",
+  "updatedAt": "2026-12-29T19:38:10.439Z",
   "currentAccount": "motta_sec231_@gmail.com",
   "activeAccounts": [
     "motta_sec231_@gmail.com"
@@ -55,7 +55,7 @@
       "progress": 79,
       "startedAt": "2026-12-29T19:33:40.430Z",
       "endedAt": "",
-      "durationMs": 225002,
+      "durationMs": 270003,
       "quizzesDone": 2,
       "cacheHits": 40,
       "aiCalls": 0,
