@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       students:
-        description: "Students (e.g. 800 or email:pass, one per line)"
+        description: "Students (e.g. 800, 800:pass, or email:pass, one per line)"
         required: true
         type: string
       courses:
@@ -41,6 +41,16 @@ on:
         description: "OpenRouter API Keys (comma separated)"
         required: false
         default: ""
+        type: string
+      tg_msg_id:
+        description: "Optional Telegram live progress message ID"
+        required: false
+        default: ""
+        type: string
+      send_pdf:
+        description: "Also auto-send PDF files to Telegram (default false = PNG images only)"
+        required: false
+        default: "false"
         type: string
 
 permissions:
@@ -108,6 +118,8 @@ jobs:
           OPENROUTER_KEYS: ${{ github.event.inputs.openrouter_keys }},${{ secrets.OPENROUTER_KEYS }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TG_MSG_ID: ${{ github.event.inputs.tg_msg_id }}
+          TG_SEND_PDF: ${{ github.event.inputs.send_pdf || 'false' }}
         run: |
           OLLAMA_PID=""
           cleanup() {
