@@ -5,7 +5,7 @@
   "runId": "52561471847",
   "runNumber": "89",
   "startedAt": "2026-12-29T16:16:51.104Z",
-  "updatedAt": "2026-12-29T16:28:11.058Z",
+  "updatedAt": "2026-12-29T16:28:56.057Z",
   "currentAccount": "motta_sec1056_@gmail.com",
   "activeAccounts": [
     "motta_sec1056_@gmail.com"
@@ -65,7 +65,7 @@
       "progress": 30,
       "startedAt": "2026-12-29T16:16:56.044Z",
       "endedAt": "",
-      "durationMs": 675009,
+      "durationMs": 720008,
       "quizzesDone": 7,
       "cacheHits": 108,
       "aiCalls": 2,
@@ -80,7 +80,7 @@
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 2,
+          "retryRounds": 3,
           "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
@@ -98,7 +98,7 @@
       "failReason": "Course 4: Final score 70/70 (100%) — needs 80% • 94 note(s) incomplete • 25 quiz(zes) incomplete",
       "failedCourses": [],
       "stepCount": 3,
-      "warningCount": 0,
+      "warningCount": 1,
       "errorCount": 0,
       "runId": "52561471847",
       "runNumber": "89"
@@ -264,7 +264,17 @@
     "[16:27:54]   [Module Two Knowledge Assesment Quiz] Page 11...",
     "[16:28:04]   [Module Two Knowledge Assesment Quiz] Page 21...",
     "[16:28:06]   [SCORE] Module Two Knowledge Assesment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
-    "[16:28:06]   [SELF-HEAL] Module Two Knowledge Assesment Quiz: +30 right, +0 verified, -0 wrong cleared"
+    "[16:28:06]   [SELF-HEAL] Module Two Knowledge Assesment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[16:28:12]   [Course 2] Completing 121 newly unlocked note(s)...",
+    "[16:28:35]   [Course 2] Cert LOCKED -> Retry Round 3/4 (Assessments: 13)",
+    "[16:28:37]   [LEARN] M2 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[16:28:38]   [LEARN] M2 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[16:28:38]   [QUIZ BLOCKED] M2 Session 1 Self-check Quiz: No more attempts allowed.",
+    "[16:28:39]   [LEARN] M2 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[16:28:40]   [LEARN] M2 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[16:28:53]   [M2 Session 2 Self-check Quiz] Page 11...",
+    "[16:28:54]   [SCORE] M2 Session 2 Self-check Quiz: 9.0/10.0 (90.0%) | Pass: 80%",
+    "[16:28:54]   [SELF-HEAL] M2 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared"
   ],
   "results": []
 }
