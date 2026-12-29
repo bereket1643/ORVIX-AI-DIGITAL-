@@ -10,7 +10,7 @@
   "runId": "52590363213",
   "runNumber": "93",
   "startedAt": "2026-12-29T18:53:45.108Z",
-  "updatedAt": "2026-12-29T19:02:51.496Z",
+  "updatedAt": "2026-12-29T19:03:36.497Z",
   "currentAccount": "motta_sec1056_@gmail.com",
   "activeAccounts": [
     "motta_sec1056_@gmail.com"
@@ -51,11 +51,11 @@
       "file": "motta_sec1056__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Retry 1 p15",
+      "phase": "C1 Retry 1 p5",
       "progress": 91,
       "startedAt": "2026-12-29T18:53:51.488Z",
       "endedAt": "",
-      "durationMs": 540004,
+      "durationMs": 585004,
       "quizzesDone": 7,
       "cacheHits": 107,
       "aiCalls": 2,
@@ -65,7 +65,7 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "Module 4 Knowledge Assessment Quiz",
+          "finalQuizName": "Module 3 Knowledge Assessment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
@@ -82,7 +82,7 @@
       },
       "courseStates": {
         "2": {
-          "badge": "🔁 1/4 p15",
+          "badge": "🔁 1/4 p5",
           "pct": 90
         }
       },
@@ -229,7 +229,13 @@
     "[19:02:31]   [SCORE] M3 Session 3 Self-check Quiz: 6.4/10.0 (64.3%)",
     "[19:02:31]   [SELF-HEAL] M3 Session 3 Self-check Quiz: +10R +0V -0W",
     "[19:02:33]   [LEARN] Module 3 Knowledge Assessment Quiz: +30R +0V -0W",
-    "[19:02:35]   [LEARN] Module 3 Knowledge Assessment Quiz: +30R +0V -0W"
+    "[19:02:35]   [LEARN] Module 3 Knowledge Assessment Quiz: +30R +0V -0W",
+    "[19:03:10]   [SCORE] Module 3 Knowledge Assessment Quiz: 30.0/30.0 (100.0%)",
+    "[19:03:10]   [SELF-HEAL] Module 3 Knowledge Assessment Quiz: +30R +0V -0W",
+    "[19:03:11]   [LEARN] M6 Session 1 Self Check Quiz: +11R +0V -0W",
+    "[19:03:25]   [SCORE] M6 Session 1 Self Check Quiz: 10.0/10.0 (100.0%)",
+    "[19:03:25]   [SELF-HEAL] M6 Session 1 Self Check Quiz: +11R +0V -0W",
+    "[19:03:26]   [LEARN] M6 Session 2 Self Check Quiz: +10R +0V -0W"
   ],
   "results": []
 }
