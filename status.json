@@ -5,7 +5,7 @@
   "runId": "52447652720",
   "runNumber": "75",
   "startedAt": "2026-12-29T04:19:25.004Z",
-  "updatedAt": "2026-12-29T04:27:43.613Z",
+  "updatedAt": "2026-12-29T04:28:28.613Z",
   "currentAccount": "motta_sec727_@gmail.com",
   "activeAccounts": [
     "motta_sec727_@gmail.com"
@@ -65,7 +65,7 @@
       "progress": 65,
       "startedAt": "2026-12-29T04:19:28.587Z",
       "endedAt": "",
-      "durationMs": 495022,
+      "durationMs": 540022,
       "quizzesDone": 6,
       "cacheHits": 79,
       "aiCalls": 1,
@@ -80,7 +80,7 @@
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 1,
+          "retryRounds": 2,
           "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
@@ -264,7 +264,16 @@
     "[04:27:30]   [LEARN] M5 Session 2 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[04:27:40]   [M5 Session 2 Self Check Quiz] Page 11...",
     "[04:27:42]   [SCORE] M5 Session 2 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
-    "[04:27:42]   [SELF-HEAL] M5 Session 2 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared"
+    "[04:27:42]   [SELF-HEAL] M5 Session 2 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[04:27:46]   [Course 2] Completing 121 newly unlocked note(s)...",
+    "[04:28:02]   [Course 2] Cert LOCKED -> Retry Round 2/4 (Assessments: 22)",
+    "[04:28:04]   [LEARN] M1 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared",
+    "[04:28:05]   [LEARN] M1 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared",
+    "[04:28:15]   [M1 Session 1 Self Check Quiz] Page 11...",
+    "[04:28:17]   [SCORE] M1 Session 1 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[04:28:17]   [SELF-HEAL] M1 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared",
+    "[04:28:19]   [LEARN] M1 Session 2 Self Check Quiz: +15 right, +0 verified, -0 wrong cleared",
+    "[04:28:19]   [LEARN] M1 Session 2 Self Check Quiz: +15 right, +0 verified, -0 wrong cleared"
   ],
   "results": []
 }
