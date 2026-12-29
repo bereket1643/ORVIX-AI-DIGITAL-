@@ -1,21 +1,22 @@
 {
-  "updatedAt": "2026-12-29T09:57:52.105Z",
+  "updatedAt": "2026-12-29T09:58:37.105Z",
   "accounts": [
     {
       "user": "motta_sec231_@gmail.com",
       "file": "motta_sec231__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 3 (Course2) — Retry Final Assessment",
-      "progress": 57,
+      "phase": "Course 4 (Course3) • Reading 94 note(s)",
+      "progress": 67,
       "startedAt": "2026-12-29T09:37:37.086Z",
       "endedAt": "",
-      "durationMs": 968084,
-      "quizzesDone": 60,
-      "cacheHits": 924,
+      "durationMs": 1255085,
+      "quizzesDone": 61,
+      "cacheHits": 959,
       "aiCalls": 6,
       "certs": {
-        "2": "LOCKED"
+        "2": "LOCKED",
+        "3": "OPEN"
       },
       "courseDetails": {
         "2": {
@@ -39,7 +40,7 @@
         "3": {
           "courseId": "3",
           "tag": "Course2",
-          "status": "RUNNING",
+          "status": "OPEN",
           "finalQuizName": "Final Assessment Quiz",
           "finalScore": 70,
           "finalMax": 70,
@@ -50,23 +51,44 @@
           "quizzesLeft": 2,
           "failReason": "",
           "lastError": "",
+          "pdf": "certificates/motta_sec231_Course2.pdf",
+          "png": "certificates/motta_sec231_Course2.png",
+          "updatedAt": "2026-12-29T09:58:32.171Z"
+        },
+        "4": {
+          "courseId": "4",
+          "tag": "Course3",
+          "status": "RUNNING",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 94,
+          "quizzesLeft": 6,
+          "failReason": "",
+          "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-29T09:53:45.173Z"
+          "updatedAt": "2026-12-29T09:58:32.175Z"
         }
       },
-      "files": [],
+      "files": [
+        "certificates/motta_sec231_Course2.pdf",
+        "certificates/motta_sec231_Course2.png"
+      ],
       "error": "",
       "failReason": "Course 2: Final score 30/30 (100%) — needs 80% • no more attempts allowed • 121 note(s) incomplete • 10 quiz(zes) incomplete",
       "failedCourses": [
         "2"
       ],
-      "stepCount": 5,
+      "stepCount": 7,
       "warningCount": 2,
       "errorCount": 0,
       "runId": "52492486881",
       "runNumber": "84",
-      "updatedAt": "2026-12-29T09:57:52.105Z",
+      "updatedAt": "2026-12-29T09:58:37.105Z",
       "runsCount": 1
     },
     {
