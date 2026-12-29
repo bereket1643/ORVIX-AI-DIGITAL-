@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T15:50:12.803Z",
+  "updatedAt": "2026-12-29T15:50:57.804Z",
   "accounts": [
     {
       "user": "motta_sec1056_@gmail.com",
@@ -8,11 +8,11 @@
       "status": "running",
       "phase": "Course 4 (Course3) — Retry Final Assessment",
       "progress": 85,
-      "startedAt": "2026-12-29T15:32:31.042Z",
+      "startedAt": "2026-12-29T15:32:12.794Z",
       "endedAt": "",
-      "durationMs": 538719,
-      "quizzesDone": 30,
-      "cacheHits": 518,
+      "durationMs": 532906,
+      "quizzesDone": 31,
+      "cacheHits": 538,
       "aiCalls": 4,
       "certs": {
         "2": "LOCKED",
@@ -23,7 +23,7 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "LOCKED",
-          "finalQuizName": "M1 Session 3 Self Check Quiz",
+          "finalQuizName": "M1 Session 4 Self Check Quiz",
           "finalScore": 10,
           "finalMax": 10,
           "finalPercent": 100,
@@ -35,7 +35,7 @@
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-29T15:37:18.661Z"
+          "updatedAt": "2026-12-29T15:37:42.272Z"
         },
         "3": {
           "courseId": "3",
@@ -88,7 +88,7 @@
       "errorCount": 0,
       "runId": "52553049100",
       "runNumber": "87",
-      "updatedAt": "2026-12-29T15:50:12.803Z",
+      "updatedAt": "2026-12-29T15:50:57.804Z",
       "runsCount": 1
     },
     {
