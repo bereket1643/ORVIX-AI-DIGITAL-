@@ -5,7 +5,7 @@
   "runId": "52508706937",
   "runNumber": "86",
   "startedAt": "2026-12-29T11:16:03.071Z",
-  "updatedAt": "2026-12-29T11:46:06.943Z",
+  "updatedAt": "2026-12-29T11:46:51.944Z",
   "currentAccount": "motta_sec231_@gmail.com",
   "activeAccounts": [
     "motta_sec231_@gmail.com"
@@ -65,7 +65,7 @@
       "progress": 65,
       "startedAt": "2026-12-29T11:16:06.924Z",
       "endedAt": "",
-      "durationMs": 1800015,
+      "durationMs": 1845015,
       "quizzesDone": 6,
       "cacheHits": 79,
       "aiCalls": 2,
@@ -107,8 +107,6 @@
     }
   ],
   "logs": [
-    "[11:27:27]   [SCORE] Module 3 Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
-    "[11:27:27]   [SELF-HEAL] Module 3 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
     "[11:27:30]   [LEARN] M5 Session 1 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[11:27:43]   [M5 Session 1 Self Check Quiz] Page 11...",
     "[11:27:45]   [SCORE] M5 Session 1 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
@@ -306,7 +304,9 @@
     "[11:45:47]   [LEARN] M6 Session 3 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[11:46:02]   [M6 Session 3 Self Check Quiz] Page 11...",
     "[11:46:06]   [SCORE] M6 Session 3 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
-    "[11:46:06]   [SELF-HEAL] M6 Session 3 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared"
+    "[11:46:06]   [SELF-HEAL] M6 Session 3 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[11:46:37]   [Module 6 Knowledge Assessment Quiz] Page 11...",
+    "[11:46:49]   [Module 6 Knowledge Assessment Quiz] Page 21..."
   ],
   "results": []
 }
