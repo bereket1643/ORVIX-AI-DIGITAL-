@@ -5,7 +5,7 @@
   "runId": "52502260818",
   "runNumber": "85",
   "startedAt": "2026-12-29T10:36:57.801Z",
-  "updatedAt": "2026-12-29T10:38:30.870Z",
+  "updatedAt": "2026-12-29T10:39:15.870Z",
   "currentAccount": "motta_sec231_@gmail.com",
   "activeAccounts": [
     "motta_sec231_@gmail.com"
@@ -65,10 +65,10 @@
       "progress": 39,
       "startedAt": "2026-12-29T10:37:00.864Z",
       "endedAt": "",
-      "durationMs": 89999,
-      "quizzesDone": 2,
-      "cacheHits": 40,
-      "aiCalls": 0,
+      "durationMs": 135001,
+      "quizzesDone": 4,
+      "cacheHits": 58,
+      "aiCalls": 1,
       "certs": {},
       "courseDetails": {
         "2": {
@@ -81,7 +81,7 @@
           "finalPercent": null,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 121,
+          "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
@@ -134,7 +134,19 @@
     "[10:38:14] [Course 2] Solving: M3 Session 1 Self-check Quiz",
     "[10:38:26]   [M3 Session 1 Self-check Quiz] Page 11...",
     "[10:38:27]   [SCORE] M3 Session 1 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
-    "[10:38:27]   [SELF-HEAL] M3 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared"
+    "[10:38:27]   [SELF-HEAL] M3 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[10:38:32] [Course 2] Pass 3: 0 notes | 1 quizzes | Cert: LOCKED",
+    "[10:38:32] [Course 2] Solving: M3 Session 2 Self-check Quiz",
+    "[10:38:43]   [M3 Session 2 Self-check Quiz] Page 11...",
+    "[10:38:45]   [SCORE] M3 Session 2 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[10:38:45]   [SELF-HEAL] M3 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[10:38:47] [Course 2] Pass 4: 0 notes | 1 quizzes | Cert: LOCKED",
+    "[10:38:47] [Course 2] Solving: M3 Session 3 Self-check Quiz",
+    "[10:38:53]   [SCORE] M3 Session 3 Self-check Quiz: 6.4/10.0 (64.3%) | Pass: 80%",
+    "[10:38:53]   [SELF-HEAL] M3 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[10:38:55] [Course 2] Pass 5: 0 notes | 1 quizzes | Cert: LOCKED",
+    "[10:38:55] [Course 2] Solving: Module 3 Knowledge Assessment Quiz",
+    "[10:39:07]   [Module 3 Knowledge Assessment Quiz] Page 11..."
   ],
   "results": []
 }
