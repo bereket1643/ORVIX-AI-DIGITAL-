@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-29T15:39:42.798Z",
+  "updatedAt": "2026-12-29T15:40:27.798Z",
   "accounts": [
     {
       "user": "motta_sec1056_@gmail.com",
       "file": "motta_sec1056__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 3 (Course2) • Solving Final Assessment",
+      "phase": "Course 3 (Course2) • Solving 2 quiz(zes)",
       "progress": 57,
-      "startedAt": "2026-12-29T15:32:31.042Z",
+      "startedAt": "2026-12-29T15:32:12.794Z",
       "endedAt": "",
       "durationMs": 329478,
-      "quizzesDone": 11,
-      "cacheHits": 192,
-      "aiCalls": 0,
+      "quizzesDone": 16,
+      "cacheHits": 268,
+      "aiCalls": 1,
       "certs": {
         "2": "LOCKED"
       },
@@ -22,7 +22,7 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "LOCKED",
-          "finalQuizName": "M1 Session 3 Self Check Quiz",
+          "finalQuizName": "M1 Session 4 Self Check Quiz",
           "finalScore": 10,
           "finalMax": 10,
           "finalPercent": 100,
@@ -34,25 +34,25 @@
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-29T15:37:18.661Z"
+          "updatedAt": "2026-12-29T15:37:42.272Z"
         },
         "3": {
           "courseId": "3",
           "tag": "Course2",
           "status": "RUNNING",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 70,
+          "finalMax": 70,
+          "finalPercent": 100,
           "passPercent": 80,
           "retryRounds": 0,
           "notesLeft": 0,
-          "quizzesLeft": 3,
+          "quizzesLeft": 2,
           "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-29T15:37:18.664Z"
+          "updatedAt": "2026-12-29T15:37:42.275Z"
         }
       },
       "files": [],
@@ -66,7 +66,7 @@
       "errorCount": 0,
       "runId": "52553049100",
       "runNumber": "87",
-      "updatedAt": "2026-12-29T15:39:42.798Z",
+      "updatedAt": "2026-12-29T15:40:27.798Z",
       "runsCount": 1
     },
     {
