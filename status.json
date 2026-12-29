@@ -12,7 +12,7 @@
   "runId": "52601841492",
   "runNumber": "98",
   "startedAt": "2026-12-29T19:59:32.375Z",
-  "updatedAt": "2026-12-29T20:40:06.782Z",
+  "updatedAt": "2026-12-29T20:41:36.781Z",
   "currentAccount": "motta_sec1121_@gmail.com",
   "activeAccounts": [
     "motta_sec1121_@gmail.com"
@@ -53,11 +53,11 @@
       "file": "motta_sec1121__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C3 Retry 3 p35",
-      "progress": 98,
+      "phase": "C3 Retry 4 p35",
+      "progress": 99,
       "startedAt": "2026-12-29T19:59:36.734Z",
       "endedAt": "",
-      "durationMs": 2430042,
+      "durationMs": 2520042,
       "quizzesDone": 83,
       "cacheHits": 1276,
       "aiCalls": 9,
@@ -111,7 +111,7 @@
           "finalMax": 70,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 3,
+          "retryRounds": 4,
           "notesLeft": 0,
           "quizzesLeft": 2,
           "failReason": "",
@@ -131,8 +131,8 @@
           "pct": 100
         },
         "4": {
-          "badge": "🔁 3/4 p35",
-          "pct": 94
+          "badge": "🔁 4/4 p35",
+          "pct": 96
         }
       },
       "files": [
@@ -152,14 +152,6 @@
     }
   ],
   "logs": [
-    "[20:22:30]   [SELF-HEAL] M4-Session 3 Self check 1 Quiz: +8R +0V -0W",
-    "[20:22:31] [C3] Pass 5: 0 notes | 2 quizzes",
-    "[20:22:31] [C3] Quiz: M3-Session 5 Self Check 1 Quiz",
-    "[20:22:31] [C3] Quiz: M5-Session 1 Self Check 1 Quiz",
-    "[20:22:43]   [SCORE] M5-Session 1 Self Check 1 Quiz: 8.0/10.0 (80.0%)",
-    "[20:22:43]   [SELF-HEAL] M5-Session 1 Self Check 1 Quiz: +10R +0V -0W",
-    "[20:22:44]   [SCORE] M3-Session 5 Self Check 1 Quiz: 10.0/10.0 (100.0%)",
-    "[20:22:44]   [SELF-HEAL] M3-Session 5 Self Check 1 Quiz: +10R +0V -0W",
     "[20:22:45] [C3] Pass 6: 0 notes | 2 quizzes",
     "[20:22:45] [C3] Quiz: M3-Session 6 Self Check 1 Quiz",
     "[20:22:45] [C3] Quiz: M5-Session 2 Self Check 1 Quiz",
@@ -331,7 +323,15 @@
     "[20:39:04]   [SCORE] Final Assessment Quiz: 70.0/70.0 (100.0%)",
     "[20:39:04]   [SELF-HEAL] Final Assessment Quiz: +35R +0V -0W",
     "[20:39:27]   [LEARN] M4-Session 1 Self check Quiz: +9R +0V -0W",
-    "[20:39:28]   [LEARN] M4-Session 1 Self check Quiz: +7R +0V -0W"
+    "[20:39:28]   [LEARN] M4-Session 1 Self check Quiz: +7R +0V -0W",
+    "[20:40:25]   [SCORE] M4-Session 1 Self check Quiz: 6.0/10.0 (60.0%)",
+    "[20:40:25]   [SELF-HEAL] M4-Session 1 Self check Quiz: +6R +0V -0W",
+    "[20:40:28]   [C3] LOCKED -> Retry 4/4",
+    "[20:40:30]   [LEARN] Final Assessment Quiz: +35R +0V -0W",
+    "[20:41:07]   [SCORE] Final Assessment Quiz: 68.0/70.0 (97.1%)",
+    "[20:41:07]   [SELF-HEAL] Final Assessment Quiz: +35R +0V -0W",
+    "[20:41:31]   [LEARN] M4-Session 1 Self check Quiz: +9R +0V -0W",
+    "[20:41:31]   [LEARN] M4-Session 1 Self check Quiz: +7R +0V -0W"
   ],
   "results": []
 }
