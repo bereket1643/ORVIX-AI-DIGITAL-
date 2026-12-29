@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-29T15:41:12.798Z",
+  "updatedAt": "2026-12-29T15:41:57.799Z",
   "accounts": [
     {
       "user": "motta_sec1056_@gmail.com",
       "file": "motta_sec1056__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 4 (Course3) • Reading 94 note(s)",
+      "phase": "Course 4 (Course3) • Solving 6 quiz(zes)",
       "progress": 67,
       "startedAt": "2026-12-29T15:32:12.794Z",
       "endedAt": "",
@@ -88,7 +88,7 @@
       "errorCount": 0,
       "runId": "52553049100",
       "runNumber": "87",
-      "updatedAt": "2026-12-29T15:41:12.798Z",
+      "updatedAt": "2026-12-29T15:41:57.799Z",
       "runsCount": 1
     },
     {
