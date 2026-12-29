@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-29T10:20:11.799Z",
+  "updatedAt": "2026-12-29T10:37:45.865Z",
   "accounts": [
     {
       "user": "motta_sec231_@gmail.com",
       "file": "motta_sec231__gmail_com.json",
       "fullName": "",
-      "status": "warning",
-      "phase": "Summary",
-      "progress": 100,
-      "startedAt": "2026-12-29T09:37:37.086Z",
-      "endedAt": "2026-12-29T10:20:11.798Z",
-      "durationMs": 2554712,
-      "quizzesDone": 131,
-      "cacheHits": 2000,
-      "aiCalls": 15,
+      "status": "running",
+      "phase": "Course 2 (Course1) • Solving 10 quiz(zes)",
+      "progress": 12,
+      "startedAt": "2026-12-29T10:37:00.864Z",
+      "endedAt": "",
+      "durationMs": 45002,
+      "quizzesDone": 0,
+      "cacheHits": 0,
+      "aiCalls": 0,
       "certs": {
         "2": "LOCKED",
         "3": "OPEN",
@@ -23,20 +23,20 @@
         "2": {
           "courseId": "2",
           "tag": "Course1",
-          "status": "LOCKED",
-          "finalQuizName": "Module 1 Knowledge Assessment Quiz",
-          "finalScore": 30,
-          "finalMax": 30,
-          "finalPercent": 100,
+          "status": "RUNNING",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
           "passPercent": 80,
-          "retryRounds": 4,
+          "retryRounds": 0,
           "notesLeft": 121,
           "quizzesLeft": 10,
-          "failReason": "Final score 30/30 (100%) — needs 80% • no more attempts allowed • 121 note(s) incomplete • 10 quiz(zes) incomplete",
+          "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-29T09:53:45.170Z"
+          "updatedAt": "2026-12-29T10:37:04.853Z"
         },
         "3": {
           "courseId": "3",
@@ -80,18 +80,18 @@
         "certificates/motta_sec231_Course2.png"
       ],
       "error": "",
-      "failReason": "Course 2: Final score 30/30 (100%) — needs 80% • no more attempts allowed • 121 note(s) incomplete • 10 quiz(zes) incomplete | Course 4: Final score 70/70 (100%) — needs 80% • 94 note(s) incomplete • 26 quiz(zes) incomplete",
+      "failReason": "Course 4: Final score 70/70 (100%) — needs 80% • 94 note(s) incomplete • 26 quiz(zes) incomplete",
       "failedCourses": [
         "2",
         "4"
       ],
-      "stepCount": 9,
-      "warningCount": 8,
+      "stepCount": 2,
+      "warningCount": 1,
       "errorCount": 0,
-      "runId": "52492486881",
-      "runNumber": "84",
-      "updatedAt": "2026-12-29T10:20:11.799Z",
-      "runsCount": 1
+      "runId": "52502260818",
+      "runNumber": "85",
+      "updatedAt": "2026-12-29T10:37:45.865Z",
+      "runsCount": 2
     },
     {
       "user": "motta_sec237_@gmail.com",
