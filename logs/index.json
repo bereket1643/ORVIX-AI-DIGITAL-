@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-29T15:41:29.764Z",
+  "updatedAt": "2026-12-29T15:42:19.766Z",
   "accounts": [
     {
       "user": "motta_sec1056_@gmail.com",
       "file": "motta_sec1056__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 3 (Course2) — Certificate (PDF + PNG)",
+      "phase": "Course 4 (Course3) • Solving 6 quiz(zes)",
       "progress": 67,
       "startedAt": "2026-12-29T15:32:31.042Z",
       "endedAt": "",
@@ -23,7 +23,7 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "LOCKED",
-          "finalQuizName": "M1 Session 4 Self Check Quiz",
+          "finalQuizName": "M1 Session 3 Self Check Quiz",
           "finalScore": 10,
           "finalMax": 10,
           "finalPercent": 100,
@@ -35,7 +35,7 @@
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-29T15:37:42.272Z"
+          "updatedAt": "2026-12-29T15:37:18.661Z"
         },
         "3": {
           "courseId": "3",
@@ -54,6 +54,24 @@
           "pdf": "certificates/motta_sec1056_Course2.pdf",
           "png": "certificates/motta_sec1056_Course2.png",
           "updatedAt": "2026-12-29T15:41:29.761Z"
+        },
+        "4": {
+          "courseId": "4",
+          "tag": "Course3",
+          "status": "RUNNING",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 94,
+          "quizzesLeft": 6,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-29T15:41:29.766Z"
         }
       },
       "files": [
@@ -65,12 +83,12 @@
       "failedCourses": [
         "2"
       ],
-      "stepCount": 6,
+      "stepCount": 7,
       "warningCount": 0,
       "errorCount": 0,
       "runId": "52553050400",
       "runNumber": "88",
-      "updatedAt": "2026-12-29T15:41:29.764Z",
+      "updatedAt": "2026-12-29T15:42:19.766Z",
       "runsCount": 1
     },
     {
