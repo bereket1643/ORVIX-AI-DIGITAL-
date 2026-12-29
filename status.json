@@ -5,7 +5,7 @@
   "runId": "52561471847",
   "runNumber": "89",
   "startedAt": "2026-12-29T16:16:51.104Z",
-  "updatedAt": "2026-12-29T16:34:11.060Z",
+  "updatedAt": "2026-12-29T16:34:56.060Z",
   "currentAccount": "motta_sec1056_@gmail.com",
   "activeAccounts": [
     "motta_sec1056_@gmail.com"
@@ -65,7 +65,7 @@
       "progress": 30,
       "startedAt": "2026-12-29T16:16:56.044Z",
       "endedAt": "",
-      "durationMs": 1035011,
+      "durationMs": 1080011,
       "quizzesDone": 7,
       "cacheHits": 108,
       "aiCalls": 2,
@@ -105,16 +105,6 @@
     }
   ],
   "logs": [
-    "[16:19:13] [Course 2] Solving: M2 Session 5 Self-check Quiz",
-    "[16:19:25]   [M2 Session 5 Self-check Quiz] Page 11...",
-    "[16:19:27]   [SCORE] M2 Session 5 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
-    "[16:19:27]   [SELF-HEAL] M2 Session 5 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[16:19:29] [Course 2] Pass 6: 0 notes | 1 quizzes | Cert: LOCKED",
-    "[16:19:29] [Course 2] Solving: Module Two Knowledge Assesment Quiz",
-    "[16:19:41]   [Module Two Knowledge Assesment Quiz] Page 11...",
-    "[16:19:50]   [Module Two Knowledge Assesment Quiz] Page 21...",
-    "[16:19:52]   [SCORE] Module Two Knowledge Assesment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
-    "[16:19:52]   [SELF-HEAL] Module Two Knowledge Assesment Quiz: +30 right, +0 verified, -0 wrong cleared",
     "[16:19:52]   [Course 2] Cert LOCKED -> Retry Round 1/4 (Assessments: 11)",
     "[16:19:54]   [LEARN] M1 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared",
     "[16:19:55]   [LEARN] M1 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared",
@@ -304,7 +294,17 @@
     "[16:34:00]   [SCORE] M1 Session 2 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
     "[16:34:00]   [SELF-HEAL] M1 Session 2 Self Check Quiz: +15 right, +0 verified, -0 wrong cleared",
     "[16:34:02]   [LEARN] M1 Session 3 Self Check Quiz: +14 right, +0 verified, -0 wrong cleared",
-    "[16:34:04]   [LEARN] M1 Session 3 Self Check Quiz: +14 right, +0 verified, -0 wrong cleared"
+    "[16:34:04]   [LEARN] M1 Session 3 Self Check Quiz: +14 right, +0 verified, -0 wrong cleared",
+    "[16:34:18]   [M1 Session 3 Self Check Quiz] Page 11...",
+    "[16:34:23]   [SCORE] M1 Session 3 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[16:34:23]   [SELF-HEAL] M1 Session 3 Self Check Quiz: +14 right, +0 verified, -0 wrong cleared",
+    "[16:34:25]   [LEARN] M1 Session 4 Self Check Quiz: +17 right, +0 verified, -0 wrong cleared",
+    "[16:34:26]   [LEARN] M1 Session 4 Self Check Quiz: +17 right, +0 verified, -0 wrong cleared",
+    "[16:34:37]   [M1 Session 4 Self Check Quiz] Page 11...",
+    "[16:34:46]   [SCORE] M1 Session 4 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[16:34:46]   [SELF-HEAL] M1 Session 4 Self Check Quiz: +17 right, +0 verified, -0 wrong cleared",
+    "[16:34:48]   [LEARN] Module 1 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[16:34:49]   [LEARN] Module 1 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared"
   ],
   "results": []
 }
