@@ -5,11 +5,9 @@
   "runId": "52484030577",
   "runNumber": "82",
   "startedAt": "2026-12-29T08:44:11.682Z",
-  "updatedAt": "2026-12-29T08:45:27.036Z",
-  "currentAccount": "motta_sec237_@gmail.com",
-  "activeAccounts": [
-    "motta_sec237_@gmail.com"
-  ],
+  "updatedAt": "2026-12-29T08:45:51.008Z",
+  "currentAccount": "",
+  "activeAccounts": [],
   "startup": {
     "id": "startup",
     "name": "Set up & AI Preflight",
@@ -60,12 +58,12 @@
       "user": "motta_sec237_@gmail.com",
       "file": "motta_sec237__gmail_com.json",
       "fullName": "",
-      "status": "running",
-      "phase": "Course 2 (Course1) • Reading 121 note(s)",
-      "progress": 65,
+      "status": "success",
+      "phase": "Summary",
+      "progress": 100,
       "startedAt": "2026-12-29T08:44:42.031Z",
-      "endedAt": "",
-      "durationMs": 44999,
+      "endedAt": "2026-12-29T08:45:51.004Z",
+      "durationMs": 68973,
       "quizzesDone": 0,
       "cacheHits": 0,
       "aiCalls": 0,
@@ -89,25 +87,7 @@
           "lastError": "",
           "pdf": "certificates/motta_sec237_Course1.pdf",
           "png": "certificates/motta_sec237_Course1.png",
-          "updatedAt": "2026-12-29T08:44:52.438Z"
-        },
-        "3": {
-          "courseId": "3",
-          "tag": "Course2",
-          "status": "RUNNING",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
-          "passPercent": 80,
-          "retryRounds": 0,
-          "notesLeft": 133,
-          "quizzesLeft": 30,
-          "failReason": "",
-          "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-29T08:44:49.352Z"
+          "updatedAt": "2026-12-29T08:45:50.998Z"
         }
       },
       "files": [
@@ -121,7 +101,7 @@
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 2,
+      "stepCount": 4,
       "warningCount": 0,
       "errorCount": 0,
       "runId": "52484030577",
@@ -169,7 +149,56 @@
     "[08:45:15] [Course 2] Solving: M7 Session 2 Self-Check Quiz",
     "[08:45:15] [Course 2] Solving: Module 7 Knowledge Assessment Quiz",
     "[08:45:16] [Course 2] Solving Final: Final Assessment Quiz",
-    "[08:45:21] [Course 2] Pass 2: 121 notes | 0 quizzes | Cert: OPEN"
+    "[08:45:21] [Course 2] Pass 2: 121 notes | 0 quizzes | Cert: OPEN",
+    "[08:45:45] [Course 2] Pass 3: 0 notes | 0 quizzes | Cert: OPEN",
+    "[08:45:49]   [CERT PDF SAVED] certificates/motta_sec237_Course1.pdf (5801.8 KB)",
+    "[08:45:50]   [CERT IMAGE SAVED] certificates/motta_sec237_Course1.png (1114.7 KB)",
+    "[08:45:51] <<< Done motta_sec237_@gmail.com in 1m 9s | Quizzes: 0 | CacheHits: 0 | AI Calls: 0",
+    "[08:45:51] Certificates: Course 2=OPEN",
+    "[08:45:51] Saved files: certificates/motta_sec237_Course2.pdf, certificates/motta_sec237_Course2.png, certificates/motta_sec237_Course3.pdf, certificates/motta_sec237_Course3.png, certificates/motta_sec237_Course1.pdf, certificates/motta_sec237_Course1.png"
   ],
-  "results": []
+  "results": [
+    {
+      "user": "motta_sec237_@gmail.com",
+      "fullName": "",
+      "quizzesDone": 0,
+      "cacheHits": 0,
+      "aiCalls": 0,
+      "certs": {
+        "2": "OPEN"
+      },
+      "courseDetails": {
+        "2": {
+          "courseId": "2",
+          "tag": "Course1",
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 56,
+          "finalMax": 70,
+          "finalPercent": 80,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec237_Course1.pdf",
+          "png": "certificates/motta_sec237_Course1.png",
+          "updatedAt": "2026-12-29T08:45:50.998Z"
+        }
+      },
+      "files": [
+        "certificates/motta_sec237_Course2.pdf",
+        "certificates/motta_sec237_Course2.png",
+        "certificates/motta_sec237_Course3.pdf",
+        "certificates/motta_sec237_Course3.png",
+        "certificates/motta_sec237_Course1.pdf",
+        "certificates/motta_sec237_Course1.png"
+      ],
+      "durationMs": 68973,
+      "file": "motta_sec237__gmail_com.json",
+      "failReason": "",
+      "error": ""
+    }
+  ]
 }
