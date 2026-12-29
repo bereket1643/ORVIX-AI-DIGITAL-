@@ -5,7 +5,7 @@
   "runId": "52508706937",
   "runNumber": "86",
   "startedAt": "2026-12-29T11:16:03.071Z",
-  "updatedAt": "2026-12-29T11:28:06.948Z",
+  "updatedAt": "2026-12-29T11:29:36.935Z",
   "currentAccount": "motta_sec231_@gmail.com",
   "activeAccounts": [
     "motta_sec231_@gmail.com"
@@ -65,7 +65,7 @@
       "progress": 65,
       "startedAt": "2026-12-29T11:16:06.924Z",
       "endedAt": "",
-      "durationMs": 720006,
+      "durationMs": 810007,
       "quizzesDone": 6,
       "cacheHits": 79,
       "aiCalls": 2,
@@ -75,7 +75,7 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "Module 3 Knowledge Assessment Quiz",
+          "finalQuizName": "Module 5: Knowledge Assessment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
@@ -273,7 +273,18 @@
     "[11:27:59]   [M5 Session 2 Self Check Quiz] Page 11...",
     "[11:28:01]   [SCORE] M5 Session 2 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
     "[11:28:01]   [SELF-HEAL] M5 Session 2 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[11:28:03]   [LEARN] M5 Session 3 Self Checck Quiz: +10 right, +0 verified, -0 wrong cleared"
+    "[11:28:03]   [LEARN] M5 Session 3 Self Checck Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[11:28:17]   [M5 Session 3 Self Checck Quiz] Page 11...",
+    "[11:28:19]   [SCORE] M5 Session 3 Self Checck Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[11:28:19]   [SELF-HEAL] M5 Session 3 Self Checck Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[11:28:22]   [LEARN] Module 5: Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[11:28:42]   [Module 5: Knowledge Assessment Quiz] Page 11...",
+    "[11:28:54]   [Module 5: Knowledge Assessment Quiz] Page 21...",
+    "[11:29:08]   [Module 5: Knowledge Assessment Quiz] Page 31...",
+    "[11:29:11]   [SCORE] Module 5: Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
+    "[11:29:11]   [SELF-HEAL] Module 5: Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[11:29:15]   [LEARN] M6 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared",
+    "[11:29:32]   [M6 Session 1 Self Check Quiz] Page 11..."
   ],
   "results": []
 }
