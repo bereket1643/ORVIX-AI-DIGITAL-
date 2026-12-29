@@ -1,11 +1,11 @@
 {
-  "state": "running",
+  "state": "completed",
   "version": "v3.4-grouped-img",
   "parallel": 1,
   "runId": "52508706937",
   "runNumber": "86",
   "startedAt": "2026-12-29T11:16:03.071Z",
-  "updatedAt": "2026-12-29T12:08:27.992Z",
+  "updatedAt": "2026-12-29T12:08:30.193Z",
   "currentAccount": "",
   "activeAccounts": [],
   "startup": {
