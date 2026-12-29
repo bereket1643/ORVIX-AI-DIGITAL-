@@ -10,7 +10,7 @@
   "runId": "52597234316",
   "runNumber": "95",
   "startedAt": "2026-12-29T19:32:22.209Z",
-  "updatedAt": "2026-12-29T19:32:22.218Z",
+  "updatedAt": "2026-12-29T19:32:33.515Z",
   "currentAccount": "",
   "activeAccounts": [],
   "startup": {
@@ -35,6 +35,11 @@
         "ts": "19:32:22",
         "level": "info",
         "text": "Loaded 1795 cached answers."
+      },
+      {
+        "ts": "19:32:33",
+        "level": "ok",
+        "text": "<<< Done motta_sec231_@gmail.com (8s) | Qz:0 Cache:0 AI:0"
       }
     ]
   },
@@ -43,29 +48,57 @@
       "user": "motta_sec231_@gmail.com",
       "file": "motta_sec231__gmail_com.json",
       "fullName": "",
-      "status": "queued",
-      "phase": "Queued",
-      "progress": 0,
-      "startedAt": "",
-      "endedAt": "",
-      "durationMs": 0,
+      "status": "warning",
+      "phase": "Locked",
+      "progress": 100,
+      "startedAt": "2026-12-29T19:32:25.608Z",
+      "endedAt": "2026-12-29T19:32:33.510Z",
+      "durationMs": 7902,
       "quizzesDone": 0,
       "cacheHits": 0,
       "aiCalls": 0,
-      "certs": {},
-      "courseDetails": {},
-      "courseStates": {
+      "certs": {
+        "2": "LOCKED"
+      },
+      "courseDetails": {
         "2": {
-          "badge": "⬜",
-          "pct": 0
+          "courseId": "2",
+          "tag": "Course1",
+          "status": "LOCKED",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "Not unlocked yet",
+          "lastError": "",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-29T19:32:33.490Z"
         }
       },
-      "files": [],
+      "courseStates": {
+        "2": {
+          "badge": "🔒",
+          "pct": 100
+        }
+      },
+      "files": [
+        "certificates/motta_sec231_Course2.pdf",
+        "certificates/motta_sec231_Course2.png",
+        "certificates/motta_sec231_Course3.pdf",
+        "certificates/motta_sec231_Course3.png"
+      ],
       "error": "",
-      "failReason": "",
-      "failedCourses": [],
-      "stepCount": 0,
-      "warningCount": 0,
+      "failReason": "C1: Not unlocked yet",
+      "failedCourses": [
+        "2"
+      ],
+      "stepCount": 2,
+      "warningCount": 1,
       "errorCount": 0,
       "runId": "52597234316",
       "runNumber": "95"
@@ -74,7 +107,51 @@
   "logs": [
     "[19:32:22] ORVIX v4.0.1-tgfix | mode=cert_only delivery=img | Students=1 x1 | Courses=2",
     "[19:32:22] Telegram: ON -> 8198876779 | AI: G:8 Q:0 C:0 OR:0 OL:OFF",
-    "[19:32:22] Loaded 1795 cached answers."
+    "[19:32:22] Loaded 1795 cached answers.",
+    "[19:32:29] Logged in: motta_sec231_@gmail.com",
+    "[19:32:33] [FAST CERT] C1 not open yet (cert_only — stopped).",
+    "[19:32:33] <<< Done motta_sec231_@gmail.com (8s) | Qz:0 Cache:0 AI:0"
   ],
-  "results": []
+  "results": [
+    {
+      "user": "motta_sec231_@gmail.com",
+      "fullName": "",
+      "quizzesDone": 0,
+      "cacheHits": 0,
+      "aiCalls": 0,
+      "certs": {
+        "2": "LOCKED"
+      },
+      "courseDetails": {
+        "2": {
+          "courseId": "2",
+          "tag": "Course1",
+          "status": "LOCKED",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "Not unlocked yet",
+          "lastError": "",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-29T19:32:33.490Z"
+        }
+      },
+      "files": [
+        "certificates/motta_sec231_Course2.pdf",
+        "certificates/motta_sec231_Course2.png",
+        "certificates/motta_sec231_Course3.pdf",
+        "certificates/motta_sec231_Course3.png"
+      ],
+      "durationMs": 7902,
+      "file": "motta_sec231__gmail_com.json",
+      "failReason": "C1: Not unlocked yet",
+      "error": ""
+    }
+  ]
 }
