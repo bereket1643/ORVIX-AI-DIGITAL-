@@ -20,10 +20,11 @@ const OPENROUTER_MODEL = (process.env.OPENROUTER_MODEL || "meta-llama/llama-3.3-
 const USE_OLLAMA = String(process.env.USE_OLLAMA || "false").toLowerCase() === "true" || process.env.USE_OLLAMA === "1";
 const OLLAMA_URL = (process.env.OLLAMA_URL || "http://127.0.0.1:11434").replace(/\/+$/, "");
 const OLLAMA_MODEL = (process.env.OLLAMA_MODEL || "qwen2.5:1.5b").trim();
-const BOT_VERSION = "v3.3-tg-live";
+const BOT_VERSION = "v3.4-grouped-img";
 const TG_BOT_TOKEN = String(process.env.TELEGRAM_BOT_TOKEN || process.env.TG_BOT_TOKEN || "").trim();
 const TG_ADMIN_ID = String(process.env.TELEGRAM_CHAT_ID || process.env.TG_ADMIN_ID || "").trim();
 const TG_INIT_MSG_ID = Number(process.env.TG_MSG_ID || 0) || 0;
+const TG_SEND_PDF = String(process.env.TG_SEND_PDF || "false").toLowerCase() === "true" || process.env.TG_SEND_PDF === "1";
 const PRIVATE_CERTS_ONLY = String(process.env.PRIVATE_CERTS_ONLY || "0").trim() === "1";
 
 const ACCOUNT_CONCURRENCY = Math.max(1, Math.min(5, Number(process.env.ACCOUNT_CONCURRENCY || 3)));
@@ -1975,7 +1976,9 @@ function tgUpdateLiveProgress(state = "running", force = false) {
   return TG_LIVE_LOCK;
 }
 
-async function tgSendFile(endpoint, fieldName, filePath, mimeType, caption) {
+let TG_DELIVERY_QUEUE = Promise.resolve();
+
+async function tgSendFile(endpoint, fieldName, filePath, mimeType, caption, replyMarkup = null) {
   if (!TG_BOT_TOKEN || !TG_ADMIN_ID || !filePath || !fs.existsSync(filePath)) return false;
   for (let attempt = 1; attempt <= 2; attempt++) {
     try {
@@ -1984,6 +1987,7 @@ async function tgSendFile(endpoint, fieldName, filePath, mimeType, caption) {
       form.append("chat_id", TG_ADMIN_ID);
       form.append("caption", caption);
       form.append("parse_mode", "HTML");
+      if (replyMarkup) form.append("reply_markup", JSON.stringify(replyMarkup));
       form.append(fieldName, new Blob([buf], { type: mimeType }), path.basename(filePath));
 
       const res = await fetch(`https://api.telegram.org/bot${TG_BOT_TOKEN}/${endpoint}`, {
@@ -2008,22 +2012,75 @@ async function tgSendFile(endpoint, fieldName, filePath, mimeType, caption) {
   return false;
 }
 
-async function tgSendStudentSummary(acct) {
-  if (!TG_BOT_TOKEN || !TG_ADMIN_ID || !acct) return;
-  await tgUpdateLiveProgress("running", true);
-  if (acct.status === "error" || acct.status === "warning") {
+function tgSendStudentSummary(acct) {
+  if (!TG_BOT_TOKEN || !TG_ADMIN_ID || !acct) return Promise.resolve();
+
+  // Strictly serialize delivery per student so even when multiple students run in parallel,
+  // Student 1's Course 1 -> Course 2 -> Course 3 arrive consecutively, THEN Student 2's!
+  const job = async () => {
     const codeTag = extractCodeTag(acct.user);
-    const nameLine = acct.fullName ? `${tgEscape(acct.fullName)} (<code>${tgEscape(codeTag)}</code>)` : `<code>${tgEscape(acct.user)}</code>`;
-    const certsStr = Object.entries(acct.certs || {}).map(([c, v]) => `C${c}: <b>${tgEscape(v)}</b>`).join(" | ") || "N/A";
-    const statusIcon = acct.status === "warning" ? "⚠️" : "❌";
-    let text =
-      `${statusIcon} <b>ማስጠንቀቂያ — ኮድ ${tgEscape(codeTag)}</b>\n` +
-      `👤 ${nameLine}\n` +
-      `📚 ${certsStr}\n` +
-      `⏱ ${formatDur(acct.durationMs)}`;
-    if (acct.failReason) text += `\n🔎 <i>${tgEscape(acct.failReason)}</i>`;
-    await tgApiJson("sendMessage", { chat_id: TG_ADMIN_ID, text, parse_mode: "HTML" });
-  }
+    const studentLabel = acct.fullName
+      ? `${tgEscape(acct.fullName)} (<code>${tgEscape(codeTag)}</code>)`
+      : `<code>${tgEscape(codeTag)}</code>`;
+
+    const batch = Array.isArray(acct.pendingTgCerts) ? acct.pendingTgCerts.slice() : [];
+    batch.sort((a, b) => (Number(a.courseId) || 99) - (Number(b.courseId) || 99));
+
+    if (batch.length > 0) {
+      const pdfBtn = {
+        inline_keyboard: [[
+          { text: `📄 PDF ላክ (${codeTag})`, callback_data: `ctl_pdf:${codeTag}` }
+        ]]
+      };
+      // 1) Send ONLY PNG images for this student back-to-back in exact Course 1 -> 2 -> 3 order
+      for (let i = 0; i < batch.length; i++) {
+        const item = batch[i];
+        const isLast = i === batch.length - 1;
+        if (item.pngPath && fs.existsSync(item.pngPath)) {
+          await tgSendFile(
+            "sendPhoto",
+            "photo",
+            item.pngPath,
+            "image/png",
+            `🖼 <b>${tgEscape(item.cLabel)}</b>\n👤 ${studentLabel}`,
+            (!TG_SEND_PDF && isLast) ? pdfBtn : null
+          );
+        }
+      }
+      // 2) Send PDFs ONLY if explicitly requested via TG_SEND_PDF=true (default: OFF!)
+      if (TG_SEND_PDF) {
+        for (const item of batch) {
+          if (item.pdfPath && fs.existsSync(item.pdfPath)) {
+            await tgSendFile(
+              "sendDocument",
+              "document",
+              item.pdfPath,
+              "application/pdf",
+              `📄 <b>${tgEscape(item.cLabel)} (PDF)</b>\n👤 ${studentLabel}`
+            );
+          }
+        }
+      }
+    }
+
+    // 3) If student had an error or locked course, send compact warning right after their batch
+    if (acct.status === "error" || acct.status === "warning") {
+      const certsStr = Object.entries(acct.certs || {}).map(([c, v]) => `C${c}: <b>${tgEscape(v)}</b>`).join(" | ") || "N/A";
+      const statusIcon = acct.status === "warning" ? "⚠️" : "❌";
+      let text =
+        `${statusIcon} <b>ማስጠንቀቂያ — ኮድ ${tgEscape(codeTag)}</b>\n` +
+        `👤 ${studentLabel}\n` +
+        `📚 ${certsStr}\n` +
+        `⏱ ${formatDur(acct.durationMs)}`;
+      if (acct.failReason) text += `\n🔎 <i>${tgEscape(acct.failReason)}</i>`;
+      await tgApiJson("sendMessage", { chat_id: TG_ADMIN_ID, text, parse_mode: "HTML" });
+    }
+
+    await tgUpdateLiveProgress("running", true);
+  };
+
+  TG_DELIVERY_QUEUE = TG_DELIVERY_QUEUE.then(job, job).catch(() => {});
+  return TG_DELIVERY_QUEUE;
 }
 
 async function downloadCert(session, href, courseId) {
@@ -2081,29 +2138,18 @@ async function downloadCert(session, href, courseId) {
       } catch (imgErr) {
         log(`  [CERT IMG WARN] Could not convert PDF to PNG: ${(imgErr.message || "").slice(0, 80)}`);
       }
-      // Auto-send PNG & PDF in parallel directly to Admin's Personal Telegram Bot!
-      if (TG_BOT_TOKEN && TG_ADMIN_ID) {
-        const codeTag = extractCodeTag(session.username);
-        const studentLabel = session.fullName ? `${tgEscape(session.fullName)} (<code>${tgEscape(codeTag)}</code>)` : `<code>${tgEscape(codeTag)}</code>`;
-        const cLabel = courseTag(courseId);
-        const tasks = [];
-        if (savedPng) {
-          tasks.push(tgSendFile(
-            "sendPhoto",
-            "photo",
-            `${pngPrefix}.png`,
-            "image/png",
-            `🖼 <b>ሰርተፍኬት (PNG) — ${cLabel}</b>\n👤 ${studentLabel}`
-          ));
-        }
-        tasks.push(tgSendFile(
-          "sendDocument",
-          "document",
-          pdfPath,
-          "application/pdf",
-          `📄 <b>ሰርተፍኬት (PDF) — ${cLabel}</b>\n👤 ${studentLabel}`
-        ));
-        await Promise.all(tasks);
+      // Queue for grouped consecutive Telegram delivery once this student finishes all courses!
+      if (curAcct) {
+        if (!Array.isArray(curAcct.pendingTgCerts)) curAcct.pendingTgCerts = [];
+        const existingIdx = curAcct.pendingTgCerts.findIndex(x => String(x.courseId) === String(courseId));
+        const rec = {
+          courseId: String(courseId),
+          cLabel: courseTag(courseId),
+          pngPath: savedPng ? `${pngPrefix}.png` : "",
+          pdfPath
+        };
+        if (existingIdx >= 0) curAcct.pendingTgCerts[existingIdx] = rec;
+        else curAcct.pendingTgCerts.push(rec);
       }
       return { pdf: pdfRel, png: savedPng, warn: "" };
     } else {
@@ -2267,6 +2313,7 @@ async function processStudent(st, courses, cache, results) {
     certs: {},
     courseDetails: {},
     files: [],
+    pendingTgCerts: [],
     error: "",
     failReason: "",
     warningCount: 0,
@@ -2590,7 +2637,7 @@ async function main() {
 
   log(`Multi-API Turbo Bot ${BOT_VERSION} | Students: ${students.length} | Parallel Accounts: x${EFFECTIVE_PARALLEL} | Courses: ${courses.join(",")}`);
   log(`Per-Account Concurrency: ${EFFECTIVE_NOTE_CONC} notes / ${EFFECTIVE_QUIZ_CONC} quizzes | MaxCertRetries: ${MAX_CERT_RETRIES}`);
-  log(`Telegram Auto-Delivery: ${TG_BOT_TOKEN && TG_ADMIN_ID ? "ON (Private -> Admin " + TG_ADMIN_ID + ")" : "OFF"}${PRIVATE_CERTS_ONLY ? " | PrivateCertsOnly: ON" : ""}`);
+  log(`Telegram Auto-Delivery: ${TG_BOT_TOKEN && TG_ADMIN_ID ? "ON (Grouped Images" + (TG_SEND_PDF ? " + PDF" : " Only") + " -> Admin " + TG_ADMIN_ID + ")" : "OFF"}${PRIVATE_CERTS_ONLY ? " | PrivateCertsOnly: ON" : ""}`);
   log(`AI Config -> Gemini: ${GEMINI_KEYS.length} | Groq: ${GROQ_KEYS.length} | Cerebras: ${CEREBRAS_KEYS.length} | OpenRouter: ${OPENROUTER_KEYS.length} | Ollama: ${USE_OLLAMA ? "ON (" + OLLAMA_MODEL + ")" : "OFF"}`);
   if (USE_OLLAMA) {
     await checkOllamaHealth();

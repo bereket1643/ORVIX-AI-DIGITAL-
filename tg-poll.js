@@ -88,6 +88,7 @@ function saveStateAndPush(state) {
 
 function parseStudentsInput(rawText, defaultCourses = "2,3,4") {
   let courses = defaultCourses;
+  let sendPdf = false;
   const out = [];
   for (const rawLine of String(rawText || "").split(/\r?\n/)) {
     let line = rawLine.trim();
@@ -96,6 +97,12 @@ function parseStudentsInput(rawText, defaultCourses = "2,3,4") {
     if (cm) {
       courses = cm[1].split(",").map(x => x.trim()).filter(Boolean).join(",");
       line = (line.slice(0, cm.index) + " " + line.slice(cm.index + cm[0].length)).trim();
+      if (!line) continue;
+    }
+    const pm = line.match(/\bpdf=(1|true|on|yes)\b/i);
+    if (pm) {
+      sendPdf = true;
+      line = (line.slice(0, pm.index) + " " + line.slice(pm.index + pm[0].length)).trim();
       if (!line) continue;
     }
     if (line.includes(":")) {
@@ -125,7 +132,7 @@ function parseStudentsInput(rawText, defaultCourses = "2,3,4") {
       }
     }
   }
-  return { students: Array.from(new Set(out)), courses };
+  return { students: Array.from(new Set(out)), courses, sendPdf };
 }
 
 // ================= TELEGRAM API =================
@@ -200,7 +207,7 @@ async function ghReq(apiPath, method = "GET", body = null) {
   return { status: res.status, ok: res.ok, data };
 }
 
-async function dispatchBot(studentLines, courses, state) {
+async function dispatchBot(studentLines, courses, state, sendPdf = false) {
   const preview = studentLines.slice(0, 8).map(x => shortCode(x.split(":")[0])).join(", ") +
     (studentLines.length > 8 ? ` (+${studentLines.length - 8})` : "");
 
@@ -228,9 +235,9 @@ async function dispatchBot(studentLines, courses, state) {
 
   let res = await ghReq(`/repos/${GH_REPO_FULL}/actions/workflows/run-bot.yml/dispatches`, "POST", {
     ref: GH_BRANCH,
-    inputs: { ...baseInputs, tg_msg_id: msgId }
+    inputs: { ...baseInputs, tg_msg_id: msgId, send_pdf: sendPdf ? "true" : "false" }
   });
-  if (res.status === 422 && /tg_msg_id/i.test(JSON.stringify(res.data))) {
+  if (res.status === 422 && /tg_msg_id|send_pdf/i.test(JSON.stringify(res.data))) {
     res = await ghReq(`/repos/${GH_REPO_FULL}/actions/workflows/run-bot.yml/dispatches`, "POST", {
       ref: GH_BRANCH,
       inputs: baseInputs
@@ -331,28 +338,45 @@ function findFailedAccounts() {
   }
 }
 
-async function sendLocalCerts(rawCode) {
-  const code = shortCode(rawCode).toLowerCase().replace(/^_+|_+$/g, "");
-  if (!code || !fs.existsSync(CERT_DIR)) {
-    await sendMsg(`🔍 ለኮድ <code>${tgEsc(code || rawCode)}</code> የተቀመጠ ሰርተፍኬት አልተገኘም።`);
+function courseOrderNum(fn) {
+  const m = String(fn || "").match(/course(\d+)/i);
+  return m ? Number(m[1]) : 99;
+}
+
+async function sendLocalCerts(rawInput, mode = "img") {
+  const codes = Array.from(new Set(
+    String(rawInput || "")
+      .split(/[\s,;]+/)
+      .map(s => shortCode(s).toLowerCase().replace(/^_+|_+$/g, ""))
+      .filter(Boolean)
+  ));
+  if (!codes.length || !fs.existsSync(CERT_DIR)) {
+    await sendMsg(`🔍 ለ <code>${tgEsc(rawInput)}</code> የተቀመጠ ${mode === "pdf" ? "PDF" : "ምስል"} አልተገኘም።`);
     return;
   }
-  const files = fs.readdirSync(CERT_DIR).filter(fn => {
-    const low = fn.toLowerCase();
-    return /\.(png|jpg|jpeg|pdf)$/i.test(fn) && (low.includes(`motta_sec${code}_`) || low.includes(code));
-  });
-  if (!files.length) {
-    await sendMsg(`🔍 ለኮድ <code>${tgEsc(code)}</code> የተቀመጠ ሰርተፍኬት አልተገኘም።`);
-    return;
-  }
-  files.sort((a, b) => (a.toLowerCase().endsWith(".png") ? 0 : 1) - (b.toLowerCase().endsWith(".png") ? 0 : 1) || a.localeCompare(b));
-  await sendMsg(`🎓 ለኮድ <code>${tgEsc(code)}</code> <b>${files.length}</b> ፋይል(ሎች) ተገኝተዋል — እየተላኩ ነው...`);
-  for (const fn of files) {
-    const fp = path.join(CERT_DIR, fn);
-    if (/\.(png|jpg|jpeg)$/i.test(fn)) {
-      await sendLocalFile("sendPhoto", "photo", fp, "image/png", `🖼 <code>${tgEsc(fn)}</code>`);
-    } else {
-      await sendLocalFile("sendDocument", "document", fp, "application/pdf", `📄 <code>${tgEsc(fn)}</code>`);
+
+  const allFiles = fs.readdirSync(CERT_DIR);
+  const extRe = mode === "pdf" ? /\.pdf$/i : /\.(png|jpg|jpeg)$/i;
+
+  for (const code of codes) {
+    const safeEsc = code.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    const files = allFiles.filter(fn => {
+      const low = fn.toLowerCase();
+      return extRe.test(fn) && (low.includes(`motta_sec${code}_`) || new RegExp(`(^|[^0-9])${safeEsc}([^0-9]|$)`).test(low));
+    });
+    if (!files.length) {
+      await sendMsg(`🔍 ለኮድ <code>${tgEsc(code)}</code> የተቀመጠ ${mode === "pdf" ? "PDF ሰርተፍኬት" : "ምስል (PNG)"} አልተገኘም።`);
+      continue;
+    }
+    // Sort strictly Course 1 -> Course 2 -> Course 3 per student!
+    files.sort((a, b) => courseOrderNum(a) - courseOrderNum(b) || a.localeCompare(b));
+    for (const fn of files) {
+      const fp = path.join(CERT_DIR, fn);
+      if (mode === "pdf") {
+        await sendLocalFile("sendDocument", "document", fp, "application/pdf", `📄 <code>${tgEsc(fn)}</code>`);
+      } else {
+        await sendLocalFile("sendPhoto", "photo", fp, "image/png", `🖼 <code>${tgEsc(fn)}</code>`);
+      }
     }
   }
 }
@@ -403,7 +427,8 @@ function dashboardText(s) {
     `• <code>/do 583:mypass</code> (ኮድ + ፓስወርድ)\n` +
     `• <code>/run 583 624 1051</code> (ብዙ ተማሪዎች)\n` +
     `• <code>/run c=2 583</code> (1 ኮርስ ብቻ)\n` +
-    `• <code>/status</code> | <code>/stop</code> | <code>/retry</code> | <code>/certs 583</code> | <code>/settings</code>`
+    `• <code>/pdf 583</code> (PDF ሲያስፈልግህ ብቻ) | <code>/certs 583</code> (PNG ብቻ)\n` +
+    `• <code>/status</code> | <code>/stop</code> | <code>/retry</code> | <code>/settings</code>`
   );
 }
 
@@ -443,6 +468,7 @@ async function main() {
   let stateDirty = false;
   const queuedStudents = [];
   let batchCourses = state.courses;
+  let batchSendPdf = false;
 
   for (const upd of updates) {
     // Handle Callback Query (Buttons)
@@ -491,6 +517,9 @@ async function main() {
         state.use_ollama = !state.use_ollama;
         stateDirty = true;
         if (msgId) await editMsg(msgId, "⚙️ <b>Settings — Courses / Parallel / Ollama</b>", settingsKb(state));
+      } else if (data.startsWith("ctl_pdf:")) {
+        const codeArg = data.slice(8).trim();
+        if (codeArg) await sendLocalCerts(codeArg, "pdf");
       }
       continue;
     }
@@ -520,10 +549,16 @@ async function main() {
           queuedStudents.push(...f.students);
           batchCourses = f.courses;
         }
-      } else if (low.startsWith("/certs")) {
-        const arg = text.slice(6).trim();
-        if (!arg) await sendMsg("🎓 ኮድ ጻፍ (ለምሳሌ <code>/certs 583</code>)");
-        else await sendLocalCerts(arg);
+      } else if (low.startsWith("/pdf") || /^pdf\s+/i.test(text)) {
+        const arg = text.replace(/^\/?pdf(?:@\S+)?/i, "").trim();
+        if (!arg) await sendMsg("📄 PDF የምትፈልገውን ኮድ ጻፍ (ለምሳሌ <code>/pdf 583</code> ወይም <code>/pdf 583 624</code>)");
+        else await sendLocalCerts(arg, "pdf");
+      } else if (low.startsWith("/certs") || low.startsWith("/img")) {
+        const arg = text.replace(/^\/(?:certs|img)(?:@\S+)?/i, "").trim();
+        if (!arg) await sendMsg("🖼 ኮድ ጻፍ (ለምሳሌ <code>/certs 583</code>)");
+        else await sendLocalCerts(arg, "img");
+      } else if (/^\/(?:run|do)(?:@\S+)?$/i.test(text)) {
+        await sendMsg("🚀 ኮድ ጨምርበት (ለምሳሌ <code>/do 583</code> ወይም <code>/do 583 624</code>)");
       } else {
         // Check /run, /do, ዱ, ራን, OR bare student codes / code:password!
         const mCmd = text.match(/^(?:\/(?:run|do)(?:@\S+)?|(?:run|do|ዱ|ራን))\s+([\s\S]+)$/i);
@@ -533,6 +568,7 @@ async function main() {
           if (parsed.students.length) {
             queuedStudents.push(...parsed.students);
             batchCourses = parsed.courses;
+            if (parsed.sendPdf) batchSendPdf = true;
           }
         }
       }
@@ -547,7 +583,7 @@ async function main() {
   const uniqueStudents = Array.from(new Set(queuedStudents));
   if (uniqueStudents.length > 0) {
     console.log(`Dispatching ${uniqueStudents.length} student(s) | courses=${batchCourses}`);
-    await dispatchBot(uniqueStudents, batchCourses, state);
+    await dispatchBot(uniqueStudents, batchCourses, state, batchSendPdf);
   }
 }
 
