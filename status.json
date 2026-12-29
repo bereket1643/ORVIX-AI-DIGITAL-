@@ -1,11 +1,11 @@
 {
-  "state": "running",
+  "state": "completed",
   "version": "v3.4-grouped-img",
   "parallel": 1,
   "runId": "52502260818",
   "runNumber": "85",
   "startedAt": "2026-12-29T10:36:57.801Z",
-  "updatedAt": "2026-12-29T11:08:04.446Z",
+  "updatedAt": "2026-12-29T11:08:08.068Z",
   "currentAccount": "",
   "activeAccounts": [],
   "startup": {
@@ -50,6 +50,11 @@
         "ts": "10:36:58",
         "level": "info",
         "text": "Loaded 1783 cached answers."
+      },
+      {
+        "ts": "11:08:07",
+        "level": "ok",
+        "text": "  [TG SENT] sendPhoto -> motta_sec231_Course3.png"
       }
     ]
   },
@@ -128,7 +133,6 @@
     }
   ],
   "logs": [
-    "[10:55:26]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
     "[10:55:39]   [REVIEW WARN] fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
     "[10:55:50]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
     "[10:56:01]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
@@ -327,7 +331,8 @@
     "[11:08:04] <<< Done motta_sec231_@gmail.com in 31m 4s | Quizzes: 72 | CacheHits: 1057 | AI Calls: 7",
     "[11:08:04] Certificates: Course 2=LOCKED | Course 4=OPEN",
     "[11:08:04] Diagnostics: Course 2: Final score 30/30 (100%) — needs 80% • no more attempts allowed • 121 note(s) incomplete • 19 quiz(zes) incomplete • fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
-    "[11:08:04] Saved files: certificates/motta_sec231_Course2.pdf, certificates/motta_sec231_Course2.png, certificates/motta_sec231_Course3.pdf, certificates/motta_sec231_Course3.png"
+    "[11:08:04] Saved files: certificates/motta_sec231_Course2.pdf, certificates/motta_sec231_Course2.png, certificates/motta_sec231_Course3.pdf, certificates/motta_sec231_Course3.png",
+    "[11:08:07]   [TG SENT] sendPhoto -> motta_sec231_Course3.png"
   ],
   "results": [
     {
