@@ -5,7 +5,7 @@
   "runId": "52481295470",
   "runNumber": "80",
   "startedAt": "2026-12-29T08:26:11.307Z",
-  "updatedAt": "2026-12-29T08:31:30.041Z",
+  "updatedAt": "2026-12-29T08:32:15.041Z",
   "currentAccount": "motta_sec237_@gmail.com",
   "activeAccounts": [
     "motta_sec237_@gmail.com"
@@ -61,11 +61,11 @@
       "file": "motta_sec237__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 3 (Course2) — Scan & Complete",
+      "phase": "Course 3 (Course2) • Reading 133 note(s)",
       "progress": 39,
       "startedAt": "2026-12-29T08:26:15.028Z",
       "endedAt": "",
-      "durationMs": 315007,
+      "durationMs": 360007,
       "quizzesDone": 0,
       "cacheHits": 0,
       "aiCalls": 0,
@@ -101,8 +101,8 @@
           "finalPercent": null,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 0,
-          "quizzesLeft": 0,
+          "notesLeft": 133,
+          "quizzesLeft": 30,
           "failReason": "",
           "lastError": "",
           "pdf": "",
@@ -117,7 +117,7 @@
         "2"
       ],
       "stepCount": 3,
-      "warningCount": 22,
+      "warningCount": 31,
       "errorCount": 1,
       "runId": "52481295470",
       "runNumber": "80"
@@ -191,7 +191,17 @@
     "[08:30:50]   [Course 3] Scan retry (1/3): fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
     "[08:31:03]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
     "[08:31:14]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
-    "[08:31:27]   [Course 3] Scan retry (2/3): fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)"
+    "[08:31:27]   [Course 3] Scan retry (2/3): fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+    "[08:31:34] [Course 3] Pass 1: 133 notes | 30 quizzes | Cert: OPEN",
+    "[08:31:45]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[08:31:45]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[08:31:45]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[08:31:45]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[08:31:56]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
+    "[08:31:56]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
+    "[08:31:57]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[08:32:08]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[08:32:11]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s..."
   ],
   "results": []
 }
