@@ -5,7 +5,7 @@
   "runId": "52447652720",
   "runNumber": "75",
   "startedAt": "2026-12-29T04:19:25.004Z",
-  "updatedAt": "2026-12-29T04:26:13.612Z",
+  "updatedAt": "2026-12-29T04:26:58.613Z",
   "currentAccount": "motta_sec727_@gmail.com",
   "activeAccounts": [
     "motta_sec727_@gmail.com"
@@ -65,7 +65,7 @@
       "progress": 65,
       "startedAt": "2026-12-29T04:19:28.587Z",
       "endedAt": "",
-      "durationMs": 405021,
+      "durationMs": 450022,
       "quizzesDone": 6,
       "cacheHits": 79,
       "aiCalls": 1,
@@ -239,7 +239,20 @@
     "[04:26:01]   [Module 3 Knowledge Assessment Quiz] Page 31...",
     "[04:26:03]   [SCORE] Module 3 Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
     "[04:26:03]   [SELF-HEAL] Module 3 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[04:26:04]   [LEARN] M4 Session 1 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared"
+    "[04:26:04]   [LEARN] M4 Session 1 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[04:26:15]   [M4 Session 1 Self Check Quiz] Page 11...",
+    "[04:26:17]   [SCORE] M4 Session 1 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[04:26:17]   [SELF-HEAL] M4 Session 1 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[04:26:18]   [LEARN] M4 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[04:26:28]   [M4 Session 2 Self-check Quiz] Page 11...",
+    "[04:26:30]   [SCORE] M4 Session 2 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[04:26:30]   [SELF-HEAL] M4 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[04:26:31]   [LEARN] M4 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[04:26:41]   [M4 Session 3 Self-check Quiz] Page 11...",
+    "[04:26:43]   [SCORE] M4 Session 3 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[04:26:43]   [SELF-HEAL] M4 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[04:26:44]   [LEARN] Module 4 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[04:26:54]   [Module 4 Knowledge Assessment Quiz] Page 11..."
   ],
   "results": []
 }
