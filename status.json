@@ -10,7 +10,7 @@
   "runId": "52597475733",
   "runNumber": "96",
   "startedAt": "2026-12-29T19:33:36.407Z",
-  "updatedAt": "2026-12-29T19:36:40.436Z",
+  "updatedAt": "2026-12-29T19:37:25.437Z",
   "currentAccount": "motta_sec231_@gmail.com",
   "activeAccounts": [
     "motta_sec231_@gmail.com"
@@ -55,7 +55,7 @@
       "progress": 79,
       "startedAt": "2026-12-29T19:33:40.430Z",
       "endedAt": "",
-      "durationMs": 180002,
+      "durationMs": 225002,
       "quizzesDone": 2,
       "cacheHits": 40,
       "aiCalls": 0,
@@ -74,7 +74,7 @@
           "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
-          "lastError": "",
+          "lastError": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
           "pdf": "",
           "png": "",
           "updatedAt": "2026-12-29T19:33:44.475Z"
@@ -96,7 +96,7 @@
       "failReason": "",
       "failedCourses": [],
       "stepCount": 2,
-      "warningCount": 1,
+      "warningCount": 2,
       "errorCount": 0,
       "runId": "52597475733",
       "runNumber": "96"
@@ -145,7 +145,8 @@
     "[19:35:40]   [SCORE] Module 7 Knowledge Assessment Quiz: 30.0/30.0 (100.0%)",
     "[19:35:40]   [SELF-HEAL] Module 7 Knowledge Assessment Quiz: +30R +0V -0W",
     "[19:35:53] [C1] Pass 3: 0 notes | 1 quizzes",
-    "[19:35:53] [C1] Final: Final Assessment Quiz"
+    "[19:35:53] [C1] Final: Final Assessment Quiz",
+    "[19:36:45] [QUIZ WARN] Final Assessment Quiz: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)"
   ],
   "results": []
 }
