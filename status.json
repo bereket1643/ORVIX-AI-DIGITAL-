@@ -5,7 +5,7 @@
   "runId": "52481295470",
   "runNumber": "80",
   "startedAt": "2026-12-29T08:26:11.307Z",
-  "updatedAt": "2026-12-29T08:30:45.039Z",
+  "updatedAt": "2026-12-29T08:31:30.041Z",
   "currentAccount": "motta_sec237_@gmail.com",
   "activeAccounts": [
     "motta_sec237_@gmail.com"
@@ -65,7 +65,7 @@
       "progress": 39,
       "startedAt": "2026-12-29T08:26:15.028Z",
       "endedAt": "",
-      "durationMs": 270006,
+      "durationMs": 315007,
       "quizzesDone": 0,
       "cacheHits": 0,
       "aiCalls": 0,
@@ -117,7 +117,7 @@
         "2"
       ],
       "stepCount": 3,
-      "warningCount": 20,
+      "warningCount": 22,
       "errorCount": 1,
       "runId": "52481295470",
       "runNumber": "80"
@@ -187,7 +187,11 @@
     "[08:30:02]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
     "[08:30:15] [COURSE 2 ERROR] fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
     "[08:30:25]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
-    "[08:30:36]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s..."
+    "[08:30:36]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
+    "[08:30:50]   [Course 3] Scan retry (1/3): fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+    "[08:31:03]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[08:31:14]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
+    "[08:31:27]   [Course 3] Scan retry (2/3): fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)"
   ],
   "results": []
 }
