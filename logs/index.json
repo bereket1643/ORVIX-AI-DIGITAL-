@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-29T16:41:41.056Z",
+  "updatedAt": "2026-12-29T16:42:20.919Z",
   "accounts": [
     {
       "user": "motta_sec1056_@gmail.com",
       "file": "motta_sec1056__gmail_com.json",
       "fullName": "",
-      "status": "running",
-      "phase": "Course 4 (Course3) • Solving Final Assessment",
-      "progress": 85,
+      "status": "warning",
+      "phase": "Summary",
+      "progress": 100,
       "startedAt": "2026-12-29T16:16:56.044Z",
-      "endedAt": "",
-      "durationMs": 1446374,
-      "quizzesDone": 62,
-      "cacheHits": 898,
+      "endedAt": "2026-12-29T16:42:20.918Z",
+      "durationMs": 1524874,
+      "quizzesDone": 63,
+      "cacheHits": 908,
       "aiCalls": 9,
       "certs": {
         "2": "LOCKED",
         "3": "OPEN",
-        "4": "LOCKED"
+        "4": "OPEN"
       },
       "courseDetails": {
         "2": {
@@ -59,38 +59,39 @@
         "4": {
           "courseId": "4",
           "tag": "Course3",
-          "status": "RUNNING",
+          "status": "OPEN",
           "finalQuizName": "Final Assessment Quiz",
           "finalScore": 70,
           "finalMax": 70,
           "finalPercent": 100,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 94,
-          "quizzesLeft": 25,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-29T16:41:02.424Z"
+          "pdf": "certificates/motta_sec1056_Course3.pdf",
+          "png": "certificates/motta_sec1056_Course3.png",
+          "updatedAt": "2026-12-29T16:42:20.912Z"
         }
       },
       "files": [
         "certificates/motta_sec1056_Course2.pdf",
-        "certificates/motta_sec1056_Course2.png"
+        "certificates/motta_sec1056_Course2.png",
+        "certificates/motta_sec1056_Course3.pdf",
+        "certificates/motta_sec1056_Course3.png"
       ],
       "error": "",
       "failReason": "Course 2: Final score 30/30 (100%) — needs 80% • no more attempts allowed • 121 note(s) incomplete • 14 quiz(zes) incomplete",
       "failedCourses": [
-        "2",
-        "4"
+        "2"
       ],
-      "stepCount": 6,
-      "warningCount": 3,
+      "stepCount": 8,
+      "warningCount": 4,
       "errorCount": 0,
       "runId": "52561471847",
       "runNumber": "89",
-      "updatedAt": "2026-12-29T16:41:41.056Z",
+      "updatedAt": "2026-12-29T16:42:20.919Z",
       "runsCount": 2
     },
     {
