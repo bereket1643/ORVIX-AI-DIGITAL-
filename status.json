@@ -5,7 +5,7 @@
   "runId": "52444461716",
   "runNumber": "74",
   "startedAt": "2026-12-29T03:54:52.751Z",
-  "updatedAt": "2026-12-29T04:02:26.381Z",
+  "updatedAt": "2026-12-29T04:03:11.382Z",
   "currentAccount": "motta_sec727_@gmail.com",
   "activeAccounts": [
     "motta_sec727_@gmail.com"
@@ -65,7 +65,7 @@
       "progress": 39,
       "startedAt": "2026-12-29T03:54:56.374Z",
       "endedAt": "",
-      "durationMs": 450002,
+      "durationMs": 495003,
       "quizzesDone": 8,
       "cacheHits": 123,
       "aiCalls": 2,
@@ -223,7 +223,21 @@
     "[04:02:13]   [SELF-HEAL] M2 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[04:02:14]   [LEARN] M2 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[04:02:15]   [LEARN] M2 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[04:02:25]   [M2 Session 3 Self-check Quiz] Page 11..."
+    "[04:02:25]   [M2 Session 3 Self-check Quiz] Page 11...",
+    "[04:02:28]   [SCORE] M2 Session 3 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[04:02:28]   [SELF-HEAL] M2 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[04:02:29]   [LEARN] M2 Session 4 Self-check Quiz: +12 right, +0 verified, -0 wrong cleared",
+    "[04:02:30]   [LEARN] M2 Session 4 Self-check Quiz: +12 right, +0 verified, -0 wrong cleared",
+    "[04:02:36]   [SCORE] M2 Session 4 Self-check Quiz: 7.9/10.0 (79.1%) | Pass: 80%",
+    "[04:02:36]   [SELF-HEAL] M2 Session 4 Self-check Quiz: +12 right, +0 verified, -0 wrong cleared",
+    "[04:02:37]   [LEARN] M2 Session 5 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[04:02:38]   [LEARN] M2 Session 5 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[04:02:48]   [M2 Session 5 Self-check Quiz] Page 11...",
+    "[04:02:50]   [SCORE] M2 Session 5 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[04:02:50]   [SELF-HEAL] M2 Session 5 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[04:02:52]   [LEARN] Module Two Knowledge Assesment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[04:02:53]   [LEARN] Module Two Knowledge Assesment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[04:03:09]   [Module Two Knowledge Assesment Quiz] Page 11..."
   ],
   "results": []
 }
