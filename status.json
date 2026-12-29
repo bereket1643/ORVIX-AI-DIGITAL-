@@ -5,7 +5,7 @@
   "runId": "52492486881",
   "runNumber": "84",
   "startedAt": "2026-12-29T09:37:33.537Z",
-  "updatedAt": "2026-12-29T09:39:07.090Z",
+  "updatedAt": "2026-12-29T09:40:37.093Z",
   "currentAccount": "motta_sec231_@gmail.com",
   "activeAccounts": [
     "motta_sec231_@gmail.com"
@@ -65,9 +65,9 @@
       "progress": 30,
       "startedAt": "2026-12-29T09:37:37.086Z",
       "endedAt": "",
-      "durationMs": 90001,
-      "quizzesDone": 2,
-      "cacheHits": 26,
+      "durationMs": 180001,
+      "quizzesDone": 6,
+      "cacheHits": 97,
       "aiCalls": 0,
       "certs": {},
       "courseDetails": {
@@ -122,7 +122,28 @@
     "[09:38:57]   [SCORE] M1 Session 2 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
     "[09:38:57]   [SELF-HEAL] M1 Session 2 Self Check Quiz: +15 right, +0 verified, -0 wrong cleared",
     "[09:39:03] [Course 2] Pass 3: 0 notes | 1 quizzes | Cert: LOCKED",
-    "[09:39:03] [Course 2] Solving: M1 Session 3 Self Check Quiz"
+    "[09:39:03] [Course 2] Solving: M1 Session 3 Self Check Quiz",
+    "[09:39:20]   [M1 Session 3 Self Check Quiz] Page 11...",
+    "[09:39:25]   [SCORE] M1 Session 3 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[09:39:25]   [SELF-HEAL] M1 Session 3 Self Check Quiz: +14 right, +0 verified, -0 wrong cleared",
+    "[09:39:28] [Course 2] Pass 4: 0 notes | 1 quizzes | Cert: LOCKED",
+    "[09:39:28] [Course 2] Solving: M1 Session 4 Self Check Quiz",
+    "[09:39:39]   [M1 Session 4 Self Check Quiz] Page 11...",
+    "[09:39:48]   [SCORE] M1 Session 4 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[09:39:48]   [SELF-HEAL] M1 Session 4 Self Check Quiz: +17 right, +0 verified, -0 wrong cleared",
+    "[09:39:55] [Course 2] Pass 5: 0 notes | 2 quizzes | Cert: LOCKED",
+    "[09:39:55] [Course 2] Solving: M2 Session 1 Self-check Quiz",
+    "[09:39:55] [Course 2] Solving: Module 1 Knowledge Assessment Quiz",
+    "[09:40:08]   [Module 1 Knowledge Assessment Quiz] Page 11...",
+    "[09:40:09]   [M2 Session 1 Self-check Quiz] Page 11...",
+    "[09:40:11]   [SCORE] M2 Session 1 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[09:40:11]   [SELF-HEAL] M2 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[09:40:17]   [Module 1 Knowledge Assessment Quiz] Page 21...",
+    "[09:40:27]   [Module 1 Knowledge Assessment Quiz] Page 31...",
+    "[09:40:29]   [SCORE] Module 1 Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
+    "[09:40:29]   [SELF-HEAL] Module 1 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[09:40:33] [Course 2] Pass 6: 0 notes | 1 quizzes | Cert: LOCKED",
+    "[09:40:33] [Course 2] Solving: M2 Session 2 Self-check Quiz"
   ],
   "results": []
 }
