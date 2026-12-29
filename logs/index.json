@@ -1,21 +1,22 @@
 {
-  "updatedAt": "2026-12-29T15:40:01.048Z",
+  "updatedAt": "2026-12-29T15:41:29.764Z",
   "accounts": [
     {
       "user": "motta_sec1056_@gmail.com",
       "file": "motta_sec1056__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 3 (Course2) • Solving 3 quiz(zes)",
-      "progress": 57,
+      "phase": "Course 3 (Course2) — Certificate (PDF + PNG)",
+      "progress": 67,
       "startedAt": "2026-12-29T15:32:31.042Z",
       "endedAt": "",
-      "durationMs": 287619,
-      "quizzesDone": 13,
-      "cacheHits": 258,
-      "aiCalls": 0,
+      "durationMs": 538719,
+      "quizzesDone": 18,
+      "cacheHits": 349,
+      "aiCalls": 1,
       "certs": {
-        "2": "LOCKED"
+        "2": "LOCKED",
+        "3": "OPEN"
       },
       "courseDetails": {
         "2": {
@@ -39,34 +40,37 @@
         "3": {
           "courseId": "3",
           "tag": "Course2",
-          "status": "RUNNING",
+          "status": "OPEN",
           "finalQuizName": "Final Assessment Quiz",
-          "finalScore": 56,
+          "finalScore": 70,
           "finalMax": 70,
-          "finalPercent": 80,
+          "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 0,
+          "retryRounds": 1,
           "notesLeft": 0,
-          "quizzesLeft": 3,
+          "quizzesLeft": 2,
           "failReason": "",
           "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-29T15:37:18.664Z"
+          "pdf": "certificates/motta_sec1056_Course2.pdf",
+          "png": "certificates/motta_sec1056_Course2.png",
+          "updatedAt": "2026-12-29T15:41:29.761Z"
         }
       },
-      "files": [],
+      "files": [
+        "certificates/motta_sec1056_Course2.pdf",
+        "certificates/motta_sec1056_Course2.png"
+      ],
       "error": "",
       "failReason": "Course 2: Final score 10/10 (100%) — needs 80% • 121 note(s) incomplete • 3 quiz(zes) incomplete",
       "failedCourses": [
         "2"
       ],
-      "stepCount": 4,
+      "stepCount": 6,
       "warningCount": 0,
       "errorCount": 0,
       "runId": "52553050400",
       "runNumber": "88",
-      "updatedAt": "2026-12-29T15:40:01.048Z",
+      "updatedAt": "2026-12-29T15:41:29.764Z",
       "runsCount": 1
     },
     {
