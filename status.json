@@ -5,7 +5,7 @@
   "runId": "52444461716",
   "runNumber": "74",
   "startedAt": "2026-12-29T03:54:52.751Z",
-  "updatedAt": "2026-12-29T04:01:41.380Z",
+  "updatedAt": "2026-12-29T04:02:26.381Z",
   "currentAccount": "motta_sec727_@gmail.com",
   "activeAccounts": [
     "motta_sec727_@gmail.com"
@@ -65,7 +65,7 @@
       "progress": 39,
       "startedAt": "2026-12-29T03:54:56.374Z",
       "endedAt": "",
-      "durationMs": 405001,
+      "durationMs": 450002,
       "quizzesDone": 8,
       "cacheHits": 123,
       "aiCalls": 2,
@@ -212,7 +212,18 @@
     "[04:01:14]   [Course 2] Completing 121 newly unlocked note(s)...",
     "[04:01:32]   [Course 2] Cert LOCKED -> Retry Round 2/4 (Assessments: 13)",
     "[04:01:34]   [LEARN] M2 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[04:01:35]   [LEARN] M2 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared"
+    "[04:01:35]   [LEARN] M2 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[04:01:46]   [M2 Session 1 Self-check Quiz] Page 11...",
+    "[04:01:48]   [SCORE] M2 Session 1 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[04:01:48]   [SELF-HEAL] M2 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[04:01:49]   [LEARN] M2 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[04:01:50]   [LEARN] M2 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[04:02:11]   [M2 Session 2 Self-check Quiz] Page 11...",
+    "[04:02:13]   [SCORE] M2 Session 2 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[04:02:13]   [SELF-HEAL] M2 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[04:02:14]   [LEARN] M2 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[04:02:15]   [LEARN] M2 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[04:02:25]   [M2 Session 3 Self-check Quiz] Page 11..."
   ],
   "results": []
 }
