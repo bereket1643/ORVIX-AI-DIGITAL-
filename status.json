@@ -1,11 +1,11 @@
 {
-  "state": "running",
+  "state": "completed",
   "version": "v3.3-tg-live",
   "parallel": 2,
   "runId": "52462070394",
   "runNumber": "78",
   "startedAt": "2026-12-29T06:11:09.875Z",
-  "updatedAt": "2026-12-29T06:14:42.098Z",
+  "updatedAt": "2026-12-29T06:14:45.089Z",
   "currentAccount": "",
   "activeAccounts": [],
   "startup": {
