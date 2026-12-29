@@ -1,7 +1,14 @@
 {
-  "name": "gemini-turbo-moodle-bot",
-  "version": "1.0.0",
+  "name": "orvix-moodle-bot",
+  "version": "4.0.0",
+  "description": "ORVIX Pro v4.0 Fast Cert-First Moodle Automation Bot",
   "main": "bot.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node bot.js"
+  },
   "dependencies": {
     "cheerio": "^1.0.0"
   }
