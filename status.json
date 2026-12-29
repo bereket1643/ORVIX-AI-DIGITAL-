@@ -10,7 +10,7 @@
   "runId": "52590363213",
   "runNumber": "93",
   "startedAt": "2026-12-29T18:53:45.108Z",
-  "updatedAt": "2026-12-29T19:06:36.498Z",
+  "updatedAt": "2026-12-29T19:07:21.499Z",
   "currentAccount": "motta_sec1056_@gmail.com",
   "activeAccounts": [
     "motta_sec1056_@gmail.com"
@@ -55,7 +55,7 @@
       "progress": 92,
       "startedAt": "2026-12-29T18:53:51.488Z",
       "endedAt": "",
-      "durationMs": 765006,
+      "durationMs": 810007,
       "quizzesDone": 7,
       "cacheHits": 107,
       "aiCalls": 2,
@@ -263,7 +263,17 @@
     "[19:06:05]   [SELF-HEAL] M7 Session 1 Self-check Quiz: +10R +0V -0W",
     "[19:06:30]   [C1] LOCKED -> Retry 2/4",
     "[19:06:32]   [LEARN] M7 Session 1 Self-check Quiz: +10R +0V -0W",
-    "[19:06:33]   [LEARN] M7 Session 1 Self-check Quiz: +10R +0V -0W"
+    "[19:06:33]   [LEARN] M7 Session 1 Self-check Quiz: +10R +0V -0W",
+    "[19:06:46]   [SCORE] M7 Session 1 Self-check Quiz: 10.0/10.0 (100.0%)",
+    "[19:06:46]   [SELF-HEAL] M7 Session 1 Self-check Quiz: +10R +0V -0W",
+    "[19:06:59]   [SCORE] M7 Session 2 Self-Check Quiz: 10.0/10.0 (100.0%)",
+    "[19:06:59]   [SELF-HEAL] M7 Session 2 Self-Check Quiz: +10R +0V -0W",
+    "[19:07:00]   [LEARN] M1 Session 1 Self Check Quiz: +11R +0V -0W",
+    "[19:07:01]   [LEARN] M1 Session 1 Self Check Quiz: +11R +0V -0W",
+    "[19:07:15]   [SCORE] M1 Session 1 Self Check Quiz: 10.0/10.0 (100.0%)",
+    "[19:07:15]   [SELF-HEAL] M1 Session 1 Self Check Quiz: +11R +0V -0W",
+    "[19:07:16]   [LEARN] M1 Session 2 Self Check Quiz: +15R +0V -0W",
+    "[19:07:17]   [LEARN] M1 Session 2 Self Check Quiz: +15R +0V -0W"
   ],
   "results": []
 }
