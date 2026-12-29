@@ -1,5 +1,5 @@
 {
-  "state": "running",
+  "state": "completed",
   "version": "v4.0.1-tgfix",
   "mode": "full",
   "delivery": "img",
@@ -10,7 +10,7 @@
   "runId": "52600871530",
   "runNumber": "97",
   "startedAt": "2026-12-29T19:53:26.395Z",
-  "updatedAt": "2026-12-29T19:54:50.126Z",
+  "updatedAt": "2026-12-29T19:54:55.623Z",
   "currentAccount": "",
   "activeAccounts": [],
   "startup": {
@@ -50,6 +50,16 @@
         "ts": "19:54:50",
         "level": "ok",
         "text": "<<< Done motta_sec332_@gmail.com (1m 20s) | Qz:1 Cache:32 AI:0"
+      },
+      {
+        "ts": "19:54:51",
+        "level": "ok",
+        "text": "  [TG SENT] sendPhoto -> motta_sec231_Course1.png"
+      },
+      {
+        "ts": "19:54:55",
+        "level": "ok",
+        "text": "  [TG SENT] sendPhoto -> motta_sec332_Course1.png"
       }
     ]
   },
@@ -253,7 +263,9 @@
     "[19:54:47] [231] <<< Done motta_sec231_@gmail.com (1m 18s) | Qz:1 Cache:33 AI:0",
     "[19:54:48] [332]   [CERT PDF] certificates/motta_sec332_Course1.pdf (5802 KB)",
     "[19:54:50] [332]   [CERT IMG] certificates/motta_sec332_Course1.png",
-    "[19:54:50] [332] <<< Done motta_sec332_@gmail.com (1m 20s) | Qz:1 Cache:32 AI:0"
+    "[19:54:50] [332] <<< Done motta_sec332_@gmail.com (1m 20s) | Qz:1 Cache:32 AI:0",
+    "[19:54:51] [231]   [TG SENT] sendPhoto -> motta_sec231_Course1.png",
+    "[19:54:55] [332]   [TG SENT] sendPhoto -> motta_sec332_Course1.png"
   ],
   "results": [
     {
