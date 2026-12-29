@@ -5,7 +5,7 @@
   "runId": "52452011469",
   "runNumber": "76",
   "startedAt": "2026-12-29T04:54:00.489Z",
-  "updatedAt": "2026-12-29T04:56:23.150Z",
+  "updatedAt": "2026-12-29T04:57:08.150Z",
   "currentAccount": "motta_sec727_@gmail.com",
   "activeAccounts": [
     "motta_sec727_@gmail.com"
@@ -65,9 +65,9 @@
       "progress": 65,
       "startedAt": "2026-12-29T04:54:08.144Z",
       "endedAt": "",
-      "durationMs": 135002,
-      "quizzesDone": 2,
-      "cacheHits": 20,
+      "durationMs": 180002,
+      "quizzesDone": 3,
+      "cacheHits": 50,
       "aiCalls": 0,
       "certs": {},
       "courseDetails": {
@@ -100,7 +100,7 @@
       "failReason": "",
       "failedCourses": [],
       "stepCount": 2,
-      "warningCount": 9,
+      "warningCount": 10,
       "errorCount": 0,
       "runId": "52452011469",
       "runNumber": "76"
@@ -159,7 +159,15 @@
     "[04:56:05]   [SELF-HEAL] M6 Session 3 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[04:56:15]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
     "[04:56:18] [Course 2] Pass 3: 0 notes | 1 quizzes | Cert: LOCKED",
-    "[04:56:18] [Course 2] Solving: Module 6 Knowledge Assessment Quiz"
+    "[04:56:18] [Course 2] Solving: Module 6 Knowledge Assessment Quiz",
+    "[04:56:31]   [Module 6 Knowledge Assessment Quiz] Page 11...",
+    "[04:56:41]   [Module 6 Knowledge Assessment Quiz] Page 21...",
+    "[04:56:50]   [Module 6 Knowledge Assessment Quiz] Page 31...",
+    "[04:56:52]   [SCORE] Module 6 Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
+    "[04:56:52]   [SELF-HEAL] Module 6 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[04:57:03]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[04:57:05] [Course 2] Pass 4: 0 notes | 1 quizzes | Cert: LOCKED",
+    "[04:57:05] [Course 2] Solving: M7 Session 1 Self-check Quiz"
   ],
   "results": []
 }
