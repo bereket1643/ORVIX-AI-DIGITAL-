@@ -1,25 +1,27 @@
 {
-  "updatedAt": "2026-12-29T08:30:00.033Z",
+  "updatedAt": "2026-12-29T08:30:45.034Z",
   "accounts": [
     {
       "user": "motta_sec237_@gmail.com",
       "file": "motta_sec237__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 2 (Course1) • Reading 121 note(s)",
-      "progress": 30,
+      "phase": "Course 3 (Course2) — Scan & Complete",
+      "progress": 39,
       "startedAt": "2026-12-29T08:26:15.028Z",
       "endedAt": "",
-      "durationMs": 225006,
+      "durationMs": 270007,
       "quizzesDone": 0,
       "cacheHits": 0,
       "aiCalls": 0,
-      "certs": {},
+      "certs": {
+        "2": "ERROR"
+      },
       "courseDetails": {
         "2": {
           "courseId": "2",
           "tag": "Course1",
-          "status": "RUNNING",
+          "status": "ERROR",
           "finalQuizName": "Final Assessment Quiz",
           "finalScore": 56,
           "finalMax": 70,
@@ -28,23 +30,43 @@
           "retryRounds": 0,
           "notesLeft": 121,
           "quizzesLeft": 0,
+          "failReason": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+          "lastError": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-29T08:30:15.074Z"
+        },
+        "3": {
+          "courseId": "3",
+          "tag": "Course2",
+          "status": "RUNNING",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-29T08:26:19.517Z"
+          "updatedAt": "2026-12-29T08:30:15.080Z"
         }
       },
       "files": [],
       "error": "",
-      "failReason": "",
-      "failedCourses": [],
-      "stepCount": 2,
-      "warningCount": 17,
-      "errorCount": 0,
+      "failReason": "Course 2: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+      "failedCourses": [
+        "2"
+      ],
+      "stepCount": 3,
+      "warningCount": 20,
+      "errorCount": 1,
       "runId": "52481295470",
       "runNumber": "80",
-      "updatedAt": "2026-12-29T08:30:00.033Z",
+      "updatedAt": "2026-12-29T08:30:45.034Z",
       "runsCount": 1
     },
     {
