@@ -22,7 +22,7 @@ const { AsyncLocalStorage } = require("async_hooks");
 const cheerio = require("cheerio");
 
 // ========================== 1. CONFIG & FLAGS ==========================
-const BOT_VERSION = "v4.0-pro-scratch";
+const BOT_VERSION = "v4.0.1-tgfix";
 const BASE_URL = (process.env.BASE_URL || "https://digitalamhara.et/dl").replace(/\/+$/, "");
 
 const parseKeys = (s) =>
@@ -1865,8 +1865,10 @@ function buildLiveMarkup(state = "running") {
   return { inline_keyboard: [row] };
 }
 
+let TG_BACKOFF_UNTIL = 0;
+
 async function tgApiJson(method, payload, timeoutMs = 15000) {
-  if (!TG_BOT_TOKEN || !TG_ADMIN_ID) return { ok: false };
+  if (!TG_BOT_TOKEN || !TG_ADMIN_ID) return { ok: false, description: "missing_creds" };
   try {
     const res = await fetch(`https://api.telegram.org/bot${TG_BOT_TOKEN}/${method}`, {
       method: "POST",
@@ -1874,19 +1876,21 @@ async function tgApiJson(method, payload, timeoutMs = 15000) {
       ...timeoutSig(timeoutMs),
       body: JSON.stringify(payload)
     });
-    return await res.json().catch(() => ({ ok: false }));
-  } catch (_) {
-    return { ok: false };
+    return await res.json().catch(() => ({ ok: false, description: `HTTP ${res.status}` }));
+  } catch (e) {
+    return { ok: false, description: e?.message || "network_error" };
   }
 }
 
 function tgUpdateLiveProgress(state = "running", force = false) {
   if (!TG_BOT_TOKEN || !TG_ADMIN_ID) return Promise.resolve();
   const now = Date.now();
-  if (!force && now - TG_LAST_EDIT_AT < 8000) return Promise.resolve();
+  if (state === "running" && now < TG_BACKOFF_UNTIL) return Promise.resolve();
+  if (!force && now - TG_LAST_EDIT_AT < 12000) return Promise.resolve();
   TG_LAST_EDIT_AT = now;
 
   TG_LIVE_LOCK = TG_LIVE_LOCK.then(async () => {
+    if (state === "running" && Date.now() < TG_BACKOFF_UNTIL) return;
     const text = buildCompactLiveText(state);
     if (!force && text === TG_LAST_TEXT) return;
     const reply_markup = buildLiveMarkup(state);
@@ -1900,8 +1904,22 @@ function tgUpdateLiveProgress(state = "running", force = false) {
         disable_web_page_preview: true,
         reply_markup
       });
-      if (r?.ok || /not modified/i.test(String(r?.description || ""))) {
+      const desc = String(r?.description || "");
+      if (r?.ok || /not modified/i.test(desc)) {
         TG_LAST_TEXT = text;
+        TG_LAST_EDIT_AT = Date.now();
+        return;
+      }
+      if (r?.error_code === 429 || r?.parameters?.retry_after) {
+        const waitSec = Math.max(5, Number(r?.parameters?.retry_after) || 15);
+        TG_BACKOFF_UNTIL = Date.now() + waitSec * 1000;
+        log(`  [TG 429] Waiting ${waitSec}s before next edit...`, { level: "warn" });
+        return;
+      }
+      const msgGone = /message to edit not found|message_id_invalid|message can't be edited|chat not found/i.test(desc);
+      if (!msgGone) {
+        // Temporary network/timeout error -> keep editing the SAME message next time!
+        log(`  [TG EDIT SKIP] ${desc || "unknown error"}`, { level: "warn" });
         return;
       }
     }
@@ -1916,6 +1934,7 @@ function tgUpdateLiveProgress(state = "running", force = false) {
     if (sent?.ok && sent.result?.message_id) {
       TG_LIVE_MSG_ID = sent.result.message_id;
       TG_LAST_TEXT = text;
+      TG_LAST_EDIT_AT = Date.now();
     }
   }).catch(() => {});
 
@@ -2627,7 +2646,7 @@ async function main() {
   const tgTimer = setInterval(() => {
     for (const a of ACTIVE_ACCTS.values()) syncRunAccountSummary(a);
     tgUpdateLiveProgress("running", false);
-  }, 8000);
+  }, 12000);
   if (typeof tgTimer.unref === "function") tgTimer.unref();
 
   const heartbeat = setInterval(() => {
