@@ -10,7 +10,7 @@
   "runId": "52597475733",
   "runNumber": "96",
   "startedAt": "2026-12-29T19:33:36.407Z",
-  "updatedAt": "2026-12-29T19:34:25.439Z",
+  "updatedAt": "2026-12-29T19:35:55.436Z",
   "currentAccount": "motta_sec231_@gmail.com",
   "activeAccounts": [
     "motta_sec231_@gmail.com"
@@ -52,12 +52,12 @@
       "fullName": "",
       "status": "running",
       "phase": "C1 Checking cert",
-      "progress": 76,
+      "progress": 79,
       "startedAt": "2026-12-29T19:33:40.430Z",
       "endedAt": "",
-      "durationMs": 45000,
-      "quizzesDone": 0,
-      "cacheHits": 0,
+      "durationMs": 135002,
+      "quizzesDone": 2,
+      "cacheHits": 40,
       "aiCalls": 0,
       "certs": {},
       "courseDetails": {
@@ -71,8 +71,8 @@
           "finalPercent": null,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 121,
-          "quizzesLeft": 28,
+          "notesLeft": 0,
+          "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
           "pdf": "",
@@ -82,11 +82,16 @@
       },
       "courseStates": {
         "2": {
-          "badge": "⏳ Q 27/28",
-          "pct": 75
+          "badge": "⏳ Final",
+          "pct": 78
         }
       },
-      "files": [],
+      "files": [
+        "certificates/motta_sec231_Course2.pdf",
+        "certificates/motta_sec231_Course2.png",
+        "certificates/motta_sec231_Course3.pdf",
+        "certificates/motta_sec231_Course3.png"
+      ],
       "error": "",
       "failReason": "",
       "failedCourses": [],
@@ -132,7 +137,15 @@
     "[19:34:24] [C1] Quiz: M3 Session 1 Self-check Quiz",
     "[19:34:24] [C1] Quiz: M3 Session 2 Self-check Quiz",
     "[19:34:24] [C1] Quiz: M3 Session 3 Self-check Quiz",
-    "[19:34:24] [C1] Quiz: Module 3 Knowledge Assessment Quiz"
+    "[19:34:24] [C1] Quiz: Module 3 Knowledge Assessment Quiz",
+    "[19:34:34]   [SCORE] M7 Session 2 Self-Check Quiz: 10.0/10.0 (100.0%)",
+    "[19:34:34]   [SELF-HEAL] M7 Session 2 Self-Check Quiz: +10R +0V -0W",
+    "[19:34:48] [C1] Pass 2: 121 notes | 1 quizzes",
+    "[19:35:07] [C1] Quiz: Module 7 Knowledge Assessment Quiz",
+    "[19:35:40]   [SCORE] Module 7 Knowledge Assessment Quiz: 30.0/30.0 (100.0%)",
+    "[19:35:40]   [SELF-HEAL] Module 7 Knowledge Assessment Quiz: +30R +0V -0W",
+    "[19:35:53] [C1] Pass 3: 0 notes | 1 quizzes",
+    "[19:35:53] [C1] Final: Final Assessment Quiz"
   ],
   "results": []
 }
