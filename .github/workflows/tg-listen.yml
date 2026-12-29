@@ -1,0 +1,38 @@
+name: tg-listener
+
+on:
+  schedule:
+    # በየ 5 ደቂቃ ድሮው Telegram ቦትህ ላይ አዲስ /do ወይም /run ትዕዛዝ መኖሩን ይፈትሻል
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: tg-listener-lock
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  listen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Poll Telegram Commands & Dispatch Bot
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GH_PAT: ${{ secrets.GH_PAT }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node tg-poll.js
