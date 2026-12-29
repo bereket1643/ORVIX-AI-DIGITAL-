@@ -12,7 +12,7 @@
   "runId": "52586469094",
   "runNumber": "91",
   "startedAt": "2026-12-29T18:32:00.764Z",
-  "updatedAt": "2026-12-29T18:36:34.187Z",
+  "updatedAt": "2026-12-29T18:37:19.188Z",
   "currentAccount": "motta_sec1056_@gmail.com",
   "activeAccounts": [
     "motta_sec1056_@gmail.com"
@@ -53,11 +53,11 @@
       "file": "motta_sec1056__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Retry 1 p10",
+      "phase": "C1 Retry 1 p5",
       "progress": 34,
       "startedAt": "2026-12-29T18:32:04.178Z",
       "endedAt": "",
-      "durationMs": 270003,
+      "durationMs": 315004,
       "quizzesDone": 6,
       "cacheHits": 97,
       "aiCalls": 3,
@@ -67,7 +67,7 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "M2 Session 2 Self-check Quiz",
+          "finalQuizName": "M2 Session 3 Self-check Quiz",
           "finalScore": 10,
           "finalMax": 10,
           "finalPercent": 100,
@@ -84,7 +84,7 @@
       },
       "courseStates": {
         "2": {
-          "badge": "🔁 1/4 p10",
+          "badge": "🔁 1/4 p5",
           "pct": 90
         },
         "3": {
@@ -165,7 +165,15 @@
     "[18:36:28]   [SCORE] M2 Session 2 Self-check Quiz: 10.0/10.0 (100.0%)",
     "[18:36:28]   [SELF-HEAL] M2 Session 2 Self-check Quiz: +10R +0V -0W",
     "[18:36:30]   [LEARN] M2 Session 3 Self-check Quiz: +10R +0V -0W",
-    "[18:36:32]   [LEARN] M2 Session 3 Self-check Quiz: +10R +0V -0W"
+    "[18:36:32]   [LEARN] M2 Session 3 Self-check Quiz: +10R +0V -0W",
+    "[18:36:51]   [SCORE] M2 Session 3 Self-check Quiz: 10.0/10.0 (100.0%)",
+    "[18:36:51]   [SELF-HEAL] M2 Session 3 Self-check Quiz: +10R +0V -0W",
+    "[18:36:53]   [LEARN] M2 Session 4 Self-check Quiz: +12R +0V -0W",
+    "[18:36:55]   [LEARN] M2 Session 4 Self-check Quiz: +12R +0V -0W",
+    "[18:37:02]   [SCORE] M2 Session 4 Self-check Quiz: 7.7/10.0 (76.9%)",
+    "[18:37:02]   [SELF-HEAL] M2 Session 4 Self-check Quiz: +12R +0V -0W",
+    "[18:37:05]   [LEARN] M2 Session 5 Self-check Quiz: +10R +0V -0W",
+    "[18:37:07]   [LEARN] M2 Session 5 Self-check Quiz: +10R +0V -0W"
   ],
   "results": []
 }
