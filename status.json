@@ -5,7 +5,7 @@
   "runId": "52452011469",
   "runNumber": "76",
   "startedAt": "2026-12-29T04:54:00.489Z",
-  "updatedAt": "2026-12-29T05:00:53.156Z",
+  "updatedAt": "2026-12-29T05:01:38.155Z",
   "currentAccount": "motta_sec727_@gmail.com",
   "activeAccounts": [
     "motta_sec727_@gmail.com"
@@ -65,7 +65,7 @@
       "progress": 65,
       "startedAt": "2026-12-29T04:54:08.144Z",
       "endedAt": "",
-      "durationMs": 405007,
+      "durationMs": 450007,
       "quizzesDone": 6,
       "cacheHits": 100,
       "aiCalls": 0,
@@ -226,7 +226,17 @@
     "[05:00:12]   [LEARN] M1 Session 3 Self Check Quiz: +14 right, +0 verified, -0 wrong cleared",
     "[05:00:23]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
     "[05:00:35]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
-    "[05:00:49]   [M1 Session 3 Self Check Quiz] Page 11..."
+    "[05:00:49]   [M1 Session 3 Self Check Quiz] Page 11...",
+    "[05:00:56]   [SCORE] M1 Session 3 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[05:00:56]   [SELF-HEAL] M1 Session 3 Self Check Quiz: +14 right, +0 verified, -0 wrong cleared",
+    "[05:00:57]   [LEARN] M1 Session 4 Self Check Quiz: +17 right, +0 verified, -0 wrong cleared",
+    "[05:00:58]   [LEARN] M1 Session 4 Self Check Quiz: +17 right, +0 verified, -0 wrong cleared",
+    "[05:01:08]   [M1 Session 4 Self Check Quiz] Page 11...",
+    "[05:01:17]   [SCORE] M1 Session 4 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[05:01:17]   [SELF-HEAL] M1 Session 4 Self Check Quiz: +17 right, +0 verified, -0 wrong cleared",
+    "[05:01:19]   [LEARN] Module 1 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[05:01:20]   [LEARN] Module 1 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[05:01:31]   [Module 1 Knowledge Assessment Quiz] Page 11..."
   ],
   "results": []
 }
