@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-29T20:13:51.749Z",
+  "updatedAt": "2026-12-29T20:14:36.750Z",
   "accounts": [
     {
       "user": "motta_sec1121_@gmail.com",
       "file": "motta_sec1121__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Retry 4 p10",
+      "phase": "C1 Retry 4 p30",
       "progress": 35,
       "startedAt": "2026-12-29T19:59:36.734Z",
       "endedAt": "",
-      "durationMs": 855016,
+      "durationMs": 900017,
       "quizzesDone": 7,
       "cacheHits": 106,
       "aiCalls": 1,
@@ -37,7 +37,7 @@
       },
       "courseStates": {
         "2": {
-          "badge": "🔁 4/4 p10",
+          "badge": "🔁 4/4 p30",
           "pct": 96
         },
         "3": {
@@ -58,7 +58,7 @@
       "errorCount": 0,
       "runId": "52601841492",
       "runNumber": "98",
-      "updatedAt": "2026-12-29T20:13:51.749Z",
+      "updatedAt": "2026-12-29T20:14:36.750Z",
       "runsCount": 1
     },
     {
