@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       students:
-        description: "Students (e.g. 800, 800:pass, or email:pass, one per line)"
+        description: "Students (e.g. 583, 583:pass, or email:pass, one per line)"
         required: true
         type: string
       courses:
@@ -13,12 +13,12 @@ on:
         default: "2,3,4"
         type: string
       parallel_accounts:
-        description: "Accounts to run in parallel at once (1 to 5)"
+        description: "Accounts to run in parallel (1 to 5)"
         required: false
         default: "3"
         type: string
       use_ollama:
-        description: "Enable Ollama AI (true/false)"
+        description: "Enable Ollama AI fallback (true/false)"
         required: false
         default: "false"
         type: string
@@ -43,12 +43,12 @@ on:
         default: ""
         type: string
       tg_msg_id:
-        description: "Optional Telegram live progress message ID"
+        description: "Telegram live progress message ID"
         required: false
         default: ""
         type: string
       send_pdf:
-        description: "Also auto-send PDF files to Telegram (default false = PNG images only)"
+        description: "Mode: false | true | pdf | cert_img | cert_pdf | cert_both"
         required: false
         default: "false"
         type: string
@@ -76,10 +76,9 @@ jobs:
           npm install
           sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
 
-      - name: Install & Pull Ollama Model (Only if Ollama Switch is ON)
-        if: ${{ github.event.inputs.use_ollama == 'true' }}
+      - name: Install & Pull Ollama Model (Only when needed)
+        if: ${{ github.event.inputs.use_ollama == 'true' && !startsWith(github.event.inputs.send_pdf, 'cert_') }}
         run: |
-          echo "Ollama switch is ON -> Installing Ollama & pulling qwen2.5:1.5b..."
           curl -fsSL https://ollama.com/install.sh | sh
           if ! curl -sf http://127.0.0.1:11434/api/tags >/dev/null 2>&1; then
             ollama serve </dev/null >/tmp/ollama-setup.log 2>&1 &
@@ -94,14 +93,13 @@ jobs:
             kill "$OLLAMA_PID" >/dev/null 2>&1 || true
             sleep 1
           fi
-          echo "Ollama model qwen2.5:1.5b is ready!"
 
       - name: Configure Git
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
 
-      - name: Run Parallel Pro Moodle Bot
+      - name: Run ORVIX Pro v4.0 Bot
         env:
           NODE_TLS_REJECT_UNAUTHORIZED: "0"
           STUDENTS: ${{ github.event.inputs.students }}
@@ -128,25 +126,19 @@ jobs:
             fi
           }
           trap cleanup EXIT
-          if [ "$USE_OLLAMA" = "true" ]; then
+          if [ "$USE_OLLAMA" = "true" ] && [[ "$TG_SEND_PDF" != cert_* ]]; then
             if ! curl -sf http://127.0.0.1:11434/api/tags >/dev/null 2>&1; then
-              echo "Starting Ollama server for bot..."
               ollama serve </dev/null >/tmp/ollama-run.log 2>&1 &
               OLLAMA_PID=$!
               for i in $(seq 1 30); do
-                if curl -sf http://127.0.0.1:11434/api/tags >/dev/null 2>&1; then
-                  echo "Ollama server ready!"
-                  break
-                fi
+                if curl -sf http://127.0.0.1:11434/api/tags >/dev/null 2>&1; then break; fi
                 sleep 1
               done
-            else
-              echo "Ollama server already running!"
             fi
           fi
           node bot.js
 
-      - name: Upload Certificates (PDF + PNG Images) ZIP
+      - name: Upload Certificates Backup ZIP
         if: always()
         uses: actions/upload-artifact@v4
         with:
