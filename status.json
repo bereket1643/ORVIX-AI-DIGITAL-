@@ -1,11 +1,11 @@
 {
-  "state": "running",
+  "state": "completed",
   "version": "v3.4-grouped-img",
   "parallel": 1,
   "runId": "52481295470",
   "runNumber": "80",
   "startedAt": "2026-12-29T08:26:11.307Z",
-  "updatedAt": "2026-12-29T08:37:54.524Z",
+  "updatedAt": "2026-12-29T08:37:59.965Z",
   "currentAccount": "",
   "activeAccounts": [],
   "startup": {
@@ -50,6 +50,16 @@
         "ts": "08:26:12",
         "level": "info",
         "text": "Loaded 1781 cached answers."
+      },
+      {
+        "ts": "08:37:55",
+        "level": "ok",
+        "text": "  [TG SENT] sendPhoto -> motta_sec237_Course2.png"
+      },
+      {
+        "ts": "08:37:57",
+        "level": "ok",
+        "text": "  [TG SENT] sendPhoto -> motta_sec237_Course3.png"
       }
     ]
   },
@@ -342,7 +352,9 @@
     "[08:37:54] <<< Done motta_sec237_@gmail.com in 11m 39s | Quizzes: 0 | CacheHits: 0 | AI Calls: 0",
     "[08:37:54] Certificates: Course 2=ERROR | Course 3=OPEN | Course 4=OPEN",
     "[08:37:54] Diagnostics: Course 2: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
-    "[08:37:54] Saved files: certificates/motta_sec237_Course2.pdf, certificates/motta_sec237_Course2.png, certificates/motta_sec237_Course3.pdf, certificates/motta_sec237_Course3.png"
+    "[08:37:54] Saved files: certificates/motta_sec237_Course2.pdf, certificates/motta_sec237_Course2.png, certificates/motta_sec237_Course3.pdf, certificates/motta_sec237_Course3.png",
+    "[08:37:55]   [TG SENT] sendPhoto -> motta_sec237_Course2.png",
+    "[08:37:57]   [TG SENT] sendPhoto -> motta_sec237_Course3.png"
   ],
   "results": [
     {
