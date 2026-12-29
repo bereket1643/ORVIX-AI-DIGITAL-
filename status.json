@@ -5,7 +5,7 @@
   "runId": "52502260818",
   "runNumber": "85",
   "startedAt": "2026-12-29T10:36:57.801Z",
-  "updatedAt": "2026-12-29T10:53:30.888Z",
+  "updatedAt": "2026-12-29T10:54:15.889Z",
   "currentAccount": "motta_sec231_@gmail.com",
   "activeAccounts": [
     "motta_sec231_@gmail.com"
@@ -65,7 +65,7 @@
       "progress": 39,
       "startedAt": "2026-12-29T10:37:00.864Z",
       "endedAt": "",
-      "durationMs": 990017,
+      "durationMs": 1035017,
       "quizzesDone": 6,
       "cacheHits": 96,
       "aiCalls": 3,
@@ -84,7 +84,7 @@
           "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
-          "lastError": "",
+          "lastError": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
           "pdf": "",
           "png": "",
           "updatedAt": "2026-12-29T10:37:04.853Z"
@@ -98,17 +98,13 @@
       "failReason": "Course 4: Final score 70/70 (100%) — needs 80% • 94 note(s) incomplete • 26 quiz(zes) incomplete",
       "failedCourses": [],
       "stepCount": 3,
-      "warningCount": 8,
+      "warningCount": 12,
       "errorCount": 0,
       "runId": "52502260818",
       "runNumber": "85"
     }
   ],
   "logs": [
-    "[10:39:07]   [Module 3 Knowledge Assessment Quiz] Page 11...",
-    "[10:39:18]   [Module 3 Knowledge Assessment Quiz] Page 21...",
-    "[10:39:28]   [Module 3 Knowledge Assessment Quiz] Page 31...",
-    "[10:39:30]   [SCORE] Module 3 Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
     "[10:39:30]   [SELF-HEAL] Module 3 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
     "[10:39:33] [Course 2] Pass 6: 0 notes | 1 quizzes | Cert: LOCKED",
     "[10:39:33] [Course 2] Solving: M4 Session 1 Self Check Quiz",
@@ -304,7 +300,11 @@
     "[10:52:55]   [LEARN] Module 1 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
     "[10:52:56]   [LEARN] Module 1 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
     "[10:53:07]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
-    "[10:53:22]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s..."
+    "[10:53:22]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[10:53:37]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[10:53:49]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
+    "[10:54:02]   [RETRY QUIZ WARN] Module 1 Knowledge Assessment Quiz: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+    "[10:54:12]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s..."
   ],
   "results": []
 }
