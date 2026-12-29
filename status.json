@@ -5,7 +5,7 @@
   "runId": "52508706937",
   "runNumber": "86",
   "startedAt": "2026-12-29T11:16:03.071Z",
-  "updatedAt": "2026-12-29T11:30:21.936Z",
+  "updatedAt": "2026-12-29T11:31:06.936Z",
   "currentAccount": "motta_sec231_@gmail.com",
   "activeAccounts": [
     "motta_sec231_@gmail.com"
@@ -65,7 +65,7 @@
       "progress": 65,
       "startedAt": "2026-12-29T11:16:06.924Z",
       "endedAt": "",
-      "durationMs": 855008,
+      "durationMs": 900008,
       "quizzesDone": 6,
       "cacheHits": 79,
       "aiCalls": 2,
@@ -80,7 +80,7 @@
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 1,
+          "retryRounds": 2,
           "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
@@ -291,7 +291,10 @@
     "[11:29:57]   [M6 Session 2 Self Check Quiz] Page 11...",
     "[11:30:00]   [SCORE] M6 Session 2 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
     "[11:30:00]   [SELF-HEAL] M6 Session 2 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[11:30:05]   [Course 2] Completing 121 newly unlocked note(s)..."
+    "[11:30:05]   [Course 2] Completing 121 newly unlocked note(s)...",
+    "[11:30:52]   [Course 2] Cert LOCKED -> Retry Round 2/4 (Assessments: 26)",
+    "[11:30:55]   [LEARN] M5 Session 1 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[11:30:56]   [LEARN] M5 Session 1 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared"
   ],
   "results": []
 }
