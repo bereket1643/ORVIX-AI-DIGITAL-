@@ -5,7 +5,7 @@
   "runId": "52508706937",
   "runNumber": "86",
   "startedAt": "2026-12-29T11:16:03.071Z",
-  "updatedAt": "2026-12-29T11:16:51.929Z",
+  "updatedAt": "2026-12-29T11:17:36.929Z",
   "currentAccount": "motta_sec231_@gmail.com",
   "activeAccounts": [
     "motta_sec231_@gmail.com"
@@ -61,14 +61,14 @@
       "file": "motta_sec231__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 2 (Course1) • Solving 19 quiz(zes)",
-      "progress": 12,
+      "phase": "Course 2 (Course1) • Reading 121 note(s)",
+      "progress": 65,
       "startedAt": "2026-12-29T11:16:06.924Z",
       "endedAt": "",
-      "durationMs": 45000,
-      "quizzesDone": 0,
-      "cacheHits": 0,
-      "aiCalls": 0,
+      "durationMs": 90000,
+      "quizzesDone": 1,
+      "cacheHits": 9,
+      "aiCalls": 1,
       "certs": {},
       "courseDetails": {
         "2": {
@@ -82,7 +82,7 @@
           "passPercent": 80,
           "retryRounds": 0,
           "notesLeft": 121,
-          "quizzesLeft": 19,
+          "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
           "pdf": "",
@@ -97,7 +97,7 @@
         "certificates/motta_sec231_Course3.png"
       ],
       "error": "",
-      "failReason": "Course 2: Final score 30/30 (100%) — needs 80% • no more attempts allowed • 121 note(s) incomplete • 19 quiz(zes) incomplete • fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+      "failReason": "",
       "failedCourses": [],
       "stepCount": 2,
       "warningCount": 1,
@@ -136,7 +136,11 @@
     "[11:16:43] [Course 2] Solving: M3 Session 1 Self-check Quiz",
     "[11:16:43] [Course 2] Solving: M3 Session 2 Self-check Quiz",
     "[11:16:43] [Course 2] Solving: M3 Session 3 Self-check Quiz",
-    "[11:16:43] [Course 2] Solving: Module 3 Knowledge Assessment Quiz"
+    "[11:16:43] [Course 2] Solving: Module 3 Knowledge Assessment Quiz",
+    "[11:17:04]   [M5 Session 1 Self Check Quiz] Page 11...",
+    "[11:17:06]   [SCORE] M5 Session 1 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[11:17:06]   [SELF-HEAL] M5 Session 1 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[11:17:13] [Course 2] Pass 2: 121 notes | 1 quizzes | Cert: LOCKED"
   ],
   "results": []
 }

@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-29T11:16:51.925Z",
+  "updatedAt": "2026-12-29T11:17:36.926Z",
   "accounts": [
     {
       "user": "motta_sec231_@gmail.com",
       "file": "motta_sec231__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 2 (Course1) • Solving 19 quiz(zes)",
-      "progress": 12,
+      "phase": "Course 2 (Course1) • Reading 121 note(s)",
+      "progress": 65,
       "startedAt": "2026-12-29T11:16:06.924Z",
       "endedAt": "",
-      "durationMs": 45002,
-      "quizzesDone": 0,
-      "cacheHits": 0,
-      "aiCalls": 0,
+      "durationMs": 90002,
+      "quizzesDone": 1,
+      "cacheHits": 9,
+      "aiCalls": 1,
       "certs": {
         "2": "LOCKED",
         "3": "OPEN",
@@ -31,7 +31,7 @@
           "passPercent": 80,
           "retryRounds": 0,
           "notesLeft": 121,
-          "quizzesLeft": 19,
+          "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
           "pdf": "",
@@ -91,7 +91,7 @@
       "errorCount": 0,
       "runId": "52508706937",
       "runNumber": "86",
-      "updatedAt": "2026-12-29T11:16:51.925Z",
+      "updatedAt": "2026-12-29T11:17:36.926Z",
       "runsCount": 3
     },
     {
