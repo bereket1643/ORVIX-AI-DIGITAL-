@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-29T11:08:04.442Z",
+  "updatedAt": "2026-12-29T11:16:51.925Z",
   "accounts": [
     {
       "user": "motta_sec231_@gmail.com",
       "file": "motta_sec231__gmail_com.json",
       "fullName": "",
-      "status": "warning",
-      "phase": "Summary",
-      "progress": 100,
-      "startedAt": "2026-12-29T10:37:00.864Z",
-      "endedAt": "2026-12-29T11:08:04.441Z",
-      "durationMs": 1863577,
-      "quizzesDone": 72,
-      "cacheHits": 1057,
-      "aiCalls": 7,
+      "status": "running",
+      "phase": "Course 2 (Course1) • Solving 19 quiz(zes)",
+      "progress": 12,
+      "startedAt": "2026-12-29T11:16:06.924Z",
+      "endedAt": "",
+      "durationMs": 45002,
+      "quizzesDone": 0,
+      "cacheHits": 0,
+      "aiCalls": 0,
       "certs": {
         "2": "LOCKED",
         "3": "OPEN",
@@ -23,20 +23,20 @@
         "2": {
           "courseId": "2",
           "tag": "Course1",
-          "status": "LOCKED",
-          "finalQuizName": "Module Two Knowledge Assesment Quiz",
-          "finalScore": 30,
-          "finalMax": 30,
-          "finalPercent": 100,
+          "status": "RUNNING",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
           "passPercent": 80,
-          "retryRounds": 4,
+          "retryRounds": 0,
           "notesLeft": 121,
           "quizzesLeft": 19,
-          "failReason": "Final score 30/30 (100%) — needs 80% • no more attempts allowed • 121 note(s) incomplete • 19 quiz(zes) incomplete • fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
-          "lastError": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+          "failReason": "",
+          "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-29T11:07:02.536Z"
+          "updatedAt": "2026-12-29T11:16:11.229Z"
         },
         "3": {
           "courseId": "3",
@@ -82,17 +82,17 @@
         "certificates/motta_sec231_Course3.png"
       ],
       "error": "",
-      "failReason": "Course 2: Final score 30/30 (100%) — needs 80% • no more attempts allowed • 121 note(s) incomplete • 19 quiz(zes) incomplete • fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+      "failReason": "",
       "failedCourses": [
         "2"
       ],
-      "stepCount": 6,
-      "warningCount": 28,
+      "stepCount": 2,
+      "warningCount": 1,
       "errorCount": 0,
-      "runId": "52502260818",
-      "runNumber": "85",
-      "updatedAt": "2026-12-29T11:08:04.442Z",
-      "runsCount": 2
+      "runId": "52508706937",
+      "runNumber": "86",
+      "updatedAt": "2026-12-29T11:16:51.925Z",
+      "runsCount": 3
     },
     {
       "user": "motta_sec237_@gmail.com",
