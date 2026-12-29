@@ -5,7 +5,7 @@
   "runId": "52492486881",
   "runNumber": "84",
   "startedAt": "2026-12-29T09:37:33.537Z",
-  "updatedAt": "2026-12-29T09:48:52.102Z",
+  "updatedAt": "2026-12-29T09:49:37.103Z",
   "currentAccount": "motta_sec231_@gmail.com",
   "activeAccounts": [
     "motta_sec231_@gmail.com"
@@ -65,7 +65,7 @@
       "progress": 30,
       "startedAt": "2026-12-29T09:37:37.086Z",
       "endedAt": "",
-      "durationMs": 675012,
+      "durationMs": 720013,
       "quizzesDone": 7,
       "cacheHits": 106,
       "aiCalls": 1,
@@ -257,7 +257,13 @@
     "[09:48:37]   [SCORE] M1 Session 4 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
     "[09:48:37]   [SELF-HEAL] M1 Session 4 Self Check Quiz: +17 right, +0 verified, -0 wrong cleared",
     "[09:48:39]   [LEARN] Module 1 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[09:48:41]   [LEARN] Module 1 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared"
+    "[09:48:41]   [LEARN] Module 1 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[09:48:55]   [Module 1 Knowledge Assessment Quiz] Page 11...",
+    "[09:49:05]   [Module 1 Knowledge Assessment Quiz] Page 21...",
+    "[09:49:14]   [Module 1 Knowledge Assessment Quiz] Page 31...",
+    "[09:49:16]   [SCORE] Module 1 Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
+    "[09:49:16]   [SELF-HEAL] Module 1 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[09:49:20]   [Course 2] Completing 121 newly unlocked note(s)..."
   ],
   "results": []
 }
