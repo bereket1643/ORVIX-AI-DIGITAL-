@@ -5,7 +5,7 @@
   "runId": "52553049100",
   "runNumber": "87",
   "startedAt": "2026-12-29T15:32:09.937Z",
-  "updatedAt": "2026-12-29T15:55:27.812Z",
+  "updatedAt": "2026-12-29T15:56:12.813Z",
   "currentAccount": "motta_sec1056_@gmail.com",
   "activeAccounts": [
     "motta_sec1056_@gmail.com"
@@ -114,7 +114,7 @@
           "courseId": "4",
           "tag": "Course3",
           "status": "RUNNING",
-          "finalQuizName": "Module 2 Knowledge Assesment Quiz",
+          "finalQuizName": "Module 3 Knowldge Assesment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
@@ -146,21 +146,6 @@
     }
   ],
   "logs": [
-    "[15:43:16]   [SELF-HEAL] M2-Session 2 Self check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[15:43:18]   [SCORE] M3-Session 2 Self Check 1 Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
-    "[15:43:18]   [SELF-HEAL] M3-Session 2 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[15:43:19]   [SCORE] M1-Session 3 Self Check 1 Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
-    "[15:43:19]   [SELF-HEAL] M1-Session 3 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[15:43:20] [Course 4] Pass 4: 0 notes | 4 quizzes | Cert: LOCKED",
-    "[15:43:20] [Course 4] Solving: M2-Session 3 Self Check 1 Quiz",
-    "[15:43:20] [Course 4] Solving: M3-Session 3 Self Check 1 Quiz",
-    "[15:43:20] [Course 4] Solving: M3-Session 4 Self Check 1 Quiz",
-    "[15:43:25] [Course 4] Solving: M4-Session 2 Self check 1 Quiz",
-    "[15:43:33]   [SCORE] M2-Session 3 Self Check 1 Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
-    "[15:43:33]   [SELF-HEAL] M2-Session 3 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[15:43:39]   [SCORE] M3-Session 3 Self Check 1 Quiz: 9.0/10.0 (90.0%) | Pass: 80%",
-    "[15:43:39]   [SELF-HEAL] M3-Session 3 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[15:43:39]   [M4-Session 2 Self check 1 Quiz] Page 11...",
     "[15:43:41]   [SCORE] M4-Session 2 Self check 1 Quiz: 8.0/10.0 (80.0%) | Pass: 80%",
     "[15:43:41]   [SELF-HEAL] M4-Session 2 Self check 1 Quiz: +8 right, +0 verified, -0 wrong cleared",
     "[15:43:42] [Course 4] Pass 5: 0 notes | 2 quizzes | Cert: LOCKED",
@@ -345,7 +330,22 @@
     "[15:54:55]   [LEARN] Module 3 Knowldge Assesment Quiz: +30 right, +0 verified, -0 wrong cleared",
     "[15:54:56]   [LEARN] Module 3 Knowldge Assesment Quiz: +30 right, +0 verified, -0 wrong cleared",
     "[15:55:09]   [Module 3 Knowldge Assesment Quiz] Page 11...",
-    "[15:55:19]   [Module 3 Knowldge Assesment Quiz] Page 21..."
+    "[15:55:19]   [Module 3 Knowldge Assesment Quiz] Page 21...",
+    "[15:55:31]   [Module 3 Knowldge Assesment Quiz] Page 31...",
+    "[15:55:33]   [SCORE] Module 3 Knowldge Assesment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
+    "[15:55:33]   [SELF-HEAL] Module 3 Knowldge Assesment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[15:55:35]   [LEARN] M4-Session 1 Self check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[15:55:36]   [LEARN] M4-Session 1 Self check Quiz: +6 right, +0 verified, -0 wrong cleared",
+    "[15:55:46]   [M4-Session 1 Self check Quiz] Page 11...",
+    "[15:55:48]   [SCORE] M4-Session 1 Self check Quiz: 9.0/10.0 (90.0%) | Pass: 80%",
+    "[15:55:48]   [SELF-HEAL] M4-Session 1 Self check Quiz: +9 right, +0 verified, -0 wrong cleared",
+    "[15:55:50]   [LEARN] M4-Session 2 Self check 1 Quiz: +8 right, +0 verified, -0 wrong cleared",
+    "[15:55:51]   [LEARN] M4-Session 2 Self check 1 Quiz: +8 right, +0 verified, -0 wrong cleared",
+    "[15:56:01]   [M4-Session 2 Self check 1 Quiz] Page 11...",
+    "[15:56:03]   [SCORE] M4-Session 2 Self check 1 Quiz: 8.0/10.0 (80.0%) | Pass: 80%",
+    "[15:56:03]   [SELF-HEAL] M4-Session 2 Self check 1 Quiz: +8 right, +0 verified, -0 wrong cleared",
+    "[15:56:04]   [LEARN] M4-Session 3 Self check 1 Quiz: +8 right, +0 verified, -0 wrong cleared",
+    "[15:56:05]   [LEARN] M4-Session 3 Self check 1 Quiz: +8 right, +0 verified, -0 wrong cleared"
   ],
   "results": []
 }
