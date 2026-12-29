@@ -1,5 +1,5 @@
 {
-  "state": "running",
+  "state": "completed",
   "version": "v3.4-grouped-img",
   "parallel": 1,
   "runId": "52483775285",
@@ -52,6 +52,11 @@
         "ts": "08:42:21",
         "level": "info",
         "text": "Loaded 1781 cached answers."
+      },
+      {
+        "ts": "08:45:52",
+        "level": "ok",
+        "text": "  [TG SENT] sendPhoto -> motta_sec237_Course1.png"
       }
     ]
   },
@@ -89,25 +94,7 @@
           "lastError": "",
           "pdf": "certificates/motta_sec237_Course1.pdf",
           "png": "certificates/motta_sec237_Course1.png",
-          "updatedAt": "2026-12-29T08:44:52.438Z"
-        },
-        "3": {
-          "courseId": "3",
-          "tag": "Course2",
-          "status": "RUNNING",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
-          "passPercent": 80,
-          "retryRounds": 0,
-          "notesLeft": 133,
-          "quizzesLeft": 30,
-          "failReason": "",
-          "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-29T08:44:52.443Z"
+          "updatedAt": "2026-12-29T08:45:50.998Z"
         }
       },
       "files": [
@@ -210,5 +197,48 @@
     "[08:46:52] [Course 3] Solving: Module 4 Knowledge Assessment Quiz",
     "[08:46:52] [Course 3] Solving: Module 5 - Session 1 Self-check Quiz"
   ],
-  "results": []
+  "results": [
+    {
+      "user": "motta_sec237_@gmail.com",
+      "fullName": "",
+      "quizzesDone": 0,
+      "cacheHits": 0,
+      "aiCalls": 0,
+      "certs": {
+        "2": "OPEN"
+      },
+      "courseDetails": {
+        "2": {
+          "courseId": "2",
+          "tag": "Course1",
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 56,
+          "finalMax": 70,
+          "finalPercent": 80,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec237_Course1.pdf",
+          "png": "certificates/motta_sec237_Course1.png",
+          "updatedAt": "2026-12-29T08:45:50.998Z"
+        }
+      },
+      "files": [
+        "certificates/motta_sec237_Course2.pdf",
+        "certificates/motta_sec237_Course2.png",
+        "certificates/motta_sec237_Course3.pdf",
+        "certificates/motta_sec237_Course3.png",
+        "certificates/motta_sec237_Course1.pdf",
+        "certificates/motta_sec237_Course1.png"
+      ],
+      "durationMs": 68973,
+      "file": "motta_sec237__gmail_com.json",
+      "failReason": "",
+      "error": ""
+    }
+  ]
 }
