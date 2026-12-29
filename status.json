@@ -10,7 +10,7 @@
   "runId": "52590363213",
   "runNumber": "93",
   "startedAt": "2026-12-29T18:53:45.108Z",
-  "updatedAt": "2026-12-29T18:56:06.492Z",
+  "updatedAt": "2026-12-29T18:56:51.492Z",
   "currentAccount": "motta_sec1056_@gmail.com",
   "activeAccounts": [
     "motta_sec1056_@gmail.com"
@@ -55,9 +55,9 @@
       "progress": 77,
       "startedAt": "2026-12-29T18:53:51.488Z",
       "endedAt": "",
-      "durationMs": 134999,
-      "quizzesDone": 4,
-      "cacheHits": 57,
+      "durationMs": 180000,
+      "quizzesDone": 6,
+      "cacheHits": 97,
       "aiCalls": 2,
       "certs": {},
       "courseDetails": {
@@ -145,7 +145,15 @@
     "[18:55:52]   [SCORE] M6 Session 2 Self Check Quiz: 10.0/10.0 (100.0%)",
     "[18:55:52]   [SELF-HEAL] M6 Session 2 Self Check Quiz: +10R +0V -0W",
     "[18:55:55] [C1] Pass 4: 0 notes | 1 quizzes",
-    "[18:55:55] [C1] Quiz: M6 Session 3 Self Check Quiz"
+    "[18:55:55] [C1] Quiz: M6 Session 3 Self Check Quiz",
+    "[18:56:10]   [SCORE] M6 Session 3 Self Check Quiz: 10.0/10.0 (100.0%)",
+    "[18:56:10]   [SELF-HEAL] M6 Session 3 Self Check Quiz: +10R +0V -0W",
+    "[18:56:12] [C1] Pass 5: 0 notes | 1 quizzes",
+    "[18:56:12] [C1] Quiz: Module 6 Knowledge Assessment Quiz",
+    "[18:56:44]   [SCORE] Module 6 Knowledge Assessment Quiz: 30.0/30.0 (100.0%)",
+    "[18:56:44]   [SELF-HEAL] Module 6 Knowledge Assessment Quiz: +30R +0V -0W",
+    "[18:56:49] [C1] Pass 6: 0 notes | 1 quizzes",
+    "[18:56:49] [C1] Quiz: M7 Session 1 Self-check Quiz"
   ],
   "results": []
 }
