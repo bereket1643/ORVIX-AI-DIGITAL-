@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-29T16:01:59.379Z",
+  "updatedAt": "2026-12-29T16:17:41.045Z",
   "accounts": [
     {
       "user": "motta_sec1056_@gmail.com",
       "file": "motta_sec1056__gmail_com.json",
       "fullName": "",
-      "status": "warning",
-      "phase": "Summary",
-      "progress": 100,
-      "startedAt": "2026-12-29T15:32:12.794Z",
-      "endedAt": "2026-12-29T16:01:59.379Z",
-      "durationMs": 1786585,
-      "quizzesDone": 69,
-      "cacheHits": 1157,
-      "aiCalls": 10,
+      "status": "running",
+      "phase": "Course 2 (Course1) • Solving 5 quiz(zes)",
+      "progress": 12,
+      "startedAt": "2026-12-29T16:16:56.044Z",
+      "endedAt": "",
+      "durationMs": 45001,
+      "quizzesDone": 0,
+      "cacheHits": 0,
+      "aiCalls": 0,
       "certs": {
         "2": "LOCKED",
         "3": "OPEN",
@@ -23,20 +23,20 @@
         "2": {
           "courseId": "2",
           "tag": "Course1",
-          "status": "LOCKED",
-          "finalQuizName": "M1 Session 4 Self Check Quiz",
-          "finalScore": 10,
-          "finalMax": 10,
-          "finalPercent": 100,
+          "status": "RUNNING",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
           "passPercent": 80,
-          "retryRounds": 4,
+          "retryRounds": 0,
           "notesLeft": 121,
-          "quizzesLeft": 3,
-          "failReason": "Final score 10/10 (100%) — needs 80% • 121 note(s) incomplete • 3 quiz(zes) incomplete",
+          "quizzesLeft": 5,
+          "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-29T15:37:42.272Z"
+          "updatedAt": "2026-12-29T16:16:59.916Z"
         },
         "3": {
           "courseId": "3",
@@ -80,18 +80,18 @@
         "certificates/motta_sec1056_Course2.png"
       ],
       "error": "",
-      "failReason": "Course 2: Final score 10/10 (100%) — needs 80% • 121 note(s) incomplete • 3 quiz(zes) incomplete | Course 4: Final score 70/70 (100%) — needs 80% • 94 note(s) incomplete • 25 quiz(zes) incomplete",
+      "failReason": "Course 4: Final score 70/70 (100%) — needs 80% • 94 note(s) incomplete • 25 quiz(zes) incomplete",
       "failedCourses": [
         "2",
         "4"
       ],
-      "stepCount": 9,
-      "warningCount": 1,
+      "stepCount": 2,
+      "warningCount": 0,
       "errorCount": 0,
-      "runId": "52553049100",
-      "runNumber": "87",
-      "updatedAt": "2026-12-29T16:01:59.379Z",
-      "runsCount": 1
+      "runId": "52561471847",
+      "runNumber": "89",
+      "updatedAt": "2026-12-29T16:17:41.045Z",
+      "runsCount": 2
     },
     {
       "user": "motta_sec231_@gmail.com",
