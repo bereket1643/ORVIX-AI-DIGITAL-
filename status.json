@@ -5,7 +5,7 @@
   "runId": "52492486881",
   "runNumber": "84",
   "startedAt": "2026-12-29T09:37:33.537Z",
-  "updatedAt": "2026-12-29T10:08:22.114Z",
+  "updatedAt": "2026-12-29T10:09:07.115Z",
   "currentAccount": "motta_sec231_@gmail.com",
   "activeAccounts": [
     "motta_sec231_@gmail.com"
@@ -146,12 +146,6 @@
     }
   ],
   "logs": [
-    "[09:58:30]   [CERT PDF SAVED] certificates/motta_sec231_Course2.pdf (5802.1 KB)",
-    "[09:58:32]   [CERT IMAGE SAVED] certificates/motta_sec231_Course2.png (1117.6 KB)",
-    "[09:58:35] [Course 4] Pass 1: 94 notes | 6 quizzes | Cert: LOCKED",
-    "[09:58:52] [Course 4] Solving: M1-Session1 Self Check 1 Quiz",
-    "[09:58:52] [Course 4] Solving: Module 1 Knowledge Assessment Question Quiz",
-    "[09:58:52] [Course 4] Solving: Module 2 Knowledge Assesment Quiz",
     "[09:59:03]   [M1-Session1 Self Check 1 Quiz] Page 11...",
     "[09:59:03]   [Module 1 Knowledge Assessment Question Quiz] Page 11...",
     "[09:59:04]   [SCORE] M1-Session1 Self Check 1 Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
@@ -345,7 +339,13 @@
     "[10:08:15]   [M5-Session 2 Self Check 1 Quiz] Page 11...",
     "[10:08:17]   [SCORE] M5-Session 2 Self Check 1 Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
     "[10:08:17]   [SELF-HEAL] M5-Session 2 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[10:08:18]   [LEARN] Module 5 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared"
+    "[10:08:18]   [LEARN] Module 5 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[10:08:31]   [Module 5 Knowledge Assessment Quiz] Page 11...",
+    "[10:08:40]   [Module 5 Knowledge Assessment Quiz] Page 21...",
+    "[10:08:50]   [Module 5 Knowledge Assessment Quiz] Page 31...",
+    "[10:08:52]   [SCORE] Module 5 Knowledge Assessment Quiz: 29.0/30.0 (96.7%) | Pass: 80%",
+    "[10:08:52]   [SELF-HEAL] Module 5 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[10:08:53]   [Course 4] Completing 94 newly unlocked note(s)..."
   ],
   "results": []
 }
