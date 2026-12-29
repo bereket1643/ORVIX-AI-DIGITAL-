@@ -12,7 +12,7 @@
   "runId": "52601841492",
   "runNumber": "98",
   "startedAt": "2026-12-29T19:59:32.375Z",
-  "updatedAt": "2026-12-29T20:10:51.744Z",
+  "updatedAt": "2026-12-29T20:11:36.753Z",
   "currentAccount": "motta_sec1121_@gmail.com",
   "activeAccounts": [
     "motta_sec1121_@gmail.com"
@@ -53,11 +53,11 @@
       "file": "motta_sec1121__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Retry 3 p5",
+      "phase": "C1 Retry 3 p1",
       "progress": 35,
       "startedAt": "2026-12-29T19:59:36.734Z",
       "endedAt": "",
-      "durationMs": 675005,
+      "durationMs": 720015,
       "quizzesDone": 7,
       "cacheHits": 106,
       "aiCalls": 1,
@@ -84,7 +84,7 @@
       },
       "courseStates": {
         "2": {
-          "badge": "🔁 3/4 p5",
+          "badge": "🔁 3/4 p1",
           "pct": 94
         },
         "3": {
@@ -218,7 +218,14 @@
     "[20:10:32]   [LEARN] M2 Session 1 Self-check Quiz: +10R +0V -0W",
     "[20:10:32]   [QUIZ BLOCKED] M2 Session 1 Self-check Quiz: No more attempts.",
     "[20:10:34]   [LEARN] M2 Session 2 Self-check Quiz: +10R +0V -0W",
-    "[20:10:34]   [LEARN] M2 Session 2 Self-check Quiz: +10R +0V -0W"
+    "[20:10:34]   [LEARN] M2 Session 2 Self-check Quiz: +10R +0V -0W",
+    "[20:10:59]   [SCORE] M2 Session 2 Self-check Quiz: 10.0/10.0 (100.0%)",
+    "[20:10:59]   [SELF-HEAL] M2 Session 2 Self-check Quiz: +10R +0V -0W",
+    "[20:11:01]   [LEARN] M2 Session 3 Self-check Quiz: +10R +0V -0W",
+    "[20:11:13]   [SCORE] M2 Session 3 Self-check Quiz: 10.0/10.0 (100.0%)",
+    "[20:11:13]   [SELF-HEAL] M2 Session 3 Self-check Quiz: +10R +0V -0W",
+    "[20:11:19]   [SCORE] M2 Session 4 Self-check Quiz: 7.7/10.0 (76.9%)",
+    "[20:11:19]   [SELF-HEAL] M2 Session 4 Self-check Quiz: +12R +0V -0W"
   ],
   "results": []
 }
