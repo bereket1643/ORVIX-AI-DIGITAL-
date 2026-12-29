@@ -5,7 +5,7 @@
   "runId": "52492486881",
   "runNumber": "84",
   "startedAt": "2026-12-29T09:37:33.537Z",
-  "updatedAt": "2026-12-29T10:07:37.114Z",
+  "updatedAt": "2026-12-29T10:08:22.114Z",
   "currentAccount": "motta_sec231_@gmail.com",
   "activeAccounts": [
     "motta_sec231_@gmail.com"
@@ -146,19 +146,6 @@
     }
   ],
   "logs": [
-    "[09:57:45]   [Module 7 - Session 3 Self-check Quiz] Page 11...",
-    "[09:57:46]   [SCORE] Module 7 - Session 3 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
-    "[09:57:46]   [SELF-HEAL] Module 7 - Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[09:57:47]   [SCORE] Module2 - Session 2 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
-    "[09:57:47]   [SELF-HEAL] Module2 - Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[09:57:47]   [Course 3] Cert LOCKED -> Retry Round 1/4 (Final Assessment: 1)",
-    "[09:57:49]   [LEARN] Final Assessment Quiz: +35 right, +0 verified, -0 wrong cleared",
-    "[09:58:01]   [Final Assessment Quiz] Page 11...",
-    "[09:58:10]   [Final Assessment Quiz] Page 21...",
-    "[09:58:20]   [Final Assessment Quiz] Page 31...",
-    "[09:58:26]   [SCORE] Final Assessment Quiz: 68.0/70.0 (97.1%) | Pass: 80%",
-    "[09:58:26]   [SELF-HEAL] Final Assessment Quiz: +35 right, +0 verified, -0 wrong cleared",
-    "[09:58:28]   [Course 3] CERTIFICATE UNLOCKED after retry round 1!",
     "[09:58:30]   [CERT PDF SAVED] certificates/motta_sec231_Course2.pdf (5802.1 KB)",
     "[09:58:32]   [CERT IMAGE SAVED] certificates/motta_sec231_Course2.png (1117.6 KB)",
     "[09:58:35] [Course 4] Pass 1: 94 notes | 6 quizzes | Cert: LOCKED",
@@ -345,7 +332,20 @@
     "[10:07:15]   [SCORE] M4-Session 3 Self check 1 Quiz: 8.0/10.0 (80.0%) | Pass: 80%",
     "[10:07:15]   [SELF-HEAL] M4-Session 3 Self check 1 Quiz: +8 right, +0 verified, -0 wrong cleared",
     "[10:07:17]   [LEARN] Module 4 Knowledge Assessment Questions Quiz: +28 right, +0 verified, -0 wrong cleared",
-    "[10:07:28]   [Module 4 Knowledge Assessment Questions Quiz] Page 11..."
+    "[10:07:28]   [Module 4 Knowledge Assessment Questions Quiz] Page 11...",
+    "[10:07:39]   [Module 4 Knowledge Assessment Questions Quiz] Page 21...",
+    "[10:07:48]   [Module 4 Knowledge Assessment Questions Quiz] Page 31...",
+    "[10:07:50]   [SCORE] Module 4 Knowledge Assessment Questions Quiz: 27.0/30.0 (90.0%) | Pass: 80%",
+    "[10:07:50]   [SELF-HEAL] Module 4 Knowledge Assessment Questions Quiz: +27 right, +0 verified, -0 wrong cleared",
+    "[10:07:51]   [LEARN] M5-Session 1 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[10:08:02]   [M5-Session 1 Self Check 1 Quiz] Page 11...",
+    "[10:08:03]   [SCORE] M5-Session 1 Self Check 1 Quiz: 8.0/10.0 (80.0%) | Pass: 80%",
+    "[10:08:03]   [SELF-HEAL] M5-Session 1 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[10:08:05]   [LEARN] M5-Session 2 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[10:08:15]   [M5-Session 2 Self Check 1 Quiz] Page 11...",
+    "[10:08:17]   [SCORE] M5-Session 2 Self Check 1 Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[10:08:17]   [SELF-HEAL] M5-Session 2 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[10:08:18]   [LEARN] Module 5 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared"
   ],
   "results": []
 }
