@@ -2,52 +2,52 @@
   "state": "running",
   "version": "v3.4-grouped-img",
   "parallel": 1,
-  "runId": "52483775285",
-  "runNumber": "81",
-  "startedAt": "2026-12-29T08:42:20.498Z",
-  "updatedAt": "2026-12-29T08:42:21.266Z",
+  "runId": "52484030577",
+  "runNumber": "82",
+  "startedAt": "2026-12-29T08:44:11.682Z",
+  "updatedAt": "2026-12-29T08:44:39.330Z",
   "currentAccount": "",
   "activeAccounts": [],
   "startup": {
     "id": "startup",
     "name": "Set up & AI Preflight",
     "status": "success",
-    "startedAt": "2026-12-29T08:42:20.498Z",
-    "endedAt": "2026-12-29T08:42:21.266Z",
-    "durationMs": 768,
+    "startedAt": "2026-12-29T08:44:11.682Z",
+    "endedAt": "2026-12-29T08:44:39.330Z",
+    "durationMs": 27648,
     "lines": [
       {
-        "ts": "08:42:20",
+        "ts": "08:44:11",
         "level": "info",
-        "text": "Multi-API Turbo Bot v3.4-grouped-img | Students: 1 | Parallel Accounts: x1 | Courses: 2,3,4"
+        "text": "Multi-API Turbo Bot v3.4-grouped-img | Students: 1 | Parallel Accounts: x1 | Courses: 2"
       },
       {
-        "ts": "08:42:20",
+        "ts": "08:44:11",
         "level": "info",
         "text": "Per-Account Concurrency: 8 notes / 3 quizzes | MaxCertRetries: 4"
       },
       {
-        "ts": "08:42:20",
+        "ts": "08:44:11",
         "level": "info",
         "text": "Telegram Auto-Delivery: ON (Grouped Images Only -> Admin 8198876779)"
       },
       {
-        "ts": "08:42:20",
+        "ts": "08:44:11",
         "level": "info",
         "text": "AI Config -> Gemini: 2 | Groq: 1 | Cerebras: 0 | OpenRouter: 0 | Ollama: ON (qwen2.5:1.5b)"
       },
       {
-        "ts": "08:42:20",
+        "ts": "08:44:11",
         "level": "ok",
         "text": "Ollama online at http://127.0.0.1:11434 | Models: qwen2.5:1.5b"
       },
       {
-        "ts": "08:42:21",
+        "ts": "08:44:39",
         "level": "ok",
-        "text": "AI Preflight OK via Gemini(gemini-2.5-flash)!"
+        "text": "AI Preflight OK via Ollama(qwen2.5:1.5b)!"
       },
       {
-        "ts": "08:42:21",
+        "ts": "08:44:39",
         "level": "info",
         "text": "Loaded 1781 cached answers."
       }
@@ -76,18 +76,18 @@
       "stepCount": 0,
       "warningCount": 0,
       "errorCount": 0,
-      "runId": "52483775285",
-      "runNumber": "81"
+      "runId": "52484030577",
+      "runNumber": "82"
     }
   ],
   "logs": [
-    "[08:42:20] Multi-API Turbo Bot v3.4-grouped-img | Students: 1 | Parallel Accounts: x1 | Courses: 2,3,4",
-    "[08:42:20] Per-Account Concurrency: 8 notes / 3 quizzes | MaxCertRetries: 4",
-    "[08:42:20] Telegram Auto-Delivery: ON (Grouped Images Only -> Admin 8198876779)",
-    "[08:42:20] AI Config -> Gemini: 2 | Groq: 1 | Cerebras: 0 | OpenRouter: 0 | Ollama: ON (qwen2.5:1.5b)",
-    "[08:42:20] Ollama online at http://127.0.0.1:11434 | Models: qwen2.5:1.5b",
-    "[08:42:21] AI Preflight OK via Gemini(gemini-2.5-flash)!",
-    "[08:42:21] Loaded 1781 cached answers."
+    "[08:44:11] Multi-API Turbo Bot v3.4-grouped-img | Students: 1 | Parallel Accounts: x1 | Courses: 2",
+    "[08:44:11] Per-Account Concurrency: 8 notes / 3 quizzes | MaxCertRetries: 4",
+    "[08:44:11] Telegram Auto-Delivery: ON (Grouped Images Only -> Admin 8198876779)",
+    "[08:44:11] AI Config -> Gemini: 2 | Groq: 1 | Cerebras: 0 | OpenRouter: 0 | Ollama: ON (qwen2.5:1.5b)",
+    "[08:44:11] Ollama online at http://127.0.0.1:11434 | Models: qwen2.5:1.5b",
+    "[08:44:39] AI Preflight OK via Ollama(qwen2.5:1.5b)!",
+    "[08:44:39] Loaded 1781 cached answers."
   ],
   "results": []
 }
