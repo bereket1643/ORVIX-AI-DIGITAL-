@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T15:50:34.772Z",
+  "updatedAt": "2026-12-29T15:51:19.772Z",
   "accounts": [
     {
       "user": "motta_sec1056_@gmail.com",
@@ -53,13 +53,13 @@
           "lastError": "",
           "pdf": "certificates/motta_sec1056_Course2.pdf",
           "png": "certificates/motta_sec1056_Course2.png",
-          "updatedAt": "2026-12-29T15:41:05.700Z"
+          "updatedAt": "2026-12-29T15:41:29.761Z"
         },
         "4": {
           "courseId": "4",
           "tag": "Course3",
           "status": "RUNNING",
-          "finalQuizName": "Module 2 Knowledge Assesment Quiz",
+          "finalQuizName": "Module 1 Knowledge Assessment Question Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
@@ -71,7 +71,7 @@
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-29T15:41:05.704Z"
+          "updatedAt": "2026-12-29T15:41:29.766Z"
         }
       },
       "files": [
@@ -88,7 +88,7 @@
       "errorCount": 0,
       "runId": "52553050400",
       "runNumber": "88",
-      "updatedAt": "2026-12-29T15:50:34.772Z",
+      "updatedAt": "2026-12-29T15:51:19.772Z",
       "runsCount": 1
     },
     {
