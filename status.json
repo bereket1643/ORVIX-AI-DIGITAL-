@@ -5,7 +5,7 @@
   "runId": "52561471847",
   "runNumber": "89",
   "startedAt": "2026-12-29T16:16:51.104Z",
-  "updatedAt": "2026-12-29T16:20:41.050Z",
+  "updatedAt": "2026-12-29T16:21:26.050Z",
   "currentAccount": "motta_sec1056_@gmail.com",
   "activeAccounts": [
     "motta_sec1056_@gmail.com"
@@ -65,7 +65,7 @@
       "progress": 30,
       "startedAt": "2026-12-29T16:16:56.044Z",
       "endedAt": "",
-      "durationMs": 225001,
+      "durationMs": 270001,
       "quizzesDone": 7,
       "cacheHits": 108,
       "aiCalls": 2,
@@ -75,7 +75,7 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "M1 Session 2 Self Check Quiz",
+          "finalQuizName": "M1 Session 4 Self Check Quiz",
           "finalScore": 10,
           "finalMax": 10,
           "finalPercent": 100,
@@ -165,7 +165,15 @@
     "[16:20:33]   [SCORE] M1 Session 2 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
     "[16:20:33]   [SELF-HEAL] M1 Session 2 Self Check Quiz: +15 right, +0 verified, -0 wrong cleared",
     "[16:20:35]   [LEARN] M1 Session 3 Self Check Quiz: +14 right, +0 verified, -0 wrong cleared",
-    "[16:20:36]   [LEARN] M1 Session 3 Self Check Quiz: +14 right, +0 verified, -0 wrong cleared"
+    "[16:20:36]   [LEARN] M1 Session 3 Self Check Quiz: +14 right, +0 verified, -0 wrong cleared",
+    "[16:20:49]   [M1 Session 3 Self Check Quiz] Page 11...",
+    "[16:20:55]   [SCORE] M1 Session 3 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[16:20:55]   [SELF-HEAL] M1 Session 3 Self Check Quiz: +14 right, +0 verified, -0 wrong cleared",
+    "[16:20:56]   [LEARN] M1 Session 4 Self Check Quiz: +17 right, +0 verified, -0 wrong cleared",
+    "[16:21:09]   [M1 Session 4 Self Check Quiz] Page 11...",
+    "[16:21:19]   [SCORE] M1 Session 4 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[16:21:19]   [SELF-HEAL] M1 Session 4 Self Check Quiz: +17 right, +0 verified, -0 wrong cleared",
+    "[16:21:22]   [LEARN] Module 1 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared"
   ],
   "results": []
 }
