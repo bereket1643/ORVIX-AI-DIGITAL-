@@ -5,7 +5,7 @@
   "runId": "52553050400",
   "runNumber": "88",
   "startedAt": "2026-12-29T15:32:26.313Z",
-  "updatedAt": "2026-12-29T15:37:46.051Z",
+  "updatedAt": "2026-12-29T15:38:31.051Z",
   "currentAccount": "motta_sec1056_@gmail.com",
   "activeAccounts": [
     "motta_sec1056_@gmail.com"
@@ -14,42 +14,42 @@
     "id": "startup",
     "name": "Set up & AI Preflight",
     "status": "success",
-    "startedAt": "2026-12-29T15:32:09.937Z",
-    "endedAt": "2026-12-29T15:32:10.523Z",
-    "durationMs": 586,
+    "startedAt": "2026-12-29T15:32:26.313Z",
+    "endedAt": "2026-12-29T15:32:27.057Z",
+    "durationMs": 744,
     "lines": [
       {
-        "ts": "15:32:09",
+        "ts": "15:32:26",
         "level": "info",
         "text": "Multi-API Turbo Bot v3.4-grouped-img | Students: 1 | Parallel Accounts: x1 | Courses: 2,3,4"
       },
       {
-        "ts": "15:32:09",
+        "ts": "15:32:26",
         "level": "info",
         "text": "Per-Account Concurrency: 8 notes / 3 quizzes | MaxCertRetries: 4"
       },
       {
-        "ts": "15:32:09",
+        "ts": "15:32:26",
         "level": "info",
         "text": "Telegram Auto-Delivery: ON (Grouped Images Only -> Admin 8198876779)"
       },
       {
-        "ts": "15:32:09",
+        "ts": "15:32:26",
         "level": "info",
         "text": "AI Config -> Gemini: 2 | Groq: 1 | Cerebras: 0 | OpenRouter: 0 | Ollama: ON (qwen2.5:1.5b)"
       },
       {
-        "ts": "15:32:09",
+        "ts": "15:32:26",
         "level": "ok",
         "text": "Ollama online at http://127.0.0.1:11434 | Models: qwen2.5:1.5b"
       },
       {
-        "ts": "15:32:10",
+        "ts": "15:32:27",
         "level": "ok",
         "text": "AI Preflight OK via Gemini(gemini-2.5-flash)!"
       },
       {
-        "ts": "15:32:10",
+        "ts": "15:32:27",
         "level": "info",
         "text": "Loaded 1789 cached answers."
       }
@@ -119,8 +119,8 @@
       "stepCount": 4,
       "warningCount": 0,
       "errorCount": 0,
-      "runId": "52553049100",
-      "runNumber": "87"
+      "runId": "52553050400",
+      "runNumber": "88"
     }
   ],
   "logs": [
@@ -183,7 +183,30 @@
     "[15:37:20] [Course 3] Pass 1: 133 notes | 6 quizzes | Cert: LOCKED",
     "[15:37:40] [Course 3] Solving: Module1 Session 1 Self-check Quiz",
     "[15:37:40] [Course 3] Solving: Module 2 Knowledge Assessment Quiz",
-    "[15:37:40] [Course 3] Solving: Module 4 Knowledge Assessment Quiz"
+    "[15:37:40] [Course 3] Solving: Module 4 Knowledge Assessment Quiz",
+    "[15:37:54]   [Module1 Session 1 Self-check Quiz] Page 11...",
+    "[15:37:54]   [Module 4 Knowledge Assessment Quiz] Page 11...",
+    "[15:37:55]   [Module 2 Knowledge Assessment Quiz] Page 11...",
+    "[15:37:56]   [SCORE] Module1 Session 1 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[15:37:56]   [SELF-HEAL] Module1 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[15:37:56] [Course 3] Solving: Module 5 Knowledge Assessment Quiz",
+    "[15:38:05]   [Module 2 Knowledge Assessment Quiz] Page 21...",
+    "[15:38:05]   [Module 4 Knowledge Assessment Quiz] Page 21...",
+    "[15:38:08]   [Module 5 Knowledge Assessment Quiz] Page 11...",
+    "[15:38:15]   [Module 2 Knowledge Assessment Quiz] Page 31...",
+    "[15:38:15]   [Module 4 Knowledge Assessment Quiz] Page 31...",
+    "[15:38:17]   [SCORE] Module 2 Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
+    "[15:38:17]   [SELF-HEAL] Module 2 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[15:38:17] [Course 3] Solving: Module 6 Knowledge Assessment Quiz",
+    "[15:38:17]   [SCORE] Module 4 Knowledge Assessment Quiz: 22.0/30.0 (73.3%) | Pass: 80%",
+    "[15:38:17]   [SELF-HEAL] Module 4 Knowledge Assessment Quiz: +22 right, +0 verified, -0 wrong cleared",
+    "[15:38:17] [Course 3] Solving: Module 7 Knowledge Assessment Quiz",
+    "[15:38:19]   [Module 5 Knowledge Assessment Quiz] Page 21...",
+    "[15:38:28]   [Module 5 Knowledge Assessment Quiz] Page 31...",
+    "[15:38:28]   [Module 6 Knowledge Assessment Quiz] Page 11...",
+    "[15:38:29]   [Module 7 Knowledge Assessment Quiz] Page 11...",
+    "[15:38:30]   [SCORE] Module 5 Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
+    "[15:38:30]   [SELF-HEAL] Module 5 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared"
   ],
   "results": []
 }
