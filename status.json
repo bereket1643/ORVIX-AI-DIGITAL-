@@ -5,7 +5,7 @@
   "runId": "52447652720",
   "runNumber": "75",
   "startedAt": "2026-12-29T04:19:25.004Z",
-  "updatedAt": "2026-12-29T04:30:43.614Z",
+  "updatedAt": "2026-12-29T04:31:28.616Z",
   "currentAccount": "motta_sec727_@gmail.com",
   "activeAccounts": [
     "motta_sec727_@gmail.com"
@@ -65,7 +65,7 @@
       "progress": 65,
       "startedAt": "2026-12-29T04:19:28.587Z",
       "endedAt": "",
-      "durationMs": 675024,
+      "durationMs": 720024,
       "quizzesDone": 6,
       "cacheHits": 79,
       "aiCalls": 1,
@@ -75,7 +75,7 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "Module 1 Knowledge Assessment Quiz",
+          "finalQuizName": "Module 4 Knowledge Assessment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
@@ -100,23 +100,13 @@
       "failReason": "",
       "failedCourses": [],
       "stepCount": 3,
-      "warningCount": 2,
+      "warningCount": 3,
       "errorCount": 0,
       "runId": "52447652720",
       "runNumber": "75"
     }
   ],
   "logs": [
-    "[04:19:25] Ollama online at http://127.0.0.1:11434 | Models: qwen2.5:1.5b",
-    "[04:19:26] AI Preflight OK via Gemini(gemini-2.5-flash)!",
-    "[04:19:26] Loaded 1777 cached answers.",
-    "[04:19:28] Starting student: motta_sec727_@gmail.com",
-    "[04:19:32] Logged in successfully (motta_sec727_@gmail.com)",
-    "[04:19:35] [Course 2] Pass 1: 121 notes | 15 quizzes | Cert: LOCKED",
-    "[04:19:50] [Course 2] Solving: M1 Session 2 Self Check Quiz",
-    "[04:19:50] [Course 2] Solving: M1 Session 3 Self Check Quiz",
-    "[04:19:50] [Course 2] Solving: M1 Session 4 Self Check Quiz",
-    "[04:19:51] [Course 2] Solving: Module 1 Knowledge Assessment Quiz",
     "[04:19:51] [Course 2] Solving: M2 Session 1 Self-check Quiz",
     "[04:19:51] [Course 2] Solving: M2 Session 2 Self-check Quiz",
     "[04:19:51] [Course 2] Solving: M2 Session 3 Self-check Quiz",
@@ -306,7 +296,17 @@
     "[04:30:34]   [SCORE] M4 Session 3 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
     "[04:30:34]   [SELF-HEAL] M4 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[04:30:36]   [LEARN] Module 4 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[04:30:38]   [LEARN] Module 4 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared"
+    "[04:30:38]   [LEARN] Module 4 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[04:30:50]   [Module 4 Knowledge Assessment Quiz] Page 11...",
+    "[04:30:59]   [Module 4 Knowledge Assessment Quiz] Page 21...",
+    "[04:31:08]   [Module 4 Knowledge Assessment Quiz] Page 31...",
+    "[04:31:10]   [SCORE] Module 4 Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
+    "[04:31:10]   [SELF-HEAL] Module 4 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[04:31:11]   [LEARN] M2 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[04:31:12]   [LEARN] M2 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[04:31:12]   [QUIZ BLOCKED] M2 Session 1 Self-check Quiz: No more attempts allowed.",
+    "[04:31:13]   [LEARN] M2 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[04:31:14]   [LEARN] M2 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared"
   ],
   "results": []
 }
