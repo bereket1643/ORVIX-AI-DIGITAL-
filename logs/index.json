@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T09:55:37.104Z",
+  "updatedAt": "2026-12-29T09:57:07.104Z",
   "accounts": [
     {
       "user": "motta_sec231_@gmail.com",
@@ -11,8 +11,8 @@
       "startedAt": "2026-12-29T09:37:37.086Z",
       "endedAt": "",
       "durationMs": 968084,
-      "quizzesDone": 45,
-      "cacheHits": 730,
+      "quizzesDone": 52,
+      "cacheHits": 825,
       "aiCalls": 5,
       "certs": {
         "2": "LOCKED"
@@ -40,14 +40,14 @@
           "courseId": "3",
           "tag": "Course2",
           "status": "RUNNING",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 70,
+          "finalMax": 70,
+          "finalPercent": 100,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 133,
-          "quizzesLeft": 4,
+          "notesLeft": 0,
+          "quizzesLeft": 3,
           "failReason": "",
           "lastError": "",
           "pdf": "",
@@ -66,7 +66,7 @@
       "errorCount": 0,
       "runId": "52492486881",
       "runNumber": "84",
-      "updatedAt": "2026-12-29T09:55:37.104Z",
+      "updatedAt": "2026-12-29T09:57:07.104Z",
       "runsCount": 1
     },
     {
