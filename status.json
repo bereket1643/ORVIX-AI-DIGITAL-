@@ -5,7 +5,7 @@
   "runId": "52553050400",
   "runNumber": "88",
   "startedAt": "2026-12-29T15:32:26.313Z",
-  "updatedAt": "2026-12-29T15:49:49.775Z",
+  "updatedAt": "2026-12-29T15:50:34.776Z",
   "currentAccount": "motta_sec1056_@gmail.com",
   "activeAccounts": [
     "motta_sec1056_@gmail.com"
@@ -119,7 +119,7 @@
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 1,
+          "retryRounds": 2,
           "notesLeft": 0,
           "quizzesLeft": 2,
           "failReason": "",
@@ -146,18 +146,6 @@
     }
   ],
   "logs": [
-    "[15:39:28] [Course 3] Solving Final: Final Assessment Quiz",
-    "[15:39:31]   [SCORE] Final Assessment Quiz: 56.0/70.0 (80.0%) | Pass: 80%",
-    "[15:39:32] [Course 3] Pass 4: 0 notes | 3 quizzes | Cert: LOCKED",
-    "[15:39:32] [Course 3] Solving: Module 1 Knowledge Assessment Quiz",
-    "[15:39:32] [Course 3] Solving: Module 5 - Session 3 Self-check Quiz",
-    "[15:39:32] [Course 3] Solving: Module 6 - Session 2 Self-check Quiz",
-    "[15:39:41]   [Module 5 - Session 3 Self-check Quiz] Page 11...",
-    "[15:39:41]   [Module 1 Knowledge Assessment Quiz] Page 11...",
-    "[15:39:42]   [Module 6 - Session 2 Self-check Quiz] Page 11...",
-    "[15:39:43]   [SCORE] Module 5 - Session 3 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
-    "[15:39:43]   [SELF-HEAL] Module 5 - Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[15:39:44]   [SCORE] Module 6 - Session 2 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
     "[15:39:44]   [SELF-HEAL] Module 6 - Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[15:39:58]   [Module 1 Knowledge Assessment Quiz] Page 21...",
     "[15:40:11]   [Module 1 Knowledge Assessment Quiz] Page 31...",
@@ -345,7 +333,19 @@
     "[15:49:35]   [Module 5 Knowledge Assessment Quiz] Page 11...",
     "[15:49:38]   [SCORE] Module 5 Knowledge Assessment Quiz: 28.0/30.0 (93.3%) | Pass: 80%",
     "[15:49:38]   [SELF-HEAL] Module 5 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[15:49:40]   [Course 4] Completing 94 newly unlocked note(s)..."
+    "[15:49:40]   [Course 4] Completing 94 newly unlocked note(s)...",
+    "[15:49:58]   [Course 4] Cert LOCKED -> Retry Round 2/4 (Assessments: 23)",
+    "[15:50:00]   [LEARN] M1-Session1 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[15:50:00]   [LEARN] M1-Session1 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[15:50:06]   [SCORE] M1-Session1 Self Check 1 Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[15:50:06]   [SELF-HEAL] M1-Session1 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[15:50:07]   [LEARN] M1 Session 2 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[15:50:08]   [LEARN] M1 Session 2 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[15:50:19]   [M1 Session 2 Self Check 1 Quiz] Page 11...",
+    "[15:50:21]   [SCORE] M1 Session 2 Self Check 1 Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[15:50:21]   [SELF-HEAL] M1 Session 2 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[15:50:23]   [LEARN] M1-Session 3 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[15:50:23]   [LEARN] M1-Session 3 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared"
   ],
   "results": []
 }
