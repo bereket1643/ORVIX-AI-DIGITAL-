@@ -5,7 +5,7 @@
   "runId": "52447652720",
   "runNumber": "75",
   "startedAt": "2026-12-29T04:19:25.004Z",
-  "updatedAt": "2026-12-29T04:20:13.591Z",
+  "updatedAt": "2026-12-29T04:20:58.592Z",
   "currentAccount": "motta_sec727_@gmail.com",
   "activeAccounts": [
     "motta_sec727_@gmail.com"
@@ -61,13 +61,13 @@
       "file": "motta_sec727__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 2 (Course1) • Reading 121 note(s)",
+      "phase": "Course 2 (Course1) • Solving 1 quiz(zes)",
       "progress": 65,
       "startedAt": "2026-12-29T04:19:28.587Z",
       "endedAt": "",
-      "durationMs": 45000,
-      "quizzesDone": 1,
-      "cacheHits": 10,
+      "durationMs": 90001,
+      "quizzesDone": 3,
+      "cacheHits": 30,
       "aiCalls": 0,
       "certs": {},
       "courseDetails": {
@@ -81,7 +81,7 @@
           "finalPercent": null,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 121,
+          "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
@@ -136,7 +136,18 @@
     "[04:20:02]   [M4 Session 1 Self Check Quiz] Page 11...",
     "[04:20:04]   [SCORE] M4 Session 1 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
     "[04:20:04]   [SELF-HEAL] M4 Session 1 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[04:20:06] [Course 2] Pass 2: 121 notes | 1 quizzes | Cert: LOCKED"
+    "[04:20:06] [Course 2] Pass 2: 121 notes | 1 quizzes | Cert: LOCKED",
+    "[04:20:23] [Course 2] Solving: M4 Session 2 Self-check Quiz",
+    "[04:20:34]   [M4 Session 2 Self-check Quiz] Page 11...",
+    "[04:20:35]   [SCORE] M4 Session 2 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[04:20:35]   [SELF-HEAL] M4 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[04:20:38] [Course 2] Pass 3: 0 notes | 1 quizzes | Cert: LOCKED",
+    "[04:20:38] [Course 2] Solving: M4 Session 3 Self-check Quiz",
+    "[04:20:48]   [M4 Session 3 Self-check Quiz] Page 11...",
+    "[04:20:50]   [SCORE] M4 Session 3 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[04:20:50]   [SELF-HEAL] M4 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[04:20:52] [Course 2] Pass 4: 0 notes | 1 quizzes | Cert: LOCKED",
+    "[04:20:52] [Course 2] Solving: Module 4 Knowledge Assessment Quiz"
   ],
   "results": []
 }
