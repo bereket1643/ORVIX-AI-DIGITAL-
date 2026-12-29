@@ -10,7 +10,7 @@
   "runId": "52590363213",
   "runNumber": "93",
   "startedAt": "2026-12-29T18:53:45.108Z",
-  "updatedAt": "2026-12-29T19:23:06.511Z",
+  "updatedAt": "2026-12-29T19:23:51.512Z",
   "currentAccount": "motta_sec1056_@gmail.com",
   "activeAccounts": [
     "motta_sec1056_@gmail.com"
@@ -51,11 +51,11 @@
       "file": "motta_sec1056__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Retry 3 p25",
+      "phase": "C1 Retry 3 p10",
       "progress": 94,
       "startedAt": "2026-12-29T18:53:51.488Z",
       "endedAt": "",
-      "durationMs": 1755019,
+      "durationMs": 1800019,
       "quizzesDone": 7,
       "cacheHits": 107,
       "aiCalls": 2,
@@ -65,7 +65,7 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "Module 6 Knowledge Assessment Quiz",
+          "finalQuizName": "Module 7 Knowledge Assessment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
@@ -82,7 +82,7 @@
       },
       "courseStates": {
         "2": {
-          "badge": "🔁 3/4 p25",
+          "badge": "🔁 3/4 p10",
           "pct": 94
         }
       },
@@ -96,27 +96,13 @@
       "failReason": "",
       "failedCourses": [],
       "stepCount": 3,
-      "warningCount": 8,
+      "warningCount": 9,
       "errorCount": 0,
       "runId": "52590363213",
       "runNumber": "93"
     }
   ],
   "logs": [
-    "[19:07:36]   [LEARN] M1 Session 3 Self Check Quiz: +14R +0V -0W",
-    "[19:07:37]   [LEARN] M1 Session 3 Self Check Quiz: +14R +0V -0W",
-    "[19:07:54]   [SCORE] M1 Session 3 Self Check Quiz: 10.0/10.0 (100.0%)",
-    "[19:07:54]   [SELF-HEAL] M1 Session 3 Self Check Quiz: +14R +0V -0W",
-    "[19:07:56]   [LEARN] M1 Session 4 Self Check Quiz: +17R +0V -0W",
-    "[19:07:56]   [LEARN] M1 Session 4 Self Check Quiz: +17R +0V -0W",
-    "[19:07:58]   [TG EDIT SKIP] fetch failed",
-    "[19:08:11]   [TG EDIT SKIP] fetch failed",
-    "[19:08:16]   [SCORE] M1 Session 4 Self Check Quiz: 10.0/10.0 (100.0%)",
-    "[19:08:16]   [SELF-HEAL] M1 Session 4 Self Check Quiz: +17R +0V -0W",
-    "[19:08:18]   [LEARN] Module 1 Knowledge Assessment Quiz: +30R +0V -0W",
-    "[19:08:20]   [LEARN] Module 1 Knowledge Assessment Quiz: +30R +0V -0W",
-    "[19:08:24]   [TG EDIT SKIP] fetch failed",
-    "[19:08:48]   [TG EDIT SKIP] fetch failed",
     "[19:08:56]   [SCORE] Module 1 Knowledge Assessment Quiz: 30.0/30.0 (100.0%)",
     "[19:08:56]   [SELF-HEAL] Module 1 Knowledge Assessment Quiz: +30R +0V -0W",
     "[19:08:58]   [LEARN] M6 Session 1 Self Check Quiz: +11R +0V -0W",
@@ -282,7 +268,21 @@
     "[19:22:26]   [SELF-HEAL] M7 Session 1 Self-check Quiz: +10R +0V -0W",
     "[19:22:27]   [LEARN] M7 Session 2 Self-Check Quiz: +10R +0V -0W",
     "[19:22:40]   [SCORE] M7 Session 2 Self-Check Quiz: 10.0/10.0 (100.0%)",
-    "[19:22:40]   [SELF-HEAL] M7 Session 2 Self-Check Quiz: +10R +0V -0W"
+    "[19:22:40]   [SELF-HEAL] M7 Session 2 Self-Check Quiz: +10R +0V -0W",
+    "[19:23:13]   [SCORE] Module 7 Knowledge Assessment Quiz: 30.0/30.0 (100.0%)",
+    "[19:23:13]   [SELF-HEAL] Module 7 Knowledge Assessment Quiz: +30R +0V -0W",
+    "[19:23:15]   [LEARN] M2 Session 1 Self-check Quiz: +10R +0V -0W",
+    "[19:23:16]   [LEARN] M2 Session 1 Self-check Quiz: +10R +0V -0W",
+    "[19:23:16]   [QUIZ BLOCKED] M2 Session 1 Self-check Quiz: No more attempts.",
+    "[19:23:17]   [LEARN] M2 Session 2 Self-check Quiz: +10R +0V -0W",
+    "[19:23:18]   [LEARN] M2 Session 2 Self-check Quiz: +10R +0V -0W",
+    "[19:23:34]   [SCORE] M2 Session 2 Self-check Quiz: 10.0/10.0 (100.0%)",
+    "[19:23:34]   [SELF-HEAL] M2 Session 2 Self-check Quiz: +10R +0V -0W",
+    "[19:23:35]   [LEARN] M2 Session 3 Self-check Quiz: +10R +0V -0W",
+    "[19:23:36]   [LEARN] M2 Session 3 Self-check Quiz: +10R +0V -0W",
+    "[19:23:49]   [SCORE] M2 Session 3 Self-check Quiz: 10.0/10.0 (100.0%)",
+    "[19:23:49]   [SELF-HEAL] M2 Session 3 Self-check Quiz: +10R +0V -0W",
+    "[19:23:50]   [LEARN] M2 Session 4 Self-check Quiz: +12R +0V -0W"
   ],
   "results": []
 }
