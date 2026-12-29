@@ -20,10 +20,11 @@ const OPENROUTER_MODEL = (process.env.OPENROUTER_MODEL || "meta-llama/llama-3.3-
 const USE_OLLAMA = String(process.env.USE_OLLAMA || "false").toLowerCase() === "true" || process.env.USE_OLLAMA === "1";
 const OLLAMA_URL = (process.env.OLLAMA_URL || "http://127.0.0.1:11434").replace(/\/+$/, "");
 const OLLAMA_MODEL = (process.env.OLLAMA_MODEL || "qwen2.5:1.5b").trim();
-const TELEGRAM_BOT_TOKEN = (process.env.TELEGRAM_BOT_TOKEN || "").trim();
-const TELEGRAM_CHAT_ID = (process.env.TELEGRAM_CHAT_ID || "").trim();
-const TELEGRAM_ENABLED = Boolean(TELEGRAM_BOT_TOKEN && TELEGRAM_CHAT_ID);
-const BOT_VERSION = "v3.1-fast-nofreeze";
+const BOT_VERSION = "v3.3-tg-live";
+const TG_BOT_TOKEN = String(process.env.TELEGRAM_BOT_TOKEN || process.env.TG_BOT_TOKEN || "").trim();
+const TG_ADMIN_ID = String(process.env.TELEGRAM_CHAT_ID || process.env.TG_ADMIN_ID || "").trim();
+const TG_INIT_MSG_ID = Number(process.env.TG_MSG_ID || 0) || 0;
+const PRIVATE_CERTS_ONLY = String(process.env.PRIVATE_CERTS_ONLY || "0").trim() === "1";
 
 const ACCOUNT_CONCURRENCY = Math.max(1, Math.min(5, Number(process.env.ACCOUNT_CONCURRENCY || 3)));
 const CONCURRENCY = Math.max(1, Math.min(10, Number(process.env.CONCURRENCY || 8)));
@@ -126,7 +127,7 @@ function classifyLogLevel(msg) {
   const s = String(msg || "");
   if (/\[(?:ERROR|FATAL|COURSE\s+\d+\s+ERROR)\]|\bFATAL:/i.test(s)) return "error";
   if (/\[(?:.*WARN|NET RETRY|QUIZ BLOCKED)\]|\bAPI PREFLIGHT WARN\b/i.test(s)) return "warn";
-  if (/\[(?:CERT PDF SAVED|CERT IMAGE SAVED|SCORE|SELF-HEAL|LEARN|TELEGRAM)\]|CERTIFICATE UNLOCKED|ALL STUDENTS COMPLETED|Preflight OK|<<< Done|✅/i.test(s)) return "ok";
+  if (/\[(?:CERT PDF SAVED|CERT IMAGE SAVED|SCORE|SELF-HEAL|LEARN)\]|CERTIFICATE UNLOCKED|ALL STUDENTS COMPLETED|Preflight OK|<<< Done|✅/i.test(s)) return "ok";
   return "info";
 }
 
@@ -468,7 +469,7 @@ function gitPushSync(label, force = true, minIntervalMs = 45000) {
     try { gitExec("git merge --abort", 10000); } catch (_) {}
 
     const targets = ["answers-cache.json", "status.json"];
-    if (fs.existsSync(CERT_DIR)) targets.push("certificates");
+    if (!PRIVATE_CERTS_ONLY && fs.existsSync(CERT_DIR)) targets.push("certificates");
     if (fs.existsSync(LOG_DIR)) targets.push("logs");
     gitExec(`git add ${targets.join(" ")}`, 20000);
     try { gitExec("git diff --cached --quiet", 10000); return; } catch (_) {}
@@ -1801,6 +1802,230 @@ async function fetchPdf(session, url, method = "GET", body = null) {
   return { isPdf, buf, url: finalUrl, html: isPdf ? "" : buf.toString("utf8") };
 }
 
+
+// ================= TELEGRAM LIVE PROGRESS & AUTO-DELIVERY (OLD PERSONAL BOT) =================
+let TG_LIVE_MSG_ID = TG_INIT_MSG_ID;
+let TG_LAST_EDIT_AT = 0;
+let TG_LAST_TEXT = "";
+let TG_LIVE_LOCK = Promise.resolve();
+let TG_RUN_COURSES = [];
+
+function extractCodeTag(username) {
+  const s = String(username || "").trim();
+  const m = s.match(/motta_sec(\d+)_/i);
+  if (m) return m[1];
+  return s.replace(/@.*/, "").replace(/[^a-zA-Z0-9_-]+/g, "").slice(0, 32) || "student";
+}
+
+function tgEscape(s) {
+  return String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+}
+
+function makeProgressBar(pct, width = 10) {
+  const p = Math.max(0, Math.min(100, Math.round(Number(pct) || 0)));
+  const filled = Math.round((p / 100) * width);
+  return "🟩".repeat(filled) + "⬜".repeat(Math.max(0, width - filled)) + ` <b>${p}%</b>`;
+}
+
+function computeOverallProgress() {
+  if (!RUN_ACCOUNTS.length) return 0;
+  let sum = 0;
+  for (const a of RUN_ACCOUNTS) {
+    if (a.status === "success" || a.status === "warning" || a.status === "error") sum += 100;
+    else sum += Math.max(0, Math.min(99, Number(a.progress) || 0));
+  }
+  return Math.round(sum / RUN_ACCOUNTS.length);
+}
+
+function buildLiveProgressText(state = "running") {
+  const total = RUN_ACCOUNTS.length;
+  const doneOk = RUN_ACCOUNTS.filter(a => a.status === "success").length;
+  const doneWarn = RUN_ACCOUNTS.filter(a => a.status === "warning").length;
+  const doneErr = RUN_ACCOUNTS.filter(a => a.status === "error").length;
+  const running = RUN_ACCOUNTS.filter(a => a.status === "running");
+  const queued = RUN_ACCOUNTS.filter(a => a.status === "queued").length;
+  const finished = doneOk + doneWarn + doneErr;
+  const pct = state === "completed" ? 100 : computeOverallProgress();
+  const elapsed = formatDur(Date.now() - Date.parse(RUN_STARTED_AT));
+
+  const headerIcon = state === "completed" ? "✅" : (state === "error" ? "❌" : "⚡");
+  const headerTitle = state === "completed"
+    ? "ተጠናቋል (Completed)"
+    : (state === "error" ? "በስህተት ቆሟል (Error)" : "በመሥራት ላይ (Live Progress)");
+
+  const lines = [
+    `${headerIcon} <b>ORVIX Bot — ${headerTitle}</b>`,
+    `━━━━━━━━━━━━━━━━━━━━`,
+    `📊 ${makeProgressBar(pct)}`,
+    `👥 ጠቅላላ: <b>${total}</b> | ✅ <b>${doneOk}</b>${doneWarn ? ` | ⚠️ <b>${doneWarn}</b>` : ""}${doneErr ? ` | ❌ <b>${doneErr}</b>` : ""}${running.length ? ` | 🏃 <b>${running.length}</b>` : ""}${queued ? ` | ⏳ <b>${queued}</b>` : ""}`,
+    `📚 Courses: <code>${tgEscape(TG_RUN_COURSES.join(",") || "2,3,4")}</code> | ⏱ <b>${elapsed}</b>${RUN_NUMBER ? ` | #${RUN_NUMBER}` : ""}`,
+    ``
+  ];
+
+  if (running.length > 0 && state === "running") {
+    lines.push(`<b>🏃 አሁን እየሠሩ ያሉ (${running.length})፦</b>`);
+    for (const a of running.slice(0, 6)) {
+      const code = extractCodeTag(a.user);
+      const nm = a.fullName ? ` ${tgEscape(a.fullName.split(" ").slice(0, 2).join(" "))}` : "";
+      const ap = Math.max(1, Math.min(99, Math.round(Number(a.progress) || 5)));
+      const ph = tgEscape(a.phase || "Working...");
+      lines.push(`• <code>${tgEscape(code)}</code>${nm} — <b>${ap}%</b>\n   └ <i>${ph}</i>`);
+    }
+    lines.push(``);
+  }
+
+  const finList = RUN_ACCOUNTS.filter(a => a.status === "success" || a.status === "warning" || a.status === "error");
+  if (finList.length > 0) {
+    lines.push(`<b>📋 ውጤቶች (${finished}/${total})፦</b>`);
+    const showList = state === "completed" ? finList.slice(0, 18) : finList.slice(-6);
+    for (const a of showList) {
+      const ic = a.status === "success" ? "✅" : (a.status === "warning" ? "⚠️" : "❌");
+      const code = extractCodeTag(a.user);
+      const nm = a.fullName ? ` ${tgEscape(a.fullName.split(" ").slice(0, 2).join(" "))}` : "";
+      const cBadges = Object.entries(a.certs || {}).map(([c, v]) => `C${c}:${v}`).join(" ");
+      let row = `${ic} <code>${tgEscape(code)}</code>${nm}${cBadges ? ` (${tgEscape(cBadges)})` : ""}`;
+      if (a.failReason && a.status !== "success") {
+        row += `\n   └ <i>${tgEscape(String(a.failReason).slice(0, 75))}</i>`;
+      }
+      lines.push(row);
+    }
+    if (finList.length > showList.length) {
+      lines.push(`<i>... +${finList.length - showList.length} more</i>`);
+    }
+  }
+
+  const updTime = new Date().toISOString().slice(11, 19);
+  lines.push(`\n🕒 <i>Updated: ${updTime} UTC</i>`);
+  return lines.join("\n").slice(0, 3950);
+}
+
+function buildLiveReplyMarkup(state = "running") {
+  if (state === "running") {
+    return {
+      inline_keyboard: [[
+        { text: "🔄 አድስ (Refresh)", callback_data: "ctl_status" },
+        { text: "⛔ አቁም (Stop)", callback_data: "ctl_stop" }
+      ]]
+    };
+  }
+  const hasFailed = RUN_ACCOUNTS.some(a => a.status === "warning" || a.status === "error");
+  const row = [{ text: "🚀 ሌላ ሥራ (Run)", callback_data: "ctl_prompt_run" }];
+  if (hasFailed) row.push({ text: "🔄 የወደቁትን ድገም", callback_data: "ctl_retry" });
+  return { inline_keyboard: [row] };
+}
+
+async function tgApiJson(method, payload, timeoutMs = 15000) {
+  if (!TG_BOT_TOKEN || !TG_ADMIN_ID) return { ok: false };
+  try {
+    const res = await fetch(`https://api.telegram.org/bot${TG_BOT_TOKEN}/${method}`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      ...(typeof AbortSignal !== "undefined" && AbortSignal.timeout ? { signal: AbortSignal.timeout(timeoutMs) } : {}),
+      body: JSON.stringify(payload)
+    });
+    return await res.json().catch(() => ({ ok: false }));
+  } catch (_) {
+    return { ok: false };
+  }
+}
+
+function tgUpdateLiveProgress(state = "running", force = false) {
+  if (!TG_BOT_TOKEN || !TG_ADMIN_ID) return Promise.resolve();
+  const now = Date.now();
+  if (!force && (now - TG_LAST_EDIT_AT) < 9000) return Promise.resolve();
+  TG_LAST_EDIT_AT = now;
+
+  TG_LIVE_LOCK = TG_LIVE_LOCK.then(async () => {
+    const text = buildLiveProgressText(state);
+    if (!force && text === TG_LAST_TEXT) return;
+    const reply_markup = buildLiveReplyMarkup(state);
+
+    if (TG_LIVE_MSG_ID > 0) {
+      const r = await tgApiJson("editMessageText", {
+        chat_id: TG_ADMIN_ID,
+        message_id: TG_LIVE_MSG_ID,
+        text,
+        parse_mode: "HTML",
+        disable_web_page_preview: true,
+        reply_markup
+      });
+      if (r && r.ok) {
+        TG_LAST_TEXT = text;
+        return;
+      }
+      if (r && /not modified/i.test(String(r.description || ""))) {
+        TG_LAST_TEXT = text;
+        return;
+      }
+    }
+
+    const sent = await tgApiJson("sendMessage", {
+      chat_id: TG_ADMIN_ID,
+      text,
+      parse_mode: "HTML",
+      disable_web_page_preview: true,
+      reply_markup
+    });
+    if (sent && sent.ok && sent.result && sent.result.message_id) {
+      TG_LIVE_MSG_ID = sent.result.message_id;
+      TG_LAST_TEXT = text;
+    }
+  }).catch(() => {});
+
+  return TG_LIVE_LOCK;
+}
+
+async function tgSendFile(endpoint, fieldName, filePath, mimeType, caption) {
+  if (!TG_BOT_TOKEN || !TG_ADMIN_ID || !filePath || !fs.existsSync(filePath)) return false;
+  for (let attempt = 1; attempt <= 2; attempt++) {
+    try {
+      const buf = fs.readFileSync(filePath);
+      const form = new FormData();
+      form.append("chat_id", TG_ADMIN_ID);
+      form.append("caption", caption);
+      form.append("parse_mode", "HTML");
+      form.append(fieldName, new Blob([buf], { type: mimeType }), path.basename(filePath));
+
+      const res = await fetch(`https://api.telegram.org/bot${TG_BOT_TOKEN}/${endpoint}`, {
+        method: "POST",
+        ...(typeof AbortSignal !== "undefined" && AbortSignal.timeout ? { signal: AbortSignal.timeout(45000) } : {}),
+        body: form
+      });
+      const data = await res.json().catch(() => ({}));
+      if (res.ok && data.ok) {
+        log(`  [TG SENT] ${endpoint} -> ${path.basename(filePath)}`, { level: "ok" });
+        return true;
+      }
+      if (attempt < 2) { await sleep(1500); continue; }
+      log(`  [TG WARN] ${endpoint} failed: ${data.description || "HTTP " + res.status}`, { level: "warn" });
+      return false;
+    } catch (e) {
+      if (attempt < 2) { await sleep(1500); continue; }
+      log(`  [TG WARN] ${endpoint} error: ${formatErr(e)}`, { level: "warn" });
+      return false;
+    }
+  }
+  return false;
+}
+
+async function tgSendStudentSummary(acct) {
+  if (!TG_BOT_TOKEN || !TG_ADMIN_ID || !acct) return;
+  await tgUpdateLiveProgress("running", true);
+  if (acct.status === "error" || acct.status === "warning") {
+    const codeTag = extractCodeTag(acct.user);
+    const nameLine = acct.fullName ? `${tgEscape(acct.fullName)} (<code>${tgEscape(codeTag)}</code>)` : `<code>${tgEscape(acct.user)}</code>`;
+    const certsStr = Object.entries(acct.certs || {}).map(([c, v]) => `C${c}: <b>${tgEscape(v)}</b>`).join(" | ") || "N/A";
+    const statusIcon = acct.status === "warning" ? "⚠️" : "❌";
+    let text =
+      `${statusIcon} <b>ማስጠንቀቂያ — ኮድ ${tgEscape(codeTag)}</b>\n` +
+      `👤 ${nameLine}\n` +
+      `📚 ${certsStr}\n` +
+      `⏱ ${formatDur(acct.durationMs)}`;
+    if (acct.failReason) text += `\n🔎 <i>${tgEscape(acct.failReason)}</i>`;
+    await tgApiJson("sendMessage", { chat_id: TG_ADMIN_ID, text, parse_mode: "HTML" });
+  }
+}
+
 async function downloadCert(session, href, courseId) {
   if (!href) return { pdf: null, png: null, warn: "Missing certificate URL" };
   try {
@@ -1856,6 +2081,30 @@ async function downloadCert(session, href, courseId) {
       } catch (imgErr) {
         log(`  [CERT IMG WARN] Could not convert PDF to PNG: ${(imgErr.message || "").slice(0, 80)}`);
       }
+      // Auto-send PNG & PDF in parallel directly to Admin's Personal Telegram Bot!
+      if (TG_BOT_TOKEN && TG_ADMIN_ID) {
+        const codeTag = extractCodeTag(session.username);
+        const studentLabel = session.fullName ? `${tgEscape(session.fullName)} (<code>${tgEscape(codeTag)}</code>)` : `<code>${tgEscape(codeTag)}</code>`;
+        const cLabel = courseTag(courseId);
+        const tasks = [];
+        if (savedPng) {
+          tasks.push(tgSendFile(
+            "sendPhoto",
+            "photo",
+            `${pngPrefix}.png`,
+            "image/png",
+            `🖼 <b>ሰርተፍኬት (PNG) — ${cLabel}</b>\n👤 ${studentLabel}`
+          ));
+        }
+        tasks.push(tgSendFile(
+          "sendDocument",
+          "document",
+          pdfPath,
+          "application/pdf",
+          `📄 <b>ሰርተፍኬት (PDF) — ${cLabel}</b>\n👤 ${studentLabel}`
+        ));
+        await Promise.all(tasks);
+      }
       return { pdf: pdfRel, png: savedPng, warn: "" };
     } else {
       const title = r.html ? norm(cheerio.load(r.html)("title").text()).slice(0, 60) : "";
@@ -1868,118 +2117,6 @@ async function downloadCert(session, href, courseId) {
     log(`  [CERT WARN] ${warn}`);
     return { pdf: null, png: null, warn };
   }
-}
-
-// ================= TELEGRAM NOTIFIER (PER-USERNAME QUEUED, SAFE) =================
-let telegramQueue = Promise.resolve();
-
-async function tgApiCall(method, makeBody, isJson = false) {
-  const url = `https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/${method}`;
-  for (let attempt = 1; attempt <= 2; attempt++) {
-    const res = await fetch(url, {
-      method: "POST",
-      ...(isJson ? { headers: { "Content-Type": "application/json" } } : {}),
-      body: makeBody(),
-      ...(typeof AbortSignal !== "undefined" && AbortSignal.timeout ? { signal: AbortSignal.timeout(30000) } : {})
-    });
-    const data = await res.json().catch(() => ({}));
-    if (res.ok && data.ok !== false) return data;
-    if (res.status === 429 && attempt < 2) {
-      const waitSec = Math.min(15, Number(data?.parameters?.retry_after || 3));
-      await sleep((waitSec + 1) * 1000);
-      continue;
-    }
-    throw new Error(data.description || `Telegram HTTP ${res.status}`);
-  }
-}
-
-async function tgSendMessage(text) {
-  return tgApiCall("sendMessage", () => JSON.stringify({
-    chat_id: TELEGRAM_CHAT_ID,
-    text: String(text || "").slice(0, 4000)
-  }), true);
-}
-
-async function tgSendPhoto(absPath, caption = "") {
-  const buf = fs.readFileSync(absPath);
-  const fileName = path.basename(absPath);
-  return tgApiCall("sendPhoto", () => {
-    const form = new FormData();
-    form.append("chat_id", TELEGRAM_CHAT_ID);
-    if (caption) form.append("caption", String(caption).slice(0, 1000));
-    form.append("photo", new Blob([buf], { type: "image/png" }), fileName);
-    return form;
-  }, false);
-}
-
-async function tgSendDocument(absPath, caption = "") {
-  const buf = fs.readFileSync(absPath);
-  const fileName = path.basename(absPath);
-  return tgApiCall("sendDocument", () => {
-    const form = new FormData();
-    form.append("chat_id", TELEGRAM_CHAT_ID);
-    if (caption) form.append("caption", String(caption).slice(0, 1000));
-    form.append("document", new Blob([buf]), fileName);
-    return form;
-  }, false);
-}
-
-function sendStudentToTelegram(acct, courses) {
-  if (!TELEGRAM_ENABLED || !acct) return Promise.resolve();
-  const task = async () => {
-    try {
-      const statusIcon = acct.status === "success" ? "✅" : (acct.status === "warning" ? "⚠️" : "❌");
-      const certLines = courses.map(cid => {
-        const st = acct.certs?.[cid] || "N/A";
-        const det = acct.courseDetails?.[cid];
-        const scoreTxt = det && det.finalScore !== null && det.finalMax
-          ? ` (${det.finalScore}/${det.finalMax} - ${det.finalPercent}%)`
-          : "";
-        return `• ${courseTag(cid)} (ID ${cid}): ${st}${scoreTxt}`;
-      });
-
-      const msgLines = [
-        `${statusIcon} ${acct.user}`,
-        acct.fullName ? `👤 Name: ${acct.fullName}` : "",
-        `⏱ Time: ${formatDur(acct.durationMs)} | 📝 Quizzes: ${acct.quizzesDone || 0}`,
-        ...certLines,
-        acct.failReason ? `⚠️ Note: ${acct.failReason}` : ""
-      ].filter(Boolean);
-
-      await tgSendMessage(msgLines.join("\n"));
-      await sleep(350);
-
-      let sentPhotos = 0;
-      for (const cid of courses) {
-        const det = acct.courseDetails?.[cid];
-        if (!det) continue;
-        const caption = [
-          `🎓 ${courseTag(cid)} (Course ${cid})`,
-          `👤 Username: ${acct.user}`,
-          acct.fullName ? `📛 Name: ${acct.fullName}` : ""
-        ].filter(Boolean).join("\n");
-
-        const pngAbs = det.png ? path.join(process.cwd(), det.png) : "";
-        const pdfAbs = det.pdf ? path.join(process.cwd(), det.pdf) : "";
-
-        if (pngAbs && fs.existsSync(pngAbs)) {
-          await tgSendPhoto(pngAbs, caption);
-          sentPhotos++;
-          await sleep(450);
-        } else if (pdfAbs && fs.existsSync(pdfAbs)) {
-          await tgSendDocument(pdfAbs, caption);
-          sentPhotos++;
-          await sleep(450);
-        }
-      }
-      log(`  [TELEGRAM] Sent summary + ${sentPhotos} certificate(s) for ${acct.user}`, { acct, level: "ok" });
-    } catch (err) {
-      log(`  [TELEGRAM WARN] ${acct.user}: ${formatErr(err)}`, { acct, level: "warn" });
-    }
-  };
-  const next = telegramQueue.then(task, task);
-  telegramQueue = next.catch(() => {});
-  return next;
 }
 
 // ================= UNLOCK LOCKED CERTIFICATE (RETRY FINAL ASSESSMENT + DIAGNOSTICS) =================
@@ -2172,6 +2309,7 @@ async function processStudent(st, courses, cache, results) {
       syncRunAccountSummary(acct);
       saveAccountLog(acct);
       saveStatus("running", results);
+      tgUpdateLiveProgress("running", false);
       gitPush(`login ${st.u}`, false, 60000);
 
       for (let cIdx = 0; cIdx < courses.length; cIdx++) {
@@ -2320,6 +2458,7 @@ async function processStudent(st, courses, cache, results) {
           syncRunAccountSummary(acct);
           saveAccountLog(acct);
           saveStatus("running", results);
+          tgUpdateLiveProgress("running", false);
           gitPush(`course ${cid} ${st.u}`, false, 60000);
         } catch (cErr) {
           const msg = formatErr(cErr);
@@ -2369,12 +2508,6 @@ async function processStudent(st, courses, cache, results) {
       endStep(acct, "error");
     }
 
-    if (TELEGRAM_ENABLED) {
-      beginStep(acct, "telegram", "Send to Telegram");
-      await sendStudentToTelegram(acct, courses);
-      endStep(acct);
-    }
-
     acct.endedAt = new Date().toISOString();
     acct.durationMs = Date.now() - t0;
     stats.durationMs = acct.durationMs;
@@ -2391,6 +2524,7 @@ async function processStudent(st, courses, cache, results) {
     results.push(stats);
     saveCache(cache);
     saveStatus("running", results);
+    await tgSendStudentSummary(acct);
     await gitPush(`done ${st.u}`, true);
   });
 }
@@ -2401,11 +2535,25 @@ async function main() {
 
   const rawStudents = (process.env.STUDENTS || "").trim();
   const courses = (process.env.COURSES || "2,3,4").split(",").map(s => s.trim()).filter(Boolean);
+  const expandUser = (rawU) => {
+    const u = String(rawU || "").trim();
+    return /^\d+$/.test(u) ? `motta_sec${u}_@gmail.com` : u;
+  };
   const students = rawStudents.split(/\r?\n/).map(s => s.trim()).filter(Boolean).map(line => {
-    if (line.includes(":")) { const [u, ...p] = line.split(":"); return { u: u.trim(), p: p.join(":").trim() }; }
-    if (/^\d+$/.test(line)) { const e = `motta_sec${line}_@gmail.com`; return { u: e, p: e }; }
-    return { u: line, p: line };
+    if (line.includes(":")) {
+      const [uRaw, ...p] = line.split(":");
+      const u = expandUser(uRaw);
+      const pw = p.join(":").trim() || u;
+      return { u, p: pw };
+    }
+    const parts = line.split(/\s+/);
+    if (parts.length === 2 && !/^\d+$/.test(parts[1])) {
+      return { u: expandUser(parts[0]), p: parts[1].trim() };
+    }
+    const e = expandUser(line);
+    return { u: e, p: e };
   });
+  TG_RUN_COURSES = courses;
 
   EFFECTIVE_PARALLEL = Math.max(1, Math.min(ACCOUNT_CONCURRENCY, students.length || 1));
   EFFECTIVE_NOTE_CONC = Math.max(3, Math.min(CONCURRENCY, Math.floor(15 / EFFECTIVE_PARALLEL)));
@@ -2442,8 +2590,8 @@ async function main() {
 
   log(`Multi-API Turbo Bot ${BOT_VERSION} | Students: ${students.length} | Parallel Accounts: x${EFFECTIVE_PARALLEL} | Courses: ${courses.join(",")}`);
   log(`Per-Account Concurrency: ${EFFECTIVE_NOTE_CONC} notes / ${EFFECTIVE_QUIZ_CONC} quizzes | MaxCertRetries: ${MAX_CERT_RETRIES}`);
+  log(`Telegram Auto-Delivery: ${TG_BOT_TOKEN && TG_ADMIN_ID ? "ON (Private -> Admin " + TG_ADMIN_ID + ")" : "OFF"}${PRIVATE_CERTS_ONLY ? " | PrivateCertsOnly: ON" : ""}`);
   log(`AI Config -> Gemini: ${GEMINI_KEYS.length} | Groq: ${GROQ_KEYS.length} | Cerebras: ${CEREBRAS_KEYS.length} | OpenRouter: ${OPENROUTER_KEYS.length} | Ollama: ${USE_OLLAMA ? "ON (" + OLLAMA_MODEL + ")" : "OFF"}`);
-  log(`Telegram Notifier: ${TELEGRAM_ENABLED ? "ON" : "OFF (add TELEGRAM_BOT_TOKEN & TELEGRAM_CHAT_ID secrets to enable)"}`);
   if (USE_OLLAMA) {
     await checkOllamaHealth();
   }
@@ -2463,7 +2611,17 @@ async function main() {
 
   const results = [];
   saveStatus("running", results);
+  await tgUpdateLiveProgress("running", true);
   await gitPush("start run", true);
+
+  // Live Telegram progress refresher every 10s (edits 1 single message in place!)
+  const tgTimer = setInterval(() => {
+    try {
+      for (const acct of ACTIVE_ACCTS.values()) syncRunAccountSummary(acct);
+      tgUpdateLiveProgress("running", false);
+    } catch (_) {}
+  }, 10000);
+  if (typeof tgTimer.unref === "function") tgTimer.unref();
 
   // Periodic 45s heartbeat so control-panel.html ALWAYS sees live progress during long courses!
   const heartbeat = setInterval(() => {
@@ -2486,10 +2644,12 @@ async function main() {
     });
   } finally {
     clearInterval(heartbeat);
+    clearInterval(tgTimer);
   }
 
   writeGhStepSummary(results);
   saveStatus("completed", results);
+  await tgUpdateLiveProgress("completed", true);
   await gitPush("all done", true);
   log(`ALL ${students.length} STUDENT(S) COMPLETED!`);
 }
@@ -2505,5 +2665,5 @@ main().catch(e => {
   }
   log(`FATAL: ${formatErr(e)}`, { acct: null });
   saveStatus("error");
-  process.exit(1);
+  tgUpdateLiveProgress("error", true).finally(() => process.exit(1));
 });
