@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-29T16:42:20.919Z",
+  "updatedAt": "2026-12-29T18:32:49.180Z",
   "accounts": [
     {
       "user": "motta_sec1056_@gmail.com",
       "file": "motta_sec1056__gmail_com.json",
       "fullName": "",
-      "status": "warning",
-      "phase": "Summary",
-      "progress": 100,
-      "startedAt": "2026-12-29T16:16:56.044Z",
-      "endedAt": "2026-12-29T16:42:20.918Z",
-      "durationMs": 1524874,
-      "quizzesDone": 63,
-      "cacheHits": 908,
-      "aiCalls": 9,
+      "status": "running",
+      "phase": "C1 Checking cert",
+      "progress": 28,
+      "startedAt": "2026-12-29T18:32:04.178Z",
+      "endedAt": "",
+      "durationMs": 45003,
+      "quizzesDone": 0,
+      "cacheHits": 0,
+      "aiCalls": 0,
       "certs": {
         "2": "LOCKED",
         "3": "OPEN",
@@ -23,20 +23,20 @@
         "2": {
           "courseId": "2",
           "tag": "Course1",
-          "status": "LOCKED",
-          "finalQuizName": "Module Two Knowledge Assesment Quiz",
-          "finalScore": 30,
-          "finalMax": 30,
-          "finalPercent": 100,
+          "status": "RUNNING",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
           "passPercent": 80,
-          "retryRounds": 4,
+          "retryRounds": 0,
           "notesLeft": 121,
           "quizzesLeft": 14,
-          "failReason": "Final score 30/30 (100%) — needs 80% • no more attempts allowed • 121 note(s) incomplete • 14 quiz(zes) incomplete",
+          "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-29T16:38:17.173Z"
+          "updatedAt": "2026-12-29T18:32:11.443Z"
         },
         "3": {
           "courseId": "3",
@@ -75,6 +75,20 @@
           "updatedAt": "2026-12-29T16:42:20.912Z"
         }
       },
+      "courseStates": {
+        "2": {
+          "badge": "⏳ Q 13/14",
+          "pct": 74
+        },
+        "3": {
+          "badge": "⬜",
+          "pct": 0
+        },
+        "4": {
+          "badge": "⬜",
+          "pct": 0
+        }
+      },
       "files": [
         "certificates/motta_sec1056_Course2.pdf",
         "certificates/motta_sec1056_Course2.png",
@@ -82,17 +96,17 @@
         "certificates/motta_sec1056_Course3.png"
       ],
       "error": "",
-      "failReason": "Course 2: Final score 30/30 (100%) — needs 80% • no more attempts allowed • 121 note(s) incomplete • 14 quiz(zes) incomplete",
+      "failReason": "",
       "failedCourses": [
         "2"
       ],
-      "stepCount": 8,
-      "warningCount": 4,
+      "stepCount": 2,
+      "warningCount": 1,
       "errorCount": 0,
-      "runId": "52561471847",
-      "runNumber": "89",
-      "updatedAt": "2026-12-29T16:42:20.919Z",
-      "runsCount": 2
+      "runId": "52586469094",
+      "runNumber": "91",
+      "updatedAt": "2026-12-29T18:32:49.180Z",
+      "runsCount": 3
     },
     {
       "user": "motta_sec231_@gmail.com",
