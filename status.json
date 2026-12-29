@@ -5,7 +5,7 @@
   "runId": "52561471847",
   "runNumber": "89",
   "startedAt": "2026-12-29T16:16:51.104Z",
-  "updatedAt": "2026-12-29T16:17:41.049Z",
+  "updatedAt": "2026-12-29T16:18:26.049Z",
   "currentAccount": "motta_sec1056_@gmail.com",
   "activeAccounts": [
     "motta_sec1056_@gmail.com"
@@ -61,14 +61,14 @@
       "file": "motta_sec1056__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 2 (Course1) • Solving 5 quiz(zes)",
-      "progress": 12,
+      "phase": "Course 2 (Course1) • Reading 121 note(s)",
+      "progress": 30,
       "startedAt": "2026-12-29T16:16:56.044Z",
       "endedAt": "",
-      "durationMs": 45000,
-      "quizzesDone": 0,
-      "cacheHits": 0,
-      "aiCalls": 0,
+      "durationMs": 90000,
+      "quizzesDone": 2,
+      "cacheHits": 39,
+      "aiCalls": 1,
       "certs": {},
       "courseDetails": {
         "2": {
@@ -82,7 +82,7 @@
           "passPercent": 80,
           "retryRounds": 0,
           "notesLeft": 121,
-          "quizzesLeft": 5,
+          "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
           "pdf": "",
@@ -95,7 +95,7 @@
         "certificates/motta_sec1056_Course2.png"
       ],
       "error": "",
-      "failReason": "Course 2: Final score 10/10 (100%) — needs 80% • 121 note(s) incomplete • 3 quiz(zes) incomplete | Course 4: Final score 70/70 (100%) — needs 80% • 94 note(s) incomplete • 25 quiz(zes) incomplete",
+      "failReason": "Course 4: Final score 70/70 (100%) — needs 80% • 94 note(s) incomplete • 25 quiz(zes) incomplete",
       "failedCourses": [],
       "stepCount": 2,
       "warningCount": 0,
@@ -123,7 +123,12 @@
     "[16:17:38]   [M2 Session 1 Self-check Quiz] Page 11...",
     "[16:17:38]   [Module 1 Knowledge Assessment Quiz] Page 11...",
     "[16:17:40]   [SCORE] M2 Session 1 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
-    "[16:17:40]   [SELF-HEAL] M2 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared"
+    "[16:17:40]   [SELF-HEAL] M2 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[16:17:52]   [Module 1 Knowledge Assessment Quiz] Page 21...",
+    "[16:18:02]   [Module 1 Knowledge Assessment Quiz] Page 31...",
+    "[16:18:04]   [SCORE] Module 1 Knowledge Assessment Quiz: 29.0/30.0 (96.7%) | Pass: 80%",
+    "[16:18:04]   [SELF-HEAL] Module 1 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[16:18:06] [Course 2] Pass 2: 121 notes | 1 quizzes | Cert: LOCKED"
   ],
   "results": []
 }
