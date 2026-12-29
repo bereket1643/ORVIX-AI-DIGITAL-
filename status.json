@@ -5,7 +5,7 @@
   "runId": "52508706937",
   "runNumber": "86",
   "startedAt": "2026-12-29T11:16:03.071Z",
-  "updatedAt": "2026-12-29T11:56:36.946Z",
+  "updatedAt": "2026-12-29T11:57:21.947Z",
   "currentAccount": "motta_sec231_@gmail.com",
   "activeAccounts": [
     "motta_sec231_@gmail.com"
@@ -65,7 +65,7 @@
       "progress": 65,
       "startedAt": "2026-12-29T11:16:06.924Z",
       "endedAt": "",
-      "durationMs": 2430017,
+      "durationMs": 2475018,
       "quizzesDone": 6,
       "cacheHits": 79,
       "aiCalls": 2,
@@ -107,14 +107,6 @@
     }
   ],
   "logs": [
-    "[11:37:43]   [M4 Session 1 Self Check Quiz] Page 11...",
-    "[11:37:45]   [SCORE] M4 Session 1 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
-    "[11:37:45]   [SELF-HEAL] M4 Session 1 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[11:37:48]   [LEARN] M4 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[11:37:50]   [LEARN] M4 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[11:38:04]   [M4 Session 2 Self-check Quiz] Page 11...",
-    "[11:38:06]   [SCORE] M4 Session 2 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
-    "[11:38:06]   [SELF-HEAL] M4 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[11:38:09]   [LEARN] M4 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[11:38:10]   [LEARN] M4 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[11:38:29]   [M4 Session 3 Self-check Quiz] Page 11...",
@@ -306,7 +298,15 @@
     "[11:56:19]   [LEARN] M3 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[11:56:31]   [M3 Session 2 Self-check Quiz] Page 11...",
     "[11:56:35]   [SCORE] M3 Session 2 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
-    "[11:56:35]   [SELF-HEAL] M3 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared"
+    "[11:56:35]   [SELF-HEAL] M3 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[11:56:39]   [LEARN] M3 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[11:56:41]   [LEARN] M3 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[11:56:47]   [SCORE] M3 Session 3 Self-check Quiz: 6.4/10.0 (64.3%) | Pass: 80%",
+    "[11:56:47]   [SELF-HEAL] M3 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[11:56:50]   [LEARN] Module 3 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[11:56:53]   [LEARN] Module 3 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[11:57:07]   [Module 3 Knowledge Assessment Quiz] Page 11...",
+    "[11:57:18]   [Module 3 Knowledge Assessment Quiz] Page 21..."
   ],
   "results": []
 }
