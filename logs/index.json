@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-28T20:37:12.760Z",
+  "updatedAt": "2026-12-29T03:55:41.375Z",
   "accounts": [
     {
       "user": "motta_sec727_@gmail.com",
       "file": "motta_sec727__gmail_com.json",
       "fullName": "",
-      "status": "warning",
-      "phase": "Send to Telegram",
-      "progress": 100,
-      "startedAt": "2026-12-28T19:50:21.380Z",
-      "endedAt": "2026-12-28T20:37:12.759Z",
-      "durationMs": 2811379,
-      "quizzesDone": 97,
-      "cacheHits": 1525,
-      "aiCalls": 8,
+      "status": "running",
+      "phase": "Course 2 (Course1) • Solving 6 quiz(zes)",
+      "progress": 12,
+      "startedAt": "2026-12-29T03:54:56.374Z",
+      "endedAt": "",
+      "durationMs": 45002,
+      "quizzesDone": 0,
+      "cacheHits": 0,
+      "aiCalls": 0,
       "certs": {
         "2": "LOCKED",
         "3": "OPEN",
@@ -23,20 +23,20 @@
         "2": {
           "courseId": "2",
           "tag": "Course1",
-          "status": "LOCKED",
+          "status": "RUNNING",
           "finalQuizName": "",
           "finalScore": null,
           "finalMax": null,
           "finalPercent": null,
           "passPercent": 80,
-          "retryRounds": 1,
+          "retryRounds": 0,
           "notesLeft": 121,
           "quizzesLeft": 6,
-          "failReason": "no more attempts allowed • 121 note(s) incomplete • 6 quiz(zes) incomplete • fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
-          "lastError": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+          "failReason": "",
+          "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-28T20:05:46.384Z"
+          "updatedAt": "2026-12-29T03:55:02.284Z"
         },
         "3": {
           "courseId": "3",
@@ -80,18 +80,18 @@
         "certificates/motta_sec727_Course2.png"
       ],
       "error": "",
-      "failReason": "Course 2: no more attempts allowed • 121 note(s) incomplete • 6 quiz(zes) incomplete • fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed) | Course 4: Final score 70/70 (100%) — needs 80% • 94 note(s) incomplete • 26 quiz(zes) incomplete",
+      "failReason": "Course 4: Final score 70/70 (100%) — needs 80% • 94 note(s) incomplete • 26 quiz(zes) incomplete",
       "failedCourses": [
         "2",
         "4"
       ],
-      "stepCount": 10,
-      "warningCount": 123,
+      "stepCount": 2,
+      "warningCount": 0,
       "errorCount": 0,
-      "runId": "52372316675",
-      "runNumber": "73",
-      "updatedAt": "2026-12-28T20:37:12.760Z",
-      "runsCount": 1
+      "runId": "52444461716",
+      "runNumber": "74",
+      "updatedAt": "2026-12-29T03:55:41.375Z",
+      "runsCount": 2
     },
     {
       "user": "motta_sec332_@gmail.com",
