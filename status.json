@@ -5,7 +5,7 @@
   "runId": "52502260818",
   "runNumber": "85",
   "startedAt": "2026-12-29T10:36:57.801Z",
-  "updatedAt": "2026-12-29T10:50:30.880Z",
+  "updatedAt": "2026-12-29T10:51:15.892Z",
   "currentAccount": "motta_sec231_@gmail.com",
   "activeAccounts": [
     "motta_sec231_@gmail.com"
@@ -65,7 +65,7 @@
       "progress": 39,
       "startedAt": "2026-12-29T10:37:00.864Z",
       "endedAt": "",
-      "durationMs": 810010,
+      "durationMs": 855018,
       "quizzesDone": 6,
       "cacheHits": 96,
       "aiCalls": 3,
@@ -98,21 +98,13 @@
       "failReason": "Course 4: Final score 70/70 (100%) — needs 80% • 94 note(s) incomplete • 26 quiz(zes) incomplete",
       "failedCourses": [],
       "stepCount": 3,
-      "warningCount": 3,
+      "warningCount": 5,
       "errorCount": 0,
       "runId": "52502260818",
       "runNumber": "85"
     }
   ],
   "logs": [
-    "[10:37:00] Starting student: motta_sec231_@gmail.com",
-    "[10:37:04] Logged in successfully (motta_sec231_@gmail.com)",
-    "[10:37:07] [Course 2] Pass 1: 121 notes | 10 quizzes | Cert: LOCKED",
-    "[10:37:25] [Course 2] Solving: M1 Session 2 Self Check Quiz",
-    "[10:37:25] [Course 2] Solving: M1 Session 3 Self Check Quiz",
-    "[10:37:25] [Course 2] Solving: M1 Session 4 Self Check Quiz",
-    "[10:37:25] [Course 2] Solving: Module 1 Knowledge Assessment Quiz",
-    "[10:37:26] [Course 2] Solving: M2 Session 1 Self-check Quiz",
     "[10:37:26] [Course 2] Solving: M2 Session 2 Self-check Quiz",
     "[10:37:26] [Course 2] Solving: M2 Session 3 Self-check Quiz",
     "[10:37:26]   [QUIZ BLOCKED] M2 Session 1 Self-check Quiz: No more attempts allowed.",
@@ -304,7 +296,15 @@
     "[10:50:09]   [SELF-HEAL] Module 1 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
     "[10:50:11]   [LEARN] M4 Session 1 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[10:50:11]   [LEARN] M4 Session 1 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[10:50:29]   [M4 Session 1 Self Check Quiz] Page 11..."
+    "[10:50:29]   [M4 Session 1 Self Check Quiz] Page 11...",
+    "[10:50:33]   [SCORE] M4 Session 1 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[10:50:33]   [SELF-HEAL] M4 Session 1 Self Check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[10:50:45]   [M4 Session 2 Self-check Quiz] Page 11...",
+    "[10:50:47]   [SCORE] M4 Session 2 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[10:50:47]   [SELF-HEAL] M4 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[10:50:53]   [Course 2] Completing 121 newly unlocked note(s)...",
+    "[10:51:03]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[10:51:04]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s..."
   ],
   "results": []
 }
