@@ -5,7 +5,7 @@
   "runId": "52481295470",
   "runNumber": "80",
   "startedAt": "2026-12-29T08:26:11.307Z",
-  "updatedAt": "2026-12-29T08:34:30.042Z",
+  "updatedAt": "2026-12-29T08:35:15.043Z",
   "currentAccount": "motta_sec237_@gmail.com",
   "activeAccounts": [
     "motta_sec237_@gmail.com"
@@ -139,7 +139,7 @@
         "2"
       ],
       "stepCount": 5,
-      "warningCount": 50,
+      "warningCount": 54,
       "errorCount": 1,
       "runId": "52481295470",
       "runNumber": "80"
@@ -277,7 +277,11 @@
     "[08:34:13]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
     "[08:34:13]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
     "[08:34:27]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
-    "[08:34:27]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s..."
+    "[08:34:27]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[08:34:41]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[08:34:41]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[08:34:52]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
+    "[08:34:52]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s..."
   ],
   "results": []
 }
