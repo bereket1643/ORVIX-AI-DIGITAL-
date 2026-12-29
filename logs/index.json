@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T18:54:36.488Z",
+  "updatedAt": "2026-12-29T18:56:06.488Z",
   "accounts": [
     {
       "user": "motta_sec1056_@gmail.com",
@@ -7,13 +7,13 @@
       "fullName": "",
       "status": "running",
       "phase": "C1 Checking cert",
-      "progress": 74,
+      "progress": 77,
       "startedAt": "2026-12-29T18:53:51.488Z",
       "endedAt": "",
-      "durationMs": 45001,
-      "quizzesDone": 0,
-      "cacheHits": 0,
-      "aiCalls": 0,
+      "durationMs": 135001,
+      "quizzesDone": 4,
+      "cacheHits": 57,
+      "aiCalls": 2,
       "certs": {
         "2": "LOCKED",
         "3": "OPEN",
@@ -30,8 +30,8 @@
           "finalPercent": null,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 121,
-          "quizzesLeft": 22,
+          "notesLeft": 0,
+          "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
           "pdf": "",
@@ -77,8 +77,8 @@
       },
       "courseStates": {
         "2": {
-          "badge": "⏳ Q 20/22",
-          "pct": 73
+          "badge": "⏳ Q 0/1",
+          "pct": 76
         }
       },
       "files": [
@@ -97,7 +97,7 @@
       "errorCount": 0,
       "runId": "52590363213",
       "runNumber": "93",
-      "updatedAt": "2026-12-29T18:54:36.488Z",
+      "updatedAt": "2026-12-29T18:56:06.488Z",
       "runsCount": 4
     },
     {

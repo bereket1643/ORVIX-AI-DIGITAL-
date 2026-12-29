@@ -10,7 +10,7 @@
   "runId": "52590363213",
   "runNumber": "93",
   "startedAt": "2026-12-29T18:53:45.108Z",
-  "updatedAt": "2026-12-29T18:54:36.496Z",
+  "updatedAt": "2026-12-29T18:56:06.492Z",
   "currentAccount": "motta_sec1056_@gmail.com",
   "activeAccounts": [
     "motta_sec1056_@gmail.com"
@@ -52,13 +52,13 @@
       "fullName": "",
       "status": "running",
       "phase": "C1 Checking cert",
-      "progress": 74,
+      "progress": 77,
       "startedAt": "2026-12-29T18:53:51.488Z",
       "endedAt": "",
-      "durationMs": 44999,
-      "quizzesDone": 0,
-      "cacheHits": 0,
-      "aiCalls": 0,
+      "durationMs": 134999,
+      "quizzesDone": 4,
+      "cacheHits": 57,
+      "aiCalls": 2,
       "certs": {},
       "courseDetails": {
         "2": {
@@ -71,8 +71,8 @@
           "finalPercent": null,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 121,
-          "quizzesLeft": 22,
+          "notesLeft": 0,
+          "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
           "pdf": "",
@@ -82,11 +82,16 @@
       },
       "courseStates": {
         "2": {
-          "badge": "⏳ Q 20/22",
-          "pct": 73
+          "badge": "⏳ Q 0/1",
+          "pct": 76
         }
       },
-      "files": [],
+      "files": [
+        "certificates/motta_sec1056_Course2.pdf",
+        "certificates/motta_sec1056_Course2.png",
+        "certificates/motta_sec1056_Course3.pdf",
+        "certificates/motta_sec1056_Course3.png"
+      ],
       "error": "",
       "failReason": "",
       "failedCourses": [],
@@ -126,7 +131,21 @@
     "[18:54:20] [C1] Quiz: M5 Session 1 Self Check Quiz",
     "[18:54:20] [C1] Quiz: M5 Session 2 Self Check Quiz",
     "[18:54:21] [C1] Quiz: M5 Session 3 Self Checck Quiz",
-    "[18:54:21] [C1] Quiz: Module 5: Knowledge Assessment Quiz"
+    "[18:54:21] [C1] Quiz: Module 5: Knowledge Assessment Quiz",
+    "[18:54:40]   [SCORE] M2 Session 2 Self-check Quiz: 10.0/10.0 (100.0%)",
+    "[18:54:40]   [SELF-HEAL] M2 Session 2 Self-check Quiz: +10R +0V -0W",
+    "[18:54:57]   [SCORE] Module 5: Knowledge Assessment Quiz: 30.0/30.0 (100.0%)",
+    "[18:54:57]   [SELF-HEAL] Module 5: Knowledge Assessment Quiz: +30R +0V -0W",
+    "[18:55:02] [C1] Pass 2: 121 notes | 1 quizzes",
+    "[18:55:20] [C1] Quiz: M6 Session 1 Self Check Quiz",
+    "[18:55:34]   [SCORE] M6 Session 1 Self Check Quiz: 10.0/10.0 (100.0%)",
+    "[18:55:34]   [SELF-HEAL] M6 Session 1 Self Check Quiz: +11R +0V -0W",
+    "[18:55:38] [C1] Pass 3: 0 notes | 1 quizzes",
+    "[18:55:38] [C1] Quiz: M6 Session 2 Self Check Quiz",
+    "[18:55:52]   [SCORE] M6 Session 2 Self Check Quiz: 10.0/10.0 (100.0%)",
+    "[18:55:52]   [SELF-HEAL] M6 Session 2 Self Check Quiz: +10R +0V -0W",
+    "[18:55:55] [C1] Pass 4: 0 notes | 1 quizzes",
+    "[18:55:55] [C1] Quiz: M6 Session 3 Self Check Quiz"
   ],
   "results": []
 }
