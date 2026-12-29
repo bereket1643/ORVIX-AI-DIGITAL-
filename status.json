@@ -5,7 +5,7 @@
   "runId": "52561471847",
   "runNumber": "89",
   "startedAt": "2026-12-29T16:16:51.104Z",
-  "updatedAt": "2026-12-29T16:22:11.051Z",
+  "updatedAt": "2026-12-29T16:22:56.052Z",
   "currentAccount": "motta_sec1056_@gmail.com",
   "activeAccounts": [
     "motta_sec1056_@gmail.com"
@@ -65,7 +65,7 @@
       "progress": 30,
       "startedAt": "2026-12-29T16:16:56.044Z",
       "endedAt": "",
-      "durationMs": 315002,
+      "durationMs": 360003,
       "quizzesDone": 7,
       "cacheHits": 108,
       "aiCalls": 2,
@@ -179,7 +179,22 @@
     "[16:21:56]   [Module 1 Knowledge Assessment Quiz] Page 31...",
     "[16:21:58]   [SCORE] Module 1 Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
     "[16:21:58]   [SELF-HEAL] Module 1 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[16:22:00]   [LEARN] M2 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared"
+    "[16:22:00]   [LEARN] M2 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[16:22:13]   [M2 Session 1 Self-check Quiz] Page 11...",
+    "[16:22:15]   [SCORE] M2 Session 1 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[16:22:15]   [SELF-HEAL] M2 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[16:22:16]   [LEARN] M2 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[16:22:28]   [M2 Session 2 Self-check Quiz] Page 11...",
+    "[16:22:30]   [SCORE] M2 Session 2 Self-check Quiz: 9.0/10.0 (90.0%) | Pass: 80%",
+    "[16:22:30]   [SELF-HEAL] M2 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[16:22:31]   [LEARN] M2 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[16:22:43]   [M2 Session 3 Self-check Quiz] Page 11...",
+    "[16:22:45]   [SCORE] M2 Session 3 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[16:22:45]   [SELF-HEAL] M2 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[16:22:46]   [LEARN] M2 Session 4 Self-check Quiz: +12 right, +0 verified, -0 wrong cleared",
+    "[16:22:53]   [SCORE] M2 Session 4 Self-check Quiz: 7.8/10.0 (78.0%) | Pass: 80%",
+    "[16:22:53]   [SELF-HEAL] M2 Session 4 Self-check Quiz: +12 right, +0 verified, -0 wrong cleared",
+    "[16:22:55]   [LEARN] M2 Session 5 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared"
   ],
   "results": []
 }
