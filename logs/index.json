@@ -24,7 +24,7 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "LOCKED",
-          "finalQuizName": "M1 Session 3 Self Check Quiz",
+          "finalQuizName": "M1 Session 4 Self Check Quiz",
           "finalScore": 10,
           "finalMax": 10,
           "finalPercent": 100,
@@ -36,7 +36,7 @@
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-29T15:37:18.661Z"
+          "updatedAt": "2026-12-29T15:37:42.272Z"
         },
         "3": {
           "courseId": "3",
@@ -54,7 +54,7 @@
           "lastError": "",
           "pdf": "certificates/motta_sec1056_Course2.pdf",
           "png": "certificates/motta_sec1056_Course2.png",
-          "updatedAt": "2026-12-29T15:41:29.761Z"
+          "updatedAt": "2026-12-29T15:41:05.700Z"
         },
         "4": {
           "courseId": "4",
