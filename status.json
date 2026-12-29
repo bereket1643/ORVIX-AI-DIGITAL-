@@ -1,5 +1,5 @@
 {
-  "state": "running",
+  "state": "completed",
   "version": "v4.0.1-tgfix",
   "mode": "full",
   "delivery": "img",
@@ -10,7 +10,7 @@
   "runId": "52590363213",
   "runNumber": "93",
   "startedAt": "2026-12-29T18:53:45.108Z",
-  "updatedAt": "2026-12-29T19:27:17.476Z",
+  "updatedAt": "2026-12-29T19:27:21.704Z",
   "currentAccount": "",
   "activeAccounts": [],
   "startup": {
@@ -45,6 +45,11 @@
         "ts": "19:27:17",
         "level": "ok",
         "text": "<<< Done motta_sec1056_@gmail.com (33m 26s) | Qz:92 Cache:1404 AI:5"
+      },
+      {
+        "ts": "19:27:19",
+        "level": "ok",
+        "text": "  [TG SENT] sendPhoto -> motta_sec1056_Course1.png"
       }
     ]
   },
@@ -110,7 +115,6 @@
     }
   ],
   "logs": [
-    "[19:10:58]   [SELF-HEAL] M2 Session 4 Self-check Quiz: +12R +0V -0W",
     "[19:11:00]   [LEARN] M2 Session 5 Self-check Quiz: +10R +0V -0W",
     "[19:11:00]   [LEARN] M2 Session 5 Self-check Quiz: +10R +0V -0W",
     "[19:11:15]   [SCORE] M2 Session 5 Self-check Quiz: 10.0/10.0 (100.0%)",
@@ -289,7 +293,8 @@
     "[19:27:12]   [C1] CERTIFICATE UNLOCKED (Round 4)!",
     "[19:27:16]   [CERT PDF] certificates/motta_sec1056_Course1.pdf (5802 KB)",
     "[19:27:17]   [CERT IMG] certificates/motta_sec1056_Course1.png",
-    "[19:27:17] <<< Done motta_sec1056_@gmail.com (33m 26s) | Qz:92 Cache:1404 AI:5"
+    "[19:27:17] <<< Done motta_sec1056_@gmail.com (33m 26s) | Qz:92 Cache:1404 AI:5",
+    "[19:27:19]   [TG SENT] sendPhoto -> motta_sec1056_Course1.png"
   ],
   "results": [
     {
