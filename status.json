@@ -5,7 +5,7 @@
   "runId": "52553050400",
   "runNumber": "88",
   "startedAt": "2026-12-29T15:32:26.313Z",
-  "updatedAt": "2026-12-29T15:43:04.769Z",
+  "updatedAt": "2026-12-29T15:43:49.770Z",
   "currentAccount": "motta_sec1056_@gmail.com",
   "activeAccounts": [
     "motta_sec1056_@gmail.com"
@@ -14,42 +14,42 @@
     "id": "startup",
     "name": "Set up & AI Preflight",
     "status": "success",
-    "startedAt": "2026-12-29T15:32:09.937Z",
-    "endedAt": "2026-12-29T15:32:10.523Z",
-    "durationMs": 586,
+    "startedAt": "2026-12-29T15:32:26.313Z",
+    "endedAt": "2026-12-29T15:32:27.057Z",
+    "durationMs": 744,
     "lines": [
       {
-        "ts": "15:32:09",
+        "ts": "15:32:26",
         "level": "info",
         "text": "Multi-API Turbo Bot v3.4-grouped-img | Students: 1 | Parallel Accounts: x1 | Courses: 2,3,4"
       },
       {
-        "ts": "15:32:09",
+        "ts": "15:32:26",
         "level": "info",
         "text": "Per-Account Concurrency: 8 notes / 3 quizzes | MaxCertRetries: 4"
       },
       {
-        "ts": "15:32:09",
+        "ts": "15:32:26",
         "level": "info",
         "text": "Telegram Auto-Delivery: ON (Grouped Images Only -> Admin 8198876779)"
       },
       {
-        "ts": "15:32:09",
+        "ts": "15:32:26",
         "level": "info",
         "text": "AI Config -> Gemini: 2 | Groq: 1 | Cerebras: 0 | OpenRouter: 0 | Ollama: ON (qwen2.5:1.5b)"
       },
       {
-        "ts": "15:32:09",
+        "ts": "15:32:26",
         "level": "ok",
         "text": "Ollama online at http://127.0.0.1:11434 | Models: qwen2.5:1.5b"
       },
       {
-        "ts": "15:32:10",
+        "ts": "15:32:27",
         "level": "ok",
         "text": "AI Preflight OK via Gemini(gemini-2.5-flash)!"
       },
       {
-        "ts": "15:32:10",
+        "ts": "15:32:27",
         "level": "info",
         "text": "Loaded 1789 cached answers."
       }
@@ -61,14 +61,14 @@
       "file": "motta_sec1056__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 4 (Course3) • Solving 3 quiz(zes)",
+      "phase": "Course 4 (Course3) • Solving 2 quiz(zes)",
       "progress": 85,
       "startedAt": "2026-12-29T15:32:31.042Z",
       "endedAt": "",
       "durationMs": 538719,
-      "quizzesDone": 24,
-      "cacheHits": 441,
-      "aiCalls": 1,
+      "quizzesDone": 30,
+      "cacheHits": 500,
+      "aiCalls": 4,
       "certs": {
         "2": "LOCKED",
         "3": "OPEN"
@@ -108,7 +108,7 @@
           "lastError": "",
           "pdf": "certificates/motta_sec1056_Course2.pdf",
           "png": "certificates/motta_sec1056_Course2.png",
-          "updatedAt": "2026-12-29T15:41:05.700Z"
+          "updatedAt": "2026-12-29T15:41:29.761Z"
         },
         "4": {
           "courseId": "4",
@@ -121,12 +121,12 @@
           "passPercent": 80,
           "retryRounds": 0,
           "notesLeft": 0,
-          "quizzesLeft": 3,
+          "quizzesLeft": 2,
           "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-29T15:41:05.704Z"
+          "updatedAt": "2026-12-29T15:41:29.766Z"
         }
       },
       "files": [
@@ -141,16 +141,11 @@
       "stepCount": 7,
       "warningCount": 0,
       "errorCount": 0,
-      "runId": "52553049100",
-      "runNumber": "87"
+      "runId": "52553050400",
+      "runNumber": "88"
     }
   ],
   "logs": [
-    "[15:32:26] Multi-API Turbo Bot v3.4-grouped-img | Students: 1 | Parallel Accounts: x1 | Courses: 2,3,4",
-    "[15:32:26] Per-Account Concurrency: 8 notes / 3 quizzes | MaxCertRetries: 4",
-    "[15:32:26] Telegram Auto-Delivery: ON (Grouped Images Only -> Admin 8198876779)",
-    "[15:32:26] AI Config -> Gemini: 2 | Groq: 1 | Cerebras: 0 | OpenRouter: 0 | Ollama: ON (qwen2.5:1.5b)",
-    "[15:32:26] Ollama online at http://127.0.0.1:11434 | Models: qwen2.5:1.5b",
     "[15:32:27] AI Preflight OK via Gemini(gemini-2.5-flash)!",
     "[15:32:27] Loaded 1789 cached answers.",
     "[15:32:31] Starting student: motta_sec1056_@gmail.com",
@@ -322,7 +317,35 @@
     "[15:43:04] [Course 4] Pass 3: 0 notes | 3 quizzes | Cert: LOCKED",
     "[15:43:04] [Course 4] Solving: M1-Session 3 Self Check 1 Quiz",
     "[15:43:04] [Course 4] Solving: M2-Session 2 Self check 1 Quiz",
-    "[15:43:04] [Course 4] Solving: M3-Session 2 Self Check 1 Quiz"
+    "[15:43:04] [Course 4] Solving: M3-Session 2 Self Check 1 Quiz",
+    "[15:43:14]   [M2-Session 2 Self check 1 Quiz] Page 11...",
+    "[15:43:16]   [M3-Session 2 Self Check 1 Quiz] Page 11...",
+    "[15:43:16]   [SCORE] M2-Session 2 Self check 1 Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[15:43:16]   [SELF-HEAL] M2-Session 2 Self check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[15:43:17]   [M1-Session 3 Self Check 1 Quiz] Page 11...",
+    "[15:43:18]   [SCORE] M3-Session 2 Self Check 1 Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[15:43:18]   [SELF-HEAL] M3-Session 2 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[15:43:18]   [SCORE] M1-Session 3 Self Check 1 Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[15:43:18]   [SELF-HEAL] M1-Session 3 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[15:43:19] [Course 4] Pass 4: 0 notes | 4 quizzes | Cert: LOCKED",
+    "[15:43:19] [Course 4] Solving: M2-Session 3 Self Check 1 Quiz",
+    "[15:43:19] [Course 4] Solving: M3-Session 3 Self Check 1 Quiz",
+    "[15:43:19] [Course 4] Solving: M3-Session 4 Self Check 1 Quiz",
+    "[15:43:29]   [M3-Session 4 Self Check 1 Quiz] Page 11...",
+    "[15:43:31]   [M3-Session 3 Self Check 1 Quiz] Page 11...",
+    "[15:43:31]   [M2-Session 3 Self Check 1 Quiz] Page 11...",
+    "[15:43:31]   [SCORE] M3-Session 4 Self Check 1 Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[15:43:31]   [SELF-HEAL] M3-Session 4 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[15:43:31] [Course 4] Solving: M4-Session 2 Self check 1 Quiz",
+    "[15:43:32]   [SCORE] M3-Session 3 Self Check 1 Quiz: 9.0/10.0 (90.0%) | Pass: 80%",
+    "[15:43:32]   [SELF-HEAL] M3-Session 3 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[15:43:32]   [SCORE] M2-Session 3 Self Check 1 Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[15:43:32]   [SELF-HEAL] M2-Session 3 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[15:43:42]   [SCORE] M4-Session 2 Self check 1 Quiz: 8.0/10.0 (80.0%) | Pass: 80%",
+    "[15:43:42]   [SELF-HEAL] M4-Session 2 Self check 1 Quiz: +8 right, +0 verified, -0 wrong cleared",
+    "[15:43:43] [Course 4] Pass 5: 0 notes | 2 quizzes | Cert: LOCKED",
+    "[15:43:43] [Course 4] Solving: M3-Session 5 Self Check 1 Quiz",
+    "[15:43:43] [Course 4] Solving: M4-Session 3 Self check 1 Quiz"
   ],
   "results": []
 }
