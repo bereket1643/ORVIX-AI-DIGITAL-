@@ -1,11 +1,11 @@
 {
-  "state": "running",
+  "state": "completed",
   "version": "v3.4-grouped-img",
   "parallel": 2,
   "runId": "52486291416",
   "runNumber": "83",
   "startedAt": "2026-12-29T08:58:05.121Z",
-  "updatedAt": "2026-12-29T09:03:09.340Z",
+  "updatedAt": "2026-12-29T09:03:15.327Z",
   "currentAccount": "",
   "activeAccounts": [],
   "startup": {
@@ -60,6 +60,21 @@
         "ts": "09:01:56",
         "level": "ok",
         "text": "  [TG SENT] sendPhoto -> motta_sec285_Course3.png"
+      },
+      {
+        "ts": "09:03:13",
+        "level": "ok",
+        "text": "  [TG SENT] sendPhoto -> motta_sec237_Course1.png"
+      },
+      {
+        "ts": "09:03:14",
+        "level": "ok",
+        "text": "  [TG SENT] sendPhoto -> motta_sec237_Course2.png"
+      },
+      {
+        "ts": "09:03:15",
+        "level": "ok",
+        "text": "  [TG SENT] sendPhoto -> motta_sec237_Course3.png"
       }
     ]
   },
@@ -248,9 +263,6 @@
     }
   ],
   "logs": [
-    "[08:58:57] [motta_sec237_] [Course 2] Solving: M1 Session 3 Self Check Quiz",
-    "[08:58:57] [motta_sec237_] [Course 2] Solving: M1 Session 4 Self Check Quiz",
-    "[08:58:58] [motta_sec237_] [Course 2] Solving: Module 1 Knowledge Assessment Quiz",
     "[08:58:58] [motta_sec237_] [Course 2] Solving: M2 Session 1 Self-check Quiz",
     "[08:58:58] [motta_sec237_] [Course 2] Solving: M2 Session 2 Self-check Quiz",
     "[08:58:59] [motta_sec237_] [Course 2] Solving: M2 Session 3 Self-check Quiz",
@@ -447,7 +459,10 @@
     "[09:03:09] [motta_sec237_]   [CERT IMAGE SAVED] certificates/motta_sec237_Course3.png (1118.7 KB)",
     "[09:03:09] [motta_sec237_] <<< Done motta_sec237_@gmail.com in 5m 2s | Quizzes: 0 | CacheHits: 0 | AI Calls: 0",
     "[09:03:09] [motta_sec237_] Certificates: Course 2=OPEN | Course 3=OPEN | Course 4=OPEN",
-    "[09:03:09] [motta_sec237_] Saved files: certificates/motta_sec237_Course2.pdf, certificates/motta_sec237_Course2.png, certificates/motta_sec237_Course3.pdf, certificates/motta_sec237_Course3.png, certificates/motta_sec237_Course1.pdf, certificates/motta_sec237_Course1.png"
+    "[09:03:09] [motta_sec237_] Saved files: certificates/motta_sec237_Course2.pdf, certificates/motta_sec237_Course2.png, certificates/motta_sec237_Course3.pdf, certificates/motta_sec237_Course3.png, certificates/motta_sec237_Course1.pdf, certificates/motta_sec237_Course1.png",
+    "[09:03:13] [motta_sec237_]   [TG SENT] sendPhoto -> motta_sec237_Course1.png",
+    "[09:03:14] [motta_sec237_]   [TG SENT] sendPhoto -> motta_sec237_Course2.png",
+    "[09:03:15] [motta_sec237_]   [TG SENT] sendPhoto -> motta_sec237_Course3.png"
   ],
   "results": [
     {
