@@ -5,7 +5,7 @@
   "runId": "52492486881",
   "runNumber": "84",
   "startedAt": "2026-12-29T09:37:33.537Z",
-  "updatedAt": "2026-12-29T09:49:37.103Z",
+  "updatedAt": "2026-12-29T09:50:22.103Z",
   "currentAccount": "motta_sec231_@gmail.com",
   "activeAccounts": [
     "motta_sec231_@gmail.com"
@@ -65,7 +65,7 @@
       "progress": 30,
       "startedAt": "2026-12-29T09:37:37.086Z",
       "endedAt": "",
-      "durationMs": 720013,
+      "durationMs": 765013,
       "quizzesDone": 7,
       "cacheHits": 106,
       "aiCalls": 1,
@@ -80,7 +80,7 @@
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 3,
+          "retryRounds": 4,
           "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
@@ -263,7 +263,20 @@
     "[09:49:14]   [Module 1 Knowledge Assessment Quiz] Page 31...",
     "[09:49:16]   [SCORE] Module 1 Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
     "[09:49:16]   [SELF-HEAL] Module 1 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[09:49:20]   [Course 2] Completing 121 newly unlocked note(s)..."
+    "[09:49:20]   [Course 2] Completing 121 newly unlocked note(s)...",
+    "[09:49:41]   [Course 2] Cert LOCKED -> Retry Round 4/4 (Assessments: 10)",
+    "[09:49:43]   [LEARN] M1 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared",
+    "[09:49:44]   [LEARN] M1 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared",
+    "[09:49:55]   [M1 Session 1 Self Check Quiz] Page 11...",
+    "[09:49:57]   [SCORE] M1 Session 1 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[09:49:57]   [SELF-HEAL] M1 Session 1 Self Check Quiz: +11 right, +0 verified, -0 wrong cleared",
+    "[09:49:59]   [LEARN] M1 Session 2 Self Check Quiz: +15 right, +0 verified, -0 wrong cleared",
+    "[09:49:59]   [LEARN] M1 Session 2 Self Check Quiz: +15 right, +0 verified, -0 wrong cleared",
+    "[09:50:10]   [M1 Session 2 Self Check Quiz] Page 11...",
+    "[09:50:16]   [SCORE] M1 Session 2 Self Check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[09:50:16]   [SELF-HEAL] M1 Session 2 Self Check Quiz: +15 right, +0 verified, -0 wrong cleared",
+    "[09:50:17]   [LEARN] M1 Session 3 Self Check Quiz: +14 right, +0 verified, -0 wrong cleared",
+    "[09:50:18]   [LEARN] M1 Session 3 Self Check Quiz: +14 right, +0 verified, -0 wrong cleared"
   ],
   "results": []
 }
