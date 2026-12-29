@@ -5,7 +5,7 @@
   "runId": "52553049100",
   "runNumber": "87",
   "startedAt": "2026-12-29T15:32:09.937Z",
-  "updatedAt": "2026-12-29T15:38:12.800Z",
+  "updatedAt": "2026-12-29T15:38:57.800Z",
   "currentAccount": "motta_sec1056_@gmail.com",
   "activeAccounts": [
     "motta_sec1056_@gmail.com"
@@ -61,13 +61,13 @@
       "file": "motta_sec1056__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 3 (Course2) • Solving 6 quiz(zes)",
-      "progress": 39,
+      "phase": "Course 3 (Course2) • Solving 3 quiz(zes)",
+      "progress": 57,
       "startedAt": "2026-12-29T15:32:12.794Z",
       "endedAt": "",
       "durationMs": 329478,
       "quizzesDone": 8,
-      "cacheHits": 119,
+      "cacheHits": 162,
       "aiCalls": 0,
       "certs": {
         "2": "LOCKED"
@@ -102,7 +102,7 @@
           "passPercent": 80,
           "retryRounds": 0,
           "notesLeft": 133,
-          "quizzesLeft": 6,
+          "quizzesLeft": 3,
           "failReason": "",
           "lastError": "",
           "pdf": "",
@@ -192,7 +192,22 @@
     "[15:38:04] [Course 3] Solving: Module1 Session 1 Self-check Quiz",
     "[15:38:04] [Course 3] Solving: Module 2 Knowledge Assessment Quiz",
     "[15:38:04] [Course 3] Solving: Module 4 Knowledge Assessment Quiz",
-    "[15:38:05] [Course 3] Solving: Module 5 Knowledge Assessment Quiz"
+    "[15:38:05] [Course 3] Solving: Module 5 Knowledge Assessment Quiz",
+    "[15:38:19]   [SCORE] Module 2 Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
+    "[15:38:19]   [SELF-HEAL] Module 2 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[15:38:19] [Course 3] Solving: Module 6 Knowledge Assessment Quiz",
+    "[15:38:19]   [SCORE] Module 4 Knowledge Assessment Quiz: 22.0/30.0 (73.3%) | Pass: 80%",
+    "[15:38:19]   [SELF-HEAL] Module 4 Knowledge Assessment Quiz: +22 right, +0 verified, -0 wrong cleared",
+    "[15:38:19] [Course 3] Solving: Module 7 Knowledge Assessment Quiz",
+    "[15:38:20]   [Module 5 Knowledge Assessment Quiz] Page 11...",
+    "[15:38:21]   [SCORE] Module 6 Knowledge Assessment Quiz: 18.0/30.0 (60.0%) | Pass: 60%",
+    "[15:38:30]   [Module 5 Knowledge Assessment Quiz] Page 21...",
+    "[15:38:32]   [SCORE] Module 5 Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
+    "[15:38:32]   [SELF-HEAL] Module 5 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[15:38:33] [Course 3] Pass 2: 133 notes | 3 quizzes | Cert: LOCKED",
+    "[15:38:56] [Course 3] Solving: Module1 Session 2 Self-check Quiz",
+    "[15:38:56] [Course 3] Solving: Module 5 - Session 1 Self-check Quiz",
+    "[15:38:56] [Course 3] Solving: Module 6 - Session 1 Self-check Quiz"
   ],
   "results": []
 }
