@@ -5,7 +5,7 @@
   "runId": "52483775285",
   "runNumber": "81",
   "startedAt": "2026-12-29T08:42:20.498Z",
-  "updatedAt": "2026-12-29T08:44:37.845Z",
+  "updatedAt": "2026-12-29T08:45:22.847Z",
   "currentAccount": "motta_sec237_@gmail.com",
   "activeAccounts": [
     "motta_sec237_@gmail.com"
@@ -61,46 +61,68 @@
       "file": "motta_sec237__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 2 (Course1) • Reading 121 note(s)",
-      "progress": 30,
+      "phase": "Course 3 (Course2) • Reading 133 note(s)",
+      "progress": 39,
       "startedAt": "2026-12-29T08:42:22.841Z",
       "endedAt": "",
-      "durationMs": 134998,
+      "durationMs": 149597,
       "quizzesDone": 0,
       "cacheHits": 0,
       "aiCalls": 0,
-      "certs": {},
+      "certs": {
+        "2": "OPEN"
+      },
       "courseDetails": {
         "2": {
           "courseId": "2",
           "tag": "Course1",
-          "status": "RUNNING",
+          "status": "OPEN",
           "finalQuizName": "Final Assessment Quiz",
           "finalScore": 56,
           "finalMax": 70,
           "finalPercent": 80,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 121,
+          "notesLeft": 0,
           "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec237_Course1.pdf",
+          "png": "certificates/motta_sec237_Course1.png",
+          "updatedAt": "2026-12-29T08:44:52.438Z"
+        },
+        "3": {
+          "courseId": "3",
+          "tag": "Course2",
+          "status": "RUNNING",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 133,
+          "quizzesLeft": 30,
           "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-29T08:42:27.030Z"
+          "updatedAt": "2026-12-29T08:44:52.443Z"
         }
       },
       "files": [
         "certificates/motta_sec237_Course2.pdf",
         "certificates/motta_sec237_Course2.png",
         "certificates/motta_sec237_Course3.pdf",
-        "certificates/motta_sec237_Course3.png"
+        "certificates/motta_sec237_Course3.png",
+        "certificates/motta_sec237_Course1.pdf",
+        "certificates/motta_sec237_Course1.png"
       ],
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 2,
-      "warningCount": 6,
+      "stepCount": 4,
+      "warningCount": 11,
       "errorCount": 0,
       "runId": "52483775285",
       "runNumber": "81"
@@ -153,7 +175,16 @@
     "[08:43:26] [Course 2] Pass 2: 121 notes | 0 quizzes | Cert: OPEN",
     "[08:43:51]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
     "[08:44:04]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
-    "[08:44:29]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s..."
+    "[08:44:29]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[08:44:42]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (2/3) in 2.4s...",
+    "[08:44:46] [Course 2] Pass 3: 0 notes | 0 quizzes | Cert: OPEN",
+    "[08:44:50]   [CERT PDF SAVED] certificates/motta_sec237_Course1.pdf (5801.8 KB)",
+    "[08:44:52]   [CERT IMAGE SAVED] certificates/motta_sec237_Course1.png (1114.6 KB)",
+    "[08:44:54] [Course 3] Pass 1: 133 notes | 30 quizzes | Cert: OPEN",
+    "[08:45:04]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[08:45:04]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[08:45:11]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s...",
+    "[08:45:17]   [NET RETRY] fetch failed (UND_ERR_CONNECT_TIMEOUT) — retrying (1/3) in 1.2s..."
   ],
   "results": []
 }
