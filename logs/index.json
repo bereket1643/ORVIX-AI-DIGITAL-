@@ -8,11 +8,11 @@
       "status": "running",
       "phase": "Course 3 (Course2) • Solving 6 quiz(zes)",
       "progress": 39,
-      "startedAt": "2026-12-29T15:32:31.042Z",
+      "startedAt": "2026-12-29T15:32:12.794Z",
       "endedAt": "",
-      "durationMs": 287619,
-      "quizzesDone": 7,
-      "cacheHits": 90,
+      "durationMs": 329478,
+      "quizzesDone": 8,
+      "cacheHits": 119,
       "aiCalls": 0,
       "certs": {
         "2": "LOCKED"
@@ -22,7 +22,7 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "LOCKED",
-          "finalQuizName": "M1 Session 3 Self Check Quiz",
+          "finalQuizName": "M1 Session 4 Self Check Quiz",
           "finalScore": 10,
           "finalMax": 10,
           "finalPercent": 100,
@@ -34,7 +34,7 @@
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-29T15:37:18.661Z"
+          "updatedAt": "2026-12-29T15:37:42.272Z"
         },
         "3": {
           "courseId": "3",
@@ -52,7 +52,7 @@
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-29T15:37:18.664Z"
+          "updatedAt": "2026-12-29T15:37:42.275Z"
         }
       },
       "files": [],
