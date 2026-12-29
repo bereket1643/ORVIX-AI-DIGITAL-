@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-29T19:54:14.846Z",
+  "updatedAt": "2026-12-29T19:54:50.123Z",
   "accounts": [
     {
       "user": "motta_sec332_@gmail.com",
       "file": "motta_sec332__gmail_com.json",
       "fullName": "",
-      "status": "running",
-      "phase": "C1 Checking cert",
-      "progress": 80,
+      "status": "success",
+      "phase": "Done",
+      "progress": 100,
       "startedAt": "2026-12-29T19:53:29.840Z",
-      "endedAt": "",
-      "durationMs": 45007,
-      "quizzesDone": 0,
-      "cacheHits": 0,
+      "endedAt": "2026-12-29T19:54:50.122Z",
+      "durationMs": 80282,
+      "quizzesDone": 1,
+      "cacheHits": 32,
       "aiCalls": 0,
       "certs": {
-        "2": "LOCKED",
+        "2": "OPEN",
         "3": "OPEN",
         "4": "OPEN"
       },
@@ -23,20 +23,20 @@
         "2": {
           "courseId": "2",
           "tag": "Course1",
-          "status": "RUNNING",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 56,
+          "finalMax": 70,
+          "finalPercent": 80,
           "passPercent": 80,
           "retryRounds": 0,
           "notesLeft": 121,
           "quizzesLeft": 30,
           "failReason": "",
           "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-29T19:53:32.768Z"
+          "pdf": "certificates/motta_sec332_Course1.pdf",
+          "png": "certificates/motta_sec332_Course1.png",
+          "updatedAt": "2026-12-29T19:54:50.110Z"
         },
         "3": {
           "courseId": "3",
@@ -77,44 +77,44 @@
       },
       "courseStates": {
         "2": {
-          "badge": "⏳ Final p10",
-          "pct": 79
+          "badge": "✅",
+          "pct": 100
         }
       },
       "files": [
         "certificates/motta_sec332_Course2.pdf",
         "certificates/motta_sec332_Course2.png",
         "certificates/motta_sec332_Course3.pdf",
-        "certificates/motta_sec332_Course3.png"
+        "certificates/motta_sec332_Course3.png",
+        "certificates/motta_sec332_Course1.pdf",
+        "certificates/motta_sec332_Course1.png"
       ],
       "error": "",
       "failReason": "",
-      "failedCourses": [
-        "2"
-      ],
-      "stepCount": 2,
+      "failedCourses": [],
+      "stepCount": 3,
       "warningCount": 1,
       "errorCount": 0,
       "runId": "52600871530",
       "runNumber": "97",
-      "updatedAt": "2026-12-29T19:54:14.846Z",
+      "updatedAt": "2026-12-29T19:54:50.123Z",
       "runsCount": 6
     },
     {
       "user": "motta_sec231_@gmail.com",
       "file": "motta_sec231__gmail_com.json",
       "fullName": "",
-      "status": "running",
-      "phase": "C1 Checking cert",
-      "progress": 81,
+      "status": "success",
+      "phase": "Done",
+      "progress": 100,
       "startedAt": "2026-12-29T19:53:29.836Z",
-      "endedAt": "",
-      "durationMs": 45003,
-      "quizzesDone": 0,
-      "cacheHits": 0,
+      "endedAt": "2026-12-29T19:54:47.671Z",
+      "durationMs": 77835,
+      "quizzesDone": 1,
+      "cacheHits": 33,
       "aiCalls": 0,
       "certs": {
-        "2": "ERROR",
+        "2": "OPEN",
         "3": "OPEN",
         "4": "OPEN"
       },
@@ -122,20 +122,20 @@
         "2": {
           "courseId": "2",
           "tag": "Course1",
-          "status": "RUNNING",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 56,
+          "finalMax": 70,
+          "finalPercent": 80,
           "passPercent": 80,
           "retryRounds": 0,
           "notesLeft": 121,
           "quizzesLeft": 30,
           "failReason": "",
           "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-29T19:53:33.862Z"
+          "pdf": "certificates/motta_sec231_Course1.pdf",
+          "png": "certificates/motta_sec231_Course1.png",
+          "updatedAt": "2026-12-29T19:54:47.665Z"
         },
         "3": {
           "courseId": "3",
@@ -176,27 +176,27 @@
       },
       "courseStates": {
         "2": {
-          "badge": "⏳ Final p15",
-          "pct": 80
+          "badge": "✅",
+          "pct": 100
         }
       },
       "files": [
         "certificates/motta_sec231_Course2.pdf",
         "certificates/motta_sec231_Course2.png",
         "certificates/motta_sec231_Course3.pdf",
-        "certificates/motta_sec231_Course3.png"
+        "certificates/motta_sec231_Course3.png",
+        "certificates/motta_sec231_Course1.pdf",
+        "certificates/motta_sec231_Course1.png"
       ],
       "error": "",
       "failReason": "",
-      "failedCourses": [
-        "2"
-      ],
-      "stepCount": 2,
+      "failedCourses": [],
+      "stepCount": 3,
       "warningCount": 1,
       "errorCount": 0,
       "runId": "52600871530",
       "runNumber": "97",
-      "updatedAt": "2026-12-29T19:54:14.838Z",
+      "updatedAt": "2026-12-29T19:54:47.672Z",
       "runsCount": 6
     },
     {
