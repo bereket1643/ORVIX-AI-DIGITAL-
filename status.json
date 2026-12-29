@@ -5,7 +5,7 @@
   "runId": "52553049100",
   "runNumber": "87",
   "startedAt": "2026-12-29T15:32:09.937Z",
-  "updatedAt": "2026-12-29T15:41:57.803Z",
+  "updatedAt": "2026-12-29T15:42:42.802Z",
   "currentAccount": "motta_sec1056_@gmail.com",
   "activeAccounts": [
     "motta_sec1056_@gmail.com"
@@ -14,42 +14,42 @@
     "id": "startup",
     "name": "Set up & AI Preflight",
     "status": "success",
-    "startedAt": "2026-12-29T15:32:26.313Z",
-    "endedAt": "2026-12-29T15:32:27.057Z",
-    "durationMs": 744,
+    "startedAt": "2026-12-29T15:32:09.937Z",
+    "endedAt": "2026-12-29T15:32:10.523Z",
+    "durationMs": 586,
     "lines": [
       {
-        "ts": "15:32:26",
+        "ts": "15:32:09",
         "level": "info",
         "text": "Multi-API Turbo Bot v3.4-grouped-img | Students: 1 | Parallel Accounts: x1 | Courses: 2,3,4"
       },
       {
-        "ts": "15:32:26",
+        "ts": "15:32:09",
         "level": "info",
         "text": "Per-Account Concurrency: 8 notes / 3 quizzes | MaxCertRetries: 4"
       },
       {
-        "ts": "15:32:26",
+        "ts": "15:32:09",
         "level": "info",
         "text": "Telegram Auto-Delivery: ON (Grouped Images Only -> Admin 8198876779)"
       },
       {
-        "ts": "15:32:26",
+        "ts": "15:32:09",
         "level": "info",
         "text": "AI Config -> Gemini: 2 | Groq: 1 | Cerebras: 0 | OpenRouter: 0 | Ollama: ON (qwen2.5:1.5b)"
       },
       {
-        "ts": "15:32:26",
+        "ts": "15:32:09",
         "level": "ok",
         "text": "Ollama online at http://127.0.0.1:11434 | Models: qwen2.5:1.5b"
       },
       {
-        "ts": "15:32:27",
+        "ts": "15:32:10",
         "level": "ok",
         "text": "AI Preflight OK via Gemini(gemini-2.5-flash)!"
       },
       {
-        "ts": "15:32:27",
+        "ts": "15:32:10",
         "level": "info",
         "text": "Loaded 1789 cached answers."
       }
@@ -61,13 +61,13 @@
       "file": "motta_sec1056__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "Course 4 (Course3) • Solving 6 quiz(zes)",
-      "progress": 67,
-      "startedAt": "2026-12-29T15:32:31.042Z",
+      "phase": "Course 4 (Course3) • Reading 94 note(s)",
+      "progress": 85,
+      "startedAt": "2026-12-29T15:32:12.794Z",
       "endedAt": "",
-      "durationMs": 538719,
-      "quizzesDone": 18,
-      "cacheHits": 349,
+      "durationMs": 532906,
+      "quizzesDone": 25,
+      "cacheHits": 436,
       "aiCalls": 1,
       "certs": {
         "2": "LOCKED",
@@ -108,7 +108,25 @@
           "lastError": "",
           "pdf": "certificates/motta_sec1056_Course2.pdf",
           "png": "certificates/motta_sec1056_Course2.png",
-          "updatedAt": "2026-12-29T15:41:29.761Z"
+          "updatedAt": "2026-12-29T15:41:05.700Z"
+        },
+        "4": {
+          "courseId": "4",
+          "tag": "Course3",
+          "status": "RUNNING",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 94,
+          "quizzesLeft": 4,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-29T15:41:05.704Z"
         }
       },
       "files": [
@@ -120,11 +138,11 @@
       "failedCourses": [
         "2"
       ],
-      "stepCount": 6,
+      "stepCount": 7,
       "warningCount": 0,
       "errorCount": 0,
-      "runId": "52553050400",
-      "runNumber": "88"
+      "runId": "52553049100",
+      "runNumber": "87"
     }
   ],
   "logs": [
@@ -288,7 +306,24 @@
     "[15:41:46]   [Module 1 Knowledge Assessment Question Quiz] Page 21...",
     "[15:41:47]   [Module 2 Knowledge Assesment Quiz] Page 21...",
     "[15:41:51]   [Module 3 Knowldge Assesment Quiz] Page 11...",
-    "[15:41:55]   [Module 1 Knowledge Assessment Question Quiz] Page 31..."
+    "[15:41:55]   [Module 1 Knowledge Assessment Question Quiz] Page 31...",
+    "[15:42:01]   [Module 2 Knowledge Assesment Quiz] Page 31...",
+    "[15:42:01]   [SCORE] Module 1 Knowledge Assessment Question Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
+    "[15:42:01]   [SELF-HEAL] Module 1 Knowledge Assessment Question Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[15:42:01] [Course 4] Solving: Module 4 Knowledge Assessment Questions Quiz",
+    "[15:42:03]   [Module 3 Knowldge Assesment Quiz] Page 21...",
+    "[15:42:04]   [SCORE] Module 4 Knowledge Assessment Questions Quiz: 18.0/30.0 (60.0%) | Pass: 60%",
+    "[15:42:04] [Course 4] Solving: Module 5 Knowledge Assessment Quiz",
+    "[15:42:04]   [SCORE] Module 2 Knowledge Assesment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
+    "[15:42:04]   [SELF-HEAL] Module 2 Knowledge Assesment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[15:42:13]   [Module 3 Knowldge Assesment Quiz] Page 31...",
+    "[15:42:15]   [SCORE] Module 3 Knowldge Assesment Quiz: 29.0/30.0 (96.7%) | Pass: 80%",
+    "[15:42:15]   [SELF-HEAL] Module 3 Knowldge Assesment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[15:42:15]   [Module 5 Knowledge Assessment Quiz] Page 11...",
+    "[15:42:25]   [Module 5 Knowledge Assessment Quiz] Page 21...",
+    "[15:42:31]   [SCORE] Module 5 Knowledge Assessment Quiz: 29.0/30.0 (96.7%) | Pass: 80%",
+    "[15:42:31]   [SELF-HEAL] Module 5 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[15:42:33] [Course 4] Pass 2: 94 notes | 4 quizzes | Cert: LOCKED"
   ],
   "results": []
 }
