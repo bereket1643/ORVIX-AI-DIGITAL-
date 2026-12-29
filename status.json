@@ -5,7 +5,7 @@
   "runId": "52492486881",
   "runNumber": "84",
   "startedAt": "2026-12-29T09:37:33.537Z",
-  "updatedAt": "2026-12-29T10:10:37.115Z",
+  "updatedAt": "2026-12-29T10:11:22.116Z",
   "currentAccount": "motta_sec231_@gmail.com",
   "activeAccounts": [
     "motta_sec231_@gmail.com"
@@ -114,7 +114,7 @@
           "courseId": "4",
           "tag": "Course3",
           "status": "RUNNING",
-          "finalQuizName": "Module 3 Knowldge Assesment Quiz",
+          "finalQuizName": "Module 1 Knowledge Assessment Question Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
@@ -146,21 +146,6 @@
     }
   ],
   "logs": [
-    "[09:59:36]   [SCORE] Module 3 Knowldge Assesment Quiz: 29.0/30.0 (96.7%) | Pass: 80%",
-    "[09:59:36]   [SELF-HEAL] Module 3 Knowldge Assesment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[09:59:37]   [Module 5 Knowledge Assessment Quiz] Page 11...",
-    "[09:59:41]   [Module 4 Knowledge Assessment Questions Quiz] Page 21...",
-    "[09:59:46]   [Module 5 Knowledge Assessment Quiz] Page 21...",
-    "[09:59:51]   [Module 4 Knowledge Assessment Questions Quiz] Page 31...",
-    "[09:59:53]   [SCORE] Module 4 Knowledge Assessment Questions Quiz: 28.0/30.0 (93.3%) | Pass: 80%",
-    "[09:59:53]   [SELF-HEAL] Module 4 Knowledge Assessment Questions Quiz: +28 right, +0 verified, -0 wrong cleared",
-    "[09:59:55]   [Module 5 Knowledge Assessment Quiz] Page 31...",
-    "[09:59:57]   [SCORE] Module 5 Knowledge Assessment Quiz: 29.0/30.0 (96.7%) | Pass: 80%",
-    "[09:59:57]   [SELF-HEAL] Module 5 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[09:59:58] [Course 4] Pass 2: 94 notes | 4 quizzes | Cert: LOCKED",
-    "[10:00:15] [Course 4] Solving: M1 Session 2 Self Check 1 Quiz",
-    "[10:00:15] [Course 4] Solving: M2-Session 1 Self Check1 Quiz",
-    "[10:00:15] [Course 4] Solving: M3-Session 1 Self Check 1 Quiz",
     "[10:00:26]   [M3-Session 1 Self Check 1 Quiz] Page 11...",
     "[10:00:26]   [M2-Session 1 Self Check1 Quiz] Page 11...",
     "[10:00:27]   [M1 Session 2 Self Check 1 Quiz] Page 11...",
@@ -345,7 +330,22 @@
     "[10:10:04]   [LEARN] Module 1 Knowledge Assessment Question Quiz: +30 right, +0 verified, -0 wrong cleared",
     "[10:10:06]   [LEARN] Module 1 Knowledge Assessment Question Quiz: +30 right, +0 verified, -0 wrong cleared",
     "[10:10:18]   [Module 1 Knowledge Assessment Question Quiz] Page 11...",
-    "[10:10:27]   [Module 1 Knowledge Assessment Question Quiz] Page 21..."
+    "[10:10:27]   [Module 1 Knowledge Assessment Question Quiz] Page 21...",
+    "[10:10:39]   [Module 1 Knowledge Assessment Question Quiz] Page 31...",
+    "[10:10:41]   [SCORE] Module 1 Knowledge Assessment Question Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
+    "[10:10:41]   [SELF-HEAL] Module 1 Knowledge Assessment Question Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[10:10:42]   [LEARN] M2-Session 1 Self Check1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[10:10:43]   [LEARN] M2-Session 1 Self Check1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[10:10:53]   [M2-Session 1 Self Check1 Quiz] Page 11...",
+    "[10:10:55]   [SCORE] M2-Session 1 Self Check1 Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[10:10:55]   [SELF-HEAL] M2-Session 1 Self Check1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[10:10:56]   [LEARN] M2-Session 2 Self check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[10:10:57]   [LEARN] M2-Session 2 Self check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[10:11:08]   [M2-Session 2 Self check 1 Quiz] Page 11...",
+    "[10:11:09]   [SCORE] M2-Session 2 Self check 1 Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[10:11:09]   [SELF-HEAL] M2-Session 2 Self check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[10:11:11]   [LEARN] M2-Session 3 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[10:11:11]   [LEARN] M2-Session 3 Self Check 1 Quiz: +10 right, +0 verified, -0 wrong cleared"
   ],
   "results": []
 }
