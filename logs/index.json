@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T15:47:12.803Z",
+  "updatedAt": "2026-12-29T15:47:57.803Z",
   "accounts": [
     {
       "user": "motta_sec1056_@gmail.com",
@@ -53,7 +53,7 @@
           "lastError": "",
           "pdf": "certificates/motta_sec1056_Course2.pdf",
           "png": "certificates/motta_sec1056_Course2.png",
-          "updatedAt": "2026-12-29T15:41:29.761Z"
+          "updatedAt": "2026-12-29T15:41:05.700Z"
         },
         "4": {
           "courseId": "4",
@@ -71,7 +71,7 @@
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-29T15:41:29.766Z"
+          "updatedAt": "2026-12-29T15:41:05.704Z"
         }
       },
       "files": [
@@ -88,7 +88,7 @@
       "errorCount": 0,
       "runId": "52553049100",
       "runNumber": "87",
-      "updatedAt": "2026-12-29T15:47:12.803Z",
+      "updatedAt": "2026-12-29T15:47:57.803Z",
       "runsCount": 1
     },
     {
