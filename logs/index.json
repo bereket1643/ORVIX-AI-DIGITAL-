@@ -1,21 +1,22 @@
 {
-  "updatedAt": "2026-12-29T20:19:06.750Z",
+  "updatedAt": "2026-12-29T20:19:51.751Z",
   "accounts": [
     {
       "user": "motta_sec1121_@gmail.com",
       "file": "motta_sec1121__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C2 Retry 1 p20",
-      "progress": 65,
+      "phase": "C3 Checking cert",
+      "progress": 84,
       "startedAt": "2026-12-29T19:59:36.734Z",
       "endedAt": "",
-      "durationMs": 1170017,
-      "quizzesDone": 60,
-      "cacheHits": 924,
+      "durationMs": 1215017,
+      "quizzesDone": 61,
+      "cacheHits": 959,
       "aiCalls": 6,
       "certs": {
-        "2": "LOCKED"
+        "2": "LOCKED",
+        "3": "OPEN"
       },
       "courseDetails": {
         "2": {
@@ -39,7 +40,7 @@
         "3": {
           "courseId": "3",
           "tag": "Course2",
-          "status": "RUNNING",
+          "status": "OPEN",
           "finalQuizName": "Final Assessment Quiz",
           "finalScore": 70,
           "finalMax": 70,
@@ -50,9 +51,27 @@
           "quizzesLeft": 2,
           "failReason": "",
           "lastError": "",
+          "pdf": "certificates/motta_sec1121_Course2.pdf",
+          "png": "certificates/motta_sec1121_Course2.png",
+          "updatedAt": "2026-12-29T20:19:29.276Z"
+        },
+        "4": {
+          "courseId": "4",
+          "tag": "Course3",
+          "status": "RUNNING",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 94,
+          "quizzesLeft": 6,
+          "failReason": "",
+          "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-29T20:14:58.106Z"
+          "updatedAt": "2026-12-29T20:19:29.281Z"
         }
       },
       "courseStates": {
@@ -61,26 +80,29 @@
           "pct": 100
         },
         "3": {
-          "badge": "🔁 1/4 p20",
-          "pct": 90
+          "badge": "✅",
+          "pct": 100
         },
         "4": {
-          "badge": "⬜",
-          "pct": 0
+          "badge": "⏳ Q 0/6",
+          "pct": 48
         }
       },
-      "files": [],
+      "files": [
+        "certificates/motta_sec1121_Course2.pdf",
+        "certificates/motta_sec1121_Course2.png"
+      ],
       "error": "",
       "failReason": "C1: 100% < 80% • max attempts • 121 notes left • 10 quizzes left",
       "failedCourses": [
         "2"
       ],
-      "stepCount": 5,
+      "stepCount": 7,
       "warningCount": 2,
       "errorCount": 0,
       "runId": "52601841492",
       "runNumber": "98",
-      "updatedAt": "2026-12-29T20:19:06.750Z",
+      "updatedAt": "2026-12-29T20:19:51.751Z",
       "runsCount": 1
     },
     {
