@@ -12,7 +12,7 @@
   "runId": "52601841492",
   "runNumber": "98",
   "startedAt": "2026-12-29T19:59:32.375Z",
-  "updatedAt": "2026-12-29T20:01:51.739Z",
+  "updatedAt": "2026-12-29T20:02:36.740Z",
   "currentAccount": "motta_sec1121_@gmail.com",
   "activeAccounts": [
     "motta_sec1121_@gmail.com"
@@ -57,9 +57,9 @@
       "progress": 29,
       "startedAt": "2026-12-29T19:59:36.734Z",
       "endedAt": "",
-      "durationMs": 135001,
-      "quizzesDone": 4,
-      "cacheHits": 57,
+      "durationMs": 180002,
+      "quizzesDone": 6,
+      "cacheHits": 97,
       "aiCalls": 0,
       "certs": {},
       "courseDetails": {
@@ -74,7 +74,7 @@
           "passPercent": 80,
           "retryRounds": 0,
           "notesLeft": 0,
-          "quizzesLeft": 2,
+          "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
           "pdf": "",
@@ -84,7 +84,7 @@
       },
       "courseStates": {
         "2": {
-          "badge": "⏳ Q 0/2",
+          "badge": "⏳ Q 0/1",
           "pct": 76
         },
         "3": {
@@ -131,7 +131,13 @@
     "[20:01:38]   [SELF-HEAL] M1 Session 4 Self Check Quiz: +17R +0V -0W",
     "[20:01:42] [C1] Pass 5: 0 notes | 2 quizzes",
     "[20:01:42] [C1] Quiz: Module 1 Knowledge Assessment Quiz",
-    "[20:01:42] [C1] Quiz: M2 Session 1 Self-check Quiz"
+    "[20:01:42] [C1] Quiz: M2 Session 1 Self-check Quiz",
+    "[20:01:56]   [SCORE] M2 Session 1 Self-check Quiz: 10.0/10.0 (100.0%)",
+    "[20:01:56]   [SELF-HEAL] M2 Session 1 Self-check Quiz: +10R +0V -0W",
+    "[20:02:15]   [SCORE] Module 1 Knowledge Assessment Quiz: 30.0/30.0 (100.0%)",
+    "[20:02:15]   [SELF-HEAL] Module 1 Knowledge Assessment Quiz: +30R +0V -0W",
+    "[20:02:19] [C1] Pass 6: 0 notes | 1 quizzes",
+    "[20:02:19] [C1] Quiz: M2 Session 2 Self-check Quiz"
   ],
   "results": []
 }
