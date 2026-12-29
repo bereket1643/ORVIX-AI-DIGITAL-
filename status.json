@@ -5,7 +5,7 @@
   "runId": "52502260818",
   "runNumber": "85",
   "startedAt": "2026-12-29T10:36:57.801Z",
-  "updatedAt": "2026-12-29T11:00:15.891Z",
+  "updatedAt": "2026-12-29T11:01:00.893Z",
   "currentAccount": "motta_sec231_@gmail.com",
   "activeAccounts": [
     "motta_sec231_@gmail.com"
@@ -65,7 +65,7 @@
       "progress": 39,
       "startedAt": "2026-12-29T10:37:00.864Z",
       "endedAt": "",
-      "durationMs": 1395021,
+      "durationMs": 1440022,
       "quizzesDone": 6,
       "cacheHits": 96,
       "aiCalls": 3,
@@ -105,20 +105,6 @@
     }
   ],
   "logs": [
-    "[10:44:10]   [SCORE] M3 Session 2 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
-    "[10:44:10]   [SELF-HEAL] M3 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[10:44:11]   [LEARN] M3 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[10:44:15]   [SCORE] M3 Session 3 Self-check Quiz: 6.4/10.0 (64.3%) | Pass: 80%",
-    "[10:44:15]   [SELF-HEAL] M3 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[10:44:17]   [LEARN] Module 3 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[10:44:28]   [Module 3 Knowledge Assessment Quiz] Page 11...",
-    "[10:44:39]   [Module 3 Knowledge Assessment Quiz] Page 21...",
-    "[10:44:49]   [Module 3 Knowledge Assessment Quiz] Page 31...",
-    "[10:44:51]   [SCORE] Module 3 Knowledge Assessment Quiz: 30.0/30.0 (100.0%) | Pass: 80%",
-    "[10:44:51]   [SELF-HEAL] Module 3 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
-    "[10:44:54]   [Course 2] Completing 121 newly unlocked note(s)...",
-    "[10:45:17]   [Course 2] Cert LOCKED -> Retry Round 2/4 (Assessments: 17)",
-    "[10:45:19]   [LEARN] M2 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[10:45:20]   [LEARN] M2 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
     "[10:45:20]   [QUIZ BLOCKED] M2 Session 1 Self-check Quiz: No more attempts allowed.",
     "[10:45:21]   [LEARN] M2 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
@@ -304,7 +290,21 @@
     "[10:59:48]   [Course 2] Completing 121 newly unlocked note(s)...",
     "[11:00:10]   [Course 2] Cert LOCKED -> Retry Round 4/4 (Assessments: 19)",
     "[11:00:12]   [LEARN] M3 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
-    "[11:00:13]   [LEARN] M3 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared"
+    "[11:00:13]   [LEARN] M3 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[11:00:25]   [M3 Session 1 Self-check Quiz] Page 11...",
+    "[11:00:27]   [SCORE] M3 Session 1 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[11:00:27]   [SELF-HEAL] M3 Session 1 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[11:00:28]   [LEARN] M3 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[11:00:29]   [LEARN] M3 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[11:00:40]   [M3 Session 2 Self-check Quiz] Page 11...",
+    "[11:00:42]   [SCORE] M3 Session 2 Self-check Quiz: 10.0/10.0 (100.0%) | Pass: 80%",
+    "[11:00:42]   [SELF-HEAL] M3 Session 2 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[11:00:43]   [LEARN] M3 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[11:00:44]   [LEARN] M3 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[11:00:48]   [SCORE] M3 Session 3 Self-check Quiz: 6.4/10.0 (64.3%) | Pass: 80%",
+    "[11:00:48]   [SELF-HEAL] M3 Session 3 Self-check Quiz: +10 right, +0 verified, -0 wrong cleared",
+    "[11:00:50]   [LEARN] Module 3 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared",
+    "[11:00:52]   [LEARN] Module 3 Knowledge Assessment Quiz: +30 right, +0 verified, -0 wrong cleared"
   ],
   "results": []
 }
