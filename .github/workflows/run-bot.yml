@@ -1,38 +1,145 @@
-name: tg-listener
+name: ultimate-moodle-bot
 
 on:
-  schedule:
-    # በየ 5 ደቂቃ ድሮው Telegram ቦትህ ላይ አዲስ /do ወይም /run ትዕዛዝ መኖሩን ይፈትሻል
-    - cron: "*/5 * * * *"
   workflow_dispatch:
-
-concurrency:
-  group: tg-listener-lock
-  cancel-in-progress: false
+    inputs:
+      students:
+        description: "Students (e.g. 800 or email:pass, one per line)"
+        required: true
+        type: string
+      courses:
+        description: "Course IDs (e.g. 2,3,4)"
+        required: false
+        default: "2,3,4"
+        type: string
+      parallel_accounts:
+        description: "Accounts to run in parallel at once (1 to 5)"
+        required: false
+        default: "3"
+        type: string
+      use_ollama:
+        description: "Enable Ollama AI (true/false)"
+        required: false
+        default: "false"
+        type: string
+      gemini_keys:
+        description: "Gemini API Keys (comma separated)"
+        required: false
+        default: ""
+        type: string
+      groq_keys:
+        description: "Groq API Keys (comma separated)"
+        required: false
+        default: ""
+        type: string
+      cerebras_keys:
+        description: "Cerebras API Keys (comma separated)"
+        required: false
+        default: ""
+        type: string
+      openrouter_keys:
+        description: "OpenRouter API Keys (comma separated)"
+        required: false
+        default: ""
+        type: string
 
 permissions:
   contents: write
-  actions: write
 
 jobs:
-  listen:
+  run-bot:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 350
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
-          fetch-depth: 1
+          fetch-depth: 0
 
       - name: Setup Node.js 20
         uses: actions/setup-node@v4
         with:
           node-version: "20"
 
-      - name: Poll Telegram Commands & Dispatch Bot
+      - name: Install dependencies & PDF-to-Image tool
+        run: |
+          npm install
+          sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+
+      - name: Install & Pull Ollama Model (Only if Ollama Switch is ON)
+        if: ${{ github.event.inputs.use_ollama == 'true' }}
+        run: |
+          echo "Ollama switch is ON -> Installing Ollama & pulling qwen2.5:1.5b..."
+          curl -fsSL https://ollama.com/install.sh | sh
+          if ! curl -sf http://127.0.0.1:11434/api/tags >/dev/null 2>&1; then
+            ollama serve </dev/null >/tmp/ollama-setup.log 2>&1 &
+            OLLAMA_PID=$!
+            for i in $(seq 1 30); do
+              if curl -sf http://127.0.0.1:11434/api/tags >/dev/null 2>&1; then break; fi
+              sleep 1
+            done
+          fi
+          ollama pull qwen2.5:1.5b
+          if [ -n "${OLLAMA_PID:-}" ]; then
+            kill "$OLLAMA_PID" >/dev/null 2>&1 || true
+            sleep 1
+          fi
+          echo "Ollama model qwen2.5:1.5b is ready!"
+
+      - name: Configure Git
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+
+      - name: Run Parallel Pro Moodle Bot
         env:
+          NODE_TLS_REJECT_UNAUTHORIZED: "0"
+          STUDENTS: ${{ github.event.inputs.students }}
+          COURSES: ${{ github.event.inputs.courses }}
+          ACCOUNT_CONCURRENCY: ${{ github.event.inputs.parallel_accounts || '3' }}
+          USE_OLLAMA: ${{ github.event.inputs.use_ollama }}
+          OLLAMA_MODEL: "qwen2.5:1.5b"
+          GIT_AUTO_COMMIT: "1"
+          CONCURRENCY: "8"
+          QUIZ_CONCURRENCY: "3"
+          GEMINI_KEYS: ${{ github.event.inputs.gemini_keys }},${{ secrets.GEMINI_KEYS }}
+          GROQ_KEYS: ${{ github.event.inputs.groq_keys }},${{ secrets.GROQ_KEYS }}
+          CEREBRAS_KEYS: ${{ github.event.inputs.cerebras_keys }},${{ secrets.CEREBRAS_KEYS }}
+          OPENROUTER_KEYS: ${{ github.event.inputs.openrouter_keys }},${{ secrets.OPENROUTER_KEYS }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          GH_PAT: ${{ secrets.GH_PAT }}
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: node tg-poll.js
+        run: |
+          OLLAMA_PID=""
+          cleanup() {
+            if [ -n "$OLLAMA_PID" ]; then
+              kill "$OLLAMA_PID" >/dev/null 2>&1 || true
+            fi
+          }
+          trap cleanup EXIT
+          if [ "$USE_OLLAMA" = "true" ]; then
+            if ! curl -sf http://127.0.0.1:11434/api/tags >/dev/null 2>&1; then
+              echo "Starting Ollama server for bot..."
+              ollama serve </dev/null >/tmp/ollama-run.log 2>&1 &
+              OLLAMA_PID=$!
+              for i in $(seq 1 30); do
+                if curl -sf http://127.0.0.1:11434/api/tags >/dev/null 2>&1; then
+                  echo "Ollama server ready!"
+                  break
+                fi
+                sleep 1
+              done
+            else
+              echo "Ollama server already running!"
+            fi
+          fi
+          node bot.js
+
+      - name: Upload Certificates (PDF + PNG Images) ZIP
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: certificates-pdf-and-images
+          path: |
+            certificates/*.pdf
+            certificates/*.png
+          if-no-files-found: ignore
