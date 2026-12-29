@@ -12,7 +12,7 @@
   "runId": "52601841492",
   "runNumber": "98",
   "startedAt": "2026-12-29T19:59:32.375Z",
-  "updatedAt": "2026-12-29T20:14:36.754Z",
+  "updatedAt": "2026-12-29T20:16:06.753Z",
   "currentAccount": "motta_sec1121_@gmail.com",
   "activeAccounts": [
     "motta_sec1121_@gmail.com"
@@ -53,20 +53,22 @@
       "file": "motta_sec1121__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Retry 4 p30",
-      "progress": 35,
+      "phase": "C2 Checking cert",
+      "progress": 58,
       "startedAt": "2026-12-29T19:59:36.734Z",
       "endedAt": "",
-      "durationMs": 900016,
-      "quizzesDone": 7,
-      "cacheHits": 106,
-      "aiCalls": 1,
-      "certs": {},
+      "durationMs": 990015,
+      "quizzesDone": 39,
+      "cacheHits": 570,
+      "aiCalls": 5,
+      "certs": {
+        "2": "LOCKED"
+      },
       "courseDetails": {
         "2": {
           "courseId": "2",
           "tag": "Course1",
-          "status": "RUNNING",
+          "status": "LOCKED",
           "finalQuizName": "Module 1 Knowledge Assessment Quiz",
           "finalScore": 30,
           "finalMax": 30,
@@ -75,21 +77,39 @@
           "retryRounds": 4,
           "notesLeft": 0,
           "quizzesLeft": 1,
+          "failReason": "100% < 80% • max attempts • 121 notes left • 10 quizzes left",
+          "lastError": "",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-29T20:14:58.102Z"
+        },
+        "3": {
+          "courseId": "3",
+          "tag": "Course2",
+          "status": "RUNNING",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 133,
+          "quizzesLeft": 6,
           "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-29T19:59:40.832Z"
+          "updatedAt": "2026-12-29T20:14:58.106Z"
         }
       },
       "courseStates": {
         "2": {
-          "badge": "🔁 4/4 p30",
-          "pct": 96
+          "badge": "🔒 100%",
+          "pct": 100
         },
         "3": {
-          "badge": "⬜",
-          "pct": 0
+          "badge": "⏳ Q 4/6",
+          "pct": 67
         },
         "4": {
           "badge": "⬜",
@@ -98,9 +118,11 @@
       },
       "files": [],
       "error": "",
-      "failReason": "",
-      "failedCourses": [],
-      "stepCount": 3,
+      "failReason": "C1: 100% < 80% • max attempts • 121 notes left • 10 quizzes left",
+      "failedCourses": [
+        "2"
+      ],
+      "stepCount": 4,
       "warningCount": 2,
       "errorCount": 0,
       "runId": "52601841492",
@@ -262,7 +284,22 @@
     "[20:14:01]   [LEARN] Module 1 Knowledge Assessment Quiz: +30R +0V -0W",
     "[20:14:03]   [LEARN] Module 1 Knowledge Assessment Quiz: +30R +0V -0W",
     "[20:14:35]   [SCORE] Module 1 Knowledge Assessment Quiz: 30.0/30.0 (100.0%)",
-    "[20:14:35]   [SELF-HEAL] Module 1 Knowledge Assessment Quiz: +30R +0V -0W"
+    "[20:14:35]   [SELF-HEAL] Module 1 Knowledge Assessment Quiz: +30R +0V -0W",
+    "[20:14:59] [C2] Pass 1: 133 notes | 6 quizzes",
+    "[20:15:16] [C2] Quiz: Module1 Session 1 Self-check Quiz",
+    "[20:15:16] [C2] Quiz: Module 2 Knowledge Assessment Quiz",
+    "[20:15:16] [C2] Quiz: Module 4 Knowledge Assessment Quiz",
+    "[20:15:29]   [SCORE] Module1 Session 1 Self-check Quiz: 10.0/10.0 (100.0%)",
+    "[20:15:29]   [SELF-HEAL] Module1 Session 1 Self-check Quiz: +10R +0V -0W",
+    "[20:15:29] [C2] Quiz: Module 5 Knowledge Assessment Quiz",
+    "[20:15:47]   [SCORE] Module 2 Knowledge Assessment Quiz: 30.0/30.0 (100.0%)",
+    "[20:15:47]   [SELF-HEAL] Module 2 Knowledge Assessment Quiz: +30R +0V -0W",
+    "[20:15:47] [C2] Quiz: Module 6 Knowledge Assessment Quiz",
+    "[20:15:47]   [SCORE] Module 4 Knowledge Assessment Quiz: 26.0/30.0 (86.7%)",
+    "[20:15:47]   [SELF-HEAL] Module 4 Knowledge Assessment Quiz: +26R +0V -0W",
+    "[20:15:47] [C2] Quiz: Module 7 Knowledge Assessment Quiz",
+    "[20:15:56]   [SCORE] Module 5 Knowledge Assessment Quiz: 30.0/30.0 (100.0%)",
+    "[20:15:56]   [SELF-HEAL] Module 5 Knowledge Assessment Quiz: +30R +0V -0W"
   ],
   "results": []
 }
