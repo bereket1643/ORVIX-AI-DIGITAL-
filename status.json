@@ -12,7 +12,7 @@
   "runId": "52728645132",
   "runNumber": "116",
   "startedAt": "2026-12-30T10:14:42.909Z",
-  "updatedAt": "2026-12-30T10:38:46.042Z",
+  "updatedAt": "2026-12-30T10:40:16.042Z",
   "currentAccount": "motta_sec669_@gmail.com",
   "activeAccounts": [
     "motta_sec669_@gmail.com"
@@ -53,16 +53,17 @@
       "file": "motta_sec669__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C2 Checking cert",
-      "progress": 63,
+      "phase": "C3 Checking cert",
+      "progress": 78,
       "startedAt": "2026-12-30T10:14:46.009Z",
       "endedAt": "",
-      "durationMs": 1440028,
-      "quizzesDone": 72,
-      "cacheHits": 1113,
+      "durationMs": 1530028,
+      "quizzesDone": 78,
+      "cacheHits": 1198,
       "aiCalls": 8,
       "certs": {
-        "2": "LOCKED"
+        "2": "LOCKED",
+        "3": "OPEN"
       },
       "courseDetails": {
         "2": {
@@ -86,20 +87,38 @@
         "3": {
           "courseId": "3",
           "tag": "Course2",
-          "status": "RUNNING",
+          "status": "OPEN",
           "finalQuizName": "Final Assessment Quiz",
           "finalScore": 70,
           "finalMax": 70,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 0,
+          "retryRounds": 1,
           "notesLeft": 0,
-          "quizzesLeft": 3,
+          "quizzesLeft": 2,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec669_Course2.pdf",
+          "png": "certificates/motta_sec669_Course2.png",
+          "updatedAt": "2026-12-30T10:40:02.883Z"
+        },
+        "4": {
+          "courseId": "4",
+          "tag": "Course3",
+          "status": "RUNNING",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 94,
+          "quizzesLeft": 6,
           "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-30T10:34:58.912Z"
+          "updatedAt": "2026-12-30T10:40:02.890Z"
         }
       },
       "courseStates": {
@@ -108,21 +127,24 @@
           "pct": 100
         },
         "3": {
-          "badge": "⏳ Q 0/3",
-          "pct": 82
+          "badge": "✅",
+          "pct": 100
         },
         "4": {
-          "badge": "⬜",
-          "pct": 0
+          "badge": "⏳ N 50/94",
+          "pct": 30
         }
       },
-      "files": [],
+      "files": [
+        "certificates/motta_sec669_Course2.pdf",
+        "certificates/motta_sec669_Course2.png"
+      ],
       "error": "",
       "failReason": "C1: 100% < 80% • max attempts • 121 notes left • 14 quizzes left",
       "failedCourses": [
         "2"
       ],
-      "stepCount": 4,
+      "stepCount": 7,
       "warningCount": 2,
       "errorCount": 0,
       "runId": "52728645132",
@@ -130,27 +152,6 @@
     }
   ],
   "logs": [
-    "[10:24:04]   [SCORE] M2 Session 1 Self-check Quiz: 10.0/10.0 (100.0%)",
-    "[10:24:04]   [SELF-HEAL] M2 Session 1 Self-check Quiz: +10R +0V -0W",
-    "[10:24:05]   [LEARN] M2 Session 2 Self-check Quiz: +10R +0V -0W",
-    "[10:24:06]   [LEARN] M2 Session 2 Self-check Quiz: +10R +0V -0W",
-    "[10:24:20]   [SCORE] M2 Session 2 Self-check Quiz: 10.0/10.0 (100.0%)",
-    "[10:24:20]   [SELF-HEAL] M2 Session 2 Self-check Quiz: +10R +0V -0W",
-    "[10:24:22]   [LEARN] M2 Session 3 Self-check Quiz: +10R +0V -0W",
-    "[10:24:23]   [LEARN] M2 Session 3 Self-check Quiz: +10R +0V -0W",
-    "[10:24:37]   [SCORE] M2 Session 3 Self-check Quiz: 10.0/10.0 (100.0%)",
-    "[10:24:37]   [SELF-HEAL] M2 Session 3 Self-check Quiz: +10R +0V -0W",
-    "[10:24:38]   [LEARN] M2 Session 4 Self-check Quiz: +12R +0V -0W",
-    "[10:24:39]   [LEARN] M2 Session 4 Self-check Quiz: +12R +0V -0W",
-    "[10:24:45]   [SCORE] M2 Session 4 Self-check Quiz: 7.7/10.0 (76.9%)",
-    "[10:24:45]   [SELF-HEAL] M2 Session 4 Self-check Quiz: +12R +0V -0W",
-    "[10:24:47]   [LEARN] M2 Session 5 Self-check Quiz: +10R +0V -0W",
-    "[10:24:48]   [LEARN] M2 Session 5 Self-check Quiz: +10R +0V -0W",
-    "[10:25:00]   [SCORE] M2 Session 5 Self-check Quiz: 10.0/10.0 (100.0%)",
-    "[10:25:00]   [SELF-HEAL] M2 Session 5 Self-check Quiz: +10R +0V -0W",
-    "[10:25:02]   [LEARN] Module Two Knowledge Assesment Quiz: +30R +0V -0W",
-    "[10:25:04]   [LEARN] Module Two Knowledge Assesment Quiz: +30R +0V -0W",
-    "[10:25:32]   [SCORE] Module Two Knowledge Assesment Quiz: 30.0/30.0 (100.0%)",
     "[10:25:32]   [SELF-HEAL] Module Two Knowledge Assesment Quiz: +30R +0V -0W",
     "[10:25:58]   [C1] LOCKED -> Retry 3/4",
     "[10:25:59]   [LEARN] M2 Session 1 Self-check Quiz: +10R +0V -0W",
@@ -309,7 +310,28 @@
     "[10:38:44] [C2] Pass 5: 0 notes | 3 quizzes",
     "[10:38:44] [C2] Quiz: Module 2 - Session 1 Self-check Quiz",
     "[10:38:44] [C2] Quiz: Module 5 - Session 4 Self-check Quiz",
-    "[10:38:44] [C2] Quiz: Module 7 - Session 2 Self-check Quiz"
+    "[10:38:44] [C2] Quiz: Module 7 - Session 2 Self-check Quiz",
+    "[10:38:59]   [SCORE] Module 5 - Session 4 Self-check Quiz: 10.0/10.0 (100.0%)",
+    "[10:38:59]   [SELF-HEAL] Module 5 - Session 4 Self-check Quiz: +10R +0V -0W",
+    "[10:38:59]   [SCORE] Module 2 - Session 1 Self-check Quiz: 10.0/10.0 (100.0%)",
+    "[10:38:59]   [SELF-HEAL] Module 2 - Session 1 Self-check Quiz: +10R +0V -0W",
+    "[10:39:00]   [SCORE] Module 7 - Session 2 Self-check Quiz: 10.0/10.0 (100.0%)",
+    "[10:39:00]   [SELF-HEAL] Module 7 - Session 2 Self-check Quiz: +10R +0V -0W",
+    "[10:39:01] [C2] Pass 6: 0 notes | 2 quizzes",
+    "[10:39:01] [C2] Quiz: Module2 - Session 2 Self-check Quiz",
+    "[10:39:01] [C2] Quiz: Module 7 - Session 3 Self-check Quiz",
+    "[10:39:14]   [SCORE] Module2 - Session 2 Self-check Quiz: 10.0/10.0 (100.0%)",
+    "[10:39:14]   [SELF-HEAL] Module2 - Session 2 Self-check Quiz: +10R +0V -0W",
+    "[10:39:15]   [SCORE] Module 7 - Session 3 Self-check Quiz: 10.0/10.0 (100.0%)",
+    "[10:39:15]   [SELF-HEAL] Module 7 - Session 3 Self-check Quiz: +10R +0V -0W",
+    "[10:39:15]   [C2] LOCKED -> Retry 1/4",
+    "[10:39:17]   [LEARN] Final Assessment Quiz: +35R +0V -0W",
+    "[10:39:56]   [SCORE] Final Assessment Quiz: 68.0/70.0 (97.1%)",
+    "[10:39:56]   [SELF-HEAL] Final Assessment Quiz: +35R +0V -0W",
+    "[10:39:57]   [C2] CERTIFICATE UNLOCKED (Round 1)!",
+    "[10:40:00]   [CERT PDF] certificates/motta_sec669_Course2.pdf (5802 KB)",
+    "[10:40:02]   [CERT IMG] certificates/motta_sec669_Course2.png",
+    "[10:40:05] [C3] Pass 1: 94 notes | 6 quizzes"
   ],
   "results": []
 }
