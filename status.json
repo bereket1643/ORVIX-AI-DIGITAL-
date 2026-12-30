@@ -1,5 +1,5 @@
 {
-  "state": "running",
+  "state": "completed",
   "version": "v4.0.1-tgfix",
   "mode": "cert_only",
   "delivery": "img",
@@ -10,7 +10,7 @@
   "runId": "52736247334",
   "runNumber": "117",
   "startedAt": "2026-12-30T11:02:23.122Z",
-  "updatedAt": "2026-12-30T11:02:35.571Z",
+  "updatedAt": "2026-12-30T11:02:38.720Z",
   "currentAccount": "",
   "activeAccounts": [],
   "startup": {
