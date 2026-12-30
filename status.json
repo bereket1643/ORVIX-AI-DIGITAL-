@@ -10,7 +10,7 @@
   "runId": "52778750255",
   "runNumber": "129",
   "startedAt": "2026-12-30T15:17:17.559Z",
-  "updatedAt": "2026-12-30T15:17:17.567Z",
+  "updatedAt": "2026-12-30T15:17:31.846Z",
   "currentAccount": "",
   "activeAccounts": [],
   "startup": {
@@ -35,6 +35,11 @@
         "ts": "15:17:17",
         "level": "info",
         "text": "Loaded 1818 cached answers."
+      },
+      {
+        "ts": "15:17:31",
+        "level": "ok",
+        "text": "<<< Done motta_sec520_@gmail.com (10s) | Qz:0 Cache:0 AI:0"
       }
     ]
   },
@@ -43,28 +48,56 @@
       "user": "motta_sec520_@gmail.com",
       "file": "motta_sec520__gmail_com.json",
       "fullName": "",
-      "status": "queued",
-      "phase": "Queued",
-      "progress": 0,
-      "startedAt": "",
-      "endedAt": "",
-      "durationMs": 0,
+      "status": "success",
+      "phase": "Done",
+      "progress": 100,
+      "startedAt": "2026-12-30T15:17:21.410Z",
+      "endedAt": "2026-12-30T15:17:31.841Z",
+      "durationMs": 10431,
       "quizzesDone": 0,
       "cacheHits": 0,
       "aiCalls": 0,
-      "certs": {},
-      "courseDetails": {},
-      "courseStates": {
+      "certs": {
+        "2": "OPEN"
+      },
+      "courseDetails": {
         "2": {
-          "badge": "⬜",
-          "pct": 0
+          "courseId": "2",
+          "tag": "Course1",
+          "status": "OPEN",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec520_Course1.pdf",
+          "png": "certificates/motta_sec520_Course1.png",
+          "updatedAt": "2026-12-30T15:17:31.828Z"
         }
       },
-      "files": [],
+      "courseStates": {
+        "2": {
+          "badge": "✅",
+          "pct": 100
+        }
+      },
+      "files": [
+        "certificates/motta_sec520_Course2.pdf",
+        "certificates/motta_sec520_Course2.png",
+        "certificates/motta_sec520_Course3.pdf",
+        "certificates/motta_sec520_Course3.png",
+        "certificates/motta_sec520_Course1.pdf",
+        "certificates/motta_sec520_Course1.png"
+      ],
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 0,
+      "stepCount": 3,
       "warningCount": 0,
       "errorCount": 0,
       "runId": "52778750255",
@@ -74,7 +107,55 @@
   "logs": [
     "[15:17:17] ORVIX v4.0.1-tgfix | mode=cert_only delivery=img | Students=1 x1 | Courses=2",
     "[15:17:17] Telegram: ON -> 8198876779 | AI: G:8 Q:0 C:0 OR:0 OL:OFF",
-    "[15:17:17] Loaded 1818 cached answers."
+    "[15:17:17] Loaded 1818 cached answers.",
+    "[15:17:25] Logged in: motta_sec520_@gmail.com",
+    "[15:17:26] [FAST CERT] C1 already OPEN — skipped all notes & quizzes!",
+    "[15:17:29]   [CERT PDF] certificates/motta_sec520_Course1.pdf (5802 KB)",
+    "[15:17:31]   [CERT IMG] certificates/motta_sec520_Course1.png",
+    "[15:17:31] <<< Done motta_sec520_@gmail.com (10s) | Qz:0 Cache:0 AI:0"
   ],
-  "results": []
+  "results": [
+    {
+      "user": "motta_sec520_@gmail.com",
+      "fullName": "",
+      "quizzesDone": 0,
+      "cacheHits": 0,
+      "aiCalls": 0,
+      "certs": {
+        "2": "OPEN"
+      },
+      "courseDetails": {
+        "2": {
+          "courseId": "2",
+          "tag": "Course1",
+          "status": "OPEN",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec520_Course1.pdf",
+          "png": "certificates/motta_sec520_Course1.png",
+          "updatedAt": "2026-12-30T15:17:31.828Z"
+        }
+      },
+      "files": [
+        "certificates/motta_sec520_Course2.pdf",
+        "certificates/motta_sec520_Course2.png",
+        "certificates/motta_sec520_Course3.pdf",
+        "certificates/motta_sec520_Course3.png",
+        "certificates/motta_sec520_Course1.pdf",
+        "certificates/motta_sec520_Course1.png"
+      ],
+      "durationMs": 10431,
+      "file": "motta_sec520__gmail_com.json",
+      "failReason": "",
+      "error": ""
+    }
+  ]
 }

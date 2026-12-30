@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T15:17:01.565Z",
+  "updatedAt": "2026-12-30T15:17:31.842Z",
   "accounts": [
     {
       "user": "motta_sec520_@gmail.com",
@@ -8,9 +8,9 @@
       "status": "success",
       "phase": "Done",
       "progress": 100,
-      "startedAt": "2026-12-30T15:16:51.368Z",
-      "endedAt": "2026-12-30T15:17:01.564Z",
-      "durationMs": 10196,
+      "startedAt": "2026-12-30T15:17:21.410Z",
+      "endedAt": "2026-12-30T15:17:31.841Z",
+      "durationMs": 10431,
       "quizzesDone": 0,
       "cacheHits": 0,
       "aiCalls": 0,
@@ -36,7 +36,7 @@
           "lastError": "",
           "pdf": "certificates/motta_sec520_Course1.pdf",
           "png": "certificates/motta_sec520_Course1.png",
-          "updatedAt": "2026-12-30T15:17:01.551Z"
+          "updatedAt": "2026-12-30T15:17:31.828Z"
         },
         "3": {
           "courseId": "3",
@@ -95,10 +95,10 @@
       "stepCount": 3,
       "warningCount": 0,
       "errorCount": 0,
-      "runId": "52778644272",
-      "runNumber": "128",
-      "updatedAt": "2026-12-30T15:17:01.565Z",
-      "runsCount": 4
+      "runId": "52778750255",
+      "runNumber": "129",
+      "updatedAt": "2026-12-30T15:17:31.842Z",
+      "runsCount": 5
     },
     {
       "user": "motta_sec1159_@gmail.com",
