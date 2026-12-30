@@ -1,45 +1,38 @@
 {
   "state": "running",
   "version": "v4.0.1-tgfix",
-  "mode": "full",
+  "mode": "cert_only",
   "delivery": "img",
   "courses": [
-    "2",
-    "3",
-    "4"
+    "2"
   ],
   "parallel": 1,
-  "runId": "52728073731",
-  "runNumber": "113",
-  "startedAt": "2026-12-30T10:11:07.030Z",
-  "updatedAt": "2026-12-30T10:11:07.620Z",
+  "runId": "52728281649",
+  "runNumber": "114",
+  "startedAt": "2026-12-30T10:12:31.686Z",
+  "updatedAt": "2026-12-30T10:12:31.692Z",
   "currentAccount": "",
   "activeAccounts": [],
   "startup": {
     "id": "startup",
     "name": "Set up & AI Preflight",
     "status": "success",
-    "startedAt": "2026-12-30T10:11:07.030Z",
-    "endedAt": "2026-12-30T10:11:07.620Z",
-    "durationMs": 590,
+    "startedAt": "2026-12-30T10:12:31.686Z",
+    "endedAt": "2026-12-30T10:12:31.692Z",
+    "durationMs": 6,
     "lines": [
       {
-        "ts": "10:11:07",
+        "ts": "10:12:31",
         "level": "info",
-        "text": "ORVIX v4.0.1-tgfix | mode=full delivery=img | Students=1 x1 | Courses=2,3,4"
+        "text": "ORVIX v4.0.1-tgfix | mode=cert_only delivery=img | Students=1 x1 | Courses=2"
       },
       {
-        "ts": "10:11:07",
+        "ts": "10:12:31",
         "level": "info",
         "text": "Telegram: ON -> 8198876779 | AI: G:8 Q:0 C:0 OR:0 OL:OFF"
       },
       {
-        "ts": "10:11:07",
-        "level": "ok",
-        "text": "AI Preflight OK via Gemini(gemini-2.5-flash)"
-      },
-      {
-        "ts": "10:11:07",
+        "ts": "10:12:31",
         "level": "info",
         "text": "Loaded 1807 cached answers."
       }
@@ -47,8 +40,8 @@
   },
   "accounts": [
     {
-      "user": "motta_sec669_@gmail.com",
-      "file": "motta_sec669__gmail_com.json",
+      "user": "motta_sec668_@gmail.com",
+      "file": "motta_sec668__gmail_com.json",
       "fullName": "",
       "status": "queued",
       "phase": "Queued",
@@ -65,14 +58,6 @@
         "2": {
           "badge": "⬜",
           "pct": 0
-        },
-        "3": {
-          "badge": "⬜",
-          "pct": 0
-        },
-        "4": {
-          "badge": "⬜",
-          "pct": 0
         }
       },
       "files": [],
@@ -82,15 +67,14 @@
       "stepCount": 0,
       "warningCount": 0,
       "errorCount": 0,
-      "runId": "52728073731",
-      "runNumber": "113"
+      "runId": "52728281649",
+      "runNumber": "114"
     }
   ],
   "logs": [
-    "[10:11:07] ORVIX v4.0.1-tgfix | mode=full delivery=img | Students=1 x1 | Courses=2,3,4",
-    "[10:11:07] Telegram: ON -> 8198876779 | AI: G:8 Q:0 C:0 OR:0 OL:OFF",
-    "[10:11:07] AI Preflight OK via Gemini(gemini-2.5-flash)",
-    "[10:11:07] Loaded 1807 cached answers."
+    "[10:12:31] ORVIX v4.0.1-tgfix | mode=cert_only delivery=img | Students=1 x1 | Courses=2",
+    "[10:12:31] Telegram: ON -> 8198876779 | AI: G:8 Q:0 C:0 OR:0 OL:OFF",
+    "[10:12:31] Loaded 1807 cached answers."
   ],
   "results": []
 }
