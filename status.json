@@ -10,7 +10,7 @@
   "runId": "52707774242",
   "runNumber": "107",
   "startedAt": "2026-12-30T08:02:22.889Z",
-  "updatedAt": "2026-12-30T08:03:11.610Z",
+  "updatedAt": "2026-12-30T08:04:41.606Z",
   "currentAccount": "motta_sec1014_@gmail.com",
   "activeAccounts": [
     "motta_sec1014_@gmail.com"
@@ -57,12 +57,12 @@
       "fullName": "",
       "status": "running",
       "phase": "C1 Checking cert",
-      "progress": 74,
+      "progress": 77,
       "startedAt": "2026-12-30T08:02:26.600Z",
       "endedAt": "",
-      "durationMs": 45000,
-      "quizzesDone": 0,
-      "cacheHits": 0,
+      "durationMs": 135001,
+      "quizzesDone": 2,
+      "cacheHits": 15,
       "aiCalls": 0,
       "certs": {},
       "courseDetails": {
@@ -76,8 +76,8 @@
           "finalPercent": null,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 121,
-          "quizzesLeft": 21,
+          "notesLeft": 0,
+          "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
           "pdf": "",
@@ -87,11 +87,14 @@
       },
       "courseStates": {
         "2": {
-          "badge": "⏳ Q 19/21",
-          "pct": 73
+          "badge": "⏳ Q 0/1",
+          "pct": 76
         }
       },
-      "files": [],
+      "files": [
+        "certificates/motta_sec1014_Course2.pdf",
+        "certificates/motta_sec1014_Course2.png"
+      ],
       "error": "",
       "failReason": "",
       "failedCourses": [],
@@ -131,7 +134,14 @@
     "[08:03:08] [C1] Quiz: M4 Session 1 Self Check Quiz",
     "[08:03:09] [C1] Quiz: M4 Session 2 Self-check Quiz",
     "[08:03:09] [C1] Quiz: M4 Session 3 Self-check Quiz",
-    "[08:03:10] [C1] Quiz: Module 4 Knowledge Assessment Quiz"
+    "[08:03:10] [C1] Quiz: Module 4 Knowledge Assessment Quiz",
+    "[08:03:17]   [SCORE] M5 Session 2 Self Check Quiz: 10.0/10.0 (100.0%)",
+    "[08:03:17]   [SELF-HEAL] M5 Session 2 Self Check Quiz: +10R +0V -0W",
+    "[08:03:23]   [SCORE] M5 Session 3 Self Checck Quiz: 10.0/10.0 (100.0%)",
+    "[08:03:23]   [SELF-HEAL] M5 Session 3 Self Checck Quiz: +10R +0V -0W",
+    "[08:03:26] [C1] Pass 2: 121 notes | 0 quizzes",
+    "[08:04:00] [C1] Pass 3: 0 notes | 1 quizzes",
+    "[08:04:00] [C1] Quiz: Module 5: Knowledge Assessment Quiz"
   ],
   "results": []
 }
