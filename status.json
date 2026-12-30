@@ -12,7 +12,7 @@
   "runId": "52755907225",
   "runNumber": "123",
   "startedAt": "2026-12-30T13:05:31.383Z",
-  "updatedAt": "2026-12-30T13:15:20.246Z",
+  "updatedAt": "2026-12-30T13:16:50.246Z",
   "currentAccount": "motta_sec520_@gmail.com",
   "activeAccounts": [
     "motta_sec520_@gmail.com"
@@ -21,27 +21,27 @@
     "id": "startup",
     "name": "Set up & AI Preflight",
     "status": "success",
-    "startedAt": "2026-12-30T13:14:41.835Z",
-    "endedAt": "2026-12-30T13:14:42.377Z",
-    "durationMs": 542,
+    "startedAt": "2026-12-30T13:05:31.383Z",
+    "endedAt": "2026-12-30T13:05:32.136Z",
+    "durationMs": 753,
     "lines": [
       {
-        "ts": "13:14:41",
+        "ts": "13:05:31",
         "level": "info",
         "text": "ORVIX v4.0.1-tgfix | mode=full delivery=img | Students=1 x1 | Courses=2,3,4"
       },
       {
-        "ts": "13:14:41",
+        "ts": "13:05:31",
         "level": "info",
         "text": "Telegram: ON -> 8198876779 | AI: G:8 Q:0 C:0 OR:0 OL:OFF"
       },
       {
-        "ts": "13:14:42",
+        "ts": "13:05:32",
         "level": "ok",
         "text": "AI Preflight OK via Gemini(gemini-2.5-flash)"
       },
       {
-        "ts": "13:14:42",
+        "ts": "13:05:32",
         "level": "info",
         "text": "Loaded 1813 cached answers."
       }
@@ -53,11 +53,11 @@
       "file": "motta_sec520__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Retry 1 p10",
+      "phase": "C1 Retry 1 p1",
       "progress": 34,
       "startedAt": "2026-12-30T13:05:35.238Z",
       "endedAt": "",
-      "durationMs": 585003,
+      "durationMs": 675004,
       "quizzesDone": 7,
       "cacheHits": 127,
       "aiCalls": 2,
@@ -84,7 +84,7 @@
       },
       "courseStates": {
         "2": {
-          "badge": "🔁 1/4 p10",
+          "badge": "🔁 1/4 p1",
           "pct": 90
         },
         "3": {
@@ -100,11 +100,11 @@
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 0,
+      "stepCount": 3,
       "warningCount": 0,
       "errorCount": 0,
-      "runId": "52757474537",
-      "runNumber": "125"
+      "runId": "52755907225",
+      "runNumber": "123"
     }
   ],
   "logs": [
@@ -167,7 +167,13 @@
     "[13:14:44]   [LEARN] M2 Session 1 Self-check Quiz: +10R +0V -0W",
     "[13:15:10]   [SCORE] M2 Session 1 Self-check Quiz: 10.0/10.0 (100.0%)",
     "[13:15:10]   [SELF-HEAL] M2 Session 1 Self-check Quiz: +10R +0V -0W",
-    "[13:15:16]   [LEARN] M2 Session 2 Self-check Quiz: +10R +0V -0W"
+    "[13:15:16]   [LEARN] M2 Session 2 Self-check Quiz: +10R +0V -0W",
+    "[13:15:50]   [SCORE] M2 Session 2 Self-check Quiz: 10.0/10.0 (100.0%)",
+    "[13:15:50]   [SELF-HEAL] M2 Session 2 Self-check Quiz: +10R +0V -0W",
+    "[13:15:54]   [LEARN] M2 Session 3 Self-check Quiz: +10R +0V -0W",
+    "[13:16:28]   [SCORE] M2 Session 3 Self-check Quiz: 10.0/10.0 (100.0%)",
+    "[13:16:28]   [SELF-HEAL] M2 Session 3 Self-check Quiz: +10R +0V -0W",
+    "[13:16:34]   [LEARN] M2 Session 4 Self-check Quiz: +12R +0V -0W"
   ],
   "results": []
 }
