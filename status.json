@@ -12,7 +12,7 @@
   "runId": "52757968786",
   "runNumber": "127",
   "startedAt": "2026-12-30T13:17:49.361Z",
-  "updatedAt": "2026-12-30T13:26:53.971Z",
+  "updatedAt": "2026-12-30T13:27:38.971Z",
   "currentAccount": "motta_sec520_@gmail.com",
   "activeAccounts": [
     "motta_sec520_@gmail.com"
@@ -53,11 +53,11 @@
       "file": "motta_sec520__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Retry 1 p10",
+      "phase": "C1 Retry 1 p30",
       "progress": 34,
       "startedAt": "2026-12-30T13:17:53.961Z",
       "endedAt": "",
-      "durationMs": 540005,
+      "durationMs": 585005,
       "quizzesDone": 6,
       "cacheHits": 79,
       "aiCalls": 1,
@@ -67,9 +67,9 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "M1 Session 4 Self Check Quiz",
-          "finalScore": 10,
-          "finalMax": 10,
+          "finalQuizName": "Module 1 Knowledge Assessment Quiz",
+          "finalScore": 30,
+          "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
           "retryRounds": 1,
@@ -84,7 +84,7 @@
       },
       "courseStates": {
         "2": {
-          "badge": "🔁 1/4 p10",
+          "badge": "🔁 1/4 p30",
           "pct": 90
         },
         "3": {
@@ -170,7 +170,9 @@
     "[13:26:21]   [SCORE] M1 Session 4 Self Check Quiz: 10.0/10.0 (100.0%)",
     "[13:26:21]   [SELF-HEAL] M1 Session 4 Self Check Quiz: +17R +0V -0W",
     "[13:26:24]   [LEARN] Module 1 Knowledge Assessment Quiz: +30R +0V -0W",
-    "[13:26:28]   [LEARN] Module 1 Knowledge Assessment Quiz: +30R +0V -0W"
+    "[13:26:28]   [LEARN] Module 1 Knowledge Assessment Quiz: +30R +0V -0W",
+    "[13:27:38]   [SCORE] Module 1 Knowledge Assessment Quiz: 30.0/30.0 (100.0%)",
+    "[13:27:38]   [SELF-HEAL] Module 1 Knowledge Assessment Quiz: +30R +0V -0W"
   ],
   "results": []
 }
