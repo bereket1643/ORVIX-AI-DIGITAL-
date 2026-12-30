@@ -12,7 +12,7 @@
   "runId": "52757968786",
   "runNumber": "127",
   "startedAt": "2026-12-30T13:17:49.361Z",
-  "updatedAt": "2026-12-30T14:17:54.028Z",
+  "updatedAt": "2026-12-30T14:18:39.028Z",
   "currentAccount": "motta_sec520_@gmail.com",
   "activeAccounts": [
     "motta_sec520_@gmail.com"
@@ -72,9 +72,9 @@
       "progress": 63,
       "startedAt": "2026-12-30T13:17:53.961Z",
       "endedAt": "",
-      "durationMs": 3600062,
-      "quizzesDone": 103,
-      "cacheHits": 1590,
+      "durationMs": 3645063,
+      "quizzesDone": 110,
+      "cacheHits": 1685,
       "aiCalls": 6,
       "certs": {
         "2": "LOCKED"
@@ -102,14 +102,14 @@
           "courseId": "3",
           "tag": "Course2",
           "status": "RUNNING",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 70,
+          "finalMax": 70,
+          "finalPercent": 100,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 133,
-          "quizzesLeft": 4,
+          "notesLeft": 0,
+          "quizzesLeft": 3,
           "failReason": "",
           "lastError": "",
           "pdf": "",
@@ -123,7 +123,7 @@
           "pct": 100
         },
         "3": {
-          "badge": "⏳ Final p30",
+          "badge": "⏳ Q 0/3",
           "pct": 82
         },
         "4": {
@@ -145,22 +145,6 @@
     }
   ],
   "logs": [
-    "[13:58:09]   [QUIZ BLOCKED] M2 Session 1 Self-check Quiz: No more attempts.",
-    "[13:58:11]   [LEARN] M2 Session 2 Self-check Quiz: +10R +0V -0W",
-    "[13:58:12]   [LEARN] M2 Session 2 Self-check Quiz: +10R +0V -0W",
-    "[13:58:31]   [SCORE] M2 Session 2 Self-check Quiz: 10.0/10.0 (100.0%)",
-    "[13:58:31]   [SELF-HEAL] M2 Session 2 Self-check Quiz: +10R +0V -0W",
-    "[13:58:34]   [LEARN] M2 Session 3 Self-check Quiz: +10R +0V -0W",
-    "[13:58:35]   [LEARN] M2 Session 3 Self-check Quiz: +10R +0V -0W",
-    "[13:58:52]   [SCORE] M2 Session 3 Self-check Quiz: 10.0/10.0 (100.0%)",
-    "[13:58:52]   [SELF-HEAL] M2 Session 3 Self-check Quiz: +10R +0V -0W",
-    "[13:58:55]   [LEARN] M2 Session 4 Self-check Quiz: +12R +0V -0W",
-    "[13:58:57]   [LEARN] M2 Session 4 Self-check Quiz: +12R +0V -0W",
-    "[13:59:04]   [SCORE] M2 Session 4 Self-check Quiz: 7.8/10.0 (78.0%)",
-    "[13:59:04]   [SELF-HEAL] M2 Session 4 Self-check Quiz: +12R +0V -0W",
-    "[13:59:05]   [LEARN] M2 Session 5 Self-check Quiz: +10R +0V -0W",
-    "[13:59:07]   [LEARN] M2 Session 5 Self-check Quiz: +10R +0V -0W",
-    "[13:59:22]   [SCORE] M2 Session 5 Self-check Quiz: 10.0/10.0 (100.0%)",
     "[13:59:22]   [SELF-HEAL] M2 Session 5 Self-check Quiz: +10R +0V -0W",
     "[13:59:24]   [LEARN] Module Two Knowledge Assesment Quiz: +30R +0V -0W",
     "[13:59:26]   [LEARN] Module Two Knowledge Assesment Quiz: +30R +0V -0W",
@@ -324,7 +308,23 @@
     "[14:17:15]   [SELF-HEAL] Module 5 - Session 1 Self-check Quiz: +10R +0V -0W",
     "[14:17:15]   [SCORE] Module1 Session 2 Self-check Quiz: 10.0/10.0 (100.0%)",
     "[14:17:15]   [SELF-HEAL] Module1 Session 2 Self-check Quiz: +10R +0V -0W",
-    "[14:17:15] [C2] Final: Final Assessment Quiz"
+    "[14:17:15] [C2] Final: Final Assessment Quiz",
+    "[14:18:02]   [SCORE] Final Assessment Quiz: 70.0/70.0 (100.0%)",
+    "[14:18:02]   [SELF-HEAL] Final Assessment Quiz: +35R +0V -0W",
+    "[14:18:04] [C2] Pass 3: 0 notes | 3 quizzes",
+    "[14:18:04] [C2] Quiz: Module One Session 3 Self check Quiz",
+    "[14:18:04] [C2] Quiz: Module 5 - Session 2 Self-check Quiz",
+    "[14:18:04] [C2] Quiz: Module 6 - Session 2 Self-check Quiz",
+    "[14:18:20]   [SCORE] Module 5 - Session 2 Self-check Quiz: 10.0/10.0 (100.0%)",
+    "[14:18:20]   [SELF-HEAL] Module 5 - Session 2 Self-check Quiz: +10R +0V -0W",
+    "[14:18:21]   [SCORE] Module One Session 3 Self check Quiz: 10.0/10.0 (100.0%)",
+    "[14:18:21]   [SELF-HEAL] Module One Session 3 Self check Quiz: +10R +0V -0W",
+    "[14:18:22]   [SCORE] Module 6 - Session 2 Self-check Quiz: 10.0/10.0 (100.0%)",
+    "[14:18:22]   [SELF-HEAL] Module 6 - Session 2 Self-check Quiz: +10R +0V -0W",
+    "[14:18:23] [C2] Pass 4: 0 notes | 3 quizzes",
+    "[14:18:23] [C2] Quiz: Module 1 Knowledge Assessment Quiz",
+    "[14:18:23] [C2] Quiz: Module 5 - Session 3 Self-check Quiz",
+    "[14:18:23] [C2] Quiz: Module 7 - Session 1 Self-check Quiz"
   ],
   "results": []
 }
