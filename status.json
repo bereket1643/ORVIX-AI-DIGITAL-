@@ -12,7 +12,7 @@
   "runId": "52757968786",
   "runNumber": "127",
   "startedAt": "2026-12-30T13:17:49.361Z",
-  "updatedAt": "2026-12-30T13:45:38.985Z",
+  "updatedAt": "2026-12-30T13:46:23.984Z",
   "currentAccount": "motta_sec520_@gmail.com",
   "activeAccounts": [
     "motta_sec520_@gmail.com"
@@ -58,11 +58,11 @@
       "file": "motta_sec520__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Retry 2 p5",
+      "phase": "C1 Retry 2 p1",
       "progress": 34,
       "startedAt": "2026-12-30T13:17:53.961Z",
       "endedAt": "",
-      "durationMs": 1665018,
+      "durationMs": 1710019,
       "quizzesDone": 6,
       "cacheHits": 79,
       "aiCalls": 1,
@@ -89,7 +89,7 @@
       },
       "courseStates": {
         "2": {
-          "badge": "🔁 2/4 p5",
+          "badge": "🔁 2/4 p1",
           "pct": 92
         },
         "3": {
@@ -276,7 +276,15 @@
     "[13:45:20]   [SCORE] M3 Session 1 Self-check Quiz: 10.0/10.0 (100.0%)",
     "[13:45:20]   [SELF-HEAL] M3 Session 1 Self-check Quiz: +10R +0V -0W",
     "[13:45:25]   [LEARN] M3 Session 2 Self-check Quiz: +10R +0V -0W",
-    "[13:45:27]   [LEARN] M3 Session 2 Self-check Quiz: +10R +0V -0W"
+    "[13:45:27]   [LEARN] M3 Session 2 Self-check Quiz: +10R +0V -0W",
+    "[13:45:50]   [SCORE] M3 Session 2 Self-check Quiz: 10.0/10.0 (100.0%)",
+    "[13:45:50]   [SELF-HEAL] M3 Session 2 Self-check Quiz: +10R +0V -0W",
+    "[13:45:54]   [LEARN] M3 Session 3 Self-check Quiz: +10R +0V -0W",
+    "[13:45:57]   [LEARN] M3 Session 3 Self-check Quiz: +10R +0V -0W",
+    "[13:46:08]   [SCORE] M3 Session 3 Self-check Quiz: 6.4/10.0 (64.3%)",
+    "[13:46:08]   [SELF-HEAL] M3 Session 3 Self-check Quiz: +10R +0V -0W",
+    "[13:46:13]   [LEARN] Module 3 Knowledge Assessment Quiz: +30R +0V -0W",
+    "[13:46:17]   [LEARN] Module 3 Knowledge Assessment Quiz: +30R +0V -0W"
   ],
   "results": []
 }
