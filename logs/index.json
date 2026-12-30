@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T09:19:27.825Z",
+  "updatedAt": "2026-12-30T09:20:12.826Z",
   "accounts": [
     {
       "user": "motta_sec495_@gmail.com",
@@ -7,12 +7,12 @@
       "fullName": "",
       "status": "running",
       "phase": "C2 Checking cert",
-      "progress": 62,
+      "progress": 63,
       "startedAt": "2026-12-30T08:38:57.801Z",
       "endedAt": "",
-      "durationMs": 2430025,
-      "quizzesDone": 110,
-      "cacheHits": 1650,
+      "durationMs": 2475025,
+      "quizzesDone": 117,
+      "cacheHits": 1741,
       "aiCalls": 6,
       "certs": {
         "2": "LOCKED"
@@ -40,14 +40,14 @@
           "courseId": "3",
           "tag": "Course2",
           "status": "RUNNING",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 70,
+          "finalMax": 70,
+          "finalPercent": 100,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 133,
-          "quizzesLeft": 4,
+          "notesLeft": 0,
+          "quizzesLeft": 3,
           "failReason": "",
           "lastError": "",
           "pdf": "",
@@ -61,8 +61,8 @@
           "pct": 100
         },
         "3": {
-          "badge": "⏳ Final p10",
-          "pct": 79
+          "badge": "⏳ Q 0/3",
+          "pct": 82
         },
         "4": {
           "badge": "⬜",
@@ -80,7 +80,7 @@
       "errorCount": 0,
       "runId": "52713486552",
       "runNumber": "111",
-      "updatedAt": "2026-12-30T09:19:27.825Z",
+      "updatedAt": "2026-12-30T09:20:12.826Z",
       "runsCount": 1
     },
     {
