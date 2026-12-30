@@ -1,5 +1,5 @@
 {
-  "state": "completed",
+  "state": "running",
   "version": "v4.0.1-tgfix",
   "mode": "full",
   "delivery": "img",
@@ -12,7 +12,7 @@
   "runId": "52701349925",
   "runNumber": "105",
   "startedAt": "2026-12-30T07:15:43.770Z",
-  "updatedAt": "2026-12-30T07:30:47.227Z",
+  "updatedAt": "2026-12-30T07:31:32.228Z",
   "currentAccount": "motta_sec1014_@gmail.com",
   "activeAccounts": [
     "motta_sec1014_@gmail.com"
@@ -68,11 +68,11 @@
       "file": "motta_sec1014__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Retry 2 p1",
+      "phase": "C1 Retry 2 p20",
       "progress": 34,
       "startedAt": "2026-12-30T07:15:47.215Z",
       "endedAt": "",
-      "durationMs": 900008,
+      "durationMs": 945008,
       "quizzesDone": 6,
       "cacheHits": 75,
       "aiCalls": 2,
@@ -82,7 +82,7 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "Module 1 Knowledge Assessment Quiz",
+          "finalQuizName": "Module Two Knowledge Assesment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
@@ -99,68 +99,19 @@
       },
       "courseStates": {
         "2": {
-          "badge": "🔁 2/4 p1",
+          "badge": "🔁 2/4 p20",
           "pct": 92
         },
         "3": {
-          "courseId": "3",
-          "tag": "Course2",
-          "status": "OPEN",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
-          "passPercent": 80,
-          "retryRounds": 0,
-          "notesLeft": 0,
-          "quizzesLeft": 0,
-          "failReason": "",
-          "lastError": "",
-          "pdf": "certificates/motta_sec325_Course2.pdf",
-          "png": "certificates/motta_sec325_Course2.png",
-          "updatedAt": "2026-12-30T07:29:49.705Z"
+          "badge": "⬜",
+          "pct": 0
         },
         "4": {
-          "courseId": "4",
-          "tag": "Course3",
-          "status": "OPEN",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
-          "passPercent": 80,
-          "retryRounds": 0,
-          "notesLeft": 0,
-          "quizzesLeft": 0,
-          "failReason": "",
-          "lastError": "",
-          "pdf": "certificates/motta_sec325_Course3.pdf",
-          "png": "certificates/motta_sec325_Course3.png",
-          "updatedAt": "2026-12-30T07:30:00.819Z"
+          "badge": "⬜",
+          "pct": 0
         }
       },
-      "courseStates": {
-        "2": {
-          "badge": "✅",
-          "pct": 100
-        },
-        "3": {
-          "badge": "✅",
-          "pct": 100
-        },
-        "4": {
-          "badge": "✅",
-          "pct": 100
-        }
-      },
-      "files": [
-        "certificates/motta_sec325_Course1.pdf",
-        "certificates/motta_sec325_Course1.png",
-        "certificates/motta_sec325_Course2.pdf",
-        "certificates/motta_sec325_Course2.png",
-        "certificates/motta_sec325_Course3.pdf",
-        "certificates/motta_sec325_Course3.png"
-      ],
+      "files": [],
       "error": "",
       "failReason": "",
       "failedCourses": [],
@@ -319,88 +270,13 @@
     "[07:30:35]   [SCORE] M2 Session 4 Self-check Quiz: 7.9/10.0 (79.1%)",
     "[07:30:35]   [SELF-HEAL] M2 Session 4 Self-check Quiz: +12R +0V -0W",
     "[07:30:37]   [LEARN] M2 Session 5 Self-check Quiz: +10R +0V -0W",
-    "[07:30:39]   [LEARN] M2 Session 5 Self-check Quiz: +10R +0V -0W"
+    "[07:30:39]   [LEARN] M2 Session 5 Self-check Quiz: +10R +0V -0W",
+    "[07:31:01]   [SCORE] M2 Session 5 Self-check Quiz: 10.0/10.0 (100.0%)",
+    "[07:31:01]   [SELF-HEAL] M2 Session 5 Self-check Quiz: +10R +0V -0W",
+    "[07:31:04]   [LEARN] Module Two Knowledge Assesment Quiz: +30R +0V -0W",
+    "[07:31:05]   [LEARN] Module Two Knowledge Assesment Quiz: +30R +0V -0W",
+    "[07:31:31]   [SCORE] Module Two Knowledge Assesment Quiz: 30.0/30.0 (100.0%)",
+    "[07:31:31]   [SELF-HEAL] Module Two Knowledge Assesment Quiz: +30R +0V -0W"
   ],
-  "results": [
-    {
-      "user": "motta_sec325_@gmail.com",
-      "fullName": "",
-      "quizzesDone": 0,
-      "cacheHits": 0,
-      "aiCalls": 0,
-      "certs": {
-        "2": "OPEN",
-        "3": "OPEN",
-        "4": "OPEN"
-      },
-      "courseDetails": {
-        "2": {
-          "courseId": "2",
-          "tag": "Course1",
-          "status": "OPEN",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
-          "passPercent": 80,
-          "retryRounds": 0,
-          "notesLeft": 0,
-          "quizzesLeft": 0,
-          "failReason": "",
-          "lastError": "",
-          "pdf": "certificates/motta_sec325_Course1.pdf",
-          "png": "certificates/motta_sec325_Course1.png",
-          "updatedAt": "2026-12-30T07:29:39.730Z"
-        },
-        "3": {
-          "courseId": "3",
-          "tag": "Course2",
-          "status": "OPEN",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
-          "passPercent": 80,
-          "retryRounds": 0,
-          "notesLeft": 0,
-          "quizzesLeft": 0,
-          "failReason": "",
-          "lastError": "",
-          "pdf": "certificates/motta_sec325_Course2.pdf",
-          "png": "certificates/motta_sec325_Course2.png",
-          "updatedAt": "2026-12-30T07:29:49.705Z"
-        },
-        "4": {
-          "courseId": "4",
-          "tag": "Course3",
-          "status": "OPEN",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
-          "passPercent": 80,
-          "retryRounds": 0,
-          "notesLeft": 0,
-          "quizzesLeft": 0,
-          "failReason": "",
-          "lastError": "",
-          "pdf": "certificates/motta_sec325_Course3.pdf",
-          "png": "certificates/motta_sec325_Course3.png",
-          "updatedAt": "2026-12-30T07:30:00.819Z"
-        }
-      },
-      "files": [
-        "certificates/motta_sec325_Course1.pdf",
-        "certificates/motta_sec325_Course1.png",
-        "certificates/motta_sec325_Course2.pdf",
-        "certificates/motta_sec325_Course2.png",
-        "certificates/motta_sec325_Course3.pdf",
-        "certificates/motta_sec325_Course3.png"
-      ],
-      "durationMs": 34117,
-      "file": "motta_sec325__gmail_com.json",
-      "failReason": "",
-      "error": ""
-    }
-  ]
+  "results": []
 }
