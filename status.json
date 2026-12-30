@@ -11,9 +11,11 @@
   "runId": "52711555514",
   "runNumber": "109",
   "startedAt": "2026-12-30T08:26:23.134Z",
-  "updatedAt": "2026-12-30T08:26:23.923Z",
-  "currentAccount": "",
-  "activeAccounts": [],
+  "updatedAt": "2026-12-30T08:26:47.697Z",
+  "currentAccount": "motta_sec1014_@gmail.com",
+  "activeAccounts": [
+    "motta_sec1014_@gmail.com"
+  ],
   "startup": {
     "id": "startup",
     "name": "Set up & AI Preflight",
@@ -41,6 +43,11 @@
         "ts": "08:26:23",
         "level": "info",
         "text": "Loaded 1802 cached answers."
+      },
+      {
+        "ts": "08:26:47",
+        "level": "ok",
+        "text": "<<< Done motta_sec1121_@gmail.com (18s) | Qz:0 Cache:0 AI:0"
       }
     ]
   },
@@ -49,32 +56,76 @@
       "user": "motta_sec1014_@gmail.com",
       "file": "motta_sec1014__gmail_com.json",
       "fullName": "",
-      "status": "queued",
-      "phase": "Queued",
-      "progress": 0,
-      "startedAt": "",
+      "status": "running",
+      "phase": "C3 Checking cert",
+      "progress": 58,
+      "startedAt": "2026-12-30T08:26:29.259Z",
       "endedAt": "",
-      "durationMs": 0,
+      "durationMs": 15054,
       "quizzesDone": 0,
       "cacheHits": 0,
       "aiCalls": 0,
-      "certs": {},
-      "courseDetails": {},
-      "courseStates": {
+      "certs": {
+        "2": "OPEN"
+      },
+      "courseDetails": {
         "2": {
-          "badge": "⬜",
-          "pct": 0
+          "courseId": "2",
+          "tag": "Course1",
+          "status": "OPEN",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec1014_Course1.pdf",
+          "png": "certificates/motta_sec1014_Course1.png",
+          "updatedAt": "2026-12-30T08:26:42.932Z"
         },
         "4": {
-          "badge": "⬜",
-          "pct": 0
+          "courseId": "4",
+          "tag": "Course3",
+          "status": "RUNNING",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 94,
+          "quizzesLeft": 26,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-30T08:26:42.937Z"
         }
       },
-      "files": [],
+      "courseStates": {
+        "2": {
+          "badge": "✅",
+          "pct": 100
+        },
+        "4": {
+          "badge": "⏳ N 0/94",
+          "pct": 12
+        }
+      },
+      "files": [
+        "certificates/motta_sec1014_Course2.pdf",
+        "certificates/motta_sec1014_Course2.png",
+        "certificates/motta_sec1014_Course1.pdf",
+        "certificates/motta_sec1014_Course1.png"
+      ],
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 0,
+      "stepCount": 4,
       "warningCount": 0,
       "errorCount": 0,
       "runId": "52711555514",
@@ -84,32 +135,79 @@
       "user": "motta_sec1121_@gmail.com",
       "file": "motta_sec1121__gmail_com.json",
       "fullName": "",
-      "status": "queued",
-      "phase": "Queued",
-      "progress": 0,
-      "startedAt": "",
-      "endedAt": "",
-      "durationMs": 0,
+      "status": "success",
+      "phase": "Done",
+      "progress": 100,
+      "startedAt": "2026-12-30T08:26:29.263Z",
+      "endedAt": "2026-12-30T08:26:47.693Z",
+      "durationMs": 18430,
       "quizzesDone": 0,
       "cacheHits": 0,
       "aiCalls": 0,
-      "certs": {},
-      "courseDetails": {},
-      "courseStates": {
+      "certs": {
+        "2": "OPEN",
+        "4": "OPEN"
+      },
+      "courseDetails": {
         "2": {
-          "badge": "⬜",
-          "pct": 0
+          "courseId": "2",
+          "tag": "Course1",
+          "status": "OPEN",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec1121_Course1.pdf",
+          "png": "certificates/motta_sec1121_Course1.png",
+          "updatedAt": "2026-12-30T08:26:40.286Z"
         },
         "4": {
-          "badge": "⬜",
-          "pct": 0
+          "courseId": "4",
+          "tag": "Course3",
+          "status": "OPEN",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec1121_Course3.pdf",
+          "png": "certificates/motta_sec1121_Course3.png",
+          "updatedAt": "2026-12-30T08:26:47.682Z"
         }
       },
-      "files": [],
+      "courseStates": {
+        "2": {
+          "badge": "✅",
+          "pct": 100
+        },
+        "4": {
+          "badge": "✅",
+          "pct": 100
+        }
+      },
+      "files": [
+        "certificates/motta_sec1121_Course2.pdf",
+        "certificates/motta_sec1121_Course2.png",
+        "certificates/motta_sec1121_Course1.pdf",
+        "certificates/motta_sec1121_Course1.png",
+        "certificates/motta_sec1121_Course3.pdf",
+        "certificates/motta_sec1121_Course3.png"
+      ],
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 0,
+      "stepCount": 5,
       "warningCount": 0,
       "errorCount": 0,
       "runId": "52711555514",
@@ -120,7 +218,82 @@
     "[08:26:23] ORVIX v4.0.1-tgfix | mode=full delivery=img | Students=2 x2 | Courses=2,4",
     "[08:26:23] Telegram: ON -> 8198876779 | AI: G:8 Q:0 C:0 OR:0 OL:OFF",
     "[08:26:23] AI Preflight OK via Gemini(gemini-2.5-flash)",
-    "[08:26:23] Loaded 1802 cached answers."
+    "[08:26:23] Loaded 1802 cached answers.",
+    "[08:26:33] [1121] Logged in: motta_sec1121_@gmail.com",
+    "[08:26:34] [1121] [FAST CERT] C1 already OPEN — skipped all notes & quizzes!",
+    "[08:26:35] [1014] Logged in: motta_sec1014_@gmail.com",
+    "[08:26:35] [1014] [FAST CERT] C1 already OPEN — skipped all notes & quizzes!",
+    "[08:26:38] [1121]   [CERT PDF] certificates/motta_sec1121_Course1.pdf (5802 KB)",
+    "[08:26:40] [1121]   [CERT IMG] certificates/motta_sec1121_Course1.png",
+    "[08:26:41] [1014]   [CERT PDF] certificates/motta_sec1014_Course1.pdf (5802 KB)",
+    "[08:26:42] [1014]   [CERT IMG] certificates/motta_sec1014_Course1.png",
+    "[08:26:43] [1121] [FAST CERT] C3 already OPEN — skipped all notes & quizzes!",
+    "[08:26:44] [1014] [C3] Pass 1: 94 notes | 26 quizzes",
+    "[08:26:45] [1121]   [CERT PDF] certificates/motta_sec1121_Course3.pdf (5802 KB)",
+    "[08:26:47] [1121]   [CERT IMG] certificates/motta_sec1121_Course3.png",
+    "[08:26:47] [1121] <<< Done motta_sec1121_@gmail.com (18s) | Qz:0 Cache:0 AI:0"
   ],
-  "results": []
+  "results": [
+    {
+      "user": "motta_sec1121_@gmail.com",
+      "fullName": "",
+      "quizzesDone": 0,
+      "cacheHits": 0,
+      "aiCalls": 0,
+      "certs": {
+        "2": "OPEN",
+        "4": "OPEN"
+      },
+      "courseDetails": {
+        "2": {
+          "courseId": "2",
+          "tag": "Course1",
+          "status": "OPEN",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec1121_Course1.pdf",
+          "png": "certificates/motta_sec1121_Course1.png",
+          "updatedAt": "2026-12-30T08:26:40.286Z"
+        },
+        "4": {
+          "courseId": "4",
+          "tag": "Course3",
+          "status": "OPEN",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec1121_Course3.pdf",
+          "png": "certificates/motta_sec1121_Course3.png",
+          "updatedAt": "2026-12-30T08:26:47.682Z"
+        }
+      },
+      "files": [
+        "certificates/motta_sec1121_Course2.pdf",
+        "certificates/motta_sec1121_Course2.png",
+        "certificates/motta_sec1121_Course1.pdf",
+        "certificates/motta_sec1121_Course1.png",
+        "certificates/motta_sec1121_Course3.pdf",
+        "certificates/motta_sec1121_Course3.png"
+      ],
+      "durationMs": 18430,
+      "file": "motta_sec1121__gmail_com.json",
+      "failReason": "",
+      "error": ""
+    }
+  ]
 }
