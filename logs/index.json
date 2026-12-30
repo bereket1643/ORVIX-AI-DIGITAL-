@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T13:08:35.238Z",
+  "updatedAt": "2026-12-30T13:09:20.238Z",
   "accounts": [
     {
       "user": "motta_sec520_@gmail.com",
@@ -10,9 +10,9 @@
       "progress": 29,
       "startedAt": "2026-12-30T13:05:35.238Z",
       "endedAt": "",
-      "durationMs": 180001,
-      "quizzesDone": 2,
-      "cacheHits": 60,
+      "durationMs": 225000,
+      "quizzesDone": 3,
+      "cacheHits": 70,
       "aiCalls": 0,
       "certs": {},
       "courseDetails": {
@@ -37,7 +37,7 @@
       },
       "courseStates": {
         "2": {
-          "badge": "⏳ N 70/121",
+          "badge": "⏳ Q 1/1",
           "pct": 76
         },
         "3": {
@@ -58,7 +58,7 @@
       "errorCount": 0,
       "runId": "52755907225",
       "runNumber": "123",
-      "updatedAt": "2026-12-30T13:08:35.238Z",
+      "updatedAt": "2026-12-30T13:09:20.238Z",
       "runsCount": 1
     },
     {
