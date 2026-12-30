@@ -12,7 +12,7 @@
   "runId": "52701349925",
   "runNumber": "105",
   "startedAt": "2026-12-30T07:15:43.770Z",
-  "updatedAt": "2026-12-30T08:23:17.275Z",
+  "updatedAt": "2026-12-30T08:24:02.275Z",
   "currentAccount": "motta_sec1014_@gmail.com",
   "activeAccounts": [
     "motta_sec1014_@gmail.com"
@@ -103,11 +103,11 @@
       "file": "motta_sec1014__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C3 Retry 2 p30",
-      "progress": 97,
+      "phase": "C3 Retry 3 p20",
+      "progress": 98,
       "startedAt": "2026-12-30T07:15:47.215Z",
       "endedAt": "",
-      "durationMs": 4050055,
+      "durationMs": 4095055,
       "quizzesDone": 122,
       "cacheHits": 1840,
       "aiCalls": 11,
@@ -161,7 +161,7 @@
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 2,
+          "retryRounds": 3,
           "notesLeft": 0,
           "quizzesLeft": 2,
           "failReason": "",
@@ -181,8 +181,8 @@
           "pct": 100
         },
         "4": {
-          "badge": "🔁 2/4 p30",
-          "pct": 92
+          "badge": "🔁 3/4 p20",
+          "pct": 94
         }
       },
       "files": [
@@ -202,7 +202,6 @@
     }
   ],
   "logs": [
-    "[08:04:42] [C3] Quiz: M3-Session 5 Self Check 1 Quiz",
     "[08:04:42] [C3] Quiz: M5-Session 1 Self Check 1 Quiz",
     "[08:04:57]   [SCORE] M5-Session 1 Self Check 1 Quiz: 7.0/10.0 (70.0%)",
     "[08:04:57]   [SELF-HEAL] M5-Session 1 Self Check 1 Quiz: +10R +0V -0W",
@@ -381,7 +380,8 @@
     "[08:22:28]   [LEARN] Module 5 Knowledge Assessment Quiz: +30R +0V -0W",
     "[08:22:29]   [LEARN] Module 5 Knowledge Assessment Quiz: +30R +0V -0W",
     "[08:23:06]   [SCORE] Module 5 Knowledge Assessment Quiz: 29.0/30.0 (96.7%)",
-    "[08:23:06]   [SELF-HEAL] Module 5 Knowledge Assessment Quiz: +30R +0V -0W"
+    "[08:23:06]   [SELF-HEAL] Module 5 Knowledge Assessment Quiz: +30R +0V -0W",
+    "[08:23:36]   [C3] LOCKED -> Retry 3/4"
   ],
   "results": []
 }
