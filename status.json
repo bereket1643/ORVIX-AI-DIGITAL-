@@ -10,7 +10,7 @@
   "runId": "52653156277",
   "runNumber": "100",
   "startedAt": "2026-12-30T01:17:58.031Z",
-  "updatedAt": "2026-12-30T01:24:01.546Z",
+  "updatedAt": "2026-12-30T01:24:46.546Z",
   "currentAccount": "motta_sec1121_@gmail.com",
   "activeAccounts": [
     "motta_sec1121_@gmail.com"
@@ -51,11 +51,11 @@
       "file": "motta_sec1121__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Retry 1 p10",
+      "phase": "C1 Retry 1 p1",
       "progress": 91,
       "startedAt": "2026-12-30T01:18:01.537Z",
       "endedAt": "",
-      "durationMs": 360005,
+      "durationMs": 405005,
       "quizzesDone": 6,
       "cacheHits": 77,
       "aiCalls": 2,
@@ -65,7 +65,7 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "Module Two Knowledge Assesment Quiz",
+          "finalQuizName": "Module 3 Knowledge Assessment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
@@ -82,7 +82,7 @@
       },
       "courseStates": {
         "2": {
-          "badge": "🔁 1/4 p10",
+          "badge": "🔁 1/4 p1",
           "pct": 90
         }
       },
@@ -189,7 +189,13 @@
     "[01:23:46]   [LEARN] M3 Session 2 Self-check Quiz: +10R +0V -0W",
     "[01:23:59]   [SCORE] M3 Session 2 Self-check Quiz: 10.0/10.0 (100.0%)",
     "[01:23:59]   [SELF-HEAL] M3 Session 2 Self-check Quiz: +10R +0V -0W",
-    "[01:24:00]   [LEARN] M3 Session 3 Self-check Quiz: +10R +0V -0W"
+    "[01:24:00]   [LEARN] M3 Session 3 Self-check Quiz: +10R +0V -0W",
+    "[01:24:05]   [SCORE] M3 Session 3 Self-check Quiz: 6.4/10.0 (64.3%)",
+    "[01:24:05]   [SELF-HEAL] M3 Session 3 Self-check Quiz: +10R +0V -0W",
+    "[01:24:07]   [LEARN] Module 3 Knowledge Assessment Quiz: +30R +0V -0W",
+    "[01:24:40]   [SCORE] Module 3 Knowledge Assessment Quiz: 30.0/30.0 (100.0%)",
+    "[01:24:40]   [SELF-HEAL] Module 3 Knowledge Assessment Quiz: +30R +0V -0W",
+    "[01:24:42]   [LEARN] M4 Session 1 Self Check Quiz: +10R +0V -0W"
   ],
   "results": []
 }
