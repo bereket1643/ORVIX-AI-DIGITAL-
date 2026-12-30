@@ -10,7 +10,7 @@
   "runId": "52707774242",
   "runNumber": "107",
   "startedAt": "2026-12-30T08:02:22.889Z",
-  "updatedAt": "2026-12-30T08:11:26.612Z",
+  "updatedAt": "2026-12-30T08:12:11.611Z",
   "currentAccount": "motta_sec1014_@gmail.com",
   "activeAccounts": [
     "motta_sec1014_@gmail.com"
@@ -56,11 +56,11 @@
       "file": "motta_sec1014__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Retry 1 p5",
+      "phase": "C1 Retry 1 p1",
       "progress": 91,
       "startedAt": "2026-12-30T08:02:26.600Z",
       "endedAt": "",
-      "durationMs": 540007,
+      "durationMs": 585007,
       "quizzesDone": 6,
       "cacheHits": 75,
       "aiCalls": 1,
@@ -77,25 +77,7 @@
           "passPercent": 80,
           "retryRounds": 1,
           "notesLeft": 0,
-          "quizzesLeft": 2,
-          "failReason": "",
-          "lastError": "",
-          "pdf": "certificates/motta_sec1014_Course2.pdf",
-          "png": "certificates/motta_sec1014_Course2.png",
-          "updatedAt": "2026-12-30T08:00:18.357Z"
-        },
-        "4": {
-          "courseId": "4",
-          "tag": "Course3",
-          "status": "RUNNING",
-          "finalQuizName": "Module 2 Knowledge Assesment Quiz",
-          "finalScore": 30,
-          "finalMax": 30,
-          "finalPercent": 100,
-          "passPercent": 80,
-          "retryRounds": 1,
-          "notesLeft": 0,
-          "quizzesLeft": 2,
+          "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
           "pdf": "",
@@ -105,7 +87,7 @@
       },
       "courseStates": {
         "2": {
-          "badge": "🔁 1/4 p5",
+          "badge": "🔁 1/4 p1",
           "pct": 90
         }
       },
@@ -114,12 +96,10 @@
         "certificates/motta_sec1014_Course2.png"
       ],
       "error": "",
-      "failReason": "C1: 100% < 80% • max attempts • 121 notes left • 21 quizzes left",
-      "failedCourses": [
-        "2"
-      ],
-      "stepCount": 8,
-      "warningCount": 11,
+      "failReason": "",
+      "failedCourses": [],
+      "stepCount": 3,
+      "warningCount": 3,
       "errorCount": 0,
       "runId": "52707774242",
       "runNumber": "107"
@@ -237,7 +217,17 @@
     "[08:10:41]   [LEARN] Module 3 Knowledge Assessment Quiz: +30R +0V -0W",
     "[08:11:15]   [SCORE] Module 3 Knowledge Assessment Quiz: 30.0/30.0 (100.0%)",
     "[08:11:15]   [SELF-HEAL] Module 3 Knowledge Assessment Quiz: +30R +0V -0W",
-    "[08:11:17]   [LEARN] M6 Session 1 Self Check Quiz: +11R +0V -0W"
+    "[08:11:17]   [LEARN] M6 Session 1 Self Check Quiz: +11R +0V -0W",
+    "[08:11:34]   [SCORE] M6 Session 1 Self Check Quiz: 10.0/10.0 (100.0%)",
+    "[08:11:34]   [SELF-HEAL] M6 Session 1 Self Check Quiz: +11R +0V -0W",
+    "[08:11:36]   [LEARN] M6 Session 2 Self Check Quiz: +10R +0V -0W",
+    "[08:11:49]   [SCORE] M6 Session 2 Self Check Quiz: 10.0/10.0 (100.0%)",
+    "[08:11:49]   [SELF-HEAL] M6 Session 2 Self Check Quiz: +10R +0V -0W",
+    "[08:11:50]   [LEARN] M6 Session 3 Self Check Quiz: +10R +0V -0W",
+    "[08:12:04]   [SCORE] M6 Session 3 Self Check Quiz: 10.0/10.0 (100.0%)",
+    "[08:12:04]   [SELF-HEAL] M6 Session 3 Self Check Quiz: +10R +0V -0W",
+    "[08:12:07]   [LEARN] M4 Session 1 Self Check Quiz: +10R +0V -0W",
+    "[08:12:08]   [LEARN] M4 Session 1 Self Check Quiz: +10R +0V -0W"
   ],
   "results": []
 }
