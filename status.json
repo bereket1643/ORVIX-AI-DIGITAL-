@@ -10,7 +10,7 @@
   "runId": "52736402916",
   "runNumber": "118",
   "startedAt": "2026-12-30T11:03:58.617Z",
-  "updatedAt": "2026-12-30T11:07:47.853Z",
+  "updatedAt": "2026-12-30T11:08:32.854Z",
   "currentAccount": "motta_sec669_@gmail.com",
   "activeAccounts": [
     "motta_sec669_@gmail.com"
@@ -51,11 +51,11 @@
       "file": "motta_sec669__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Retry 1 p15",
+      "phase": "C1 Retry 1 p30",
       "progress": 91,
       "startedAt": "2026-12-30T11:04:02.847Z",
       "endedAt": "",
-      "durationMs": 225002,
+      "durationMs": 270003,
       "quizzesDone": 0,
       "cacheHits": 3,
       "aiCalls": 0,
@@ -65,9 +65,9 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "M1 Session 4 Self Check Quiz",
-          "finalScore": 10,
-          "finalMax": 10,
+          "finalQuizName": "Module 1 Knowledge Assessment Quiz",
+          "finalScore": 30,
+          "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
           "retryRounds": 1,
@@ -82,7 +82,7 @@
       },
       "courseStates": {
         "2": {
-          "badge": "🔁 1/4 p15",
+          "badge": "🔁 1/4 p30",
           "pct": 90
         }
       },
@@ -158,7 +158,11 @@
     "[11:07:21]   [LEARN] M1 Session 4 Self Check Quiz: +17R +0V -0W",
     "[11:07:23]   [LEARN] M1 Session 4 Self Check Quiz: +17R +0V -0W",
     "[11:07:47]   [SCORE] M1 Session 4 Self Check Quiz: 10.0/10.0 (100.0%)",
-    "[11:07:47]   [SELF-HEAL] M1 Session 4 Self Check Quiz: +17R +0V -0W"
+    "[11:07:47]   [SELF-HEAL] M1 Session 4 Self Check Quiz: +17R +0V -0W",
+    "[11:07:51]   [LEARN] Module 1 Knowledge Assessment Quiz: +30R +0V -0W",
+    "[11:07:53]   [LEARN] Module 1 Knowledge Assessment Quiz: +30R +0V -0W",
+    "[11:08:31]   [SCORE] Module 1 Knowledge Assessment Quiz: 30.0/30.0 (100.0%)",
+    "[11:08:31]   [SELF-HEAL] Module 1 Knowledge Assessment Quiz: +30R +0V -0W"
   ],
   "results": []
 }
