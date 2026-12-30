@@ -17,7 +17,7 @@
       "certs": {
         "2": "LOCKED",
         "3": "OPEN",
-        "4": "LOCKED"
+        "4": "OPEN"
       },
       "courseDetails": {
         "2": {
@@ -29,14 +29,14 @@
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 2,
+          "retryRounds": 0,
           "notesLeft": 0,
-          "quizzesLeft": 1,
-          "failReason": "",
+          "quizzesLeft": 0,
+          "failReason": "Not unlocked yet",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-30T01:18:05.706Z"
+          "updatedAt": "2026-12-30T01:29:25.445Z"
         },
         "3": {
           "courseId": "3",
@@ -59,20 +59,20 @@
         "4": {
           "courseId": "4",
           "tag": "Course3",
-          "status": "LOCKED",
-          "finalQuizName": "Final Assessment Quiz",
-          "finalScore": 70,
-          "finalMax": 70,
-          "finalPercent": 100,
+          "status": "OPEN",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
           "passPercent": 80,
-          "retryRounds": 4,
+          "retryRounds": 0,
           "notesLeft": 0,
-          "quizzesLeft": 2,
-          "failReason": "100% < 80% • 94 notes left • 26 quizzes left",
+          "quizzesLeft": 0,
+          "failReason": "",
           "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-29T20:42:06.645Z"
+          "pdf": "certificates/motta_sec1121_Course3.pdf",
+          "png": "certificates/motta_sec1121_Course3.png",
+          "updatedAt": "2026-12-30T01:29:31.611Z"
         }
       },
       "courseStates": {
@@ -83,16 +83,17 @@
       },
       "files": [
         "certificates/motta_sec1121_Course2.pdf",
-        "certificates/motta_sec1121_Course2.png"
+        "certificates/motta_sec1121_Course2.png",
+        "certificates/motta_sec1121_Course3.pdf",
+        "certificates/motta_sec1121_Course3.png"
       ],
       "error": "",
-      "failReason": "C3: 100% < 80% • 94 notes left • 26 quizzes left",
+      "failReason": "C1: Not unlocked yet",
       "failedCourses": [
-        "2",
-        "4"
+        "2"
       ],
-      "stepCount": 3,
-      "warningCount": 3,
+      "stepCount": 4,
+      "warningCount": 1,
       "errorCount": 0,
       "runId": "52653156277",
       "runNumber": "100",
