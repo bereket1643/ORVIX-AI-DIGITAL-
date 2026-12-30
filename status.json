@@ -10,9 +10,11 @@
   "runId": "52736402916",
   "runNumber": "118",
   "startedAt": "2026-12-30T11:03:58.617Z",
-  "updatedAt": "2026-12-30T11:04:00.176Z",
-  "currentAccount": "",
-  "activeAccounts": [],
+  "updatedAt": "2026-12-30T11:04:47.857Z",
+  "currentAccount": "motta_sec669_@gmail.com",
+  "activeAccounts": [
+    "motta_sec669_@gmail.com"
+  ],
   "startup": {
     "id": "startup",
     "name": "Set up & AI Preflight",
@@ -48,28 +50,47 @@
       "user": "motta_sec669_@gmail.com",
       "file": "motta_sec669__gmail_com.json",
       "fullName": "",
-      "status": "queued",
-      "phase": "Queued",
-      "progress": 0,
-      "startedAt": "",
+      "status": "running",
+      "phase": "C1 Checking cert",
+      "progress": 16,
+      "startedAt": "2026-12-30T11:04:02.847Z",
       "endedAt": "",
-      "durationMs": 0,
+      "durationMs": 45001,
       "quizzesDone": 0,
       "cacheHits": 0,
       "aiCalls": 0,
       "certs": {},
-      "courseDetails": {},
+      "courseDetails": {
+        "2": {
+          "courseId": "2",
+          "tag": "Course1",
+          "status": "RUNNING",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 121,
+          "quizzesLeft": 23,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-30T11:04:19.211Z"
+        }
+      },
       "courseStates": {
         "2": {
-          "badge": "⬜",
-          "pct": 0
+          "badge": "⏳ N 0/121",
+          "pct": 12
         }
       },
       "files": [],
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 0,
+      "stepCount": 2,
       "warningCount": 0,
       "errorCount": 0,
       "runId": "52736402916",
@@ -80,7 +101,9 @@
     "[11:03:58] ORVIX v4.0.1-tgfix | mode=full delivery=img | Students=1 x1 | Courses=2",
     "[11:03:58] Telegram: ON -> 8198876779 | AI: G:8 Q:0 C:0 OR:0 OL:OFF",
     "[11:04:00] AI Preflight OK via Gemini(gemini-2.5-flash)",
-    "[11:04:00] Loaded 1812 cached answers."
+    "[11:04:00] Loaded 1812 cached answers.",
+    "[11:04:19] Logged in: motta_sec669_@gmail.com",
+    "[11:04:47] [C1] Pass 1: 121 notes | 23 quizzes"
   ],
   "results": []
 }

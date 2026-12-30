@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-30T11:02:35.567Z",
+  "updatedAt": "2026-12-30T11:04:47.849Z",
   "accounts": [
     {
       "user": "motta_sec669_@gmail.com",
       "file": "motta_sec669__gmail_com.json",
       "fullName": "",
-      "status": "warning",
-      "phase": "Locked",
-      "progress": 100,
-      "startedAt": "2026-12-30T11:02:25.482Z",
-      "endedAt": "2026-12-30T11:02:35.567Z",
-      "durationMs": 10085,
+      "status": "running",
+      "phase": "C1 Checking cert",
+      "progress": 16,
+      "startedAt": "2026-12-30T11:04:02.847Z",
+      "endedAt": "",
+      "durationMs": 45002,
       "quizzesDone": 0,
       "cacheHits": 0,
       "aiCalls": 0,
@@ -23,20 +23,20 @@
         "2": {
           "courseId": "2",
           "tag": "Course1",
-          "status": "LOCKED",
+          "status": "RUNNING",
           "finalQuizName": "",
           "finalScore": null,
           "finalMax": null,
           "finalPercent": null,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 0,
-          "quizzesLeft": 0,
-          "failReason": "Not unlocked yet",
+          "notesLeft": 121,
+          "quizzesLeft": 23,
+          "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-30T11:02:35.554Z"
+          "updatedAt": "2026-12-30T11:04:19.211Z"
         },
         "3": {
           "courseId": "3",
@@ -77,8 +77,8 @@
       },
       "courseStates": {
         "2": {
-          "badge": "🔒",
-          "pct": 100
+          "badge": "⏳ N 0/121",
+          "pct": 12
         }
       },
       "files": [
@@ -88,17 +88,17 @@
         "certificates/motta_sec669_Course3.png"
       ],
       "error": "",
-      "failReason": "C1: Not unlocked yet",
+      "failReason": "",
       "failedCourses": [
         "2"
       ],
       "stepCount": 2,
-      "warningCount": 1,
+      "warningCount": 0,
       "errorCount": 0,
-      "runId": "52736247334",
-      "runNumber": "117",
-      "updatedAt": "2026-12-30T11:02:35.567Z",
-      "runsCount": 3
+      "runId": "52736402916",
+      "runNumber": "118",
+      "updatedAt": "2026-12-30T11:04:47.849Z",
+      "runsCount": 4
     },
     {
       "user": "motta_sec668_@gmail.com",
