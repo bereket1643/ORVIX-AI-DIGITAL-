@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T12:55:35.778Z",
+  "updatedAt": "2026-12-30T12:57:30.368Z",
   "accounts": [
     {
       "user": "motta_sec1159_@gmail.com",
@@ -8,9 +8,9 @@
       "status": "success",
       "phase": "Done",
       "progress": 100,
-      "startedAt": "2026-12-30T12:51:26.711Z",
-      "endedAt": "2026-12-30T12:55:35.777Z",
-      "durationMs": 249066,
+      "startedAt": "2026-12-30T12:56:47.686Z",
+      "endedAt": "2026-12-30T12:57:30.368Z",
+      "durationMs": 42682,
       "quizzesDone": 0,
       "cacheHits": 0,
       "aiCalls": 0,
@@ -32,11 +32,11 @@
           "retryRounds": 0,
           "notesLeft": 0,
           "quizzesLeft": 0,
-          "failReason": "The operation was aborted due to timeout",
+          "failReason": "",
           "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-30T12:53:17.026Z"
+          "pdf": "certificates/motta_sec1159_Course1.pdf",
+          "png": "certificates/motta_sec1159_Course1.png",
+          "updatedAt": "2026-12-30T12:57:02.050Z"
         },
         "3": {
           "courseId": "3",
@@ -50,11 +50,11 @@
           "retryRounds": 0,
           "notesLeft": 0,
           "quizzesLeft": 0,
-          "failReason": "The operation was aborted due to timeout",
+          "failReason": "",
           "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-30T12:54:14.487Z"
+          "pdf": "certificates/motta_sec1159_Course2.pdf",
+          "png": "certificates/motta_sec1159_Course2.png",
+          "updatedAt": "2026-12-30T12:57:13.771Z"
         },
         "4": {
           "courseId": "4",
@@ -68,38 +68,45 @@
           "retryRounds": 0,
           "notesLeft": 0,
           "quizzesLeft": 0,
-          "failReason": "The operation was aborted due to timeout",
+          "failReason": "",
           "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-30T12:55:35.773Z"
+          "pdf": "certificates/motta_sec1159_Course3.pdf",
+          "png": "certificates/motta_sec1159_Course3.png",
+          "updatedAt": "2026-12-30T12:57:30.364Z"
         }
       },
       "courseStates": {
         "2": {
-          "badge": "⚠️",
+          "badge": "✅",
           "pct": 100
         },
         "3": {
-          "badge": "⚠️",
+          "badge": "✅",
           "pct": 100
         },
         "4": {
-          "badge": "⚠️",
+          "badge": "✅",
           "pct": 100
         }
       },
-      "files": [],
+      "files": [
+        "certificates/motta_sec1159_Course1.pdf",
+        "certificates/motta_sec1159_Course1.png",
+        "certificates/motta_sec1159_Course2.pdf",
+        "certificates/motta_sec1159_Course2.png",
+        "certificates/motta_sec1159_Course3.pdf",
+        "certificates/motta_sec1159_Course3.png"
+      ],
       "error": "",
       "failReason": "",
       "failedCourses": [],
       "stepCount": 7,
       "warningCount": 0,
       "errorCount": 0,
-      "runId": "52753633918",
-      "runNumber": "119",
-      "updatedAt": "2026-12-30T12:55:35.778Z",
-      "runsCount": 1
+      "runId": "52754481146",
+      "runNumber": "122",
+      "updatedAt": "2026-12-30T12:57:30.368Z",
+      "runsCount": 2
     },
     {
       "user": "motta_sec669_@gmail.com",
