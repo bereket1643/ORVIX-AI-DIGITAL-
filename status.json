@@ -12,7 +12,7 @@
   "runId": "52701349925",
   "runNumber": "105",
   "startedAt": "2026-12-30T07:15:43.770Z",
-  "updatedAt": "2026-12-30T07:53:17.246Z",
+  "updatedAt": "2026-12-30T07:54:02.258Z",
   "currentAccount": "motta_sec1014_@gmail.com",
   "activeAccounts": [
     "motta_sec1014_@gmail.com"
@@ -69,10 +69,10 @@
       "fullName": "",
       "status": "running",
       "phase": "C2 Checking cert",
-      "progress": 40,
+      "progress": 49,
       "startedAt": "2026-12-30T07:15:47.215Z",
       "endedAt": "",
-      "durationMs": 2250027,
+      "durationMs": 2295039,
       "quizzesDone": 78,
       "cacheHits": 1134,
       "aiCalls": 7,
@@ -123,8 +123,8 @@
           "pct": 100
         },
         "3": {
-          "badge": "⏳ N 0/133",
-          "pct": 12
+          "badge": "⏳ N 110/133",
+          "pct": 39
         },
         "4": {
           "badge": "⬜",
