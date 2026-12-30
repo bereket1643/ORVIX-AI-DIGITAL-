@@ -56,9 +56,9 @@
       "file": "motta_sec1014__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Checking cert",
-      "progress": 77,
-      "startedAt": "2026-12-30T08:09:15.092Z",
+      "phase": "C1 Retry 1 p1",
+      "progress": 91,
+      "startedAt": "2026-12-30T08:02:26.600Z",
       "endedAt": "",
       "durationMs": 180001,
       "quizzesDone": 3,
@@ -87,8 +87,8 @@
       },
       "courseStates": {
         "2": {
-          "badge": "⏳ Q 0/1",
-          "pct": 76
+          "badge": "🔁 1/4 p1",
+          "pct": 90
         }
       },
       "files": [
