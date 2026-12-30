@@ -10,7 +10,7 @@
   "runId": "52736402916",
   "runNumber": "118",
   "startedAt": "2026-12-30T11:03:58.617Z",
-  "updatedAt": "2026-12-30T11:12:17.855Z",
+  "updatedAt": "2026-12-30T11:13:02.856Z",
   "currentAccount": "motta_sec669_@gmail.com",
   "activeAccounts": [
     "motta_sec669_@gmail.com"
@@ -55,7 +55,7 @@
       "progress": 91,
       "startedAt": "2026-12-30T11:04:02.847Z",
       "endedAt": "",
-      "durationMs": 495005,
+      "durationMs": 540005,
       "quizzesDone": 0,
       "cacheHits": 3,
       "aiCalls": 0,
@@ -196,7 +196,15 @@
     "[11:11:31]   [SCORE] M6 Session 3 Self Check Quiz: 10.0/10.0 (100.0%)",
     "[11:11:31]   [SELF-HEAL] M6 Session 3 Self Check Quiz: +10R +0V -0W",
     "[11:11:35]   [LEARN] M4 Session 1 Self Check Quiz: +10R +0V -0W",
-    "[11:11:37]   [LEARN] M4 Session 1 Self Check Quiz: +10R +0V -0W"
+    "[11:11:37]   [LEARN] M4 Session 1 Self Check Quiz: +10R +0V -0W",
+    "[11:12:23]   [SCORE] M4 Session 1 Self Check Quiz: 10.0/10.0 (100.0%)",
+    "[11:12:23]   [SELF-HEAL] M4 Session 1 Self Check Quiz: +10R +0V -0W",
+    "[11:12:27]   [LEARN] M4 Session 2 Self-check Quiz: +10R +0V -0W",
+    "[11:12:29]   [LEARN] M4 Session 2 Self-check Quiz: +10R +0V -0W",
+    "[11:12:45]   [SCORE] M4 Session 2 Self-check Quiz: 10.0/10.0 (100.0%)",
+    "[11:12:45]   [SELF-HEAL] M4 Session 2 Self-check Quiz: +10R +0V -0W",
+    "[11:12:49]   [LEARN] M4 Session 3 Self-check Quiz: +10R +0V -0W",
+    "[11:12:51]   [LEARN] M4 Session 3 Self-check Quiz: +10R +0V -0W"
   ],
   "results": []
 }
