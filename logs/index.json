@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T08:26:17.272Z",
+  "updatedAt": "2026-12-30T08:27:02.273Z",
   "accounts": [
     {
       "user": "motta_sec1014_@gmail.com",
@@ -10,7 +10,7 @@
       "progress": 99,
       "startedAt": "2026-12-30T07:15:47.215Z",
       "endedAt": "",
-      "durationMs": 4230058,
+      "durationMs": 4275059,
       "quizzesDone": 122,
       "cacheHits": 1840,
       "aiCalls": 11,
@@ -59,10 +59,10 @@
           "courseId": "4",
           "tag": "Course3",
           "status": "RUNNING",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 70,
+          "finalMax": 70,
+          "finalPercent": 100,
           "passPercent": 80,
           "retryRounds": 4,
           "notesLeft": 0,
@@ -102,7 +102,7 @@
       "errorCount": 0,
       "runId": "52701349925",
       "runNumber": "105",
-      "updatedAt": "2026-12-30T08:26:17.272Z",
+      "updatedAt": "2026-12-30T08:27:02.273Z",
       "runsCount": 1
     },
     {

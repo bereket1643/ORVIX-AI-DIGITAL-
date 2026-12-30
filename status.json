@@ -12,7 +12,7 @@
   "runId": "52701349925",
   "runNumber": "105",
   "startedAt": "2026-12-30T07:15:43.770Z",
-  "updatedAt": "2026-12-30T08:26:17.276Z",
+  "updatedAt": "2026-12-30T08:27:02.278Z",
   "currentAccount": "motta_sec1014_@gmail.com",
   "activeAccounts": [
     "motta_sec1014_@gmail.com"
@@ -107,7 +107,7 @@
       "progress": 99,
       "startedAt": "2026-12-30T07:15:47.215Z",
       "endedAt": "",
-      "durationMs": 4230056,
+      "durationMs": 4275057,
       "quizzesDone": 122,
       "cacheHits": 1840,
       "aiCalls": 11,
@@ -145,7 +145,25 @@
           "passPercent": 80,
           "retryRounds": 1,
           "notesLeft": 0,
-          "quizzesLeft": 0,
+          "quizzesLeft": 2,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec1014_Course2.pdf",
+          "png": "certificates/motta_sec1014_Course2.png",
+          "updatedAt": "2026-12-30T08:00:18.357Z"
+        },
+        "4": {
+          "courseId": "4",
+          "tag": "Course3",
+          "status": "RUNNING",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 70,
+          "finalMax": 70,
+          "finalPercent": 100,
+          "passPercent": 80,
+          "retryRounds": 4,
+          "notesLeft": 0,
+          "quizzesLeft": 2,
           "failReason": "",
           "lastError": "",
           "pdf": "",
@@ -184,10 +202,6 @@
     }
   ],
   "logs": [
-    "[08:05:12]   [SCORE] M5-Session 2 Self Check 1 Quiz: 10.0/10.0 (100.0%)",
-    "[08:05:12]   [SELF-HEAL] M5-Session 2 Self Check 1 Quiz: +10R +0V -0W",
-    "[08:05:12]   [C3] LOCKED -> Retry 1/4",
-    "[08:05:14]   [LEARN] M1-Session1 Self Check 1 Quiz: +10R +0V -0W",
     "[08:05:30]   [SCORE] M1-Session1 Self Check 1 Quiz: 10.0/10.0 (100.0%)",
     "[08:05:30]   [SELF-HEAL] M1-Session1 Self Check 1 Quiz: +10R +0V -0W",
     "[08:05:32]   [LEARN] M1 Session 2 Self Check 1 Quiz: +10R +0V -0W",
@@ -363,7 +377,11 @@
     "[08:25:17]   [C3] LOCKED -> Retry 4/4",
     "[08:25:19]   [LEARN] Final Assessment Quiz: +35R +0V -0W",
     "[08:26:10]   [SCORE] Final Assessment Quiz: 68.0/70.0 (97.1%)",
-    "[08:26:10]   [SELF-HEAL] Final Assessment Quiz: +35R +0V -0W"
+    "[08:26:10]   [SELF-HEAL] Final Assessment Quiz: +35R +0V -0W",
+    "[08:26:45]   [LEARN] M5-Session 1 Self Check 1 Quiz: +10R +0V -0W",
+    "[08:26:46]   [LEARN] M5-Session 1 Self Check 1 Quiz: +10R +0V -0W",
+    "[08:27:02]   [SCORE] M5-Session 1 Self Check 1 Quiz: 7.0/10.0 (70.0%)",
+    "[08:27:02]   [SELF-HEAL] M5-Session 1 Self Check 1 Quiz: +10R +0V -0W"
   ],
   "results": []
 }
