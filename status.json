@@ -10,7 +10,7 @@
   "runId": "52653156277",
   "runNumber": "100",
   "startedAt": "2026-12-30T01:17:58.031Z",
-  "updatedAt": "2026-12-30T01:24:46.546Z",
+  "updatedAt": "2026-12-30T01:25:31.546Z",
   "currentAccount": "motta_sec1121_@gmail.com",
   "activeAccounts": [
     "motta_sec1121_@gmail.com"
@@ -51,11 +51,11 @@
       "file": "motta_sec1121__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Retry 1 p1",
-      "progress": 91,
+      "phase": "C1 Retry 2/4",
+      "progress": 92,
       "startedAt": "2026-12-30T01:18:01.537Z",
       "endedAt": "",
-      "durationMs": 405005,
+      "durationMs": 450005,
       "quizzesDone": 6,
       "cacheHits": 77,
       "aiCalls": 2,
@@ -70,7 +70,7 @@
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 1,
+          "retryRounds": 2,
           "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
@@ -82,8 +82,8 @@
       },
       "courseStates": {
         "2": {
-          "badge": "🔁 1/4 p1",
-          "pct": 90
+          "badge": "🔁 2/4 100%",
+          "pct": 92
         }
       },
       "files": [
@@ -195,7 +195,13 @@
     "[01:24:07]   [LEARN] Module 3 Knowledge Assessment Quiz: +30R +0V -0W",
     "[01:24:40]   [SCORE] Module 3 Knowledge Assessment Quiz: 30.0/30.0 (100.0%)",
     "[01:24:40]   [SELF-HEAL] Module 3 Knowledge Assessment Quiz: +30R +0V -0W",
-    "[01:24:42]   [LEARN] M4 Session 1 Self Check Quiz: +10R +0V -0W"
+    "[01:24:42]   [LEARN] M4 Session 1 Self Check Quiz: +10R +0V -0W",
+    "[01:24:55]   [SCORE] M4 Session 1 Self Check Quiz: 10.0/10.0 (100.0%)",
+    "[01:24:55]   [SELF-HEAL] M4 Session 1 Self Check Quiz: +10R +0V -0W",
+    "[01:24:56]   [LEARN] M4 Session 2 Self-check Quiz: +10R +0V -0W",
+    "[01:25:09]   [SCORE] M4 Session 2 Self-check Quiz: 10.0/10.0 (100.0%)",
+    "[01:25:09]   [SELF-HEAL] M4 Session 2 Self-check Quiz: +10R +0V -0W",
+    "[01:25:31]   [C1] LOCKED -> Retry 2/4"
   ],
   "results": []
 }
