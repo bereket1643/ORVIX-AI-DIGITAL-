@@ -10,7 +10,7 @@
   "runId": "52708823655",
   "runNumber": "108",
   "startedAt": "2026-12-30T08:09:10.311Z",
-  "updatedAt": "2026-12-30T08:25:00.102Z",
+  "updatedAt": "2026-12-30T08:25:45.103Z",
   "currentAccount": "motta_sec1014_@gmail.com",
   "activeAccounts": [
     "motta_sec1014_@gmail.com"
@@ -56,11 +56,11 @@
       "file": "motta_sec1014__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Retry 1 p5",
+      "phase": "C1 Retry 1 p10",
       "progress": 91,
       "startedAt": "2026-12-30T08:09:15.092Z",
       "endedAt": "",
-      "durationMs": 945006,
+      "durationMs": 990006,
       "quizzesDone": 5,
       "cacheHits": 83,
       "aiCalls": 0,
@@ -77,25 +77,7 @@
           "passPercent": 80,
           "retryRounds": 1,
           "notesLeft": 0,
-          "quizzesLeft": 2,
-          "failReason": "",
-          "lastError": "",
-          "pdf": "certificates/motta_sec1014_Course2.pdf",
-          "png": "certificates/motta_sec1014_Course2.png",
-          "updatedAt": "2026-12-30T08:00:18.357Z"
-        },
-        "4": {
-          "courseId": "4",
-          "tag": "Course3",
-          "status": "RUNNING",
-          "finalQuizName": "Final Assessment Quiz",
-          "finalScore": 70,
-          "finalMax": 70,
-          "finalPercent": 100,
-          "passPercent": 80,
-          "retryRounds": 3,
-          "notesLeft": 0,
-          "quizzesLeft": 2,
+          "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
           "pdf": "",
@@ -105,7 +87,7 @@
       },
       "courseStates": {
         "2": {
-          "badge": "🔁 1/4 p5",
+          "badge": "🔁 1/4 p10",
           "pct": 90
         }
       },
@@ -286,7 +268,15 @@
     "[08:24:46]   [SCORE] M6 Session 1 Self Check Quiz: 10.0/10.0 (100.0%)",
     "[08:24:46]   [SELF-HEAL] M6 Session 1 Self Check Quiz: +11R +0V -0W",
     "[08:24:48]   [LEARN] M6 Session 2 Self Check Quiz: +10R +0V -0W",
-    "[08:24:49]   [LEARN] M6 Session 2 Self Check Quiz: +10R +0V -0W"
+    "[08:24:49]   [LEARN] M6 Session 2 Self Check Quiz: +10R +0V -0W",
+    "[08:25:06]   [SCORE] M6 Session 2 Self Check Quiz: 10.0/10.0 (100.0%)",
+    "[08:25:06]   [SELF-HEAL] M6 Session 2 Self Check Quiz: +10R +0V -0W",
+    "[08:25:09]   [LEARN] M6 Session 3 Self Check Quiz: +10R +0V -0W",
+    "[08:25:10]   [LEARN] M6 Session 3 Self Check Quiz: +10R +0V -0W",
+    "[08:25:26]   [SCORE] M6 Session 3 Self Check Quiz: 10.0/10.0 (100.0%)",
+    "[08:25:26]   [SELF-HEAL] M6 Session 3 Self Check Quiz: +10R +0V -0W",
+    "[08:25:29]   [LEARN] Module 6 Knowledge Assessment Quiz: +30R +0V -0W",
+    "[08:25:31]   [LEARN] Module 6 Knowledge Assessment Quiz: +30R +0V -0W"
   ],
   "results": []
 }
