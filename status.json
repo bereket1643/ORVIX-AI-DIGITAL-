@@ -4,15 +4,13 @@
   "mode": "full",
   "delivery": "img",
   "courses": [
-    "2",
-    "3",
-    "4"
+    "2"
   ],
   "parallel": 1,
   "runId": "52707774242",
   "runNumber": "107",
   "startedAt": "2026-12-30T08:02:22.889Z",
-  "updatedAt": "2026-12-30T08:10:41.610Z",
+  "updatedAt": "2026-12-30T08:11:26.612Z",
   "currentAccount": "motta_sec1014_@gmail.com",
   "activeAccounts": [
     "motta_sec1014_@gmail.com"
@@ -28,12 +26,12 @@
       {
         "ts": "08:02:22",
         "level": "info",
-        "text": "ORVIX v4.0.1-tgfix | mode=full delivery=img | Students=1 x1 | Courses=2,3,4"
+        "text": "ORVIX v4.0.1-tgfix | mode=full delivery=img | Students=1 x1 | Courses=2"
       },
       {
         "ts": "08:02:22",
         "level": "info",
-        "text": "Telegram: ON -> 8198876779 | AI: G:8 Q:0 C:0 OR:0 OL:OFF"
+        "text": "Telegram: ON -> 8198876779 | AI: G:10 Q:1 C:0 OR:0 OL:qwen2.5:1.5b"
       },
       {
         "ts": "08:02:22",
@@ -58,11 +56,11 @@
       "file": "motta_sec1014__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Retry 1 p1",
+      "phase": "C1 Retry 1 p5",
       "progress": 91,
       "startedAt": "2026-12-30T08:02:26.600Z",
       "endedAt": "",
-      "durationMs": 495007,
+      "durationMs": 540007,
       "quizzesDone": 6,
       "cacheHits": 75,
       "aiCalls": 1,
@@ -72,10 +70,10 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
+          "finalQuizName": "Module 3 Knowledge Assessment Quiz",
+          "finalScore": 30,
+          "finalMax": 30,
+          "finalPercent": 100,
           "passPercent": 80,
           "retryRounds": 1,
           "notesLeft": 0,
@@ -84,12 +82,12 @@
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-30T08:09:19.232Z"
+          "updatedAt": "2026-12-30T08:02:30.072Z"
         }
       },
       "courseStates": {
         "2": {
-          "badge": "🔁 1/4 p1",
+          "badge": "🔁 1/4 p5",
           "pct": 90
         }
       },
@@ -216,7 +214,10 @@
     "[08:10:37]   [SCORE] M3 Session 3 Self-check Quiz: 6.4/10.0 (64.3%)",
     "[08:10:37]   [SELF-HEAL] M3 Session 3 Self-check Quiz: +10R +0V -0W",
     "[08:10:39]   [LEARN] Module 3 Knowledge Assessment Quiz: +30R +0V -0W",
-    "[08:10:41]   [LEARN] Module 3 Knowledge Assessment Quiz: +30R +0V -0W"
+    "[08:10:41]   [LEARN] Module 3 Knowledge Assessment Quiz: +30R +0V -0W",
+    "[08:11:15]   [SCORE] Module 3 Knowledge Assessment Quiz: 30.0/30.0 (100.0%)",
+    "[08:11:15]   [SELF-HEAL] Module 3 Knowledge Assessment Quiz: +30R +0V -0W",
+    "[08:11:17]   [LEARN] M6 Session 1 Self Check Quiz: +11R +0V -0W"
   ],
   "results": []
 }
