@@ -12,9 +12,11 @@
   "runId": "52757474537",
   "runNumber": "125",
   "startedAt": "2026-12-30T13:14:41.835Z",
-  "updatedAt": "2026-12-30T13:14:42.377Z",
-  "currentAccount": "",
-  "activeAccounts": [],
+  "updatedAt": "2026-12-30T13:15:32.923Z",
+  "currentAccount": "motta_sec520_@gmail.com",
+  "activeAccounts": [
+    "motta_sec520_@gmail.com"
+  ],
   "startup": {
     "id": "startup",
     "name": "Set up & AI Preflight",
@@ -50,21 +52,40 @@
       "user": "motta_sec520_@gmail.com",
       "file": "motta_sec520__gmail_com.json",
       "fullName": "",
-      "status": "queued",
-      "phase": "Queued",
-      "progress": 0,
-      "startedAt": "",
+      "status": "running",
+      "phase": "C1 Checking cert",
+      "progress": 7,
+      "startedAt": "2026-12-30T13:14:47.912Z",
       "endedAt": "",
-      "durationMs": 0,
+      "durationMs": 44999,
       "quizzesDone": 0,
       "cacheHits": 0,
       "aiCalls": 0,
       "certs": {},
-      "courseDetails": {},
+      "courseDetails": {
+        "2": {
+          "courseId": "2",
+          "tag": "Course1",
+          "status": "RUNNING",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-30T13:15:05.323Z"
+        }
+      },
       "courseStates": {
         "2": {
-          "badge": "⬜",
-          "pct": 0
+          "badge": "🔎",
+          "pct": 5
         },
         "3": {
           "badge": "⬜",
@@ -79,7 +100,7 @@
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 0,
+      "stepCount": 2,
       "warningCount": 0,
       "errorCount": 0,
       "runId": "52757474537",
@@ -90,7 +111,8 @@
     "[13:14:41] ORVIX v4.0.1-tgfix | mode=full delivery=img | Students=1 x1 | Courses=2,3,4",
     "[13:14:41] Telegram: ON -> 8198876779 | AI: G:8 Q:0 C:0 OR:0 OL:OFF",
     "[13:14:42] AI Preflight OK via Gemini(gemini-2.5-flash)",
-    "[13:14:42] Loaded 1813 cached answers."
+    "[13:14:42] Loaded 1813 cached answers.",
+    "[13:15:05] Logged in: motta_sec520_@gmail.com"
   ],
   "results": []
 }
