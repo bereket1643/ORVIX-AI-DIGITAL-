@@ -1,38 +1,48 @@
 {
-  "state": "running",
+  "state": "completed",
   "version": "v4.0.1-tgfix",
-  "mode": "cert_only",
+  "mode": "full",
   "delivery": "img",
   "courses": [
-    "4"
+    "2"
   ],
   "parallel": 1,
   "runId": "52708823655",
   "runNumber": "108",
   "startedAt": "2026-12-30T08:09:10.311Z",
-  "updatedAt": "2026-12-30T08:26:50.362Z",
+  "updatedAt": "2026-12-30T08:26:55.593Z",
   "currentAccount": "",
   "activeAccounts": [],
   "startup": {
     "id": "startup",
     "name": "Set up & AI Preflight",
     "status": "success",
-    "startedAt": "2026-12-30T08:26:46.464Z",
-    "endedAt": "2026-12-30T08:26:46.471Z",
-    "durationMs": 7,
+    "startedAt": "2026-12-30T08:09:10.311Z",
+    "endedAt": "2026-12-30T08:09:12.570Z",
+    "durationMs": 2259,
     "lines": [
       {
-        "ts": "08:26:46",
+        "ts": "08:09:10",
         "level": "info",
-        "text": "ORVIX v4.0.1-tgfix | mode=cert_only delivery=img | Students=1 x1 | Courses=4"
+        "text": "ORVIX v4.0.1-tgfix | mode=full delivery=img | Students=1 x1 | Courses=2"
       },
       {
-        "ts": "08:26:46",
+        "ts": "08:09:10",
         "level": "info",
         "text": "Telegram: ON -> 8198876779 | AI: G:10 Q:1 C:0 OR:0 OL:qwen2.5:1.5b"
       },
       {
-        "ts": "08:26:46",
+        "ts": "08:09:10",
+        "level": "ok",
+        "text": "Ollama online -> qwen2.5:1.5b"
+      },
+      {
+        "ts": "08:09:12",
+        "level": "ok",
+        "text": "AI Preflight OK via Gemini(gemini-2.5-flash)"
+      },
+      {
+        "ts": "08:09:12",
         "level": "info",
         "text": "Loaded 1802 cached answers."
       },
@@ -40,6 +50,11 @@
         "ts": "08:26:50",
         "level": "ok",
         "text": "<<< Done motta_sec1014_@gmail.com (17m 35s) | Qz:34 Cache:529 AI:1"
+      },
+      {
+        "ts": "08:26:51",
+        "level": "ok",
+        "text": "  [TG SENT] sendPhoto -> motta_sec1014_Course1.png"
       }
     ]
   },
@@ -98,8 +113,8 @@
       "stepCount": 4,
       "warningCount": 2,
       "errorCount": 0,
-      "runId": "52711606165",
-      "runNumber": "110"
+      "runId": "52708823655",
+      "runNumber": "108"
     }
   ],
   "logs": [
@@ -279,7 +294,8 @@
     "[08:26:44]   [C1] CERTIFICATE UNLOCKED (Round 1)!",
     "[08:26:48]   [CERT PDF] certificates/motta_sec1014_Course1.pdf (5802 KB)",
     "[08:26:50]   [CERT IMG] certificates/motta_sec1014_Course1.png",
-    "[08:26:50] <<< Done motta_sec1014_@gmail.com (17m 35s) | Qz:34 Cache:529 AI:1"
+    "[08:26:50] <<< Done motta_sec1014_@gmail.com (17m 35s) | Qz:34 Cache:529 AI:1",
+    "[08:26:51]   [TG SENT] sendPhoto -> motta_sec1014_Course1.png"
   ],
   "results": [
     {
