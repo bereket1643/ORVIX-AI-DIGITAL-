@@ -19,27 +19,27 @@
     "id": "startup",
     "name": "Set up & AI Preflight",
     "status": "success",
-    "startedAt": "2026-12-30T01:17:58.031Z",
-    "endedAt": "2026-12-30T01:17:58.617Z",
-    "durationMs": 586,
+    "startedAt": "2026-12-30T01:33:04.889Z",
+    "endedAt": "2026-12-30T01:33:05.319Z",
+    "durationMs": 430,
     "lines": [
       {
-        "ts": "01:17:58",
+        "ts": "01:33:04",
         "level": "info",
         "text": "ORVIX v4.0.1-tgfix | mode=full delivery=img | Students=1 x1 | Courses=2"
       },
       {
-        "ts": "01:17:58",
+        "ts": "01:33:04",
         "level": "info",
         "text": "Telegram: ON -> 8198876779 | AI: G:8 Q:0 C:0 OR:0 OL:OFF"
       },
       {
-        "ts": "01:17:58",
+        "ts": "01:33:05",
         "level": "ok",
         "text": "AI Preflight OK via Gemini(gemini-2.5-flash)"
       },
       {
-        "ts": "01:17:58",
+        "ts": "01:33:05",
         "level": "info",
         "text": "Loaded 1797 cached answers."
       }
@@ -51,9 +51,9 @@
       "file": "motta_sec1121__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Retry 4 p1",
-      "progress": 96,
-      "startedAt": "2026-12-30T01:18:01.537Z",
+      "phase": "C1 Retry 1 p10",
+      "progress": 91,
+      "startedAt": "2026-12-30T01:33:08.776Z",
       "endedAt": "",
       "durationMs": 1395017,
       "quizzesDone": 6,
@@ -70,9 +70,9 @@
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 4,
+          "retryRounds": 1,
           "notesLeft": 0,
-          "quizzesLeft": 1,
+          "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
           "pdf": "",
@@ -82,8 +82,8 @@
       },
       "courseStates": {
         "2": {
-          "badge": "🔁 4/4 p1",
-          "pct": 96
+          "badge": "🔁 1/4 p10",
+          "pct": 90
         }
       },
       "files": [
@@ -96,8 +96,8 @@
       "stepCount": 3,
       "warningCount": 6,
       "errorCount": 0,
-      "runId": "52653156277",
-      "runNumber": "100"
+      "runId": "52655362033",
+      "runNumber": "102"
     }
   ],
   "logs": [

@@ -6,9 +6,9 @@
       "file": "motta_sec1121__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Retry 4 p1",
-      "progress": 96,
-      "startedAt": "2026-12-30T01:18:01.537Z",
+      "phase": "C1 Retry 1 p10",
+      "progress": 91,
+      "startedAt": "2026-12-30T01:33:08.776Z",
       "endedAt": "",
       "durationMs": 1395019,
       "quizzesDone": 6,
@@ -29,9 +29,9 @@
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 4,
+          "retryRounds": 1,
           "notesLeft": 0,
-          "quizzesLeft": 1,
+          "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
           "pdf": "",
@@ -77,8 +77,8 @@
       },
       "courseStates": {
         "2": {
-          "badge": "🔁 4/4 p1",
-          "pct": 96
+          "badge": "🔁 1/4 p10",
+          "pct": 90
         }
       },
       "files": [
