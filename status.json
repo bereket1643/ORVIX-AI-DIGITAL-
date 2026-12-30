@@ -12,7 +12,7 @@
   "runId": "52713486552",
   "runNumber": "111",
   "startedAt": "2026-12-30T08:38:53.986Z",
-  "updatedAt": "2026-12-30T09:09:42.825Z",
+  "updatedAt": "2026-12-30T09:11:12.825Z",
   "currentAccount": "motta_sec495_@gmail.com",
   "activeAccounts": [
     "motta_sec495_@gmail.com"
@@ -94,6 +94,16 @@
         "ts": "09:08:25",
         "level": "warn",
         "text": "  [TG EDIT SKIP] fetch failed"
+      },
+      {
+        "ts": "09:10:37",
+        "level": "warn",
+        "text": "  [TG EDIT SKIP] fetch failed"
+      },
+      {
+        "ts": "09:10:49",
+        "level": "warn",
+        "text": "  [TG EDIT SKIP] fetch failed"
       }
     ]
   },
@@ -103,11 +113,11 @@
       "file": "motta_sec495__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Retry 4 p10",
+      "phase": "C1 Retry 4 p30",
       "progress": 35,
       "startedAt": "2026-12-30T08:38:57.801Z",
       "endedAt": "",
-      "durationMs": 1845020,
+      "durationMs": 1935020,
       "quizzesDone": 6,
       "cacheHits": 86,
       "aiCalls": 2,
@@ -134,7 +144,7 @@
       },
       "courseStates": {
         "2": {
-          "badge": "🔁 4/4 p10",
+          "badge": "🔁 4/4 p30",
           "pct": 96
         },
         "3": {
@@ -151,30 +161,13 @@
       "failReason": "",
       "failedCourses": [],
       "stepCount": 3,
-      "warningCount": 16,
+      "warningCount": 19,
       "errorCount": 0,
       "runId": "52713486552",
       "runNumber": "111"
     }
   ],
   "logs": [
-    "[08:55:02]   [SELF-HEAL] M3 Session 2 Self-check Quiz: +10R +0V -0W",
-    "[08:55:04]   [LEARN] M3 Session 3 Self-check Quiz: +10R +0V -0W",
-    "[08:55:05]   [LEARN] M3 Session 3 Self-check Quiz: +10R +0V -0W",
-    "[08:55:08]   [SCORE] M3 Session 3 Self-check Quiz: 6.4/10.0 (64.3%)",
-    "[08:55:08]   [SELF-HEAL] M3 Session 3 Self-check Quiz: +10R +0V -0W",
-    "[08:55:10]   [LEARN] Module 3 Knowledge Assessment Quiz: +30R +0V -0W",
-    "[08:55:12]   [LEARN] Module 3 Knowledge Assessment Quiz: +30R +0V -0W",
-    "[08:55:47]   [SCORE] Module 3 Knowledge Assessment Quiz: 29.0/30.0 (96.7%)",
-    "[08:55:47]   [SELF-HEAL] Module 3 Knowledge Assessment Quiz: +30R +0V -0W",
-    "[08:55:49]   [LEARN] M5 Session 1 Self Check Quiz: +10R +0V -0W",
-    "[08:55:50]   [LEARN] M5 Session 1 Self Check Quiz: +10R +0V -0W",
-    "[08:56:03]   [SCORE] M5 Session 1 Self Check Quiz: 10.0/10.0 (100.0%)",
-    "[08:56:03]   [SELF-HEAL] M5 Session 1 Self Check Quiz: +10R +0V -0W",
-    "[08:56:04]   [LEARN] M5 Session 2 Self Check Quiz: +10R +0V -0W",
-    "[08:56:05]   [LEARN] M5 Session 2 Self Check Quiz: +10R +0V -0W",
-    "[08:56:17]   [SCORE] M5 Session 2 Self Check Quiz: 10.0/10.0 (100.0%)",
-    "[08:56:17]   [SELF-HEAL] M5 Session 2 Self Check Quiz: +10R +0V -0W",
     "[08:56:19]   [LEARN] M5 Session 3 Self Checck Quiz: +10R +0V -0W",
     "[08:56:19]   [LEARN] M5 Session 3 Self Checck Quiz: +10R +0V -0W",
     "[08:56:32]   [SCORE] M5 Session 3 Self Checck Quiz: 10.0/10.0 (100.0%)",
@@ -337,7 +330,24 @@
     "[09:09:27]   [SCORE] M1 Session 1 Self Check Quiz: 10.0/10.0 (100.0%)",
     "[09:09:27]   [SELF-HEAL] M1 Session 1 Self Check Quiz: +11R +0V -0W",
     "[09:09:29]   [LEARN] M1 Session 2 Self Check Quiz: +15R +0V -0W",
-    "[09:09:29]   [LEARN] M1 Session 2 Self Check Quiz: +15R +0V -0W"
+    "[09:09:29]   [LEARN] M1 Session 2 Self Check Quiz: +15R +0V -0W",
+    "[09:09:48]   [SCORE] M1 Session 2 Self Check Quiz: 10.0/10.0 (100.0%)",
+    "[09:09:48]   [SELF-HEAL] M1 Session 2 Self Check Quiz: +15R +0V -0W",
+    "[09:09:49]   [LEARN] M1 Session 3 Self Check Quiz: +14R +0V -0W",
+    "[09:09:50]   [LEARN] M1 Session 3 Self Check Quiz: +14R +0V -0W",
+    "[09:09:52]   [TG EDIT SKIP] fetch failed",
+    "[09:10:07]   [SCORE] M1 Session 3 Self Check Quiz: 10.0/10.0 (100.0%)",
+    "[09:10:07]   [SELF-HEAL] M1 Session 3 Self Check Quiz: +14R +0V -0W",
+    "[09:10:09]   [LEARN] M1 Session 4 Self Check Quiz: +17R +0V -0W",
+    "[09:10:10]   [LEARN] M1 Session 4 Self Check Quiz: +17R +0V -0W",
+    "[09:10:11]   [TG EDIT SKIP] fetch failed",
+    "[09:10:24]   [TG EDIT SKIP] fetch failed",
+    "[09:10:29]   [SCORE] M1 Session 4 Self Check Quiz: 10.0/10.0 (100.0%)",
+    "[09:10:29]   [SELF-HEAL] M1 Session 4 Self Check Quiz: +17R +0V -0W",
+    "[09:10:31]   [LEARN] Module 1 Knowledge Assessment Quiz: +30R +0V -0W",
+    "[09:10:32]   [LEARN] Module 1 Knowledge Assessment Quiz: +30R +0V -0W",
+    "[09:10:37]   [TG EDIT SKIP] fetch failed",
+    "[09:10:49]   [TG EDIT SKIP] fetch failed"
   ],
   "results": []
 }
