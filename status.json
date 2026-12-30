@@ -12,7 +12,7 @@
   "runId": "52757968786",
   "runNumber": "127",
   "startedAt": "2026-12-30T13:17:49.361Z",
-  "updatedAt": "2026-12-30T14:00:39.006Z",
+  "updatedAt": "2026-12-30T14:01:24.006Z",
   "currentAccount": "motta_sec520_@gmail.com",
   "activeAccounts": [
     "motta_sec520_@gmail.com"
@@ -68,11 +68,11 @@
       "file": "motta_sec520__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Retry 3 p10",
+      "phase": "C1 Retry 3 p30",
       "progress": 35,
       "startedAt": "2026-12-30T13:17:53.961Z",
       "endedAt": "",
-      "durationMs": 2565039,
+      "durationMs": 2610040,
       "quizzesDone": 6,
       "cacheHits": 79,
       "aiCalls": 1,
@@ -99,7 +99,7 @@
       },
       "courseStates": {
         "2": {
-          "badge": "🔁 3/4 p10",
+          "badge": "🔁 3/4 p30",
           "pct": 94
         },
         "3": {
@@ -123,10 +123,6 @@
     }
   ],
   "logs": [
-    "[13:36:31]   [LEARN] M4 Session 3 Self-check Quiz: +10R +0V -0W",
-    "[13:36:48]   [SCORE] M4 Session 3 Self-check Quiz: 10.0/10.0 (100.0%)",
-    "[13:36:48]   [SELF-HEAL] M4 Session 3 Self-check Quiz: +10R +0V -0W",
-    "[13:36:50]   [LEARN] Module 4 Knowledge Assessment Quiz: +30R +0V -0W",
     "[13:37:36]   [SCORE] Module 4 Knowledge Assessment Quiz: 30.0/30.0 (100.0%)",
     "[13:37:36]   [SELF-HEAL] Module 4 Knowledge Assessment Quiz: +30R +0V -0W",
     "[13:37:40]   [LEARN] M5 Session 1 Self Check Quiz: +10R +0V -0W",
@@ -302,7 +298,11 @@
     "[14:00:34]   [SCORE] M3 Session 2 Self-check Quiz: 10.0/10.0 (100.0%)",
     "[14:00:34]   [SELF-HEAL] M3 Session 2 Self-check Quiz: +10R +0V -0W",
     "[14:00:36]   [LEARN] M3 Session 3 Self-check Quiz: +10R +0V -0W",
-    "[14:00:37]   [LEARN] M3 Session 3 Self-check Quiz: +10R +0V -0W"
+    "[14:00:37]   [LEARN] M3 Session 3 Self-check Quiz: +10R +0V -0W",
+    "[14:00:43]   [SCORE] M3 Session 3 Self-check Quiz: 6.4/10.0 (64.3%)",
+    "[14:00:43]   [SELF-HEAL] M3 Session 3 Self-check Quiz: +10R +0V -0W",
+    "[14:00:45]   [LEARN] Module 3 Knowledge Assessment Quiz: +30R +0V -0W",
+    "[14:00:47]   [LEARN] Module 3 Knowledge Assessment Quiz: +30R +0V -0W"
   ],
   "results": []
 }
