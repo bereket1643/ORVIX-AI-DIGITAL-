@@ -1,5 +1,5 @@
 {
-  "state": "running",
+  "state": "completed",
   "version": "v4.0.1-tgfix",
   "mode": "full",
   "delivery": "img",
@@ -12,7 +12,7 @@
   "runId": "52701349925",
   "runNumber": "105",
   "startedAt": "2026-12-30T07:15:43.770Z",
-  "updatedAt": "2026-12-30T08:27:09.614Z",
+  "updatedAt": "2026-12-30T08:27:12.604Z",
   "currentAccount": "",
   "activeAccounts": [],
   "startup": {
@@ -97,6 +97,11 @@
         "ts": "08:27:09",
         "level": "ok",
         "text": "<<< Done motta_sec1014_@gmail.com (1h 11m) | Qz:172 Cache:2585 AI:16"
+      },
+      {
+        "ts": "08:27:10",
+        "level": "ok",
+        "text": "  [TG SENT] sendPhoto -> motta_sec1014_Course2.png"
       }
     ]
   },
@@ -207,7 +212,6 @@
     }
   ],
   "logs": [
-    "[08:05:30]   [SELF-HEAL] M1-Session1 Self Check 1 Quiz: +10R +0V -0W",
     "[08:05:32]   [LEARN] M1 Session 2 Self Check 1 Quiz: +10R +0V -0W",
     "[08:05:46]   [SCORE] M1 Session 2 Self Check 1 Quiz: 10.0/10.0 (100.0%)",
     "[08:05:46]   [SELF-HEAL] M1 Session 2 Self Check 1 Quiz: +10R +0V -0W",
@@ -386,7 +390,8 @@
     "[08:26:46]   [LEARN] M5-Session 1 Self Check 1 Quiz: +10R +0V -0W",
     "[08:27:02]   [SCORE] M5-Session 1 Self Check 1 Quiz: 7.0/10.0 (70.0%)",
     "[08:27:02]   [SELF-HEAL] M5-Session 1 Self Check 1 Quiz: +10R +0V -0W",
-    "[08:27:09] <<< Done motta_sec1014_@gmail.com (1h 11m) | Qz:172 Cache:2585 AI:16"
+    "[08:27:09] <<< Done motta_sec1014_@gmail.com (1h 11m) | Qz:172 Cache:2585 AI:16",
+    "[08:27:10]   [TG SENT] sendPhoto -> motta_sec1014_Course2.png"
   ],
   "results": [
     {
