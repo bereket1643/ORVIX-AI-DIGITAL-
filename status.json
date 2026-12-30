@@ -42,11 +42,6 @@
         "ts": "01:33:05",
         "level": "info",
         "text": "Loaded 1797 cached answers."
-      },
-      {
-        "ts": "01:34:21",
-        "level": "warn",
-        "text": "  [TG EDIT SKIP] fetch failed"
       }
     ]
   },
@@ -82,7 +77,7 @@
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-30T01:33:13.279Z"
+          "updatedAt": "2026-12-30T01:18:05.706Z"
         }
       },
       "courseStates": {
