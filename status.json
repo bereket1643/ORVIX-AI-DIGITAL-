@@ -12,7 +12,7 @@
   "runId": "52713486552",
   "runNumber": "111",
   "startedAt": "2026-12-30T08:38:53.986Z",
-  "updatedAt": "2026-12-30T09:31:27.836Z",
+  "updatedAt": "2026-12-30T09:32:12.836Z",
   "currentAccount": "motta_sec495_@gmail.com",
   "activeAccounts": [
     "motta_sec495_@gmail.com"
@@ -128,11 +128,11 @@
       "file": "motta_sec495__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C3 Retry 1 p30",
+      "phase": "C3 Retry 2 p25",
       "progress": 97,
       "startedAt": "2026-12-30T08:38:57.801Z",
       "endedAt": "",
-      "durationMs": 3150030,
+      "durationMs": 3195031,
       "quizzesDone": 144,
       "cacheHits": 2113,
       "aiCalls": 9,
@@ -186,7 +186,7 @@
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 1,
+          "retryRounds": 2,
           "notesLeft": 0,
           "quizzesLeft": 2,
           "failReason": "",
@@ -206,8 +206,8 @@
           "pct": 100
         },
         "4": {
-          "badge": "🔁 1/4 p30",
-          "pct": 90
+          "badge": "🔁 2/4 p25",
+          "pct": 92
         }
       },
       "files": [
@@ -227,9 +227,6 @@
     }
   ],
   "logs": [
-    "[09:19:15] [C2] Final: Final Assessment Quiz",
-    "[09:19:52]   [SCORE] Final Assessment Quiz: 70.0/70.0 (100.0%)",
-    "[09:19:52]   [SELF-HEAL] Final Assessment Quiz: +35R +0V -0W",
     "[09:19:54] [C2] Pass 3: 0 notes | 3 quizzes",
     "[09:19:54] [C2] Quiz: Module 2 - Session 3 Self-check Quiz",
     "[09:19:54] [C2] Quiz: Module 5 - Session 2 Self-check Quiz",
@@ -406,7 +403,10 @@
     "[09:30:55]   [SCORE] M5-Session 2 Self Check 1 Quiz: 10.0/10.0 (100.0%)",
     "[09:30:55]   [SELF-HEAL] M5-Session 2 Self Check 1 Quiz: +10R +0V -0W",
     "[09:30:57]   [LEARN] Module 5 Knowledge Assessment Quiz: +30R +0V -0W",
-    "[09:31:17]   [TG EDIT SKIP] fetch failed"
+    "[09:31:17]   [TG EDIT SKIP] fetch failed",
+    "[09:31:29]   [SCORE] Module 5 Knowledge Assessment Quiz: 29.0/30.0 (96.7%)",
+    "[09:31:29]   [SELF-HEAL] Module 5 Knowledge Assessment Quiz: +30R +0V -0W",
+    "[09:31:45]   [C3] LOCKED -> Retry 2/4"
   ],
   "results": []
 }
