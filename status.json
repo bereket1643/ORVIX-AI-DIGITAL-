@@ -12,7 +12,7 @@
   "runId": "52713486552",
   "runNumber": "111",
   "startedAt": "2026-12-30T08:38:53.986Z",
-  "updatedAt": "2026-12-30T08:44:12.805Z",
+  "updatedAt": "2026-12-30T08:44:57.805Z",
   "currentAccount": "motta_sec495_@gmail.com",
   "activeAccounts": [
     "motta_sec495_@gmail.com"
@@ -49,6 +49,11 @@
         "ts": "08:42:00",
         "level": "warn",
         "text": "  [TG EDIT SKIP] fetch failed"
+      },
+      {
+        "ts": "08:44:36",
+        "level": "warn",
+        "text": "  [TG EDIT SKIP] fetch failed"
       }
     ]
   },
@@ -58,11 +63,11 @@
       "file": "motta_sec495__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Retry 1 p10",
+      "phase": "C1 Retry 1 p1",
       "progress": 34,
       "startedAt": "2026-12-30T08:38:57.801Z",
       "endedAt": "",
-      "durationMs": 315001,
+      "durationMs": 360000,
       "quizzesDone": 6,
       "cacheHits": 86,
       "aiCalls": 2,
@@ -72,9 +77,9 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "M1 Session 4 Self Check Quiz",
-          "finalScore": 10,
-          "finalMax": 10,
+          "finalQuizName": "Module 1 Knowledge Assessment Quiz",
+          "finalScore": 30,
+          "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
           "retryRounds": 1,
@@ -89,7 +94,7 @@
       },
       "courseStates": {
         "2": {
-          "badge": "🔁 1/4 p10",
+          "badge": "🔁 1/4 p1",
           "pct": 90
         },
         "3": {
@@ -180,7 +185,16 @@
     "[08:43:54]   [SELF-HEAL] M1 Session 4 Self Check Quiz: +17R +0V -0W",
     "[08:43:56]   [LEARN] Module 1 Knowledge Assessment Quiz: +30R +0V -0W",
     "[08:43:57]   [LEARN] Module 1 Knowledge Assessment Quiz: +30R +0V -0W",
-    "[08:44:04]   [TG EDIT SKIP] fetch failed"
+    "[08:44:04]   [TG EDIT SKIP] fetch failed",
+    "[08:44:33]   [SCORE] Module 1 Knowledge Assessment Quiz: 30.0/30.0 (100.0%)",
+    "[08:44:33]   [SELF-HEAL] Module 1 Knowledge Assessment Quiz: +30R +0V -0W",
+    "[08:44:35]   [LEARN] M2 Session 1 Self-check Quiz: +10R +0V -0W",
+    "[08:44:36]   [LEARN] M2 Session 1 Self-check Quiz: +10R +0V -0W",
+    "[08:44:36]   [TG EDIT SKIP] fetch failed",
+    "[08:44:50]   [SCORE] M2 Session 1 Self-check Quiz: 10.0/10.0 (100.0%)",
+    "[08:44:50]   [SELF-HEAL] M2 Session 1 Self-check Quiz: +10R +0V -0W",
+    "[08:44:51]   [LEARN] M2 Session 2 Self-check Quiz: +10R +0V -0W",
+    "[08:44:52]   [LEARN] M2 Session 2 Self-check Quiz: +10R +0V -0W"
   ],
   "results": []
 }
