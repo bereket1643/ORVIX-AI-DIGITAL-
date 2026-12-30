@@ -10,7 +10,7 @@
   "runId": "52655362033",
   "runNumber": "102",
   "startedAt": "2026-12-30T01:33:04.889Z",
-  "updatedAt": "2026-12-30T01:42:08.785Z",
+  "updatedAt": "2026-12-30T01:42:53.785Z",
   "currentAccount": "motta_sec1121_@gmail.com",
   "activeAccounts": [
     "motta_sec1121_@gmail.com"
@@ -19,27 +19,27 @@
     "id": "startup",
     "name": "Set up & AI Preflight",
     "status": "success",
-    "startedAt": "2026-12-30T01:17:58.031Z",
-    "endedAt": "2026-12-30T01:17:58.617Z",
-    "durationMs": 586,
+    "startedAt": "2026-12-30T01:33:04.889Z",
+    "endedAt": "2026-12-30T01:33:05.319Z",
+    "durationMs": 430,
     "lines": [
       {
-        "ts": "01:17:58",
+        "ts": "01:33:04",
         "level": "info",
         "text": "ORVIX v4.0.1-tgfix | mode=full delivery=img | Students=1 x1 | Courses=2"
       },
       {
-        "ts": "01:17:58",
+        "ts": "01:33:04",
         "level": "info",
         "text": "Telegram: ON -> 8198876779 | AI: G:8 Q:0 C:0 OR:0 OL:OFF"
       },
       {
-        "ts": "01:17:58",
+        "ts": "01:33:05",
         "level": "ok",
         "text": "AI Preflight OK via Gemini(gemini-2.5-flash)"
       },
       {
-        "ts": "01:17:58",
+        "ts": "01:33:05",
         "level": "info",
         "text": "Loaded 1797 cached answers."
       },
@@ -56,11 +56,11 @@
       "file": "motta_sec1121__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Retry 1 p25",
-      "progress": 91,
+      "phase": "C1 Retry 2 p10",
+      "progress": 92,
       "startedAt": "2026-12-30T01:33:08.776Z",
       "endedAt": "",
-      "durationMs": 540005,
+      "durationMs": 585005,
       "quizzesDone": 3,
       "cacheHits": 40,
       "aiCalls": 1,
@@ -70,14 +70,14 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "Module 4 Knowledge Assessment Quiz",
+          "finalQuizName": "Module 5: Knowledge Assessment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 4,
+          "retryRounds": 2,
           "notesLeft": 0,
-          "quizzesLeft": 1,
+          "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
           "pdf": "",
@@ -87,8 +87,8 @@
       },
       "courseStates": {
         "2": {
-          "badge": "🔁 1/4 p25",
-          "pct": 90
+          "badge": "🔁 2/4 p10",
+          "pct": 92
         }
       },
       "files": [
@@ -99,10 +99,10 @@
       "failReason": "C3: 100% < 80% • 94 notes left • 26 quizzes left",
       "failedCourses": [],
       "stepCount": 3,
-      "warningCount": 6,
+      "warningCount": 5,
       "errorCount": 0,
-      "runId": "52653156277",
-      "runNumber": "100"
+      "runId": "52655362033",
+      "runNumber": "102"
     }
   ],
   "logs": [
@@ -240,7 +240,11 @@
     "[01:41:40]   [SCORE] M5 Session 3 Self Checck Quiz: 10.0/10.0 (100.0%)",
     "[01:41:40]   [SELF-HEAL] M5 Session 3 Self Checck Quiz: +10R +0V -0W",
     "[01:41:42]   [LEARN] Module 5: Knowledge Assessment Quiz: +30R +0V -0W",
-    "[01:41:43]   [LEARN] Module 5: Knowledge Assessment Quiz: +30R +0V -0W"
+    "[01:41:43]   [LEARN] Module 5: Knowledge Assessment Quiz: +30R +0V -0W",
+    "[01:42:17]   [SCORE] Module 5: Knowledge Assessment Quiz: 30.0/30.0 (100.0%)",
+    "[01:42:17]   [SELF-HEAL] Module 5: Knowledge Assessment Quiz: +30R +0V -0W",
+    "[01:42:40]   [C1] LOCKED -> Retry 2/4",
+    "[01:42:41]   [LEARN] M6 Session 1 Self Check Quiz: +11R +0V -0W"
   ],
   "results": []
 }
