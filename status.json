@@ -10,7 +10,7 @@
   "runId": "52708823655",
   "runNumber": "108",
   "startedAt": "2026-12-30T08:09:10.311Z",
-  "updatedAt": "2026-12-30T08:12:15.097Z",
+  "updatedAt": "2026-12-30T08:13:00.097Z",
   "currentAccount": "motta_sec1014_@gmail.com",
   "activeAccounts": [
     "motta_sec1014_@gmail.com"
@@ -56,13 +56,13 @@
       "file": "motta_sec1014__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Retry 1 p1",
-      "progress": 91,
-      "startedAt": "2026-12-30T08:02:26.600Z",
+      "phase": "C1 Checking cert",
+      "progress": 77,
+      "startedAt": "2026-12-30T08:09:15.092Z",
       "endedAt": "",
-      "durationMs": 180001,
-      "quizzesDone": 3,
-      "cacheHits": 43,
+      "durationMs": 225001,
+      "quizzesDone": 4,
+      "cacheHits": 53,
       "aiCalls": 0,
       "certs": {},
       "courseDetails": {
@@ -87,8 +87,8 @@
       },
       "courseStates": {
         "2": {
-          "badge": "🔁 1/4 p1",
-          "pct": 90
+          "badge": "⏳ Q 0/1",
+          "pct": 76
         }
       },
       "files": [
@@ -151,7 +151,11 @@
     "[08:11:39]   [SCORE] M7 Session 1 Self-check Quiz: 10.0/10.0 (100.0%)",
     "[08:11:39]   [SELF-HEAL] M7 Session 1 Self-check Quiz: +10R +0V -0W",
     "[08:12:06] [C1] Pass 3: 0 notes | 1 quizzes",
-    "[08:12:06] [C1] Quiz: M7 Session 2 Self-Check Quiz"
+    "[08:12:06] [C1] Quiz: M7 Session 2 Self-Check Quiz",
+    "[08:12:26]   [SCORE] M7 Session 2 Self-Check Quiz: 10.0/10.0 (100.0%)",
+    "[08:12:26]   [SELF-HEAL] M7 Session 2 Self-Check Quiz: +10R +0V -0W",
+    "[08:12:39] [C1] Pass 4: 0 notes | 1 quizzes",
+    "[08:12:39] [C1] Quiz: Module 7 Knowledge Assessment Quiz"
   ],
   "results": []
 }
