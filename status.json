@@ -1,5 +1,5 @@
 {
-  "state": "running",
+  "state": "completed",
   "version": "v4.0.1-tgfix",
   "mode": "cert_only",
   "delivery": "img",
@@ -12,7 +12,7 @@
   "runId": "52756128159",
   "runNumber": "124",
   "startedAt": "2026-12-30T13:06:46.843Z",
-  "updatedAt": "2026-12-30T13:07:38.994Z",
+  "updatedAt": "2026-12-30T13:07:45.424Z",
   "currentAccount": "",
   "activeAccounts": [],
   "startup": {
@@ -42,6 +42,21 @@
         "ts": "13:07:38",
         "level": "ok",
         "text": "<<< Done motta_sec507_@gmail.com (49s) | Qz:0 Cache:0 AI:0"
+      },
+      {
+        "ts": "13:07:40",
+        "level": "ok",
+        "text": "  [TG SENT] sendPhoto -> motta_sec507_Course1.png"
+      },
+      {
+        "ts": "13:07:41",
+        "level": "ok",
+        "text": "  [TG SENT] sendPhoto -> motta_sec507_Course2.png"
+      },
+      {
+        "ts": "13:07:42",
+        "level": "ok",
+        "text": "  [TG SENT] sendPhoto -> motta_sec507_Course3.png"
       }
     ]
   },
@@ -166,7 +181,10 @@
     "[13:07:31] [FAST CERT] C3 already OPEN — skipped all notes & quizzes!",
     "[13:07:37]   [CERT PDF] certificates/motta_sec507_Course3.pdf (5802 KB)",
     "[13:07:38]   [CERT IMG] certificates/motta_sec507_Course3.png",
-    "[13:07:38] <<< Done motta_sec507_@gmail.com (49s) | Qz:0 Cache:0 AI:0"
+    "[13:07:38] <<< Done motta_sec507_@gmail.com (49s) | Qz:0 Cache:0 AI:0",
+    "[13:07:40]   [TG SENT] sendPhoto -> motta_sec507_Course1.png",
+    "[13:07:41]   [TG SENT] sendPhoto -> motta_sec507_Course2.png",
+    "[13:07:42]   [TG SENT] sendPhoto -> motta_sec507_Course3.png"
   ],
   "results": [
     {
