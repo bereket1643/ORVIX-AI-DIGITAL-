@@ -70,19 +70,19 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "Module 3 Knowledge Assessment Quiz",
-          "finalScore": 30,
-          "finalMax": 30,
-          "finalPercent": 100,
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
           "passPercent": 80,
-          "retryRounds": 1,
+          "retryRounds": 2,
           "notesLeft": 0,
-          "quizzesLeft": 1,
+          "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-30T08:02:30.072Z"
+          "updatedAt": "2026-12-30T08:09:19.232Z"
         }
       },
       "courseStates": {
@@ -99,7 +99,7 @@
       "failReason": "",
       "failedCourses": [],
       "stepCount": 3,
-      "warningCount": 3,
+      "warningCount": 1,
       "errorCount": 0,
       "runId": "52707774242",
       "runNumber": "107"
