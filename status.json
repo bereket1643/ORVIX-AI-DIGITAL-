@@ -12,7 +12,7 @@
   "runId": "52757968786",
   "runNumber": "127",
   "startedAt": "2026-12-30T13:17:49.361Z",
-  "updatedAt": "2026-12-30T14:17:09.027Z",
+  "updatedAt": "2026-12-30T14:17:54.028Z",
   "currentAccount": "motta_sec520_@gmail.com",
   "activeAccounts": [
     "motta_sec520_@gmail.com"
@@ -69,10 +69,10 @@
       "fullName": "",
       "status": "running",
       "phase": "C2 Checking cert",
-      "progress": 61,
+      "progress": 63,
       "startedAt": "2026-12-30T13:17:53.961Z",
       "endedAt": "",
-      "durationMs": 3555061,
+      "durationMs": 3600062,
       "quizzesDone": 103,
       "cacheHits": 1590,
       "aiCalls": 6,
@@ -123,8 +123,8 @@
           "pct": 100
         },
         "3": {
-          "badge": "⏳ Q 0/3",
-          "pct": 76
+          "badge": "⏳ Final p30",
+          "pct": 82
         },
         "4": {
           "badge": "⬜",
@@ -145,13 +145,6 @@
     }
   ],
   "logs": [
-    "[13:57:22]   [SCORE] M5 Session 3 Self Checck Quiz: 10.0/10.0 (100.0%)",
-    "[13:57:22]   [SELF-HEAL] M5 Session 3 Self Checck Quiz: +10R +0V -0W",
-    "[13:57:25]   [LEARN] Module 5: Knowledge Assessment Quiz: +30R +0V -0W",
-    "[13:58:05]   [SCORE] Module 5: Knowledge Assessment Quiz: 30.0/30.0 (100.0%)",
-    "[13:58:05]   [SELF-HEAL] Module 5: Knowledge Assessment Quiz: +30R +0V -0W",
-    "[13:58:08]   [LEARN] M2 Session 1 Self-check Quiz: +10R +0V -0W",
-    "[13:58:09]   [LEARN] M2 Session 1 Self-check Quiz: +10R +0V -0W",
     "[13:58:09]   [QUIZ BLOCKED] M2 Session 1 Self-check Quiz: No more attempts.",
     "[13:58:11]   [LEARN] M2 Session 2 Self-check Quiz: +10R +0V -0W",
     "[13:58:12]   [LEARN] M2 Session 2 Self-check Quiz: +10R +0V -0W",
@@ -324,7 +317,14 @@
     "[14:16:29] [C2] Pass 2: 133 notes | 4 quizzes",
     "[14:16:58] [C2] Quiz: Module1 Session 2 Self-check Quiz",
     "[14:16:58] [C2] Quiz: Module 5 - Session 1 Self-check Quiz",
-    "[14:16:58] [C2] Quiz: Module 6 - Session 1 Self-check Quiz"
+    "[14:16:58] [C2] Quiz: Module 6 - Session 1 Self-check Quiz",
+    "[14:17:15]   [SCORE] Module 6 - Session 1 Self-check Quiz: 10.0/10.0 (100.0%)",
+    "[14:17:15]   [SELF-HEAL] Module 6 - Session 1 Self-check Quiz: +10R +0V -0W",
+    "[14:17:15]   [SCORE] Module 5 - Session 1 Self-check Quiz: 10.0/10.0 (100.0%)",
+    "[14:17:15]   [SELF-HEAL] Module 5 - Session 1 Self-check Quiz: +10R +0V -0W",
+    "[14:17:15]   [SCORE] Module1 Session 2 Self-check Quiz: 10.0/10.0 (100.0%)",
+    "[14:17:15]   [SELF-HEAL] Module1 Session 2 Self-check Quiz: +10R +0V -0W",
+    "[14:17:15] [C2] Final: Final Assessment Quiz"
   ],
   "results": []
 }
