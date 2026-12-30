@@ -12,7 +12,7 @@
   "runId": "52713486552",
   "runNumber": "111",
   "startedAt": "2026-12-30T08:38:53.986Z",
-  "updatedAt": "2026-12-30T08:41:12.804Z",
+  "updatedAt": "2026-12-30T08:41:57.805Z",
   "currentAccount": "motta_sec495_@gmail.com",
   "activeAccounts": [
     "motta_sec495_@gmail.com"
@@ -57,9 +57,9 @@
       "progress": 29,
       "startedAt": "2026-12-30T08:38:57.801Z",
       "endedAt": "",
-      "durationMs": 135000,
-      "quizzesDone": 3,
-      "cacheHits": 36,
+      "durationMs": 180000,
+      "quizzesDone": 4,
+      "cacheHits": 46,
       "aiCalls": 1,
       "certs": {},
       "courseDetails": {
@@ -84,7 +84,7 @@
       },
       "courseStates": {
         "2": {
-          "badge": "⏳ Q 1/1",
+          "badge": "⏳ Q 0/1",
           "pct": 76
         },
         "3": {
@@ -142,7 +142,13 @@
     "[08:40:56] [C1] Pass 3: 0 notes | 1 quizzes",
     "[08:40:56] [C1] Quiz: M5 Session 2 Self Check Quiz",
     "[08:41:09]   [SCORE] M5 Session 2 Self Check Quiz: 10.0/10.0 (100.0%)",
-    "[08:41:09]   [SELF-HEAL] M5 Session 2 Self Check Quiz: +10R +0V -0W"
+    "[08:41:09]   [SELF-HEAL] M5 Session 2 Self Check Quiz: +10R +0V -0W",
+    "[08:41:15] [C1] Pass 4: 0 notes | 1 quizzes",
+    "[08:41:15] [C1] Quiz: M5 Session 3 Self Checck Quiz",
+    "[08:41:34]   [SCORE] M5 Session 3 Self Checck Quiz: 10.0/10.0 (100.0%)",
+    "[08:41:34]   [SELF-HEAL] M5 Session 3 Self Checck Quiz: +10R +0V -0W",
+    "[08:41:36] [C1] Pass 5: 0 notes | 1 quizzes",
+    "[08:41:36] [C1] Quiz: Module 5: Knowledge Assessment Quiz"
   ],
   "results": []
 }
