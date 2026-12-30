@@ -15,7 +15,7 @@
       "cacheHits": 1840,
       "aiCalls": 11,
       "certs": {
-        "2": "LOCKED",
+        "2": "OPEN",
         "3": "OPEN"
       },
       "courseDetails": {
@@ -90,15 +90,17 @@
       },
       "files": [
         "certificates/motta_sec1014_Course2.pdf",
-        "certificates/motta_sec1014_Course2.png"
+        "certificates/motta_sec1014_Course2.png",
+        "certificates/motta_sec1014_Course1.pdf",
+        "certificates/motta_sec1014_Course1.png"
       ],
       "error": "",
-      "failReason": "C1: 100% < 80% • max attempts • 121 notes left • 21 quizzes left",
+      "failReason": "",
       "failedCourses": [
         "2"
       ],
-      "stepCount": 8,
-      "warningCount": 12,
+      "stepCount": 3,
+      "warningCount": 2,
       "errorCount": 0,
       "runId": "52701349925",
       "runNumber": "105",
