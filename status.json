@@ -19,27 +19,27 @@
     "id": "startup",
     "name": "Set up & AI Preflight",
     "status": "success",
-    "startedAt": "2026-12-30T01:33:04.889Z",
-    "endedAt": "2026-12-30T01:33:05.319Z",
-    "durationMs": 430,
+    "startedAt": "2026-12-30T01:17:58.031Z",
+    "endedAt": "2026-12-30T01:17:58.617Z",
+    "durationMs": 586,
     "lines": [
       {
-        "ts": "01:33:04",
+        "ts": "01:17:58",
         "level": "info",
         "text": "ORVIX v4.0.1-tgfix | mode=full delivery=img | Students=1 x1 | Courses=2"
       },
       {
-        "ts": "01:33:04",
+        "ts": "01:17:58",
         "level": "info",
         "text": "Telegram: ON -> 8198876779 | AI: G:8 Q:0 C:0 OR:0 OL:OFF"
       },
       {
-        "ts": "01:33:05",
+        "ts": "01:17:58",
         "level": "ok",
         "text": "AI Preflight OK via Gemini(gemini-2.5-flash)"
       },
       {
-        "ts": "01:33:05",
+        "ts": "01:17:58",
         "level": "info",
         "text": "Loaded 1797 cached answers."
       },
@@ -56,9 +56,9 @@
       "file": "motta_sec1121__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Checking cert",
-      "progress": 77,
-      "startedAt": "2026-12-30T01:33:08.776Z",
+      "phase": "C1 Retry 3 p10",
+      "progress": 94,
+      "startedAt": "2026-12-30T01:18:01.537Z",
       "endedAt": "",
       "durationMs": 90001,
       "quizzesDone": 2,
@@ -98,11 +98,11 @@
       "error": "",
       "failReason": "C3: 100% < 80% • 94 notes left • 26 quizzes left",
       "failedCourses": [],
-      "stepCount": 2,
+      "stepCount": 3,
       "warningCount": 4,
       "errorCount": 0,
-      "runId": "52655362033",
-      "runNumber": "102"
+      "runId": "52653156277",
+      "runNumber": "100"
     }
   ],
   "logs": [
