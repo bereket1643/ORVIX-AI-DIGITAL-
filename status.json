@@ -12,7 +12,7 @@
   "runId": "52701349925",
   "runNumber": "105",
   "startedAt": "2026-12-30T07:15:43.770Z",
-  "updatedAt": "2026-12-30T07:16:32.224Z",
+  "updatedAt": "2026-12-30T07:18:02.219Z",
   "currentAccount": "motta_sec1014_@gmail.com",
   "activeAccounts": [
     "motta_sec1014_@gmail.com"
@@ -49,6 +49,11 @@
         "ts": "07:15:59",
         "level": "warn",
         "text": "  [TG EDIT SKIP] fetch failed"
+      },
+      {
+        "ts": "07:17:23",
+        "level": "warn",
+        "text": "  [TG EDIT SKIP] fetch failed"
       }
     ]
   },
@@ -59,13 +64,13 @@
       "fullName": "",
       "status": "running",
       "phase": "C1 Checking cert",
-      "progress": 28,
+      "progress": 29,
       "startedAt": "2026-12-30T07:15:47.215Z",
       "endedAt": "",
-      "durationMs": 45000,
-      "quizzesDone": 0,
-      "cacheHits": 0,
-      "aiCalls": 0,
+      "durationMs": 135001,
+      "quizzesDone": 3,
+      "cacheHits": 26,
+      "aiCalls": 1,
       "certs": {},
       "courseDetails": {
         "2": {
@@ -78,8 +83,8 @@
           "finalPercent": null,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 121,
-          "quizzesLeft": 11,
+          "notesLeft": 0,
+          "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
           "pdf": "",
@@ -89,8 +94,8 @@
       },
       "courseStates": {
         "2": {
-          "badge": "⏳ Q 10/11",
-          "pct": 73
+          "badge": "⏳ Q 0/1",
+          "pct": 76
         },
         "3": {
           "badge": "⬜",
@@ -106,7 +111,7 @@
       "failReason": "",
       "failedCourses": [],
       "stepCount": 2,
-      "warningCount": 2,
+      "warningCount": 4,
       "errorCount": 0,
       "runId": "52701349925",
       "runNumber": "105"
@@ -132,7 +137,22 @@
     "[07:16:24] [C1] Quiz: M2 Session 5 Self-check Quiz",
     "[07:16:24] [C1] Quiz: Module Two Knowledge Assesment Quiz",
     "[07:16:24]   [TG EDIT SKIP] fetch failed",
-    "[07:16:24] [C1] Quiz: M3 Session 1 Self-check Quiz"
+    "[07:16:24] [C1] Quiz: M3 Session 1 Self-check Quiz",
+    "[07:16:39]   [SCORE] M3 Session 1 Self-check Quiz: 10.0/10.0 (100.0%)",
+    "[07:16:39]   [SELF-HEAL] M3 Session 1 Self-check Quiz: +10R +0V -0W",
+    "[07:16:45] [C1] Pass 2: 121 notes | 1 quizzes",
+    "[07:16:52]   [TG EDIT SKIP] fetch failed",
+    "[07:17:12] [C1] Quiz: M3 Session 2 Self-check Quiz",
+    "[07:17:23]   [TG EDIT SKIP] fetch failed",
+    "[07:17:28]   [SCORE] M3 Session 2 Self-check Quiz: 10.0/10.0 (100.0%)",
+    "[07:17:28]   [SELF-HEAL] M3 Session 2 Self-check Quiz: +10R +0V -0W",
+    "[07:17:32] [C1] Pass 3: 0 notes | 1 quizzes",
+    "[07:17:32] [C1] Quiz: M3 Session 3 Self-check Quiz",
+    "[07:17:52]   [SCORE] M3 Session 3 Self-check Quiz: 6.4/10.0 (64.3%)",
+    "[07:17:52]   [SELF-HEAL] M3 Session 3 Self-check Quiz: +10R +0V -0W",
+    "[07:17:52]   [TG EDIT SKIP] fetch failed",
+    "[07:17:57] [C1] Pass 4: 0 notes | 1 quizzes",
+    "[07:17:57] [C1] Quiz: Module 3 Knowledge Assessment Quiz"
   ],
   "results": []
 }
