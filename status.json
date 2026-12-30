@@ -12,7 +12,7 @@
   "runId": "52757968786",
   "runNumber": "127",
   "startedAt": "2026-12-30T13:17:49.361Z",
-  "updatedAt": "2026-12-30T13:20:53.970Z",
+  "updatedAt": "2026-12-30T13:22:23.967Z",
   "currentAccount": "motta_sec520_@gmail.com",
   "activeAccounts": [
     "motta_sec520_@gmail.com"
@@ -57,9 +57,9 @@
       "progress": 29,
       "startedAt": "2026-12-30T13:17:53.961Z",
       "endedAt": "",
-      "durationMs": 180001,
-      "quizzesDone": 1,
-      "cacheHits": 10,
+      "durationMs": 270002,
+      "quizzesDone": 3,
+      "cacheHits": 50,
       "aiCalls": 0,
       "certs": {},
       "courseDetails": {
@@ -73,7 +73,7 @@
           "finalPercent": null,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 121,
+          "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
@@ -133,7 +133,15 @@
     "[13:19:28]   [SCORE] M4 Session 2 Self-check Quiz: 10.0/10.0 (100.0%)",
     "[13:19:28]   [SELF-HEAL] M4 Session 2 Self-check Quiz: +10R +0V -0W",
     "[13:19:34] [C1] Pass 2: 121 notes | 1 quizzes",
-    "[13:20:32] [C1] Quiz: M4 Session 3 Self-check Quiz"
+    "[13:20:32] [C1] Quiz: M4 Session 3 Self-check Quiz",
+    "[13:21:13]   [SCORE] M4 Session 3 Self-check Quiz: 10.0/10.0 (100.0%)",
+    "[13:21:13]   [SELF-HEAL] M4 Session 3 Self-check Quiz: +10R +0V -0W",
+    "[13:21:19] [C1] Pass 3: 0 notes | 1 quizzes",
+    "[13:21:19] [C1] Quiz: Module 4 Knowledge Assessment Quiz",
+    "[13:22:15]   [SCORE] Module 4 Knowledge Assessment Quiz: 30.0/30.0 (100.0%)",
+    "[13:22:15]   [SELF-HEAL] Module 4 Knowledge Assessment Quiz: +30R +0V -0W",
+    "[13:22:22] [C1] Pass 4: 0 notes | 1 quizzes",
+    "[13:22:22] [C1] Quiz: M5 Session 1 Self Check Quiz"
   ],
   "results": []
 }
