@@ -10,7 +10,7 @@
   "runId": "52736402916",
   "runNumber": "118",
   "startedAt": "2026-12-30T11:03:58.617Z",
-  "updatedAt": "2026-12-30T11:09:17.853Z",
+  "updatedAt": "2026-12-30T11:10:02.854Z",
   "currentAccount": "motta_sec669_@gmail.com",
   "activeAccounts": [
     "motta_sec669_@gmail.com"
@@ -51,11 +51,11 @@
       "file": "motta_sec669__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Retry 1 p10",
+      "phase": "C1 Retry 1 p1",
       "progress": 91,
       "startedAt": "2026-12-30T11:04:02.847Z",
       "endedAt": "",
-      "durationMs": 315002,
+      "durationMs": 360003,
       "quizzesDone": 0,
       "cacheHits": 3,
       "aiCalls": 0,
@@ -82,7 +82,7 @@
       },
       "courseStates": {
         "2": {
-          "badge": "🔁 1/4 p10",
+          "badge": "🔁 1/4 p1",
           "pct": 90
         }
       },
@@ -173,7 +173,17 @@
     "[11:08:59]   [LEARN] M2 Session 3 Self-check Quiz: +10R +0V -0W",
     "[11:09:01]   [LEARN] M2 Session 3 Self-check Quiz: +10R +0V -0W",
     "[11:09:15]   [SCORE] M2 Session 3 Self-check Quiz: 10.0/10.0 (100.0%)",
-    "[11:09:15]   [SELF-HEAL] M2 Session 3 Self-check Quiz: +10R +0V -0W"
+    "[11:09:15]   [SELF-HEAL] M2 Session 3 Self-check Quiz: +10R +0V -0W",
+    "[11:09:19]   [LEARN] M2 Session 4 Self-check Quiz: +12R +0V -0W",
+    "[11:09:20]   [LEARN] M2 Session 4 Self-check Quiz: +12R +0V -0W",
+    "[11:09:29]   [SCORE] M2 Session 4 Self-check Quiz: 7.7/10.0 (76.9%)",
+    "[11:09:29]   [SELF-HEAL] M2 Session 4 Self-check Quiz: +12R +0V -0W",
+    "[11:09:31]   [LEARN] M2 Session 5 Self-check Quiz: +10R +0V -0W",
+    "[11:09:32]   [LEARN] M2 Session 5 Self-check Quiz: +10R +0V -0W",
+    "[11:09:48]   [SCORE] M2 Session 5 Self-check Quiz: 10.0/10.0 (100.0%)",
+    "[11:09:48]   [SELF-HEAL] M2 Session 5 Self-check Quiz: +10R +0V -0W",
+    "[11:09:52]   [LEARN] Module Two Knowledge Assesment Quiz: +30R +0V -0W",
+    "[11:09:55]   [LEARN] Module Two Knowledge Assesment Quiz: +30R +0V -0W"
   ],
   "results": []
 }
