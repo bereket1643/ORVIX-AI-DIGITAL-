@@ -12,7 +12,7 @@
   "runId": "52757474537",
   "runNumber": "125",
   "startedAt": "2026-12-30T13:14:41.835Z",
-  "updatedAt": "2026-12-30T13:15:32.923Z",
+  "updatedAt": "2026-12-30T13:17:02.917Z",
   "currentAccount": "motta_sec520_@gmail.com",
   "activeAccounts": [
     "motta_sec520_@gmail.com"
@@ -54,10 +54,10 @@
       "fullName": "",
       "status": "running",
       "phase": "C1 Checking cert",
-      "progress": 7,
+      "progress": 17,
       "startedAt": "2026-12-30T13:14:47.912Z",
       "endedAt": "",
-      "durationMs": 44999,
+      "durationMs": 135000,
       "quizzesDone": 0,
       "cacheHits": 0,
       "aiCalls": 0,
@@ -73,8 +73,8 @@
           "finalPercent": null,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 0,
-          "quizzesLeft": 0,
+          "notesLeft": 121,
+          "quizzesLeft": 16,
           "failReason": "",
           "lastError": "",
           "pdf": "",
@@ -84,8 +84,8 @@
       },
       "courseStates": {
         "2": {
-          "badge": "🔎",
-          "pct": 5
+          "badge": "⏳ N 90/121",
+          "pct": 37
         },
         "3": {
           "badge": "⬜",
@@ -101,7 +101,7 @@
       "failReason": "",
       "failedCourses": [],
       "stepCount": 2,
-      "warningCount": 0,
+      "warningCount": 1,
       "errorCount": 0,
       "runId": "52757474537",
       "runNumber": "125"
@@ -112,7 +112,9 @@
     "[13:14:41] Telegram: ON -> 8198876779 | AI: G:8 Q:0 C:0 OR:0 OL:OFF",
     "[13:14:42] AI Preflight OK via Gemini(gemini-2.5-flash)",
     "[13:14:42] Loaded 1813 cached answers.",
-    "[13:15:05] Logged in: motta_sec520_@gmail.com"
+    "[13:15:05] Logged in: motta_sec520_@gmail.com",
+    "[13:16:08] [C1] Pass 1: 121 notes | 16 quizzes",
+    "[13:16:50]   [TG EDIT SKIP] fetch failed"
   ],
   "results": []
 }
