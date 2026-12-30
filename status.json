@@ -1,5 +1,5 @@
 {
-  "state": "completed",
+  "state": "running",
   "version": "v4.0.1-tgfix",
   "mode": "cert_only",
   "delivery": "img",
@@ -9,225 +9,82 @@
     "4"
   ],
   "parallel": 1,
-  "runId": "52753633918",
-  "runNumber": "119",
-  "startedAt": "2026-12-30T12:51:24.943Z",
-  "updatedAt": "2026-12-30T12:55:37.434Z",
+  "runId": "52754431719",
+  "runNumber": "121",
+  "startedAt": "2026-12-30T12:56:25.951Z",
+  "updatedAt": "2026-12-30T12:56:25.958Z",
   "currentAccount": "",
   "activeAccounts": [],
   "startup": {
     "id": "startup",
     "name": "Set up & AI Preflight",
     "status": "success",
-    "startedAt": "2026-12-30T12:51:24.943Z",
-    "endedAt": "2026-12-30T12:51:24.948Z",
-    "durationMs": 5,
+    "startedAt": "2026-12-30T12:56:25.951Z",
+    "endedAt": "2026-12-30T12:56:25.958Z",
+    "durationMs": 7,
     "lines": [
       {
-        "ts": "12:51:24",
+        "ts": "12:56:25",
         "level": "info",
         "text": "ORVIX v4.0.1-tgfix | mode=cert_only delivery=img | Students=1 x1 | Courses=2,3,4"
       },
       {
-        "ts": "12:51:24",
+        "ts": "12:56:25",
         "level": "info",
         "text": "Telegram: ON -> 8198876779 | AI: G:8 Q:0 C:0 OR:0 OL:OFF"
       },
       {
-        "ts": "12:51:24",
+        "ts": "12:56:25",
         "level": "info",
         "text": "Loaded 1813 cached answers."
-      },
-      {
-        "ts": "12:55:35",
-        "level": "ok",
-        "text": "<<< Done motta_sec1159_@gmail.com (4m 9s) | Qz:0 Cache:0 AI:0"
       }
     ]
   },
   "accounts": [
     {
-      "user": "motta_sec1159_@gmail.com",
-      "file": "motta_sec1159__gmail_com.json",
+      "user": "motta_sec573_@gmail.com",
+      "file": "motta_sec573__gmail_com.json",
       "fullName": "",
-      "status": "success",
-      "phase": "Done",
-      "progress": 100,
-      "startedAt": "2026-12-30T12:51:26.711Z",
-      "endedAt": "2026-12-30T12:55:35.777Z",
-      "durationMs": 249066,
+      "status": "queued",
+      "phase": "Queued",
+      "progress": 0,
+      "startedAt": "",
+      "endedAt": "",
+      "durationMs": 0,
       "quizzesDone": 0,
       "cacheHits": 0,
       "aiCalls": 0,
-      "certs": {
-        "2": "OPEN",
-        "3": "OPEN",
-        "4": "OPEN"
-      },
-      "courseDetails": {
-        "2": {
-          "courseId": "2",
-          "tag": "Course1",
-          "status": "OPEN",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
-          "passPercent": 80,
-          "retryRounds": 0,
-          "notesLeft": 0,
-          "quizzesLeft": 0,
-          "failReason": "The operation was aborted due to timeout",
-          "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-30T12:53:17.026Z"
-        },
-        "3": {
-          "courseId": "3",
-          "tag": "Course2",
-          "status": "OPEN",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
-          "passPercent": 80,
-          "retryRounds": 0,
-          "notesLeft": 0,
-          "quizzesLeft": 0,
-          "failReason": "The operation was aborted due to timeout",
-          "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-30T12:54:14.487Z"
-        },
-        "4": {
-          "courseId": "4",
-          "tag": "Course3",
-          "status": "OPEN",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
-          "passPercent": 80,
-          "retryRounds": 0,
-          "notesLeft": 0,
-          "quizzesLeft": 0,
-          "failReason": "The operation was aborted due to timeout",
-          "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-30T12:55:35.773Z"
-        }
-      },
+      "certs": {},
+      "courseDetails": {},
       "courseStates": {
         "2": {
-          "badge": "⚠️",
-          "pct": 100
+          "badge": "⬜",
+          "pct": 0
         },
         "3": {
-          "badge": "⚠️",
-          "pct": 100
+          "badge": "⬜",
+          "pct": 0
         },
         "4": {
-          "badge": "⚠️",
-          "pct": 100
+          "badge": "⬜",
+          "pct": 0
         }
       },
       "files": [],
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 7,
+      "stepCount": 0,
       "warningCount": 0,
       "errorCount": 0,
-      "runId": "52753633918",
-      "runNumber": "119"
+      "runId": "52754431719",
+      "runNumber": "121"
     }
   ],
   "logs": [
-    "[12:51:24] ORVIX v4.0.1-tgfix | mode=cert_only delivery=img | Students=1 x1 | Courses=2,3,4",
-    "[12:51:24] Telegram: ON -> 8198876779 | AI: G:8 Q:0 C:0 OR:0 OL:OFF",
-    "[12:51:24] Loaded 1813 cached answers.",
-    "[12:52:10] Logged in: motta_sec1159_@gmail.com",
-    "[12:52:25] [FAST CERT] C1 already OPEN — skipped all notes & quizzes!",
-    "[12:53:33] [FAST CERT] C2 already OPEN — skipped all notes & quizzes!",
-    "[12:54:45] [FAST CERT] C3 already OPEN — skipped all notes & quizzes!",
-    "[12:55:35] <<< Done motta_sec1159_@gmail.com (4m 9s) | Qz:0 Cache:0 AI:0"
+    "[12:56:25] ORVIX v4.0.1-tgfix | mode=cert_only delivery=img | Students=1 x1 | Courses=2,3,4",
+    "[12:56:25] Telegram: ON -> 8198876779 | AI: G:8 Q:0 C:0 OR:0 OL:OFF",
+    "[12:56:25] Loaded 1813 cached answers."
   ],
-  "results": [
-    {
-      "user": "motta_sec1159_@gmail.com",
-      "fullName": "",
-      "quizzesDone": 0,
-      "cacheHits": 0,
-      "aiCalls": 0,
-      "certs": {
-        "2": "OPEN",
-        "3": "OPEN",
-        "4": "OPEN"
-      },
-      "courseDetails": {
-        "2": {
-          "courseId": "2",
-          "tag": "Course1",
-          "status": "OPEN",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
-          "passPercent": 80,
-          "retryRounds": 0,
-          "notesLeft": 0,
-          "quizzesLeft": 0,
-          "failReason": "The operation was aborted due to timeout",
-          "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-30T12:53:17.026Z"
-        },
-        "3": {
-          "courseId": "3",
-          "tag": "Course2",
-          "status": "OPEN",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
-          "passPercent": 80,
-          "retryRounds": 0,
-          "notesLeft": 0,
-          "quizzesLeft": 0,
-          "failReason": "The operation was aborted due to timeout",
-          "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-30T12:54:14.487Z"
-        },
-        "4": {
-          "courseId": "4",
-          "tag": "Course3",
-          "status": "OPEN",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
-          "passPercent": 80,
-          "retryRounds": 0,
-          "notesLeft": 0,
-          "quizzesLeft": 0,
-          "failReason": "The operation was aborted due to timeout",
-          "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-30T12:55:35.773Z"
-        }
-      },
-      "files": [],
-      "durationMs": 249066,
-      "file": "motta_sec1159__gmail_com.json",
-      "failReason": "",
-      "error": ""
-    }
-  ]
+  "results": []
 }
