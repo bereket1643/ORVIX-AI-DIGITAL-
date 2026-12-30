@@ -29,7 +29,7 @@
       {
         "ts": "08:26:46",
         "level": "info",
-        "text": "Telegram: ON -> 8198876779 | AI: G:8 Q:0 C:0 OR:0 OL:OFF"
+        "text": "Telegram: ON -> 8198876779 | AI: G:10 Q:1 C:0 OR:0 OL:qwen2.5:1.5b"
       },
       {
         "ts": "08:26:46",
