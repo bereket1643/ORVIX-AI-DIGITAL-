@@ -10,11 +10,9 @@
   "runId": "52653087435",
   "runNumber": "99",
   "startedAt": "2026-12-30T01:16:54.115Z",
-  "updatedAt": "2026-12-30T01:20:42.163Z",
-  "currentAccount": "motta_sec1121_@gmail.com",
-  "activeAccounts": [
-    "motta_sec1121_@gmail.com"
-  ],
+  "updatedAt": "2026-12-30T01:20:58.893Z",
+  "currentAccount": "",
+  "activeAccounts": [],
   "startup": {
     "id": "startup",
     "name": "Set up & AI Preflight",
@@ -42,6 +40,11 @@
         "ts": "01:16:54",
         "level": "info",
         "text": "Loaded 1797 cached answers."
+      },
+      {
+        "ts": "01:20:58",
+        "level": "ok",
+        "text": "<<< Done motta_sec1121_@gmail.com (4m 2s) | Qz:1 Cache:30 AI:0"
       }
     ]
   },
@@ -50,21 +53,23 @@
       "user": "motta_sec1121_@gmail.com",
       "file": "motta_sec1121__gmail_com.json",
       "fullName": "",
-      "status": "running",
-      "phase": "C1 Checking cert",
-      "progress": 77,
+      "status": "error",
+      "phase": "Error",
+      "progress": 100,
       "startedAt": "2026-12-30T01:16:57.156Z",
-      "endedAt": "",
-      "durationMs": 225003,
+      "endedAt": "2026-12-30T01:20:58.889Z",
+      "durationMs": 241733,
       "quizzesDone": 1,
       "cacheHits": 30,
       "aiCalls": 0,
-      "certs": {},
+      "certs": {
+        "2": "ERROR"
+      },
       "courseDetails": {
         "2": {
           "courseId": "2",
           "tag": "Course1",
-          "status": "RUNNING",
+          "status": "ERROR",
           "finalQuizName": "",
           "finalScore": null,
           "finalMax": null,
@@ -73,8 +78,8 @@
           "retryRounds": 0,
           "notesLeft": 121,
           "quizzesLeft": 1,
-          "failReason": "",
-          "lastError": "",
+          "failReason": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+          "lastError": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
           "pdf": "",
           "png": "",
           "updatedAt": "2026-12-30T01:17:03.818Z"
@@ -82,8 +87,8 @@
       },
       "courseStates": {
         "2": {
-          "badge": "⏳ Q 1/1",
-          "pct": 76
+          "badge": "❌",
+          "pct": 100
         }
       },
       "files": [
@@ -91,11 +96,13 @@
         "certificates/motta_sec1121_Course2.png"
       ],
       "error": "",
-      "failReason": "C3: 100% < 80% • 94 notes left • 26 quizzes left",
-      "failedCourses": [],
+      "failReason": "C1: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+      "failedCourses": [
+        "2"
+      ],
       "stepCount": 2,
       "warningCount": 2,
-      "errorCount": 0,
+      "errorCount": 1,
       "runId": "52653087435",
       "runNumber": "99"
     }
@@ -122,7 +129,48 @@
     "[01:17:51]   [SELF-HEAL] Module Two Knowledge Assesment Quiz: +30R +0V -0W",
     "[01:18:05] [C1] Pass 2: 121 notes | 1 quizzes",
     "[01:18:28] [C1] Quiz: M3 Session 1 Self-check Quiz",
-    "[01:19:03] [QUIZ WARN] M3 Session 1 Self-check Quiz: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)"
+    "[01:19:03] [QUIZ WARN] M3 Session 1 Self-check Quiz: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+    "[01:20:58] [COURSE 2 ERROR] fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+    "[01:20:58] <<< Done motta_sec1121_@gmail.com (4m 2s) | Qz:1 Cache:30 AI:0"
   ],
-  "results": []
+  "results": [
+    {
+      "user": "motta_sec1121_@gmail.com",
+      "fullName": "",
+      "quizzesDone": 1,
+      "cacheHits": 30,
+      "aiCalls": 0,
+      "certs": {
+        "2": "ERROR"
+      },
+      "courseDetails": {
+        "2": {
+          "courseId": "2",
+          "tag": "Course1",
+          "status": "ERROR",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 121,
+          "quizzesLeft": 1,
+          "failReason": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+          "lastError": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-30T01:17:03.818Z"
+        }
+      },
+      "files": [
+        "certificates/motta_sec1121_Course2.pdf",
+        "certificates/motta_sec1121_Course2.png"
+      ],
+      "durationMs": 241733,
+      "file": "motta_sec1121__gmail_com.json",
+      "failReason": "C1: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+      "error": ""
+    }
+  ]
 }
