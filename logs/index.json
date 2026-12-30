@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-30T12:53:41.712Z",
+  "updatedAt": "2026-12-30T12:54:26.713Z",
   "accounts": [
     {
-      "user": "motta_sec573_@gmail.com",
-      "file": "motta_sec573__gmail_com.json",
+      "user": "motta_sec1159_@gmail.com",
+      "file": "motta_sec1159__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C2 — Cert",
-      "progress": 67,
+      "phase": "C3 Checking cert",
+      "progress": 70,
       "startedAt": "2026-12-30T12:51:26.711Z",
       "endedAt": "",
-      "durationMs": 135001,
+      "durationMs": 180003,
       "quizzesDone": 0,
       "cacheHits": 0,
       "aiCalls": 0,
@@ -49,11 +49,29 @@
           "retryRounds": 0,
           "notesLeft": 0,
           "quizzesLeft": 0,
+          "failReason": "The operation was aborted due to timeout",
+          "lastError": "",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-30T12:54:14.487Z"
+        },
+        "4": {
+          "courseId": "4",
+          "tag": "Course3",
+          "status": "RUNNING",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-30T12:53:17.031Z"
+          "updatedAt": "2026-12-30T12:54:14.491Z"
         }
       },
       "courseStates": {
@@ -62,24 +80,24 @@
           "pct": 100
         },
         "3": {
-          "badge": "📥",
-          "pct": 96
+          "badge": "⚠️",
+          "pct": 100
         },
         "4": {
-          "badge": "⬜",
-          "pct": 0
+          "badge": "🔎",
+          "pct": 5
         }
       },
       "files": [],
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 5,
+      "stepCount": 6,
       "warningCount": 0,
       "errorCount": 0,
       "runId": "52753633918",
       "runNumber": "119",
-      "updatedAt": "2026-12-30T12:53:41.712Z",
+      "updatedAt": "2026-12-30T12:54:26.713Z",
       "runsCount": 1
     },
     {
