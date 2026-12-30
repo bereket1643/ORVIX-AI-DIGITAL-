@@ -10,7 +10,7 @@
   "runId": "52653156277",
   "runNumber": "100",
   "startedAt": "2026-12-30T01:17:58.031Z",
-  "updatedAt": "2026-12-30T01:18:46.541Z",
+  "updatedAt": "2026-12-30T01:19:31.542Z",
   "currentAccount": "motta_sec1121_@gmail.com",
   "activeAccounts": [
     "motta_sec1121_@gmail.com"
@@ -55,10 +55,10 @@
       "progress": 77,
       "startedAt": "2026-12-30T01:18:01.537Z",
       "endedAt": "",
-      "durationMs": 45000,
-      "quizzesDone": 1,
-      "cacheHits": 10,
-      "aiCalls": 0,
+      "durationMs": 90001,
+      "quizzesDone": 3,
+      "cacheHits": 28,
+      "aiCalls": 1,
       "certs": {},
       "courseDetails": {
         "2": {
@@ -71,7 +71,7 @@
           "finalPercent": null,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 121,
+          "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
@@ -82,7 +82,7 @@
       },
       "courseStates": {
         "2": {
-          "badge": "⏳ N 55/121",
+          "badge": "⏳ Q 0/1",
           "pct": 76
         }
       },
@@ -121,7 +121,16 @@
     "[01:18:26] [C1] Quiz: M3 Session 1 Self-check Quiz",
     "[01:18:36]   [SCORE] M3 Session 1 Self-check Quiz: 10.0/10.0 (100.0%)",
     "[01:18:36]   [SELF-HEAL] M3 Session 1 Self-check Quiz: +10R +0V -0W",
-    "[01:18:38] [C1] Pass 2: 121 notes | 1 quizzes"
+    "[01:18:38] [C1] Pass 2: 121 notes | 1 quizzes",
+    "[01:18:56] [C1] Quiz: M3 Session 2 Self-check Quiz",
+    "[01:19:10]   [SCORE] M3 Session 2 Self-check Quiz: 10.0/10.0 (100.0%)",
+    "[01:19:10]   [SELF-HEAL] M3 Session 2 Self-check Quiz: +10R +0V -0W",
+    "[01:19:12] [C1] Pass 3: 0 notes | 1 quizzes",
+    "[01:19:12] [C1] Quiz: M3 Session 3 Self-check Quiz",
+    "[01:19:19]   [SCORE] M3 Session 3 Self-check Quiz: 6.4/10.0 (64.3%)",
+    "[01:19:19]   [SELF-HEAL] M3 Session 3 Self-check Quiz: +10R +0V -0W",
+    "[01:19:21] [C1] Pass 4: 0 notes | 1 quizzes",
+    "[01:19:21] [C1] Quiz: Module 3 Knowledge Assessment Quiz"
   ],
   "results": []
 }
