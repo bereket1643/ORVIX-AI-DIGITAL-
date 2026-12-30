@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-30T01:32:16.548Z",
+  "updatedAt": "2026-12-30T01:33:53.776Z",
   "accounts": [
     {
       "user": "motta_sec1121_@gmail.com",
       "file": "motta_sec1121__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Retry 3 p1",
-      "progress": 94,
-      "startedAt": "2026-12-30T01:18:01.537Z",
+      "phase": "C1 Checking cert",
+      "progress": 77,
+      "startedAt": "2026-12-30T01:33:08.776Z",
       "endedAt": "",
-      "durationMs": 855011,
-      "quizzesDone": 6,
-      "cacheHits": 77,
-      "aiCalls": 2,
+      "durationMs": 45001,
+      "quizzesDone": 0,
+      "cacheHits": 0,
+      "aiCalls": 0,
       "certs": {
         "2": "LOCKED",
         "3": "OPEN",
@@ -24,19 +24,19 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "Module 4 Knowledge Assessment Quiz",
-          "finalScore": 30,
-          "finalMax": 30,
-          "finalPercent": 100,
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
           "passPercent": 80,
-          "retryRounds": 3,
-          "notesLeft": 0,
+          "retryRounds": 0,
+          "notesLeft": 121,
           "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-30T01:18:05.706Z"
+          "updatedAt": "2026-12-30T01:33:13.279Z"
         },
         "3": {
           "courseId": "3",
@@ -77,8 +77,8 @@
       },
       "courseStates": {
         "2": {
-          "badge": "🔁 3/4 p1",
-          "pct": 94
+          "badge": "⏳ N 85/121",
+          "pct": 76
         }
       },
       "files": [
@@ -91,13 +91,13 @@
         "2",
         "4"
       ],
-      "stepCount": 3,
+      "stepCount": 2,
       "warningCount": 4,
       "errorCount": 0,
-      "runId": "52653156277",
-      "runNumber": "100",
-      "updatedAt": "2026-12-30T01:32:16.548Z",
-      "runsCount": 3
+      "runId": "52655362033",
+      "runNumber": "102",
+      "updatedAt": "2026-12-30T01:33:53.776Z",
+      "runsCount": 4
     },
     {
       "user": "motta_sec332_@gmail.com",
