@@ -21,27 +21,27 @@
     "id": "startup",
     "name": "Set up & AI Preflight",
     "status": "success",
-    "startedAt": "2026-12-30T13:14:41.835Z",
-    "endedAt": "2026-12-30T13:14:42.377Z",
-    "durationMs": 542,
+    "startedAt": "2026-12-30T13:05:31.383Z",
+    "endedAt": "2026-12-30T13:05:32.136Z",
+    "durationMs": 753,
     "lines": [
       {
-        "ts": "13:14:41",
+        "ts": "13:05:31",
         "level": "info",
         "text": "ORVIX v4.0.1-tgfix | mode=full delivery=img | Students=1 x1 | Courses=2,3,4"
       },
       {
-        "ts": "13:14:41",
+        "ts": "13:05:31",
         "level": "info",
         "text": "Telegram: ON -> 8198876779 | AI: G:8 Q:0 C:0 OR:0 OL:OFF"
       },
       {
-        "ts": "13:14:42",
+        "ts": "13:05:32",
         "level": "ok",
         "text": "AI Preflight OK via Gemini(gemini-2.5-flash)"
       },
       {
-        "ts": "13:14:42",
+        "ts": "13:05:32",
         "level": "info",
         "text": "Loaded 1813 cached answers."
       }
@@ -103,8 +103,8 @@
       "stepCount": 2,
       "warningCount": 1,
       "errorCount": 0,
-      "runId": "52757474537",
-      "runNumber": "125"
+      "runId": "52755907225",
+      "runNumber": "123"
     }
   ],
   "logs": [
