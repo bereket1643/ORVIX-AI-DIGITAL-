@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-30T01:21:01.539Z",
+  "updatedAt": "2026-12-30T01:21:46.540Z",
   "accounts": [
     {
       "user": "motta_sec1121_@gmail.com",
       "file": "motta_sec1121__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Retry 1 p5",
+      "phase": "C1 Retry 1 p10",
       "progress": 91,
       "startedAt": "2026-12-30T01:18:01.537Z",
       "endedAt": "",
-      "durationMs": 180003,
+      "durationMs": 225004,
       "quizzesDone": 6,
       "cacheHits": 77,
       "aiCalls": 2,
       "certs": {
-        "2": "ERROR",
+        "2": "LOCKED",
         "3": "OPEN",
         "4": "LOCKED"
       },
@@ -24,7 +24,7 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "M1 Session 1 Self Check Quiz",
+          "finalQuizName": "M1 Session 3 Self Check Quiz",
           "finalScore": 10,
           "finalMax": 10,
           "finalPercent": 100,
@@ -32,11 +32,11 @@
           "retryRounds": 1,
           "notesLeft": 0,
           "quizzesLeft": 1,
-          "failReason": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
-          "lastError": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+          "failReason": "",
+          "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-30T01:17:03.818Z"
+          "updatedAt": "2026-12-30T01:18:05.706Z"
         },
         "3": {
           "courseId": "3",
@@ -77,7 +77,7 @@
       },
       "courseStates": {
         "2": {
-          "badge": "🔁 1/4 p5",
+          "badge": "🔁 1/4 p10",
           "pct": 90
         }
       },
@@ -86,7 +86,7 @@
         "certificates/motta_sec1121_Course2.png"
       ],
       "error": "",
-      "failReason": "C1: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed) | C3: 100% < 80% • 94 notes left • 26 quizzes left",
+      "failReason": "C3: 100% < 80% • 94 notes left • 26 quizzes left",
       "failedCourses": [
         "2",
         "4"
@@ -96,7 +96,7 @@
       "errorCount": 0,
       "runId": "52653156277",
       "runNumber": "100",
-      "updatedAt": "2026-12-30T01:21:01.539Z",
+      "updatedAt": "2026-12-30T01:21:46.540Z",
       "runsCount": 3
     },
     {

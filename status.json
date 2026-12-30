@@ -1,5 +1,5 @@
 {
-  "state": "completed",
+  "state": "running",
   "version": "v4.0.1-tgfix",
   "mode": "full",
   "delivery": "img",
@@ -10,7 +10,7 @@
   "runId": "52653156277",
   "runNumber": "100",
   "startedAt": "2026-12-30T01:17:58.031Z",
-  "updatedAt": "2026-12-30T01:21:01.543Z",
+  "updatedAt": "2026-12-30T01:21:46.544Z",
   "currentAccount": "motta_sec1121_@gmail.com",
   "activeAccounts": [
     "motta_sec1121_@gmail.com"
@@ -19,34 +19,29 @@
     "id": "startup",
     "name": "Set up & AI Preflight",
     "status": "success",
-    "startedAt": "2026-12-30T01:16:54.115Z",
-    "endedAt": "2026-12-30T01:16:54.751Z",
-    "durationMs": 636,
+    "startedAt": "2026-12-30T01:17:58.031Z",
+    "endedAt": "2026-12-30T01:17:58.617Z",
+    "durationMs": 586,
     "lines": [
       {
-        "ts": "01:16:54",
+        "ts": "01:17:58",
         "level": "info",
         "text": "ORVIX v4.0.1-tgfix | mode=full delivery=img | Students=1 x1 | Courses=2"
       },
       {
-        "ts": "01:16:54",
+        "ts": "01:17:58",
         "level": "info",
         "text": "Telegram: ON -> 8198876779 | AI: G:8 Q:0 C:0 OR:0 OL:OFF"
       },
       {
-        "ts": "01:16:54",
+        "ts": "01:17:58",
         "level": "ok",
         "text": "AI Preflight OK via Gemini(gemini-2.5-flash)"
       },
       {
-        "ts": "01:16:54",
+        "ts": "01:17:58",
         "level": "info",
         "text": "Loaded 1797 cached answers."
-      },
-      {
-        "ts": "01:20:58",
-        "level": "ok",
-        "text": "<<< Done motta_sec1121_@gmail.com (4m 2s) | Qz:1 Cache:30 AI:0"
       }
     ]
   },
@@ -56,11 +51,11 @@
       "file": "motta_sec1121__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Retry 1 p5",
+      "phase": "C1 Retry 1 p10",
       "progress": 91,
       "startedAt": "2026-12-30T01:18:01.537Z",
       "endedAt": "",
-      "durationMs": 180002,
+      "durationMs": 225002,
       "quizzesDone": 6,
       "cacheHits": 77,
       "aiCalls": 2,
@@ -70,7 +65,7 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "M1 Session 1 Self Check Quiz",
+          "finalQuizName": "M1 Session 3 Self Check Quiz",
           "finalScore": 10,
           "finalMax": 10,
           "finalPercent": 100,
@@ -78,16 +73,16 @@
           "retryRounds": 1,
           "notesLeft": 0,
           "quizzesLeft": 1,
-          "failReason": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
-          "lastError": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+          "failReason": "",
+          "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-30T01:17:03.818Z"
+          "updatedAt": "2026-12-30T01:18:05.706Z"
         }
       },
       "courseStates": {
         "2": {
-          "badge": "🔁 1/4 p5",
+          "badge": "🔁 1/4 p10",
           "pct": 90
         }
       },
@@ -152,46 +147,15 @@
     "[01:20:49]   [SCORE] M1 Session 1 Self Check Quiz: 10.0/10.0 (100.0%)",
     "[01:20:49]   [SELF-HEAL] M1 Session 1 Self Check Quiz: +11R +0V -0W",
     "[01:20:51]   [LEARN] M1 Session 2 Self Check Quiz: +15R +0V -0W",
-    "[01:20:52]   [LEARN] M1 Session 2 Self Check Quiz: +15R +0V -0W"
+    "[01:20:52]   [LEARN] M1 Session 2 Self Check Quiz: +15R +0V -0W",
+    "[01:21:12]   [SCORE] M1 Session 2 Self Check Quiz: 9.3/10.0 (93.3%)",
+    "[01:21:12]   [SELF-HEAL] M1 Session 2 Self Check Quiz: +15R +0V -0W",
+    "[01:21:13]   [LEARN] M1 Session 3 Self Check Quiz: +14R +0V -0W",
+    "[01:21:14]   [LEARN] M1 Session 3 Self Check Quiz: +14R +0V -0W",
+    "[01:21:32]   [SCORE] M1 Session 3 Self Check Quiz: 10.0/10.0 (100.0%)",
+    "[01:21:32]   [SELF-HEAL] M1 Session 3 Self Check Quiz: +14R +0V -0W",
+    "[01:21:34]   [LEARN] M1 Session 4 Self Check Quiz: +17R +0V -0W",
+    "[01:21:35]   [LEARN] M1 Session 4 Self Check Quiz: +17R +0V -0W"
   ],
-  "results": [
-    {
-      "user": "motta_sec1121_@gmail.com",
-      "fullName": "",
-      "quizzesDone": 1,
-      "cacheHits": 30,
-      "aiCalls": 0,
-      "certs": {
-        "2": "ERROR"
-      },
-      "courseDetails": {
-        "2": {
-          "courseId": "2",
-          "tag": "Course1",
-          "status": "ERROR",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
-          "passPercent": 80,
-          "retryRounds": 0,
-          "notesLeft": 121,
-          "quizzesLeft": 1,
-          "failReason": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
-          "lastError": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-30T01:17:03.818Z"
-        }
-      },
-      "files": [
-        "certificates/motta_sec1121_Course2.pdf",
-        "certificates/motta_sec1121_Course2.png"
-      ],
-      "durationMs": 241733,
-      "file": "motta_sec1121__gmail_com.json",
-      "failReason": "C1: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
-      "error": ""
-    }
-  ]
+  "results": []
 }
