@@ -1,17 +1,16 @@
 {
-  "state": "completed",
+  "state": "running",
   "version": "v4.0.1-tgfix",
-  "mode": "cert_only",
+  "mode": "full",
   "delivery": "img",
   "courses": [
-    "2",
-    "4"
+    "2"
   ],
   "parallel": 1,
   "runId": "52653156277",
   "runNumber": "100",
   "startedAt": "2026-12-30T01:17:58.031Z",
-  "updatedAt": "2026-12-30T01:30:01.548Z",
+  "updatedAt": "2026-12-30T01:30:46.549Z",
   "currentAccount": "motta_sec1121_@gmail.com",
   "activeAccounts": [
     "motta_sec1121_@gmail.com"
@@ -20,34 +19,29 @@
     "id": "startup",
     "name": "Set up & AI Preflight",
     "status": "success",
-    "startedAt": "2026-12-30T01:29:15.994Z",
-    "endedAt": "2026-12-30T01:29:16.002Z",
-    "durationMs": 8,
+    "startedAt": "2026-12-30T01:17:58.031Z",
+    "endedAt": "2026-12-30T01:17:58.617Z",
+    "durationMs": 586,
     "lines": [
       {
-        "ts": "01:29:15",
+        "ts": "01:17:58",
         "level": "info",
-        "text": "ORVIX v4.0.1-tgfix | mode=cert_only delivery=img | Students=1 x1 | Courses=2,4"
+        "text": "ORVIX v4.0.1-tgfix | mode=full delivery=img | Students=1 x1 | Courses=2"
       },
       {
-        "ts": "01:29:15",
+        "ts": "01:17:58",
         "level": "info",
         "text": "Telegram: ON -> 8198876779 | AI: G:8 Q:0 C:0 OR:0 OL:OFF"
       },
       {
-        "ts": "01:29:16",
+        "ts": "01:17:58",
+        "level": "ok",
+        "text": "AI Preflight OK via Gemini(gemini-2.5-flash)"
+      },
+      {
+        "ts": "01:17:58",
         "level": "info",
         "text": "Loaded 1797 cached answers."
-      },
-      {
-        "ts": "01:29:31",
-        "level": "ok",
-        "text": "<<< Done motta_sec1121_@gmail.com (13s) | Qz:0 Cache:0 AI:0"
-      },
-      {
-        "ts": "01:29:32",
-        "level": "ok",
-        "text": "  [TG SENT] sendPhoto -> motta_sec1121_Course3.png"
       }
     ]
   },
@@ -57,11 +51,11 @@
       "file": "motta_sec1121__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Retry 2 p1",
-      "progress": 92,
+      "phase": "C1 Retry 3 p1",
+      "progress": 94,
       "startedAt": "2026-12-30T01:18:01.537Z",
       "endedAt": "",
-      "durationMs": 720007,
+      "durationMs": 765008,
       "quizzesDone": 6,
       "cacheHits": 77,
       "aiCalls": 2,
@@ -76,56 +70,34 @@
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 0,
+          "retryRounds": 3,
           "notesLeft": 0,
-          "quizzesLeft": 0,
-          "failReason": "Not unlocked yet",
+          "quizzesLeft": 1,
+          "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-30T01:29:25.445Z"
-        },
-        "4": {
-          "courseId": "4",
-          "tag": "Course3",
-          "status": "OPEN",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
-          "passPercent": 80,
-          "retryRounds": 0,
-          "notesLeft": 0,
-          "quizzesLeft": 0,
-          "failReason": "",
-          "lastError": "",
-          "pdf": "certificates/motta_sec1121_Course3.pdf",
-          "png": "certificates/motta_sec1121_Course3.png",
-          "updatedAt": "2026-12-30T01:29:31.611Z"
+          "updatedAt": "2026-12-30T01:18:05.706Z"
         }
       },
       "courseStates": {
         "2": {
-          "badge": "🔁 2/4 p1",
-          "pct": 92
+          "badge": "🔁 3/4 p1",
+          "pct": 94
         }
       },
       "files": [
         "certificates/motta_sec1121_Course2.pdf",
-        "certificates/motta_sec1121_Course2.png",
-        "certificates/motta_sec1121_Course3.pdf",
-        "certificates/motta_sec1121_Course3.png"
+        "certificates/motta_sec1121_Course2.png"
       ],
       "error": "",
-      "failReason": "C1: Not unlocked yet",
-      "failedCourses": [
-        "2"
-      ],
-      "stepCount": 4,
-      "warningCount": 1,
+      "failReason": "C3: 100% < 80% • 94 notes left • 26 quizzes left",
+      "failedCourses": [],
+      "stepCount": 3,
+      "warningCount": 3,
       "errorCount": 0,
-      "runId": "52654802577",
-      "runNumber": "101"
+      "runId": "52653156277",
+      "runNumber": "100"
     }
   ],
   "logs": [
@@ -294,67 +266,17 @@
     "[01:29:56]   [LEARN] M3 Session 3 Self-check Quiz: +10R +0V -0W",
     "[01:29:57]   [LEARN] M3 Session 3 Self-check Quiz: +10R +0V -0W",
     "[01:30:01]   [SCORE] M3 Session 3 Self-check Quiz: 6.4/10.0 (64.3%)",
-    "[01:30:01]   [SELF-HEAL] M3 Session 3 Self-check Quiz: +10R +0V -0W"
+    "[01:30:01]   [SELF-HEAL] M3 Session 3 Self-check Quiz: +10R +0V -0W",
+    "[01:30:05]   [LEARN] Module 3 Knowledge Assessment Quiz: +30R +0V -0W",
+    "[01:30:07]   [LEARN] Module 3 Knowledge Assessment Quiz: +30R +0V -0W",
+    "[01:30:17]   [SCORE] Module 3 Knowledge Assessment Quiz: 29.0/30.0 (96.7%)",
+    "[01:30:17]   [SELF-HEAL] Module 3 Knowledge Assessment Quiz: +30R +0V -0W",
+    "[01:30:38]   [C1] LOCKED -> Retry 3/4",
+    "[01:30:40]   [LEARN] M4 Session 1 Self Check Quiz: +10R +0V -0W",
+    "[01:30:40]   [LEARN] M4 Session 1 Self Check Quiz: +10R +0V -0W",
+    "[01:30:44]   [SCORE] M4 Session 1 Self Check Quiz: 8.0/10.0 (80.0%)",
+    "[01:30:44]   [SELF-HEAL] M4 Session 1 Self Check Quiz: +10R +0V -0W",
+    "[01:30:46]   [LEARN] M4 Session 2 Self-check Quiz: +10R +0V -0W"
   ],
-  "results": [
-    {
-      "user": "motta_sec1121_@gmail.com",
-      "fullName": "",
-      "quizzesDone": 0,
-      "cacheHits": 0,
-      "aiCalls": 0,
-      "certs": {
-        "2": "LOCKED",
-        "4": "OPEN"
-      },
-      "courseDetails": {
-        "2": {
-          "courseId": "2",
-          "tag": "Course1",
-          "status": "LOCKED",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
-          "passPercent": 80,
-          "retryRounds": 0,
-          "notesLeft": 0,
-          "quizzesLeft": 0,
-          "failReason": "Not unlocked yet",
-          "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-30T01:29:25.445Z"
-        },
-        "4": {
-          "courseId": "4",
-          "tag": "Course3",
-          "status": "OPEN",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
-          "passPercent": 80,
-          "retryRounds": 0,
-          "notesLeft": 0,
-          "quizzesLeft": 0,
-          "failReason": "",
-          "lastError": "",
-          "pdf": "certificates/motta_sec1121_Course3.pdf",
-          "png": "certificates/motta_sec1121_Course3.png",
-          "updatedAt": "2026-12-30T01:29:31.611Z"
-        }
-      },
-      "files": [
-        "certificates/motta_sec1121_Course2.pdf",
-        "certificates/motta_sec1121_Course2.png",
-        "certificates/motta_sec1121_Course3.pdf",
-        "certificates/motta_sec1121_Course3.png"
-      ],
-      "durationMs": 13441,
-      "file": "motta_sec1121__gmail_com.json",
-      "failReason": "C1: Not unlocked yet",
-      "error": ""
-    }
-  ]
+  "results": []
 }

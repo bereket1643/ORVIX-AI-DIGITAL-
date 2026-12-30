@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-30T01:30:01.545Z",
+  "updatedAt": "2026-12-30T01:30:46.546Z",
   "accounts": [
     {
       "user": "motta_sec1121_@gmail.com",
       "file": "motta_sec1121__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Retry 2 p1",
-      "progress": 92,
+      "phase": "C1 Retry 3 p1",
+      "progress": 94,
       "startedAt": "2026-12-30T01:18:01.537Z",
       "endedAt": "",
-      "durationMs": 720009,
+      "durationMs": 765010,
       "quizzesDone": 6,
       "cacheHits": 77,
       "aiCalls": 2,
       "certs": {
         "2": "LOCKED",
         "3": "OPEN",
-        "4": "OPEN"
+        "4": "LOCKED"
       },
       "courseDetails": {
         "2": {
@@ -29,14 +29,14 @@
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 0,
+          "retryRounds": 3,
           "notesLeft": 0,
-          "quizzesLeft": 0,
-          "failReason": "Not unlocked yet",
+          "quizzesLeft": 1,
+          "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-30T01:29:25.445Z"
+          "updatedAt": "2026-12-30T01:18:05.706Z"
         },
         "3": {
           "courseId": "3",
@@ -59,45 +59,44 @@
         "4": {
           "courseId": "4",
           "tag": "Course3",
-          "status": "OPEN",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
+          "status": "LOCKED",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 70,
+          "finalMax": 70,
+          "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 0,
+          "retryRounds": 4,
           "notesLeft": 0,
-          "quizzesLeft": 0,
-          "failReason": "",
+          "quizzesLeft": 2,
+          "failReason": "100% < 80% • 94 notes left • 26 quizzes left",
           "lastError": "",
-          "pdf": "certificates/motta_sec1121_Course3.pdf",
-          "png": "certificates/motta_sec1121_Course3.png",
-          "updatedAt": "2026-12-30T01:29:31.611Z"
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-29T20:42:06.645Z"
         }
       },
       "courseStates": {
         "2": {
-          "badge": "🔁 2/4 p1",
-          "pct": 92
+          "badge": "🔁 3/4 p1",
+          "pct": 94
         }
       },
       "files": [
         "certificates/motta_sec1121_Course2.pdf",
-        "certificates/motta_sec1121_Course2.png",
-        "certificates/motta_sec1121_Course3.pdf",
-        "certificates/motta_sec1121_Course3.png"
+        "certificates/motta_sec1121_Course2.png"
       ],
       "error": "",
-      "failReason": "C1: Not unlocked yet",
+      "failReason": "C3: 100% < 80% • 94 notes left • 26 quizzes left",
       "failedCourses": [
-        "2"
+        "2",
+        "4"
       ],
-      "stepCount": 4,
-      "warningCount": 1,
+      "stepCount": 3,
+      "warningCount": 3,
       "errorCount": 0,
       "runId": "52653156277",
       "runNumber": "100",
-      "updatedAt": "2026-12-30T01:30:01.545Z",
+      "updatedAt": "2026-12-30T01:30:46.546Z",
       "runsCount": 3
     },
     {
