@@ -10,7 +10,7 @@
   "runId": "52736402916",
   "runNumber": "118",
   "startedAt": "2026-12-30T11:03:58.617Z",
-  "updatedAt": "2026-12-30T11:06:17.852Z",
+  "updatedAt": "2026-12-30T11:07:47.853Z",
   "currentAccount": "motta_sec669_@gmail.com",
   "activeAccounts": [
     "motta_sec669_@gmail.com"
@@ -51,11 +51,11 @@
       "file": "motta_sec669__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Retry 1 p5",
+      "phase": "C1 Retry 1 p15",
       "progress": 91,
       "startedAt": "2026-12-30T11:04:02.847Z",
       "endedAt": "",
-      "durationMs": 135002,
+      "durationMs": 225002,
       "quizzesDone": 0,
       "cacheHits": 3,
       "aiCalls": 0,
@@ -65,10 +65,10 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
+          "finalQuizName": "M1 Session 4 Self Check Quiz",
+          "finalScore": 10,
+          "finalMax": 10,
+          "finalPercent": 100,
           "passPercent": 80,
           "retryRounds": 1,
           "notesLeft": 0,
@@ -82,7 +82,7 @@
       },
       "courseStates": {
         "2": {
-          "badge": "🔁 1/4 p5",
+          "badge": "🔁 1/4 p15",
           "pct": 90
         }
       },
@@ -144,7 +144,21 @@
     "[11:06:05] [C1] Pass 5: 0 notes | 0 quizzes",
     "[11:06:05]   [C1] LOCKED -> Retry 1/4",
     "[11:06:08]   [LEARN] M1 Session 1 Self Check Quiz: +11R +0V -0W",
-    "[11:06:11]   [LEARN] M1 Session 1 Self Check Quiz: +11R +0V -0W"
+    "[11:06:11]   [LEARN] M1 Session 1 Self Check Quiz: +11R +0V -0W",
+    "[11:06:28]   [SCORE] M1 Session 1 Self Check Quiz: 10.0/10.0 (100.0%)",
+    "[11:06:28]   [SELF-HEAL] M1 Session 1 Self Check Quiz: +11R +0V -0W",
+    "[11:06:31]   [LEARN] M1 Session 2 Self Check Quiz: +15R +0V -0W",
+    "[11:06:32]   [LEARN] M1 Session 2 Self Check Quiz: +15R +0V -0W",
+    "[11:06:53]   [SCORE] M1 Session 2 Self Check Quiz: 10.0/10.0 (100.0%)",
+    "[11:06:53]   [SELF-HEAL] M1 Session 2 Self Check Quiz: +15R +0V -0W",
+    "[11:06:56]   [LEARN] M1 Session 3 Self Check Quiz: +14R +0V -0W",
+    "[11:06:57]   [LEARN] M1 Session 3 Self Check Quiz: +14R +0V -0W",
+    "[11:07:19]   [SCORE] M1 Session 3 Self Check Quiz: 10.0/10.0 (100.0%)",
+    "[11:07:19]   [SELF-HEAL] M1 Session 3 Self Check Quiz: +14R +0V -0W",
+    "[11:07:21]   [LEARN] M1 Session 4 Self Check Quiz: +17R +0V -0W",
+    "[11:07:23]   [LEARN] M1 Session 4 Self Check Quiz: +17R +0V -0W",
+    "[11:07:47]   [SCORE] M1 Session 4 Self Check Quiz: 10.0/10.0 (100.0%)",
+    "[11:07:47]   [SELF-HEAL] M1 Session 4 Self Check Quiz: +17R +0V -0W"
   ],
   "results": []
 }
