@@ -53,7 +53,7 @@
       "status": "running",
       "phase": "C1 Checking cert",
       "progress": 77,
-      "startedAt": "2026-12-30T01:18:01.537Z",
+      "startedAt": "2026-12-30T01:16:57.156Z",
       "endedAt": "",
       "durationMs": 90001,
       "quizzesDone": 3,
@@ -94,7 +94,7 @@
       "failReason": "C3: 100% < 80% • 94 notes left • 26 quizzes left",
       "failedCourses": [],
       "stepCount": 2,
-      "warningCount": 1,
+      "warningCount": 2,
       "errorCount": 0,
       "runId": "52653156277",
       "runNumber": "100"
