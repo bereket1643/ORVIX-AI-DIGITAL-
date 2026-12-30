@@ -12,7 +12,7 @@
   "runId": "52701349925",
   "runNumber": "105",
   "startedAt": "2026-12-30T07:15:43.770Z",
-  "updatedAt": "2026-12-30T08:24:02.275Z",
+  "updatedAt": "2026-12-30T08:24:47.275Z",
   "currentAccount": "motta_sec1014_@gmail.com",
   "activeAccounts": [
     "motta_sec1014_@gmail.com"
@@ -103,11 +103,11 @@
       "file": "motta_sec1014__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C3 Retry 3 p20",
+      "phase": "C3 Retry 3 p35",
       "progress": 98,
       "startedAt": "2026-12-30T07:15:47.215Z",
       "endedAt": "",
-      "durationMs": 4095055,
+      "durationMs": 4140056,
       "quizzesDone": 122,
       "cacheHits": 1840,
       "aiCalls": 11,
@@ -119,8 +119,8 @@
         "2": {
           "courseId": "2",
           "tag": "Course1",
-          "status": "RUNNING",
-          "finalQuizName": "Module 7 Knowledge Assessment Quiz",
+          "status": "LOCKED",
+          "finalQuizName": "Module 4 Knowledge Assessment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
@@ -156,9 +156,9 @@
           "courseId": "4",
           "tag": "Course3",
           "status": "RUNNING",
-          "finalQuizName": "Module 2 Knowledge Assesment Quiz",
-          "finalScore": 30,
-          "finalMax": 30,
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 70,
+          "finalMax": 70,
           "finalPercent": 100,
           "passPercent": 80,
           "retryRounds": 3,
@@ -181,7 +181,7 @@
           "pct": 100
         },
         "4": {
-          "badge": "🔁 3/4 p20",
+          "badge": "🔁 3/4 p35",
           "pct": 94
         }
       },
@@ -202,8 +202,6 @@
     }
   ],
   "logs": [
-    "[08:04:42] [C3] Quiz: M5-Session 1 Self Check 1 Quiz",
-    "[08:04:57]   [SCORE] M5-Session 1 Self Check 1 Quiz: 7.0/10.0 (70.0%)",
     "[08:04:57]   [SELF-HEAL] M5-Session 1 Self Check 1 Quiz: +10R +0V -0W",
     "[08:04:57]   [SCORE] M3-Session 5 Self Check 1 Quiz: 10.0/10.0 (100.0%)",
     "[08:04:57]   [SELF-HEAL] M3-Session 5 Self Check 1 Quiz: +10R +0V -0W",
@@ -381,7 +379,9 @@
     "[08:22:29]   [LEARN] Module 5 Knowledge Assessment Quiz: +30R +0V -0W",
     "[08:23:06]   [SCORE] Module 5 Knowledge Assessment Quiz: 29.0/30.0 (96.7%)",
     "[08:23:06]   [SELF-HEAL] Module 5 Knowledge Assessment Quiz: +30R +0V -0W",
-    "[08:23:36]   [C3] LOCKED -> Retry 3/4"
+    "[08:23:36]   [C3] LOCKED -> Retry 3/4",
+    "[08:24:23]   [SCORE] Final Assessment Quiz: 70.0/70.0 (100.0%)",
+    "[08:24:23]   [SELF-HEAL] Final Assessment Quiz: +35R +0V -0W"
   ],
   "results": []
 }
