@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T01:19:57.159Z",
+  "updatedAt": "2026-12-30T01:20:42.159Z",
   "accounts": [
     {
       "user": "motta_sec1121_@gmail.com",
@@ -10,7 +10,7 @@
       "progress": 77,
       "startedAt": "2026-12-30T01:16:57.156Z",
       "endedAt": "",
-      "durationMs": 180004,
+      "durationMs": 225004,
       "quizzesDone": 1,
       "cacheHits": 30,
       "aiCalls": 0,
@@ -30,7 +30,7 @@
           "finalPercent": null,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 0,
+          "notesLeft": 121,
           "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
@@ -77,7 +77,7 @@
       },
       "courseStates": {
         "2": {
-          "badge": "⏳ Q 0/1",
+          "badge": "⏳ Q 1/1",
           "pct": 76
         }
       },
@@ -96,7 +96,7 @@
       "errorCount": 0,
       "runId": "52653087435",
       "runNumber": "99",
-      "updatedAt": "2026-12-30T01:19:57.159Z",
+      "updatedAt": "2026-12-30T01:20:42.159Z",
       "runsCount": 2
     },
     {
