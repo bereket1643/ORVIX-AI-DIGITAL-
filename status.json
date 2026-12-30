@@ -12,9 +12,11 @@
   "runId": "52753692281",
   "runNumber": "120",
   "startedAt": "2026-12-30T12:52:13.626Z",
-  "updatedAt": "2026-12-30T12:52:13.631Z",
-  "currentAccount": "",
-  "activeAccounts": [],
+  "updatedAt": "2026-12-30T12:53:02.056Z",
+  "currentAccount": "motta_sec573_@gmail.com",
+  "activeAccounts": [
+    "motta_sec573_@gmail.com"
+  ],
   "startup": {
     "id": "startup",
     "name": "Set up & AI Preflight",
@@ -45,21 +47,42 @@
       "user": "motta_sec573_@gmail.com",
       "file": "motta_sec573__gmail_com.json",
       "fullName": "",
-      "status": "queued",
-      "phase": "Queued",
-      "progress": 0,
-      "startedAt": "",
+      "status": "running",
+      "phase": "C1 — Cert",
+      "progress": 35,
+      "startedAt": "2026-12-30T12:52:17.046Z",
       "endedAt": "",
-      "durationMs": 0,
+      "durationMs": 45001,
       "quizzesDone": 0,
       "cacheHits": 0,
       "aiCalls": 0,
-      "certs": {},
-      "courseDetails": {},
+      "certs": {
+        "2": "OPEN"
+      },
+      "courseDetails": {
+        "2": {
+          "courseId": "2",
+          "tag": "Course1",
+          "status": "OPEN",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-30T12:52:36.088Z"
+        }
+      },
       "courseStates": {
         "2": {
-          "badge": "⬜",
-          "pct": 0
+          "badge": "📥",
+          "pct": 96
         },
         "3": {
           "badge": "⬜",
@@ -74,7 +97,7 @@
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 0,
+      "stepCount": 3,
       "warningCount": 0,
       "errorCount": 0,
       "runId": "52753692281",
@@ -84,7 +107,9 @@
   "logs": [
     "[12:52:13] ORVIX v4.0.1-tgfix | mode=cert_only delivery=img | Students=1 x1 | Courses=2,3,4",
     "[12:52:13] Telegram: ON -> 8198876779 | AI: G:8 Q:0 C:0 OR:0 OL:OFF",
-    "[12:52:13] Loaded 1813 cached answers."
+    "[12:52:13] Loaded 1813 cached answers.",
+    "[12:52:36] Logged in: motta_sec573_@gmail.com",
+    "[12:52:38] [FAST CERT] C1 already OPEN — skipped all notes & quizzes!"
   ],
   "results": []
 }

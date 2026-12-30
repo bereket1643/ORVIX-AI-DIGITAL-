@@ -1,25 +1,27 @@
 {
-  "updatedAt": "2026-12-30T12:52:11.712Z",
+  "updatedAt": "2026-12-30T12:53:02.047Z",
   "accounts": [
     {
-      "user": "motta_sec1159_@gmail.com",
-      "file": "motta_sec1159__gmail_com.json",
+      "user": "motta_sec573_@gmail.com",
+      "file": "motta_sec573__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Checking cert",
-      "progress": 7,
-      "startedAt": "2026-12-30T12:51:26.711Z",
+      "phase": "C1 — Cert",
+      "progress": 35,
+      "startedAt": "2026-12-30T12:52:17.046Z",
       "endedAt": "",
       "durationMs": 45001,
       "quizzesDone": 0,
       "cacheHits": 0,
       "aiCalls": 0,
-      "certs": {},
+      "certs": {
+        "2": "OPEN"
+      },
       "courseDetails": {
         "2": {
           "courseId": "2",
           "tag": "Course1",
-          "status": "RUNNING",
+          "status": "OPEN",
           "finalQuizName": "",
           "finalScore": null,
           "finalMax": null,
@@ -32,13 +34,13 @@
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-30T12:52:10.134Z"
+          "updatedAt": "2026-12-30T12:52:36.088Z"
         }
       },
       "courseStates": {
         "2": {
-          "badge": "🔎",
-          "pct": 5
+          "badge": "📥",
+          "pct": 96
         },
         "3": {
           "badge": "⬜",
@@ -53,12 +55,12 @@
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 2,
+      "stepCount": 3,
       "warningCount": 0,
       "errorCount": 0,
-      "runId": "52753633918",
-      "runNumber": "119",
-      "updatedAt": "2026-12-30T12:52:11.712Z",
+      "runId": "52753692281",
+      "runNumber": "120",
+      "updatedAt": "2026-12-30T12:53:02.047Z",
       "runsCount": 1
     },
     {
