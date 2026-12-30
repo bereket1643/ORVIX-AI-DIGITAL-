@@ -42,11 +42,6 @@
         "ts": "01:33:05",
         "level": "info",
         "text": "Loaded 1797 cached answers."
-      },
-      {
-        "ts": "01:34:21",
-        "level": "warn",
-        "text": "  [TG EDIT SKIP] fetch failed"
       }
     ]
   },
