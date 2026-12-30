@@ -1,5 +1,5 @@
 {
-  "state": "running",
+  "state": "completed",
   "version": "v4.0.1-tgfix",
   "mode": "full",
   "delivery": "img",
@@ -103,15 +103,64 @@
           "pct": 92
         },
         "3": {
-          "badge": "⬜",
-          "pct": 0
+          "courseId": "3",
+          "tag": "Course2",
+          "status": "OPEN",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec325_Course2.pdf",
+          "png": "certificates/motta_sec325_Course2.png",
+          "updatedAt": "2026-12-30T07:29:49.705Z"
         },
         "4": {
-          "badge": "⬜",
-          "pct": 0
+          "courseId": "4",
+          "tag": "Course3",
+          "status": "OPEN",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec325_Course3.pdf",
+          "png": "certificates/motta_sec325_Course3.png",
+          "updatedAt": "2026-12-30T07:30:00.819Z"
         }
       },
-      "files": [],
+      "courseStates": {
+        "2": {
+          "badge": "✅",
+          "pct": 100
+        },
+        "3": {
+          "badge": "✅",
+          "pct": 100
+        },
+        "4": {
+          "badge": "✅",
+          "pct": 100
+        }
+      },
+      "files": [
+        "certificates/motta_sec325_Course1.pdf",
+        "certificates/motta_sec325_Course1.png",
+        "certificates/motta_sec325_Course2.pdf",
+        "certificates/motta_sec325_Course2.png",
+        "certificates/motta_sec325_Course3.pdf",
+        "certificates/motta_sec325_Course3.png"
+      ],
       "error": "",
       "failReason": "",
       "failedCourses": [],
@@ -272,5 +321,86 @@
     "[07:30:37]   [LEARN] M2 Session 5 Self-check Quiz: +10R +0V -0W",
     "[07:30:39]   [LEARN] M2 Session 5 Self-check Quiz: +10R +0V -0W"
   ],
-  "results": []
+  "results": [
+    {
+      "user": "motta_sec325_@gmail.com",
+      "fullName": "",
+      "quizzesDone": 0,
+      "cacheHits": 0,
+      "aiCalls": 0,
+      "certs": {
+        "2": "OPEN",
+        "3": "OPEN",
+        "4": "OPEN"
+      },
+      "courseDetails": {
+        "2": {
+          "courseId": "2",
+          "tag": "Course1",
+          "status": "OPEN",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec325_Course1.pdf",
+          "png": "certificates/motta_sec325_Course1.png",
+          "updatedAt": "2026-12-30T07:29:39.730Z"
+        },
+        "3": {
+          "courseId": "3",
+          "tag": "Course2",
+          "status": "OPEN",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec325_Course2.pdf",
+          "png": "certificates/motta_sec325_Course2.png",
+          "updatedAt": "2026-12-30T07:29:49.705Z"
+        },
+        "4": {
+          "courseId": "4",
+          "tag": "Course3",
+          "status": "OPEN",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec325_Course3.pdf",
+          "png": "certificates/motta_sec325_Course3.png",
+          "updatedAt": "2026-12-30T07:30:00.819Z"
+        }
+      },
+      "files": [
+        "certificates/motta_sec325_Course1.pdf",
+        "certificates/motta_sec325_Course1.png",
+        "certificates/motta_sec325_Course2.pdf",
+        "certificates/motta_sec325_Course2.png",
+        "certificates/motta_sec325_Course3.pdf",
+        "certificates/motta_sec325_Course3.png"
+      ],
+      "durationMs": 34117,
+      "file": "motta_sec325__gmail_com.json",
+      "failReason": "",
+      "error": ""
+    }
+  ]
 }
