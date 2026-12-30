@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-30T08:04:41.602Z",
+  "updatedAt": "2026-12-30T08:06:11.604Z",
   "accounts": [
     {
       "user": "motta_sec1014_@gmail.com",
       "file": "motta_sec1014__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Checking cert",
-      "progress": 77,
+      "phase": "C1 Retry 1 p10",
+      "progress": 91,
       "startedAt": "2026-12-30T08:02:26.600Z",
       "endedAt": "",
-      "durationMs": 135003,
-      "quizzesDone": 2,
-      "cacheHits": 15,
-      "aiCalls": 0,
+      "durationMs": 225005,
+      "quizzesDone": 6,
+      "cacheHits": 75,
+      "aiCalls": 1,
       "certs": {
         "2": "LOCKED",
         "3": "OPEN"
@@ -23,12 +23,12 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
+          "finalQuizName": "M2 Session 2 Self-check Quiz",
+          "finalScore": 10,
+          "finalMax": 10,
+          "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 0,
+          "retryRounds": 1,
           "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
@@ -76,8 +76,8 @@
       },
       "courseStates": {
         "2": {
-          "badge": "⏳ Q 0/1",
-          "pct": 76
+          "badge": "🔁 1/4 p10",
+          "pct": 90
         }
       },
       "files": [
@@ -89,12 +89,12 @@
       "failedCourses": [
         "2"
       ],
-      "stepCount": 2,
-      "warningCount": 1,
+      "stepCount": 3,
+      "warningCount": 2,
       "errorCount": 0,
       "runId": "52707774242",
       "runNumber": "107",
-      "updatedAt": "2026-12-30T08:04:41.602Z",
+      "updatedAt": "2026-12-30T08:06:11.604Z",
       "runsCount": 2
     },
     {
