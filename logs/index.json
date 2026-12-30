@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-30T01:43:31.557Z",
+  "updatedAt": "2026-12-30T01:43:54.075Z",
   "accounts": [
     {
       "user": "motta_sec1121_@gmail.com",
       "file": "motta_sec1121__gmail_com.json",
       "fullName": "",
-      "status": "running",
-      "phase": "C1 Retry 4 p25",
-      "progress": 96,
+      "status": "warning",
+      "phase": "Locked",
+      "progress": 100,
       "startedAt": "2026-12-30T01:18:01.537Z",
-      "endedAt": "",
-      "durationMs": 1530021,
-      "quizzesDone": 6,
-      "cacheHits": 77,
-      "aiCalls": 2,
+      "endedAt": "2026-12-30T01:43:54.075Z",
+      "durationMs": 1552538,
+      "quizzesDone": 77,
+      "cacheHits": 1052,
+      "aiCalls": 6,
       "certs": {
         "2": "LOCKED",
         "3": "OPEN",
@@ -23,20 +23,20 @@
         "2": {
           "courseId": "2",
           "tag": "Course1",
-          "status": "RUNNING",
-          "finalQuizName": "Module 5: Knowledge Assessment Quiz",
+          "status": "LOCKED",
+          "finalQuizName": "Module 4 Knowledge Assessment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 2,
+          "retryRounds": 4,
           "notesLeft": 0,
-          "quizzesLeft": 0,
-          "failReason": "",
+          "quizzesLeft": 1,
+          "failReason": "100% < 80% • max attempts • 121 notes left • 25 quizzes left",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-30T01:18:05.706Z"
+          "updatedAt": "2026-12-30T01:43:54.070Z"
         },
         "3": {
           "courseId": "3",
@@ -77,8 +77,8 @@
       },
       "courseStates": {
         "2": {
-          "badge": "🔁 4/4 p25",
-          "pct": 96
+          "badge": "🔒 100%",
+          "pct": 100
         }
       },
       "files": [
@@ -86,7 +86,7 @@
         "certificates/motta_sec1121_Course2.png"
       ],
       "error": "",
-      "failReason": "C3: 100% < 80% • 94 notes left • 26 quizzes left",
+      "failReason": "C1: 100% < 80% • max attempts • 121 notes left • 25 quizzes left | C3: 100% < 80% • 94 notes left • 26 quizzes left",
       "failedCourses": [
         "2",
         "4"
@@ -96,7 +96,7 @@
       "errorCount": 0,
       "runId": "52653156277",
       "runNumber": "100",
-      "updatedAt": "2026-12-30T01:43:31.557Z",
+      "updatedAt": "2026-12-30T01:43:54.075Z",
       "runsCount": 3
     },
     {
