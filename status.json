@@ -19,27 +19,27 @@
     "id": "startup",
     "name": "Set up & AI Preflight",
     "status": "success",
-    "startedAt": "2026-12-30T01:17:58.031Z",
-    "endedAt": "2026-12-30T01:17:58.617Z",
-    "durationMs": 586,
+    "startedAt": "2026-12-30T01:33:04.889Z",
+    "endedAt": "2026-12-30T01:33:05.319Z",
+    "durationMs": 430,
     "lines": [
       {
-        "ts": "01:17:58",
+        "ts": "01:33:04",
         "level": "info",
         "text": "ORVIX v4.0.1-tgfix | mode=full delivery=img | Students=1 x1 | Courses=2"
       },
       {
-        "ts": "01:17:58",
+        "ts": "01:33:04",
         "level": "info",
         "text": "Telegram: ON -> 8198876779 | AI: G:8 Q:0 C:0 OR:0 OL:OFF"
       },
       {
-        "ts": "01:17:58",
+        "ts": "01:33:05",
         "level": "ok",
         "text": "AI Preflight OK via Gemini(gemini-2.5-flash)"
       },
       {
-        "ts": "01:17:58",
+        "ts": "01:33:05",
         "level": "info",
         "text": "Loaded 1797 cached answers."
       }
@@ -65,14 +65,14 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "Module Two Knowledge Assesment Quiz",
+          "finalQuizName": "Module 5: Knowledge Assessment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 4,
+          "retryRounds": 2,
           "notesLeft": 0,
-          "quizzesLeft": 1,
+          "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
           "pdf": "",
@@ -96,8 +96,8 @@
       "stepCount": 3,
       "warningCount": 7,
       "errorCount": 0,
-      "runId": "52653156277",
-      "runNumber": "100"
+      "runId": "52655362033",
+      "runNumber": "102"
     }
   ],
   "logs": [
