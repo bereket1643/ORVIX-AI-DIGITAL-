@@ -12,7 +12,7 @@
   "runId": "52701349925",
   "runNumber": "105",
   "startedAt": "2026-12-30T07:15:43.770Z",
-  "updatedAt": "2026-12-30T08:18:47.271Z",
+  "updatedAt": "2026-12-30T08:19:32.271Z",
   "currentAccount": "motta_sec1014_@gmail.com",
   "activeAccounts": [
     "motta_sec1014_@gmail.com"
@@ -21,34 +21,79 @@
     "id": "startup",
     "name": "Set up & AI Preflight",
     "status": "success",
-    "startedAt": "2026-12-30T08:09:10.311Z",
-    "endedAt": "2026-12-30T08:09:12.570Z",
-    "durationMs": 2259,
+    "startedAt": "2026-12-30T07:15:43.770Z",
+    "endedAt": "2026-12-30T07:15:44.444Z",
+    "durationMs": 674,
     "lines": [
       {
-        "ts": "08:09:10",
+        "ts": "07:15:43",
         "level": "info",
         "text": "ORVIX v4.0.1-tgfix | mode=full delivery=img | Students=1 x1 | Courses=2,3,4"
       },
       {
-        "ts": "08:09:10",
+        "ts": "07:15:43",
         "level": "info",
         "text": "Telegram: ON -> 8198876779 | AI: G:8 Q:0 C:0 OR:0 OL:OFF"
       },
       {
-        "ts": "08:09:10",
-        "level": "ok",
-        "text": "Ollama online -> qwen2.5:1.5b"
-      },
-      {
-        "ts": "08:09:12",
+        "ts": "07:15:44",
         "level": "ok",
         "text": "AI Preflight OK via Gemini(gemini-2.5-flash)"
       },
       {
-        "ts": "08:09:12",
+        "ts": "07:15:44",
         "level": "info",
-        "text": "Loaded 1802 cached answers."
+        "text": "Loaded 1798 cached answers."
+      },
+      {
+        "ts": "07:15:59",
+        "level": "warn",
+        "text": "  [TG EDIT SKIP] fetch failed"
+      },
+      {
+        "ts": "07:17:23",
+        "level": "warn",
+        "text": "  [TG EDIT SKIP] fetch failed"
+      },
+      {
+        "ts": "07:18:11",
+        "level": "warn",
+        "text": "  [TG EDIT SKIP] fetch failed"
+      },
+      {
+        "ts": "07:55:28",
+        "level": "warn",
+        "text": "  [TG EDIT SKIP] fetch failed"
+      },
+      {
+        "ts": "08:14:41",
+        "level": "warn",
+        "text": "  [TG EDIT SKIP] fetch failed"
+      },
+      {
+        "ts": "08:14:53",
+        "level": "warn",
+        "text": "  [TG EDIT SKIP] fetch failed"
+      },
+      {
+        "ts": "08:15:05",
+        "level": "warn",
+        "text": "  [TG EDIT SKIP] fetch failed"
+      },
+      {
+        "ts": "08:15:17",
+        "level": "warn",
+        "text": "  [TG EDIT SKIP] fetch failed"
+      },
+      {
+        "ts": "08:15:29",
+        "level": "warn",
+        "text": "  [TG EDIT SKIP] fetch failed"
+      },
+      {
+        "ts": "08:15:41",
+        "level": "warn",
+        "text": "  [TG EDIT SKIP] fetch failed"
       }
     ]
   },
@@ -58,11 +103,11 @@
       "file": "motta_sec1014__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Retry 1 p1",
-      "progress": 91,
-      "startedAt": "2026-12-30T08:09:15.092Z",
+      "phase": "C3 Retry 2 p10",
+      "progress": 97,
+      "startedAt": "2026-12-30T07:15:47.215Z",
       "endedAt": "",
-      "durationMs": 3780051,
+      "durationMs": 3825051,
       "quizzesDone": 122,
       "cacheHits": 1840,
       "aiCalls": 11,
@@ -111,25 +156,33 @@
           "courseId": "4",
           "tag": "Course3",
           "status": "RUNNING",
-          "finalQuizName": "Module Two Knowledge Assesment Quiz",
+          "finalQuizName": "Module 2 Knowledge Assesment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 1,
+          "retryRounds": 2,
           "notesLeft": 0,
-          "quizzesLeft": 0,
+          "quizzesLeft": 2,
           "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-30T08:09:19.232Z"
+          "updatedAt": "2026-12-30T08:00:18.362Z"
         }
       },
       "courseStates": {
         "2": {
-          "badge": "🔁 1/4 p1",
-          "pct": 90
+          "badge": "🔒 100%",
+          "pct": 100
+        },
+        "3": {
+          "badge": "✅",
+          "pct": 100
+        },
+        "4": {
+          "badge": "🔁 2/4 p10",
+          "pct": 92
         }
       },
       "files": [
@@ -144,17 +197,11 @@
       "stepCount": 8,
       "warningCount": 12,
       "errorCount": 0,
-      "runId": "52708823655",
-      "runNumber": "108"
+      "runId": "52701349925",
+      "runNumber": "105"
     }
   ],
   "logs": [
-    "[08:02:43] [C3] Quiz: M2-Session 1 Self Check1 Quiz",
-    "[08:02:43] [C3] Quiz: M3-Session 1 Self Check 1 Quiz",
-    "[08:02:58]   [SCORE] M1 Session 2 Self Check 1 Quiz: 10.0/10.0 (100.0%)",
-    "[08:02:58]   [SELF-HEAL] M1 Session 2 Self Check 1 Quiz: +10R +0V -0W",
-    "[08:02:58] [C3] Quiz: M4-Session 1 Self check Quiz",
-    "[08:02:59]   [SCORE] M3-Session 1 Self Check 1 Quiz: 10.0/10.0 (100.0%)",
     "[08:02:59]   [SELF-HEAL] M3-Session 1 Self Check 1 Quiz: +10R +0V -0W",
     "[08:02:59]   [SCORE] M2-Session 1 Self Check1 Quiz: 10.0/10.0 (100.0%)",
     "[08:02:59]   [SELF-HEAL] M2-Session 1 Self Check1 Quiz: +10R +0V -0W",
@@ -328,7 +375,13 @@
     "[08:18:43]   [SCORE] M3-Session 5 Self Check 1 Quiz: 10.0/10.0 (100.0%)",
     "[08:18:43]   [SELF-HEAL] M3-Session 5 Self Check 1 Quiz: +10R +0V -0W",
     "[08:18:45]   [LEARN] M3-Session 6 Self Check 1 Quiz: +10R +0V -0W",
-    "[08:18:46]   [LEARN] M3-Session 6 Self Check 1 Quiz: +10R +0V -0W"
+    "[08:18:46]   [LEARN] M3-Session 6 Self Check 1 Quiz: +10R +0V -0W",
+    "[08:19:01]   [SCORE] M3-Session 6 Self Check 1 Quiz: 10.0/10.0 (100.0%)",
+    "[08:19:01]   [SELF-HEAL] M3-Session 6 Self Check 1 Quiz: +10R +0V -0W",
+    "[08:19:14]   [SCORE] M3-Session 7 Self Check 1 Quiz: 10.0/10.0 (100.0%)",
+    "[08:19:14]   [SELF-HEAL] M3-Session 7 Self Check 1 Quiz: +10R +0V -0W",
+    "[08:19:16]   [LEARN] Module 3 Knowldge Assesment Quiz: +30R +0V -0W",
+    "[08:19:18]   [LEARN] Module 3 Knowldge Assesment Quiz: +30R +0V -0W"
   ],
   "results": []
 }
