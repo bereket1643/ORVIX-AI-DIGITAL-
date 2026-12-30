@@ -12,7 +12,7 @@
   "runId": "52701349925",
   "runNumber": "105",
   "startedAt": "2026-12-30T07:15:43.770Z",
-  "updatedAt": "2026-12-30T07:18:02.219Z",
+  "updatedAt": "2026-12-30T07:18:47.220Z",
   "currentAccount": "motta_sec1014_@gmail.com",
   "activeAccounts": [
     "motta_sec1014_@gmail.com"
@@ -54,6 +54,11 @@
         "ts": "07:17:23",
         "level": "warn",
         "text": "  [TG EDIT SKIP] fetch failed"
+      },
+      {
+        "ts": "07:18:11",
+        "level": "warn",
+        "text": "  [TG EDIT SKIP] fetch failed"
       }
     ]
   },
@@ -67,10 +72,10 @@
       "progress": 29,
       "startedAt": "2026-12-30T07:15:47.215Z",
       "endedAt": "",
-      "durationMs": 135001,
-      "quizzesDone": 3,
-      "cacheHits": 26,
-      "aiCalls": 1,
+      "durationMs": 180001,
+      "quizzesDone": 4,
+      "cacheHits": 55,
+      "aiCalls": 2,
       "certs": {},
       "courseDetails": {
         "2": {
@@ -111,7 +116,7 @@
       "failReason": "",
       "failedCourses": [],
       "stepCount": 2,
-      "warningCount": 4,
+      "warningCount": 5,
       "errorCount": 0,
       "runId": "52701349925",
       "runNumber": "105"
@@ -152,7 +157,13 @@
     "[07:17:52]   [SELF-HEAL] M3 Session 3 Self-check Quiz: +10R +0V -0W",
     "[07:17:52]   [TG EDIT SKIP] fetch failed",
     "[07:17:57] [C1] Pass 4: 0 notes | 1 quizzes",
-    "[07:17:57] [C1] Quiz: Module 3 Knowledge Assessment Quiz"
+    "[07:17:57] [C1] Quiz: Module 3 Knowledge Assessment Quiz",
+    "[07:18:11]   [TG EDIT SKIP] fetch failed",
+    "[07:18:42]   [SCORE] Module 3 Knowledge Assessment Quiz: 30.0/30.0 (100.0%)",
+    "[07:18:42]   [SELF-HEAL] Module 3 Knowledge Assessment Quiz: +30R +0V -0W",
+    "[07:18:42]   [TG EDIT SKIP] fetch failed",
+    "[07:18:46] [C1] Pass 5: 0 notes | 1 quizzes",
+    "[07:18:46] [C1] Quiz: M4 Session 1 Self Check Quiz"
   ],
   "results": []
 }
