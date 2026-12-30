@@ -8,7 +8,7 @@
       "status": "running",
       "phase": "C1 Retry 1 p10",
       "progress": 91,
-      "startedAt": "2026-12-30T08:09:15.092Z",
+      "startedAt": "2026-12-30T08:02:26.600Z",
       "endedAt": "",
       "durationMs": 360004,
       "quizzesDone": 5,
@@ -30,12 +30,12 @@
           "passPercent": 80,
           "retryRounds": 1,
           "notesLeft": 0,
-          "quizzesLeft": 0,
+          "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-30T08:09:19.232Z"
+          "updatedAt": "2026-12-30T08:02:30.072Z"
         },
         "3": {
           "courseId": "3",
@@ -90,7 +90,7 @@
         "2"
       ],
       "stepCount": 3,
-      "warningCount": 1,
+      "warningCount": 3,
       "errorCount": 0,
       "runId": "52708823655",
       "runNumber": "108",
