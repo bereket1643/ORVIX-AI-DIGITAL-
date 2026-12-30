@@ -89,8 +89,8 @@
         "2": {
           "courseId": "2",
           "tag": "Course1",
-          "status": "LOCKED",
-          "finalQuizName": "Module 4 Knowledge Assessment Quiz",
+          "status": "RUNNING",
+          "finalQuizName": "Module Two Knowledge Assesment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
@@ -160,12 +160,10 @@
         "certificates/motta_sec1014_Course2.png"
       ],
       "error": "",
-      "failReason": "C1: 100% < 80% • max attempts • 121 notes left • 21 quizzes left",
-      "failedCourses": [
-        "2"
-      ],
-      "stepCount": 8,
-      "warningCount": 11,
+      "failReason": "",
+      "failedCourses": [],
+      "stepCount": 3,
+      "warningCount": 3,
       "errorCount": 0,
       "runId": "52701349925",
       "runNumber": "105"
