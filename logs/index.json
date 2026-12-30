@@ -15,7 +15,7 @@
       "cacheHits": 77,
       "aiCalls": 2,
       "certs": {
-        "2": "LOCKED",
+        "2": "ERROR",
         "3": "OPEN",
         "4": "LOCKED"
       },
@@ -32,11 +32,11 @@
           "retryRounds": 1,
           "notesLeft": 0,
           "quizzesLeft": 1,
-          "failReason": "",
-          "lastError": "",
+          "failReason": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
+          "lastError": "fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-30T01:18:05.706Z"
+          "updatedAt": "2026-12-30T01:17:03.818Z"
         },
         "3": {
           "courseId": "3",
@@ -86,7 +86,7 @@
         "certificates/motta_sec1121_Course2.png"
       ],
       "error": "",
-      "failReason": "C3: 100% < 80% • 94 notes left • 26 quizzes left",
+      "failReason": "C1: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed) | C3: 100% < 80% • 94 notes left • 26 quizzes left",
       "failedCourses": [
         "2",
         "4"
