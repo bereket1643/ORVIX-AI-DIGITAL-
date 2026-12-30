@@ -1,5 +1,5 @@
 {
-  "state": "running",
+  "state": "completed",
   "version": "v4.0.1-tgfix",
   "mode": "cert_only",
   "delivery": "img",
@@ -12,29 +12,29 @@
   "runId": "52754431719",
   "runNumber": "121",
   "startedAt": "2026-12-30T12:56:25.951Z",
-  "updatedAt": "2026-12-30T12:57:13.529Z",
+  "updatedAt": "2026-12-30T12:57:22.356Z",
   "currentAccount": "",
   "activeAccounts": [],
   "startup": {
     "id": "startup",
     "name": "Set up & AI Preflight",
     "status": "success",
-    "startedAt": "2026-12-30T12:56:43.067Z",
-    "endedAt": "2026-12-30T12:56:43.073Z",
-    "durationMs": 6,
+    "startedAt": "2026-12-30T12:56:25.951Z",
+    "endedAt": "2026-12-30T12:56:25.958Z",
+    "durationMs": 7,
     "lines": [
       {
-        "ts": "12:56:43",
+        "ts": "12:56:25",
         "level": "info",
         "text": "ORVIX v4.0.1-tgfix | mode=cert_only delivery=img | Students=1 x1 | Courses=2,3,4"
       },
       {
-        "ts": "12:56:43",
+        "ts": "12:56:25",
         "level": "info",
         "text": "Telegram: ON -> 8198876779 | AI: G:8 Q:0 C:0 OR:0 OL:OFF"
       },
       {
-        "ts": "12:56:43",
+        "ts": "12:56:25",
         "level": "info",
         "text": "Loaded 1813 cached answers."
       },
@@ -47,6 +47,21 @@
         "ts": "12:57:11",
         "level": "ok",
         "text": "<<< Done motta_sec573_@gmail.com (42s) | Qz:0 Cache:0 AI:0"
+      },
+      {
+        "ts": "12:57:19",
+        "level": "ok",
+        "text": "  [TG SENT] sendPhoto -> motta_sec573_Course1.png"
+      },
+      {
+        "ts": "12:57:20",
+        "level": "ok",
+        "text": "  [TG SENT] sendPhoto -> motta_sec573_Course2.png"
+      },
+      {
+        "ts": "12:57:22",
+        "level": "ok",
+        "text": "  [TG SENT] sendPhoto -> motta_sec573_Course3.png"
       }
     ]
   },
@@ -153,8 +168,8 @@
       "stepCount": 7,
       "warningCount": 0,
       "errorCount": 0,
-      "runId": "52754481146",
-      "runNumber": "122"
+      "runId": "52754431719",
+      "runNumber": "121"
     }
   ],
   "logs": [
@@ -172,7 +187,10 @@
     "[12:57:03] [FAST CERT] C3 already OPEN — skipped all notes & quizzes!",
     "[12:57:09]   [CERT PDF] certificates/motta_sec573_Course3.pdf (5802 KB)",
     "[12:57:11]   [CERT IMG] certificates/motta_sec573_Course3.png",
-    "[12:57:11] <<< Done motta_sec573_@gmail.com (42s) | Qz:0 Cache:0 AI:0"
+    "[12:57:11] <<< Done motta_sec573_@gmail.com (42s) | Qz:0 Cache:0 AI:0",
+    "[12:57:19]   [TG SENT] sendPhoto -> motta_sec573_Course1.png",
+    "[12:57:20]   [TG SENT] sendPhoto -> motta_sec573_Course2.png",
+    "[12:57:22]   [TG SENT] sendPhoto -> motta_sec573_Course3.png"
   ],
   "results": [
     {
