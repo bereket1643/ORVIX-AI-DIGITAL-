@@ -10,7 +10,7 @@
   "runId": "52736402916",
   "runNumber": "118",
   "startedAt": "2026-12-30T11:03:58.617Z",
-  "updatedAt": "2026-12-30T11:08:32.854Z",
+  "updatedAt": "2026-12-30T11:09:17.853Z",
   "currentAccount": "motta_sec669_@gmail.com",
   "activeAccounts": [
     "motta_sec669_@gmail.com"
@@ -51,11 +51,11 @@
       "file": "motta_sec669__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Retry 1 p30",
+      "phase": "C1 Retry 1 p10",
       "progress": 91,
       "startedAt": "2026-12-30T11:04:02.847Z",
       "endedAt": "",
-      "durationMs": 270003,
+      "durationMs": 315002,
       "quizzesDone": 0,
       "cacheHits": 3,
       "aiCalls": 0,
@@ -82,7 +82,7 @@
       },
       "courseStates": {
         "2": {
-          "badge": "🔁 1/4 p30",
+          "badge": "🔁 1/4 p10",
           "pct": 90
         }
       },
@@ -96,7 +96,7 @@
       "failReason": "",
       "failedCourses": [],
       "stepCount": 3,
-      "warningCount": 1,
+      "warningCount": 2,
       "errorCount": 0,
       "runId": "52736402916",
       "runNumber": "118"
@@ -162,7 +162,18 @@
     "[11:07:51]   [LEARN] Module 1 Knowledge Assessment Quiz: +30R +0V -0W",
     "[11:07:53]   [LEARN] Module 1 Knowledge Assessment Quiz: +30R +0V -0W",
     "[11:08:31]   [SCORE] Module 1 Knowledge Assessment Quiz: 30.0/30.0 (100.0%)",
-    "[11:08:31]   [SELF-HEAL] Module 1 Knowledge Assessment Quiz: +30R +0V -0W"
+    "[11:08:31]   [SELF-HEAL] Module 1 Knowledge Assessment Quiz: +30R +0V -0W",
+    "[11:08:35]   [LEARN] M2 Session 1 Self-check Quiz: +10R +0V -0W",
+    "[11:08:36]   [LEARN] M2 Session 1 Self-check Quiz: +10R +0V -0W",
+    "[11:08:36]   [QUIZ BLOCKED] M2 Session 1 Self-check Quiz: No more attempts.",
+    "[11:08:38]   [LEARN] M2 Session 2 Self-check Quiz: +10R +0V -0W",
+    "[11:08:40]   [LEARN] M2 Session 2 Self-check Quiz: +10R +0V -0W",
+    "[11:08:57]   [SCORE] M2 Session 2 Self-check Quiz: 10.0/10.0 (100.0%)",
+    "[11:08:57]   [SELF-HEAL] M2 Session 2 Self-check Quiz: +10R +0V -0W",
+    "[11:08:59]   [LEARN] M2 Session 3 Self-check Quiz: +10R +0V -0W",
+    "[11:09:01]   [LEARN] M2 Session 3 Self-check Quiz: +10R +0V -0W",
+    "[11:09:15]   [SCORE] M2 Session 3 Self-check Quiz: 10.0/10.0 (100.0%)",
+    "[11:09:15]   [SELF-HEAL] M2 Session 3 Self-check Quiz: +10R +0V -0W"
   ],
   "results": []
 }
