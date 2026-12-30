@@ -4,15 +4,13 @@
   "mode": "full",
   "delivery": "img",
   "courses": [
-    "2",
-    "3",
-    "4"
+    "2"
   ],
   "parallel": 1,
   "runId": "52707774242",
   "runNumber": "107",
   "startedAt": "2026-12-30T08:02:22.889Z",
-  "updatedAt": "2026-12-30T08:07:41.609Z",
+  "updatedAt": "2026-12-30T08:08:26.611Z",
   "currentAccount": "motta_sec1014_@gmail.com",
   "activeAccounts": [
     "motta_sec1014_@gmail.com"
@@ -21,49 +19,34 @@
     "id": "startup",
     "name": "Set up & AI Preflight",
     "status": "success",
-    "startedAt": "2026-12-30T07:15:43.770Z",
-    "endedAt": "2026-12-30T07:15:44.444Z",
-    "durationMs": 674,
+    "startedAt": "2026-12-30T08:02:22.889Z",
+    "endedAt": "2026-12-30T08:02:23.449Z",
+    "durationMs": 560,
     "lines": [
       {
-        "ts": "07:15:43",
+        "ts": "08:02:22",
         "level": "info",
-        "text": "ORVIX v4.0.1-tgfix | mode=full delivery=img | Students=1 x1 | Courses=2,3,4"
+        "text": "ORVIX v4.0.1-tgfix | mode=full delivery=img | Students=1 x1 | Courses=2"
       },
       {
-        "ts": "07:15:43",
+        "ts": "08:02:22",
         "level": "info",
-        "text": "Telegram: ON -> 8198876779 | AI: G:8 Q:0 C:0 OR:0 OL:OFF"
+        "text": "Telegram: ON -> 8198876779 | AI: G:10 Q:1 C:0 OR:0 OL:qwen2.5:1.5b"
       },
       {
-        "ts": "07:15:44",
+        "ts": "08:02:22",
+        "level": "ok",
+        "text": "Ollama online -> qwen2.5:1.5b"
+      },
+      {
+        "ts": "08:02:23",
         "level": "ok",
         "text": "AI Preflight OK via Gemini(gemini-2.5-flash)"
       },
       {
-        "ts": "07:15:44",
+        "ts": "08:02:23",
         "level": "info",
-        "text": "Loaded 1798 cached answers."
-      },
-      {
-        "ts": "07:15:59",
-        "level": "warn",
-        "text": "  [TG EDIT SKIP] fetch failed"
-      },
-      {
-        "ts": "07:17:23",
-        "level": "warn",
-        "text": "  [TG EDIT SKIP] fetch failed"
-      },
-      {
-        "ts": "07:18:11",
-        "level": "warn",
-        "text": "  [TG EDIT SKIP] fetch failed"
-      },
-      {
-        "ts": "07:55:28",
-        "level": "warn",
-        "text": "  [TG EDIT SKIP] fetch failed"
+        "text": "Loaded 1801 cached answers."
       }
     ]
   },
@@ -77,7 +60,7 @@
       "progress": 91,
       "startedAt": "2026-12-30T08:02:26.600Z",
       "endedAt": "",
-      "durationMs": 315005,
+      "durationMs": 360006,
       "quizzesDone": 6,
       "cacheHits": 75,
       "aiCalls": 1,
@@ -92,7 +75,7 @@
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 4,
+          "retryRounds": 1,
           "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
@@ -118,8 +101,8 @@
       "stepCount": 3,
       "warningCount": 3,
       "errorCount": 0,
-      "runId": "52701349925",
-      "runNumber": "105"
+      "runId": "52707774242",
+      "runNumber": "107"
     }
   ],
   "logs": [
@@ -199,7 +182,15 @@
     "[08:07:29]   [SCORE] Module Two Knowledge Assesment Quiz: 30.0/30.0 (100.0%)",
     "[08:07:29]   [SELF-HEAL] Module Two Knowledge Assesment Quiz: +30R +0V -0W",
     "[08:07:30]   [LEARN] M1 Session 1 Self Check Quiz: +11R +0V -0W",
-    "[08:07:32]   [LEARN] M1 Session 1 Self Check Quiz: +11R +0V -0W"
+    "[08:07:32]   [LEARN] M1 Session 1 Self Check Quiz: +11R +0V -0W",
+    "[08:07:48]   [SCORE] M1 Session 1 Self Check Quiz: 10.0/10.0 (100.0%)",
+    "[08:07:48]   [SELF-HEAL] M1 Session 1 Self Check Quiz: +11R +0V -0W",
+    "[08:07:50]   [LEARN] M1 Session 2 Self Check Quiz: +15R +0V -0W",
+    "[08:07:51]   [LEARN] M1 Session 2 Self Check Quiz: +15R +0V -0W",
+    "[08:08:12]   [SCORE] M1 Session 2 Self Check Quiz: 10.0/10.0 (100.0%)",
+    "[08:08:12]   [SELF-HEAL] M1 Session 2 Self Check Quiz: +15R +0V -0W",
+    "[08:08:15]   [LEARN] M1 Session 3 Self Check Quiz: +14R +0V -0W",
+    "[08:08:16]   [LEARN] M1 Session 3 Self Check Quiz: +14R +0V -0W"
   ],
   "results": []
 }
