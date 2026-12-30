@@ -12,7 +12,7 @@
   "runId": "52701349925",
   "runNumber": "105",
   "startedAt": "2026-12-30T07:15:43.770Z",
-  "updatedAt": "2026-12-30T07:34:32.235Z",
+  "updatedAt": "2026-12-30T07:35:17.235Z",
   "currentAccount": "motta_sec1014_@gmail.com",
   "activeAccounts": [
     "motta_sec1014_@gmail.com"
@@ -68,11 +68,11 @@
       "file": "motta_sec1014__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Retry 3 p10",
+      "phase": "C1 Retry 3 p20",
       "progress": 35,
       "startedAt": "2026-12-30T07:15:47.215Z",
       "endedAt": "",
-      "durationMs": 1125016,
+      "durationMs": 1170016,
       "quizzesDone": 6,
       "cacheHits": 75,
       "aiCalls": 2,
@@ -99,7 +99,7 @@
       },
       "courseStates": {
         "2": {
-          "badge": "🔁 3/4 p10",
+          "badge": "🔁 3/4 p20",
           "pct": 94
         },
         "3": {
@@ -123,8 +123,6 @@
     }
   ],
   "logs": [
-    "[07:15:43] ORVIX v4.0.1-tgfix | mode=full delivery=img | Students=1 x1 | Courses=2,3,4",
-    "[07:15:43] Telegram: ON -> 8198876779 | AI: G:8 Q:0 C:0 OR:0 OL:OFF",
     "[07:15:44] AI Preflight OK via Gemini(gemini-2.5-flash)",
     "[07:15:44] Loaded 1798 cached answers.",
     "[07:15:51] Logged in: motta_sec1014_@gmail.com",
@@ -301,7 +299,10 @@
     "[07:34:05]   [LEARN] M4 Session 2 Self-check Quiz: +10R +0V -0W",
     "[07:34:07]   [LEARN] M4 Session 2 Self-check Quiz: +10R +0V -0W",
     "[07:34:31]   [SCORE] M4 Session 2 Self-check Quiz: 10.0/10.0 (100.0%)",
-    "[07:34:31]   [SELF-HEAL] M4 Session 2 Self-check Quiz: +10R +0V -0W"
+    "[07:34:31]   [SELF-HEAL] M4 Session 2 Self-check Quiz: +10R +0V -0W",
+    "[07:34:35]   [LEARN] M4 Session 3 Self-check Quiz: +10R +0V -0W",
+    "[07:34:51]   [SCORE] M4 Session 3 Self-check Quiz: 10.0/10.0 (100.0%)",
+    "[07:34:51]   [SELF-HEAL] M4 Session 3 Self-check Quiz: +10R +0V -0W"
   ],
   "results": []
 }
