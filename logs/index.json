@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-30T08:19:32.267Z",
+  "updatedAt": "2026-12-30T08:20:17.268Z",
   "accounts": [
     {
       "user": "motta_sec1014_@gmail.com",
       "file": "motta_sec1014__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C3 Retry 2 p10",
+      "phase": "C3 Retry 2 p5",
       "progress": 97,
       "startedAt": "2026-12-30T07:15:47.215Z",
       "endedAt": "",
-      "durationMs": 3825053,
+      "durationMs": 3870053,
       "quizzesDone": 122,
       "cacheHits": 1840,
       "aiCalls": 11,
@@ -28,10 +28,10 @@
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 1,
+          "retryRounds": 4,
           "notesLeft": 0,
-          "quizzesLeft": 0,
-          "failReason": "",
+          "quizzesLeft": 1,
+          "failReason": "100% < 80% • max attempts • 121 notes left • 21 quizzes left",
           "lastError": "",
           "pdf": "",
           "png": "",
@@ -84,7 +84,7 @@
           "pct": 100
         },
         "4": {
-          "badge": "🔁 2/4 p10",
+          "badge": "🔁 2/4 p5",
           "pct": 92
         }
       },
@@ -93,16 +93,16 @@
         "certificates/motta_sec1014_Course2.png"
       ],
       "error": "",
-      "failReason": "",
+      "failReason": "C1: 100% < 80% • max attempts • 121 notes left • 21 quizzes left",
       "failedCourses": [
         "2"
       ],
-      "stepCount": 3,
-      "warningCount": 2,
+      "stepCount": 8,
+      "warningCount": 12,
       "errorCount": 0,
       "runId": "52701349925",
       "runNumber": "105",
-      "updatedAt": "2026-12-30T08:19:32.267Z",
+      "updatedAt": "2026-12-30T08:20:17.268Z",
       "runsCount": 1
     },
     {

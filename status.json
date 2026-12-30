@@ -4,13 +4,15 @@
   "mode": "full",
   "delivery": "img",
   "courses": [
-    "2"
+    "2",
+    "3",
+    "4"
   ],
   "parallel": 1,
   "runId": "52701349925",
   "runNumber": "105",
   "startedAt": "2026-12-30T07:15:43.770Z",
-  "updatedAt": "2026-12-30T08:19:32.271Z",
+  "updatedAt": "2026-12-30T08:20:17.272Z",
   "currentAccount": "motta_sec1014_@gmail.com",
   "activeAccounts": [
     "motta_sec1014_@gmail.com"
@@ -26,12 +28,12 @@
       {
         "ts": "07:15:43",
         "level": "info",
-        "text": "ORVIX v4.0.1-tgfix | mode=full delivery=img | Students=1 x1 | Courses=2"
+        "text": "ORVIX v4.0.1-tgfix | mode=full delivery=img | Students=1 x1 | Courses=2,3,4"
       },
       {
         "ts": "07:15:43",
         "level": "info",
-        "text": "Telegram: ON -> 8198876779 | AI: G:10 Q:1 C:0 OR:0 OL:qwen2.5:1.5b"
+        "text": "Telegram: ON -> 8198876779 | AI: G:8 Q:0 C:0 OR:0 OL:OFF"
       },
       {
         "ts": "07:15:44",
@@ -101,11 +103,11 @@
       "file": "motta_sec1014__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C3 Retry 2 p10",
+      "phase": "C3 Retry 2 p5",
       "progress": 97,
       "startedAt": "2026-12-30T07:15:47.215Z",
       "endedAt": "",
-      "durationMs": 3825051,
+      "durationMs": 3870052,
       "quizzesDone": 122,
       "cacheHits": 1840,
       "aiCalls": 11,
@@ -117,6 +119,42 @@
         "2": {
           "courseId": "2",
           "tag": "Course1",
+          "status": "LOCKED",
+          "finalQuizName": "Module 4 Knowledge Assessment Quiz",
+          "finalScore": 30,
+          "finalMax": 30,
+          "finalPercent": 100,
+          "passPercent": 80,
+          "retryRounds": 4,
+          "notesLeft": 0,
+          "quizzesLeft": 1,
+          "failReason": "100% < 80% • max attempts • 121 notes left • 21 quizzes left",
+          "lastError": "",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-30T07:53:12.452Z"
+        },
+        "3": {
+          "courseId": "3",
+          "tag": "Course2",
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 70,
+          "finalMax": 70,
+          "finalPercent": 100,
+          "passPercent": 80,
+          "retryRounds": 1,
+          "notesLeft": 0,
+          "quizzesLeft": 2,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec1014_Course2.pdf",
+          "png": "certificates/motta_sec1014_Course2.png",
+          "updatedAt": "2026-12-30T08:00:18.357Z"
+        },
+        "4": {
+          "courseId": "4",
+          "tag": "Course3",
           "status": "RUNNING",
           "finalQuizName": "Module 2 Knowledge Assesment Quiz",
           "finalScore": 30,
@@ -143,7 +181,7 @@
           "pct": 100
         },
         "4": {
-          "badge": "🔁 2/4 p10",
+          "badge": "🔁 2/4 p5",
           "pct": 92
         }
       },
@@ -152,20 +190,18 @@
         "certificates/motta_sec1014_Course2.png"
       ],
       "error": "",
-      "failReason": "",
-      "failedCourses": [],
-      "stepCount": 3,
-      "warningCount": 2,
+      "failReason": "C1: 100% < 80% • max attempts • 121 notes left • 21 quizzes left",
+      "failedCourses": [
+        "2"
+      ],
+      "stepCount": 8,
+      "warningCount": 12,
       "errorCount": 0,
       "runId": "52701349925",
       "runNumber": "105"
     }
   ],
   "logs": [
-    "[08:02:59]   [SELF-HEAL] M3-Session 1 Self Check 1 Quiz: +10R +0V -0W",
-    "[08:02:59]   [SCORE] M2-Session 1 Self Check1 Quiz: 10.0/10.0 (100.0%)",
-    "[08:02:59]   [SELF-HEAL] M2-Session 1 Self Check1 Quiz: +10R +0V -0W",
-    "[08:03:15]   [SCORE] M4-Session 1 Self check Quiz: 9.0/10.0 (90.0%)",
     "[08:03:15]   [SELF-HEAL] M4-Session 1 Self check Quiz: +9R +0V -0W",
     "[08:03:17] [C3] Pass 3: 0 notes | 4 quizzes",
     "[08:03:17] [C3] Quiz: M1-Session 3 Self Check 1 Quiz",
@@ -341,7 +377,11 @@
     "[08:19:14]   [SCORE] M3-Session 7 Self Check 1 Quiz: 10.0/10.0 (100.0%)",
     "[08:19:14]   [SELF-HEAL] M3-Session 7 Self Check 1 Quiz: +10R +0V -0W",
     "[08:19:16]   [LEARN] Module 3 Knowldge Assesment Quiz: +30R +0V -0W",
-    "[08:19:18]   [LEARN] Module 3 Knowldge Assesment Quiz: +30R +0V -0W"
+    "[08:19:18]   [LEARN] Module 3 Knowldge Assesment Quiz: +30R +0V -0W",
+    "[08:20:06]   [SCORE] Module 3 Knowldge Assesment Quiz: 29.0/30.0 (96.7%)",
+    "[08:20:06]   [SELF-HEAL] Module 3 Knowldge Assesment Quiz: +30R +0V -0W",
+    "[08:20:07]   [LEARN] M4-Session 1 Self check Quiz: +7R +0V -0W",
+    "[08:20:08]   [LEARN] M4-Session 1 Self check Quiz: +9R +0V -0W"
   ],
   "results": []
 }
