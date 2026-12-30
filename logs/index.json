@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T13:31:23.975Z",
+  "updatedAt": "2026-12-30T13:32:08.975Z",
   "accounts": [
     {
       "user": "motta_sec520_@gmail.com",
@@ -10,7 +10,7 @@
       "progress": 34,
       "startedAt": "2026-12-30T13:17:53.961Z",
       "endedAt": "",
-      "durationMs": 810014,
+      "durationMs": 855014,
       "quizzesDone": 6,
       "cacheHits": 79,
       "aiCalls": 1,
@@ -54,11 +54,11 @@
       "failReason": "",
       "failedCourses": [],
       "stepCount": 3,
-      "warningCount": 3,
+      "warningCount": 4,
       "errorCount": 0,
       "runId": "52757968786",
       "runNumber": "127",
-      "updatedAt": "2026-12-30T13:31:23.975Z",
+      "updatedAt": "2026-12-30T13:32:08.975Z",
       "runsCount": 3
     },
     {
