@@ -10,7 +10,7 @@
   "runId": "52653087435",
   "runNumber": "99",
   "startedAt": "2026-12-30T01:16:54.115Z",
-  "updatedAt": "2026-12-30T01:17:42.165Z",
+  "updatedAt": "2026-12-30T01:19:12.161Z",
   "currentAccount": "motta_sec1121_@gmail.com",
   "activeAccounts": [
     "motta_sec1121_@gmail.com"
@@ -52,12 +52,12 @@
       "fullName": "",
       "status": "running",
       "phase": "C1 Checking cert",
-      "progress": 74,
+      "progress": 77,
       "startedAt": "2026-12-30T01:16:57.156Z",
       "endedAt": "",
-      "durationMs": 45001,
-      "quizzesDone": 0,
-      "cacheHits": 0,
+      "durationMs": 135001,
+      "quizzesDone": 1,
+      "cacheHits": 30,
       "aiCalls": 0,
       "certs": {},
       "courseDetails": {
@@ -72,7 +72,7 @@
           "passPercent": 80,
           "retryRounds": 0,
           "notesLeft": 121,
-          "quizzesLeft": 10,
+          "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
           "pdf": "",
@@ -82,16 +82,19 @@
       },
       "courseStates": {
         "2": {
-          "badge": "⏳ Q 9/10",
-          "pct": 73
+          "badge": "⏳ Q 1/1",
+          "pct": 76
         }
       },
-      "files": [],
+      "files": [
+        "certificates/motta_sec1121_Course2.pdf",
+        "certificates/motta_sec1121_Course2.png"
+      ],
       "error": "",
-      "failReason": "",
+      "failReason": "C3: 100% < 80% • 94 notes left • 26 quizzes left",
       "failedCourses": [],
       "stepCount": 2,
-      "warningCount": 1,
+      "warningCount": 2,
       "errorCount": 0,
       "runId": "52653087435",
       "runNumber": "99"
@@ -114,7 +117,12 @@
     "[01:17:28] [C1] Quiz: M1 Session 2 Self Check Quiz",
     "[01:17:28] [C1] Quiz: M1 Session 3 Self Check Quiz",
     "[01:17:29] [C1] Quiz: M1 Session 4 Self Check Quiz",
-    "[01:17:29] [C1] Quiz: Module 1 Knowledge Assessment Quiz"
+    "[01:17:29] [C1] Quiz: Module 1 Knowledge Assessment Quiz",
+    "[01:17:51]   [SCORE] Module Two Knowledge Assesment Quiz: 30.0/30.0 (100.0%)",
+    "[01:17:51]   [SELF-HEAL] Module Two Knowledge Assesment Quiz: +30R +0V -0W",
+    "[01:18:05] [C1] Pass 2: 121 notes | 1 quizzes",
+    "[01:18:28] [C1] Quiz: M3 Session 1 Self-check Quiz",
+    "[01:19:03] [QUIZ WARN] M3 Session 1 Self-check Quiz: fetch failed (UND_ERR_CONNECT_TIMEOUT) (fetch failed)"
   ],
   "results": []
 }
