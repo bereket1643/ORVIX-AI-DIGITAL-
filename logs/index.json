@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T08:06:11.604Z",
+  "updatedAt": "2026-12-30T08:06:56.604Z",
   "accounts": [
     {
       "user": "motta_sec1014_@gmail.com",
@@ -10,7 +10,7 @@
       "progress": 91,
       "startedAt": "2026-12-30T08:02:26.600Z",
       "endedAt": "",
-      "durationMs": 225005,
+      "durationMs": 270004,
       "quizzesDone": 6,
       "cacheHits": 75,
       "aiCalls": 1,
@@ -23,7 +23,7 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "M2 Session 2 Self-check Quiz",
+          "finalQuizName": "M2 Session 3 Self-check Quiz",
           "finalScore": 10,
           "finalMax": 10,
           "finalPercent": 100,
@@ -31,11 +31,11 @@
           "retryRounds": 1,
           "notesLeft": 0,
           "quizzesLeft": 1,
-          "failReason": "100% < 80% • max attempts • 121 notes left • 21 quizzes left",
+          "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-30T07:53:12.452Z"
+          "updatedAt": "2026-12-30T08:02:30.072Z"
         },
         "3": {
           "courseId": "3",
@@ -59,14 +59,14 @@
           "courseId": "4",
           "tag": "Course3",
           "status": "RUNNING",
-          "finalQuizName": "M1 Session 2 Self Check 1 Quiz",
-          "finalScore": 10,
-          "finalMax": 10,
-          "finalPercent": 100,
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
           "passPercent": 80,
-          "retryRounds": 1,
-          "notesLeft": 0,
-          "quizzesLeft": 2,
+          "retryRounds": 0,
+          "notesLeft": 94,
+          "quizzesLeft": 6,
           "failReason": "",
           "lastError": "",
           "pdf": "",
@@ -85,7 +85,7 @@
         "certificates/motta_sec1014_Course2.png"
       ],
       "error": "",
-      "failReason": "C1: 100% < 80% • max attempts • 121 notes left • 21 quizzes left",
+      "failReason": "",
       "failedCourses": [
         "2"
       ],
@@ -94,7 +94,7 @@
       "errorCount": 0,
       "runId": "52707774242",
       "runNumber": "107",
-      "updatedAt": "2026-12-30T08:06:11.604Z",
+      "updatedAt": "2026-12-30T08:06:56.604Z",
       "runsCount": 2
     },
     {

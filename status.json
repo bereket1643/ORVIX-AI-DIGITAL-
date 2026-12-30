@@ -10,7 +10,7 @@
   "runId": "52707774242",
   "runNumber": "107",
   "startedAt": "2026-12-30T08:02:22.889Z",
-  "updatedAt": "2026-12-30T08:06:11.608Z",
+  "updatedAt": "2026-12-30T08:06:56.607Z",
   "currentAccount": "motta_sec1014_@gmail.com",
   "activeAccounts": [
     "motta_sec1014_@gmail.com"
@@ -60,7 +60,7 @@
       "progress": 91,
       "startedAt": "2026-12-30T08:02:26.600Z",
       "endedAt": "",
-      "durationMs": 225003,
+      "durationMs": 270003,
       "quizzesDone": 6,
       "cacheHits": 75,
       "aiCalls": 1,
@@ -70,7 +70,7 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "M2 Session 2 Self-check Quiz",
+          "finalQuizName": "M2 Session 3 Self-check Quiz",
           "finalScore": 10,
           "finalMax": 10,
           "finalPercent": 100,
@@ -78,47 +78,11 @@
           "retryRounds": 1,
           "notesLeft": 0,
           "quizzesLeft": 1,
-          "failReason": "100% < 80% • max attempts • 121 notes left • 21 quizzes left",
-          "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-30T07:53:12.452Z"
-        },
-        "3": {
-          "courseId": "3",
-          "tag": "Course2",
-          "status": "OPEN",
-          "finalQuizName": "Final Assessment Quiz",
-          "finalScore": 70,
-          "finalMax": 70,
-          "finalPercent": 100,
-          "passPercent": 80,
-          "retryRounds": 1,
-          "notesLeft": 0,
-          "quizzesLeft": 2,
-          "failReason": "",
-          "lastError": "",
-          "pdf": "certificates/motta_sec1014_Course2.pdf",
-          "png": "certificates/motta_sec1014_Course2.png",
-          "updatedAt": "2026-12-30T08:00:18.357Z"
-        },
-        "4": {
-          "courseId": "4",
-          "tag": "Course3",
-          "status": "RUNNING",
-          "finalQuizName": "M1 Session 2 Self Check 1 Quiz",
-          "finalScore": 10,
-          "finalMax": 10,
-          "finalPercent": 100,
-          "passPercent": 80,
-          "retryRounds": 1,
-          "notesLeft": 0,
-          "quizzesLeft": 2,
           "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-30T08:00:18.362Z"
+          "updatedAt": "2026-12-30T08:02:30.072Z"
         }
       },
       "courseStates": {
@@ -200,7 +164,16 @@
     "[08:05:49]   [LEARN] M2 Session 2 Self-check Quiz: +10R +0V -0W",
     "[08:06:07]   [SCORE] M2 Session 2 Self-check Quiz: 10.0/10.0 (100.0%)",
     "[08:06:07]   [SELF-HEAL] M2 Session 2 Self-check Quiz: +10R +0V -0W",
-    "[08:06:10]   [LEARN] M2 Session 3 Self-check Quiz: +10R +0V -0W"
+    "[08:06:10]   [LEARN] M2 Session 3 Self-check Quiz: +10R +0V -0W",
+    "[08:06:13]   [LEARN] M2 Session 3 Self-check Quiz: +10R +0V -0W",
+    "[08:06:29]   [SCORE] M2 Session 3 Self-check Quiz: 10.0/10.0 (100.0%)",
+    "[08:06:29]   [SELF-HEAL] M2 Session 3 Self-check Quiz: +10R +0V -0W",
+    "[08:06:31]   [LEARN] M2 Session 4 Self-check Quiz: +12R +0V -0W",
+    "[08:06:32]   [LEARN] M2 Session 4 Self-check Quiz: +12R +0V -0W",
+    "[08:06:40]   [SCORE] M2 Session 4 Self-check Quiz: 7.7/10.0 (76.9%)",
+    "[08:06:40]   [SELF-HEAL] M2 Session 4 Self-check Quiz: +12R +0V -0W",
+    "[08:06:43]   [LEARN] M2 Session 5 Self-check Quiz: +10R +0V -0W",
+    "[08:06:44]   [LEARN] M2 Session 5 Self-check Quiz: +10R +0V -0W"
   ],
   "results": []
 }
