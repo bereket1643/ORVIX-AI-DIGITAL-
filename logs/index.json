@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-30T09:24:42.828Z",
+  "updatedAt": "2026-12-30T09:25:27.829Z",
   "accounts": [
     {
       "user": "motta_sec495_@gmail.com",
       "file": "motta_sec495__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C3 Retry 1 p1",
+      "phase": "C3 Retry 1 p20",
       "progress": 97,
       "startedAt": "2026-12-30T08:38:57.801Z",
       "endedAt": "",
-      "durationMs": 2745028,
+      "durationMs": 2790029,
       "quizzesDone": 144,
       "cacheHits": 2113,
       "aiCalls": 9,
@@ -59,7 +59,7 @@
           "courseId": "4",
           "tag": "Course3",
           "status": "RUNNING",
-          "finalQuizName": "M1-Session1 Self Check 1 Quiz",
+          "finalQuizName": "M1 Session 2 Self Check 1 Quiz",
           "finalScore": 10,
           "finalMax": 10,
           "finalPercent": 100,
@@ -84,7 +84,7 @@
           "pct": 100
         },
         "4": {
-          "badge": "🔁 1/4 p1",
+          "badge": "🔁 1/4 p20",
           "pct": 90
         }
       },
@@ -102,7 +102,7 @@
       "errorCount": 0,
       "runId": "52713486552",
       "runNumber": "111",
-      "updatedAt": "2026-12-30T09:24:42.828Z",
+      "updatedAt": "2026-12-30T09:25:27.829Z",
       "runsCount": 1
     },
     {
