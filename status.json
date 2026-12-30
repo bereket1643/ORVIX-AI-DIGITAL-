@@ -19,22 +19,22 @@
     "id": "startup",
     "name": "Set up & AI Preflight",
     "status": "success",
-    "startedAt": "2026-12-30T12:56:25.951Z",
-    "endedAt": "2026-12-30T12:56:25.958Z",
-    "durationMs": 7,
+    "startedAt": "2026-12-30T12:56:43.067Z",
+    "endedAt": "2026-12-30T12:56:43.073Z",
+    "durationMs": 6,
     "lines": [
       {
-        "ts": "12:56:25",
+        "ts": "12:56:43",
         "level": "info",
         "text": "ORVIX v4.0.1-tgfix | mode=cert_only delivery=img | Students=1 x1 | Courses=2,3,4"
       },
       {
-        "ts": "12:56:25",
+        "ts": "12:56:43",
         "level": "info",
         "text": "Telegram: ON -> 8198876779 | AI: G:8 Q:0 C:0 OR:0 OL:OFF"
       },
       {
-        "ts": "12:56:25",
+        "ts": "12:56:43",
         "level": "info",
         "text": "Loaded 1813 cached answers."
       },
@@ -153,8 +153,8 @@
       "stepCount": 7,
       "warningCount": 0,
       "errorCount": 0,
-      "runId": "52754431719",
-      "runNumber": "121"
+      "runId": "52754481146",
+      "runNumber": "122"
     }
   ],
   "logs": [
