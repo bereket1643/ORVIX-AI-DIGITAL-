@@ -12,7 +12,7 @@
   "runId": "52757968786",
   "runNumber": "127",
   "startedAt": "2026-12-30T13:17:49.361Z",
-  "updatedAt": "2026-12-30T14:13:24.025Z",
+  "updatedAt": "2026-12-30T14:14:54.027Z",
   "currentAccount": "motta_sec520_@gmail.com",
   "activeAccounts": [
     "motta_sec520_@gmail.com"
@@ -68,21 +68,23 @@
       "file": "motta_sec520__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Retry 4 p5",
-      "progress": 35,
+      "phase": "C2 Checking cert",
+      "progress": 47,
       "startedAt": "2026-12-30T13:17:53.961Z",
       "endedAt": "",
-      "durationMs": 3330059,
-      "quizzesDone": 6,
-      "cacheHits": 79,
-      "aiCalls": 1,
-      "certs": {},
+      "durationMs": 3420060,
+      "quizzesDone": 97,
+      "cacheHits": 1430,
+      "aiCalls": 6,
+      "certs": {
+        "2": "LOCKED"
+      },
       "courseDetails": {
         "2": {
           "courseId": "2",
           "tag": "Course1",
-          "status": "RUNNING",
-          "finalQuizName": "Module 3 Knowledge Assessment Quiz",
+          "status": "LOCKED",
+          "finalQuizName": "Module 5: Knowledge Assessment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
@@ -90,21 +92,39 @@
           "retryRounds": 4,
           "notesLeft": 0,
           "quizzesLeft": 1,
+          "failReason": "100% < 80% • max attempts • 121 notes left • 25 quizzes left",
+          "lastError": "",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-30T14:14:29.554Z"
+        },
+        "3": {
+          "courseId": "3",
+          "tag": "Course2",
+          "status": "RUNNING",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 133,
+          "quizzesLeft": 6,
           "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-30T13:17:59.016Z"
+          "updatedAt": "2026-12-30T14:14:29.558Z"
         }
       },
       "courseStates": {
         "2": {
-          "badge": "🔁 4/4 p5",
-          "pct": 96
+          "badge": "🔒 100%",
+          "pct": 100
         },
         "3": {
-          "badge": "⬜",
-          "pct": 0
+          "badge": "⏳ N 85/133",
+          "pct": 33
         },
         "4": {
           "badge": "⬜",
@@ -113,9 +133,11 @@
       },
       "files": [],
       "error": "",
-      "failReason": "",
-      "failedCourses": [],
-      "stepCount": 3,
+      "failReason": "C1: 100% < 80% • max attempts • 121 notes left • 25 quizzes left",
+      "failedCourses": [
+        "2"
+      ],
+      "stepCount": 4,
       "warningCount": 9,
       "errorCount": 0,
       "runId": "52757968786",
@@ -123,9 +145,6 @@
     }
   ],
   "logs": [
-    "[13:54:01]   [LEARN] M1 Session 2 Self Check Quiz: +15R +0V -0W",
-    "[13:54:23]   [SCORE] M1 Session 2 Self Check Quiz: 10.0/10.0 (100.0%)",
-    "[13:54:23]   [SELF-HEAL] M1 Session 2 Self Check Quiz: +15R +0V -0W",
     "[13:54:26]   [LEARN] M1 Session 3 Self Check Quiz: +14R +0V -0W",
     "[13:54:28]   [LEARN] M1 Session 3 Self Check Quiz: +14R +0V -0W",
     "[13:54:51]   [SCORE] M1 Session 3 Self Check Quiz: 10.0/10.0 (100.0%)",
@@ -302,7 +321,10 @@
     "[14:13:12]   [SCORE] M5 Session 3 Self Checck Quiz: 10.0/10.0 (100.0%)",
     "[14:13:12]   [SELF-HEAL] M5 Session 3 Self Checck Quiz: +10R +0V -0W",
     "[14:13:14]   [LEARN] Module 5: Knowledge Assessment Quiz: +30R +0V -0W",
-    "[14:13:16]   [LEARN] Module 5: Knowledge Assessment Quiz: +30R +0V -0W"
+    "[14:13:16]   [LEARN] Module 5: Knowledge Assessment Quiz: +30R +0V -0W",
+    "[14:13:54]   [SCORE] Module 5: Knowledge Assessment Quiz: 30.0/30.0 (100.0%)",
+    "[14:13:54]   [SELF-HEAL] Module 5: Knowledge Assessment Quiz: +30R +0V -0W",
+    "[14:14:31] [C2] Pass 1: 133 notes | 6 quizzes"
   ],
   "results": []
 }

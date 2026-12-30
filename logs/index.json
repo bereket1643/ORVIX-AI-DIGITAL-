@@ -1,26 +1,28 @@
 {
-  "updatedAt": "2026-12-30T14:13:24.021Z",
+  "updatedAt": "2026-12-30T14:14:54.022Z",
   "accounts": [
     {
       "user": "motta_sec520_@gmail.com",
       "file": "motta_sec520__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Retry 4 p5",
-      "progress": 35,
+      "phase": "C2 Checking cert",
+      "progress": 47,
       "startedAt": "2026-12-30T13:17:53.961Z",
       "endedAt": "",
-      "durationMs": 3330060,
-      "quizzesDone": 6,
-      "cacheHits": 79,
-      "aiCalls": 1,
-      "certs": {},
+      "durationMs": 3420061,
+      "quizzesDone": 97,
+      "cacheHits": 1430,
+      "aiCalls": 6,
+      "certs": {
+        "2": "LOCKED"
+      },
       "courseDetails": {
         "2": {
           "courseId": "2",
           "tag": "Course1",
-          "status": "RUNNING",
-          "finalQuizName": "Module 3 Knowledge Assessment Quiz",
+          "status": "LOCKED",
+          "finalQuizName": "Module 5: Knowledge Assessment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
@@ -28,21 +30,39 @@
           "retryRounds": 4,
           "notesLeft": 0,
           "quizzesLeft": 1,
+          "failReason": "100% < 80% • max attempts • 121 notes left • 25 quizzes left",
+          "lastError": "",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-30T14:14:29.554Z"
+        },
+        "3": {
+          "courseId": "3",
+          "tag": "Course2",
+          "status": "RUNNING",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 133,
+          "quizzesLeft": 6,
           "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-30T13:17:59.016Z"
+          "updatedAt": "2026-12-30T14:14:29.558Z"
         }
       },
       "courseStates": {
         "2": {
-          "badge": "🔁 4/4 p5",
-          "pct": 96
+          "badge": "🔒 100%",
+          "pct": 100
         },
         "3": {
-          "badge": "⬜",
-          "pct": 0
+          "badge": "⏳ N 85/133",
+          "pct": 33
         },
         "4": {
           "badge": "⬜",
@@ -51,14 +71,16 @@
       },
       "files": [],
       "error": "",
-      "failReason": "",
-      "failedCourses": [],
-      "stepCount": 3,
+      "failReason": "C1: 100% < 80% • max attempts • 121 notes left • 25 quizzes left",
+      "failedCourses": [
+        "2"
+      ],
+      "stepCount": 4,
       "warningCount": 9,
       "errorCount": 0,
       "runId": "52757968786",
       "runNumber": "127",
-      "updatedAt": "2026-12-30T14:13:24.021Z",
+      "updatedAt": "2026-12-30T14:14:54.022Z",
       "runsCount": 3
     },
     {
