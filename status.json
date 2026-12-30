@@ -10,9 +10,11 @@
   "runId": "52653087435",
   "runNumber": "99",
   "startedAt": "2026-12-30T01:16:54.115Z",
-  "updatedAt": "2026-12-30T01:16:54.751Z",
-  "currentAccount": "",
-  "activeAccounts": [],
+  "updatedAt": "2026-12-30T01:17:42.165Z",
+  "currentAccount": "motta_sec1121_@gmail.com",
+  "activeAccounts": [
+    "motta_sec1121_@gmail.com"
+  ],
   "startup": {
     "id": "startup",
     "name": "Set up & AI Preflight",
@@ -48,29 +50,48 @@
       "user": "motta_sec1121_@gmail.com",
       "file": "motta_sec1121__gmail_com.json",
       "fullName": "",
-      "status": "queued",
-      "phase": "Queued",
-      "progress": 0,
-      "startedAt": "",
+      "status": "running",
+      "phase": "C1 Checking cert",
+      "progress": 74,
+      "startedAt": "2026-12-30T01:16:57.156Z",
       "endedAt": "",
-      "durationMs": 0,
+      "durationMs": 45001,
       "quizzesDone": 0,
       "cacheHits": 0,
       "aiCalls": 0,
       "certs": {},
-      "courseDetails": {},
+      "courseDetails": {
+        "2": {
+          "courseId": "2",
+          "tag": "Course1",
+          "status": "RUNNING",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 121,
+          "quizzesLeft": 10,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-30T01:17:03.818Z"
+        }
+      },
       "courseStates": {
         "2": {
-          "badge": "⬜",
-          "pct": 0
+          "badge": "⏳ Q 9/10",
+          "pct": 73
         }
       },
       "files": [],
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 0,
-      "warningCount": 0,
+      "stepCount": 2,
+      "warningCount": 1,
       "errorCount": 0,
       "runId": "52653087435",
       "runNumber": "99"
@@ -80,7 +101,20 @@
     "[01:16:54] ORVIX v4.0.1-tgfix | mode=full delivery=img | Students=1 x1 | Courses=2",
     "[01:16:54] Telegram: ON -> 8198876779 | AI: G:8 Q:0 C:0 OR:0 OL:OFF",
     "[01:16:54] AI Preflight OK via Gemini(gemini-2.5-flash)",
-    "[01:16:54] Loaded 1797 cached answers."
+    "[01:16:54] Loaded 1797 cached answers.",
+    "[01:17:03] Logged in: motta_sec1121_@gmail.com",
+    "[01:17:09] [C1] Pass 1: 121 notes | 10 quizzes",
+    "[01:17:27] [C1] Quiz: M2 Session 1 Self-check Quiz",
+    "[01:17:27] [C1] Quiz: M2 Session 2 Self-check Quiz",
+    "[01:17:27] [C1] Quiz: M2 Session 3 Self-check Quiz",
+    "[01:17:28] [C1] Quiz: M2 Session 4 Self-check Quiz",
+    "[01:17:28]   [QUIZ BLOCKED] M2 Session 1 Self-check Quiz: No more attempts.",
+    "[01:17:28] [C1] Quiz: M2 Session 5 Self-check Quiz",
+    "[01:17:28] [C1] Quiz: Module Two Knowledge Assesment Quiz",
+    "[01:17:28] [C1] Quiz: M1 Session 2 Self Check Quiz",
+    "[01:17:28] [C1] Quiz: M1 Session 3 Self Check Quiz",
+    "[01:17:29] [C1] Quiz: M1 Session 4 Self Check Quiz",
+    "[01:17:29] [C1] Quiz: Module 1 Knowledge Assessment Quiz"
   ],
   "results": []
 }
