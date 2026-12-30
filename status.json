@@ -10,7 +10,7 @@
   "runId": "52655362033",
   "runNumber": "102",
   "startedAt": "2026-12-30T01:33:04.889Z",
-  "updatedAt": "2026-12-30T01:33:53.779Z",
+  "updatedAt": "2026-12-30T01:34:38.781Z",
   "currentAccount": "motta_sec1121_@gmail.com",
   "activeAccounts": [
     "motta_sec1121_@gmail.com"
@@ -42,6 +42,11 @@
         "ts": "01:33:05",
         "level": "info",
         "text": "Loaded 1797 cached answers."
+      },
+      {
+        "ts": "01:34:21",
+        "level": "warn",
+        "text": "  [TG EDIT SKIP] fetch failed"
       }
     ]
   },
@@ -55,9 +60,9 @@
       "progress": 77,
       "startedAt": "2026-12-30T01:33:08.776Z",
       "endedAt": "",
-      "durationMs": 44999,
-      "quizzesDone": 0,
-      "cacheHits": 0,
+      "durationMs": 90001,
+      "quizzesDone": 2,
+      "cacheHits": 11,
       "aiCalls": 0,
       "certs": {},
       "courseDetails": {
@@ -71,7 +76,7 @@
           "finalPercent": null,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 121,
+          "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
@@ -82,7 +87,7 @@
       },
       "courseStates": {
         "2": {
-          "badge": "⏳ N 85/121",
+          "badge": "⏳ Q 0/1",
           "pct": 76
         }
       },
@@ -132,7 +137,17 @@
     "[01:33:38]   [SCORE] M5 Session 1 Self Check Quiz: 6.0/10.0 (60.0%)",
     "[01:33:38]   [SELF-HEAL] M5 Session 1 Self Check Quiz: +10R +0V -0W",
     "[01:33:42] [C1] Pass 2: 121 notes | 1 quizzes",
-    "[01:33:44]   [TG EDIT SKIP] fetch failed"
+    "[01:33:44]   [TG EDIT SKIP] fetch failed",
+    "[01:34:00] [C1] Quiz: M5 Session 2 Self Check Quiz",
+    "[01:34:05]   [SCORE] M5 Session 2 Self Check Quiz: 10.0/10.0 (100.0%)",
+    "[01:34:05]   [SELF-HEAL] M5 Session 2 Self Check Quiz: +10R +0V -0W",
+    "[01:34:09] [C1] Pass 3: 0 notes | 1 quizzes",
+    "[01:34:09] [C1] Quiz: M5 Session 3 Self Checck Quiz",
+    "[01:34:21]   [TG EDIT SKIP] fetch failed",
+    "[01:34:21]   [SCORE] M5 Session 3 Self Checck Quiz: 10.0/10.0 (100.0%)",
+    "[01:34:21]   [SELF-HEAL] M5 Session 3 Self Checck Quiz: +10R +0V -0W",
+    "[01:34:28] [C1] Pass 4: 0 notes | 1 quizzes",
+    "[01:34:28] [C1] Quiz: Module 5: Knowledge Assessment Quiz"
   ],
   "results": []
 }
