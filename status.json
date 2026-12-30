@@ -7,46 +7,44 @@
     "2"
   ],
   "parallel": 1,
-  "runId": "52707774242",
-  "runNumber": "107",
-  "startedAt": "2026-12-30T08:02:22.889Z",
-  "updatedAt": "2026-12-30T08:06:56.607Z",
-  "currentAccount": "motta_sec1014_@gmail.com",
-  "activeAccounts": [
-    "motta_sec1014_@gmail.com"
-  ],
+  "runId": "52708823655",
+  "runNumber": "108",
+  "startedAt": "2026-12-30T08:09:10.311Z",
+  "updatedAt": "2026-12-30T08:09:12.570Z",
+  "currentAccount": "",
+  "activeAccounts": [],
   "startup": {
     "id": "startup",
     "name": "Set up & AI Preflight",
     "status": "success",
-    "startedAt": "2026-12-30T08:02:22.889Z",
-    "endedAt": "2026-12-30T08:02:23.449Z",
-    "durationMs": 560,
+    "startedAt": "2026-12-30T08:09:10.311Z",
+    "endedAt": "2026-12-30T08:09:12.570Z",
+    "durationMs": 2259,
     "lines": [
       {
-        "ts": "08:02:22",
+        "ts": "08:09:10",
         "level": "info",
         "text": "ORVIX v4.0.1-tgfix | mode=full delivery=img | Students=1 x1 | Courses=2"
       },
       {
-        "ts": "08:02:22",
+        "ts": "08:09:10",
         "level": "info",
         "text": "Telegram: ON -> 8198876779 | AI: G:10 Q:1 C:0 OR:0 OL:qwen2.5:1.5b"
       },
       {
-        "ts": "08:02:22",
+        "ts": "08:09:10",
         "level": "ok",
         "text": "Ollama online -> qwen2.5:1.5b"
       },
       {
-        "ts": "08:02:23",
+        "ts": "08:09:12",
         "level": "ok",
         "text": "AI Preflight OK via Gemini(gemini-2.5-flash)"
       },
       {
-        "ts": "08:02:23",
+        "ts": "08:09:12",
         "level": "info",
-        "text": "Loaded 1801 cached answers."
+        "text": "Loaded 1802 cached answers."
       }
     ]
   },
@@ -55,133 +53,40 @@
       "user": "motta_sec1014_@gmail.com",
       "file": "motta_sec1014__gmail_com.json",
       "fullName": "",
-      "status": "running",
-      "phase": "C3 Retry 1 p1",
-      "progress": 97,
-      "startedAt": "2026-12-30T07:15:47.215Z",
+      "status": "queued",
+      "phase": "Queued",
+      "progress": 0,
+      "startedAt": "",
       "endedAt": "",
-      "durationMs": 270003,
-      "quizzesDone": 6,
-      "cacheHits": 75,
-      "aiCalls": 1,
+      "durationMs": 0,
+      "quizzesDone": 0,
+      "cacheHits": 0,
+      "aiCalls": 0,
       "certs": {},
-      "courseDetails": {
-        "2": {
-          "courseId": "2",
-          "tag": "Course1",
-          "status": "RUNNING",
-          "finalQuizName": "M2 Session 3 Self-check Quiz",
-          "finalScore": 10,
-          "finalMax": 10,
-          "finalPercent": 100,
-          "passPercent": 80,
-          "retryRounds": 1,
-          "notesLeft": 0,
-          "quizzesLeft": 1,
-          "failReason": "",
-          "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-30T08:02:30.072Z"
-        }
-      },
+      "courseDetails": {},
       "courseStates": {
         "2": {
-          "badge": "🔒 100%",
-          "pct": 100
-        },
-        "3": {
-          "badge": "✅",
-          "pct": 100
-        },
-        "4": {
-          "badge": "🔁 1/4 p1",
-          "pct": 90
+          "badge": "⬜",
+          "pct": 0
         }
       },
-      "files": [
-        "certificates/motta_sec1014_Course2.pdf",
-        "certificates/motta_sec1014_Course2.png"
-      ],
+      "files": [],
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 3,
-      "warningCount": 2,
+      "stepCount": 0,
+      "warningCount": 0,
       "errorCount": 0,
-      "runId": "52707774242",
-      "runNumber": "107"
+      "runId": "52708823655",
+      "runNumber": "108"
     }
   ],
   "logs": [
-    "[08:02:22] ORVIX v4.0.1-tgfix | mode=full delivery=img | Students=1 x1 | Courses=2",
-    "[08:02:22] Telegram: ON -> 8198876779 | AI: G:10 Q:1 C:0 OR:0 OL:qwen2.5:1.5b",
-    "[08:02:22] Ollama online -> qwen2.5:1.5b",
-    "[08:02:23] AI Preflight OK via Gemini(gemini-2.5-flash)",
-    "[08:02:23] Loaded 1801 cached answers.",
-    "[08:02:30] Logged in: motta_sec1014_@gmail.com",
-    "[08:02:33] [C1] Pass 1: 121 notes | 21 quizzes",
-    "[08:03:03] [C1] Quiz: M2 Session 1 Self-check Quiz",
-    "[08:03:03] [C1] Quiz: M2 Session 2 Self-check Quiz",
-    "[08:03:03] [C1] Quiz: M2 Session 3 Self-check Quiz",
-    "[08:03:04] [C1] Quiz: M2 Session 4 Self-check Quiz",
-    "[08:03:04]   [QUIZ BLOCKED] M2 Session 1 Self-check Quiz: No more attempts.",
-    "[08:03:04] [C1] Quiz: M2 Session 5 Self-check Quiz",
-    "[08:03:04] [C1] Quiz: Module Two Knowledge Assesment Quiz",
-    "[08:03:04] [C1] Quiz: M1 Session 2 Self Check Quiz",
-    "[08:03:05] [C1] Quiz: M1 Session 3 Self Check Quiz",
-    "[08:03:05] [C1] Quiz: M1 Session 4 Self Check Quiz",
-    "[08:03:05] [C1] Quiz: Module 1 Knowledge Assessment Quiz",
-    "[08:03:05] [C1] Quiz: M5 Session 1 Self Check Quiz",
-    "[08:03:05] [C1] Quiz: M5 Session 2 Self Check Quiz",
-    "[08:03:06] [C1] Quiz: M5 Session 3 Self Checck Quiz",
-    "[08:03:06] [C1] Quiz: M3 Session 1 Self-check Quiz",
-    "[08:03:06] [C1] Quiz: M3 Session 2 Self-check Quiz",
-    "[08:03:07] [C1] Quiz: M3 Session 3 Self-check Quiz",
-    "[08:03:07] [C1] Quiz: Module 3 Knowledge Assessment Quiz",
-    "[08:03:08] [C1] Quiz: M4 Session 1 Self Check Quiz",
-    "[08:03:09] [C1] Quiz: M4 Session 2 Self-check Quiz",
-    "[08:03:09] [C1] Quiz: M4 Session 3 Self-check Quiz",
-    "[08:03:10] [C1] Quiz: Module 4 Knowledge Assessment Quiz",
-    "[08:03:17]   [SCORE] M5 Session 2 Self Check Quiz: 10.0/10.0 (100.0%)",
-    "[08:03:17]   [SELF-HEAL] M5 Session 2 Self Check Quiz: +10R +0V -0W",
-    "[08:03:23]   [SCORE] M5 Session 3 Self Checck Quiz: 10.0/10.0 (100.0%)",
-    "[08:03:23]   [SELF-HEAL] M5 Session 3 Self Checck Quiz: +10R +0V -0W",
-    "[08:03:26] [C1] Pass 2: 121 notes | 0 quizzes",
-    "[08:04:00] [C1] Pass 3: 0 notes | 1 quizzes",
-    "[08:04:00] [C1] Quiz: Module 5: Knowledge Assessment Quiz",
-    "[08:04:50]   [SCORE] Module 5: Knowledge Assessment Quiz: 30.0/30.0 (100.0%)",
-    "[08:04:50]   [SELF-HEAL] Module 5: Knowledge Assessment Quiz: +30R +0V -0W",
-    "[08:04:53] [C1] Pass 4: 0 notes | 1 quizzes",
-    "[08:04:53] [C1] Quiz: M6 Session 1 Self Check Quiz",
-    "[08:05:08]   [SCORE] M6 Session 1 Self Check Quiz: 10.0/10.0 (100.0%)",
-    "[08:05:08]   [SELF-HEAL] M6 Session 1 Self Check Quiz: +11R +0V -0W",
-    "[08:05:11] [C1] Pass 5: 0 notes | 1 quizzes",
-    "[08:05:11] [C1] Quiz: M6 Session 2 Self Check Quiz",
-    "[08:05:26]   [SCORE] M6 Session 2 Self Check Quiz: 10.0/10.0 (100.0%)",
-    "[08:05:26]   [SELF-HEAL] M6 Session 2 Self Check Quiz: +10R +0V -0W",
-    "[08:05:28] [C1] Pass 6: 0 notes | 1 quizzes",
-    "[08:05:28] [C1] Quiz: M6 Session 3 Self Check Quiz",
-    "[08:05:43]   [SCORE] M6 Session 3 Self Check Quiz: 10.0/10.0 (100.0%)",
-    "[08:05:43]   [SELF-HEAL] M6 Session 3 Self Check Quiz: +10R +0V -0W",
-    "[08:05:43]   [C1] LOCKED -> Retry 1/4",
-    "[08:05:45]   [LEARN] M2 Session 1 Self-check Quiz: +10R +0V -0W",
-    "[08:05:46]   [LEARN] M2 Session 1 Self-check Quiz: +10R +0V -0W",
-    "[08:05:46]   [QUIZ BLOCKED] M2 Session 1 Self-check Quiz: No more attempts.",
-    "[08:05:48]   [LEARN] M2 Session 2 Self-check Quiz: +10R +0V -0W",
-    "[08:05:49]   [LEARN] M2 Session 2 Self-check Quiz: +10R +0V -0W",
-    "[08:06:07]   [SCORE] M2 Session 2 Self-check Quiz: 10.0/10.0 (100.0%)",
-    "[08:06:07]   [SELF-HEAL] M2 Session 2 Self-check Quiz: +10R +0V -0W",
-    "[08:06:10]   [LEARN] M2 Session 3 Self-check Quiz: +10R +0V -0W",
-    "[08:06:13]   [LEARN] M2 Session 3 Self-check Quiz: +10R +0V -0W",
-    "[08:06:29]   [SCORE] M2 Session 3 Self-check Quiz: 10.0/10.0 (100.0%)",
-    "[08:06:29]   [SELF-HEAL] M2 Session 3 Self-check Quiz: +10R +0V -0W",
-    "[08:06:31]   [LEARN] M2 Session 4 Self-check Quiz: +12R +0V -0W",
-    "[08:06:32]   [LEARN] M2 Session 4 Self-check Quiz: +12R +0V -0W",
-    "[08:06:40]   [SCORE] M2 Session 4 Self-check Quiz: 7.7/10.0 (76.9%)",
-    "[08:06:40]   [SELF-HEAL] M2 Session 4 Self-check Quiz: +12R +0V -0W",
-    "[08:06:43]   [LEARN] M2 Session 5 Self-check Quiz: +10R +0V -0W",
-    "[08:06:44]   [LEARN] M2 Session 5 Self-check Quiz: +10R +0V -0W"
+    "[08:09:10] ORVIX v4.0.1-tgfix | mode=full delivery=img | Students=1 x1 | Courses=2",
+    "[08:09:10] Telegram: ON -> 8198876779 | AI: G:10 Q:1 C:0 OR:0 OL:qwen2.5:1.5b",
+    "[08:09:10] Ollama online -> qwen2.5:1.5b",
+    "[08:09:12] AI Preflight OK via Gemini(gemini-2.5-flash)",
+    "[08:09:12] Loaded 1802 cached answers."
   ],
   "results": []
 }
