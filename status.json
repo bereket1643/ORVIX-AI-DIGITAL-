@@ -12,7 +12,7 @@
   "runId": "52757968786",
   "runNumber": "127",
   "startedAt": "2026-12-30T13:17:49.361Z",
-  "updatedAt": "2026-12-30T13:46:23.984Z",
+  "updatedAt": "2026-12-30T13:47:08.986Z",
   "currentAccount": "motta_sec520_@gmail.com",
   "activeAccounts": [
     "motta_sec520_@gmail.com"
@@ -58,11 +58,11 @@
       "file": "motta_sec520__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Retry 2 p1",
+      "phase": "C1 Retry 2 p30",
       "progress": 34,
       "startedAt": "2026-12-30T13:17:53.961Z",
       "endedAt": "",
-      "durationMs": 1710019,
+      "durationMs": 1755020,
       "quizzesDone": 6,
       "cacheHits": 79,
       "aiCalls": 1,
@@ -72,7 +72,7 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "Module 5: Knowledge Assessment Quiz",
+          "finalQuizName": "Module 3 Knowledge Assessment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
@@ -89,7 +89,7 @@
       },
       "courseStates": {
         "2": {
-          "badge": "🔁 2/4 p1",
+          "badge": "🔁 2/4 p30",
           "pct": 92
         },
         "3": {
@@ -284,7 +284,10 @@
     "[13:46:08]   [SCORE] M3 Session 3 Self-check Quiz: 6.4/10.0 (64.3%)",
     "[13:46:08]   [SELF-HEAL] M3 Session 3 Self-check Quiz: +10R +0V -0W",
     "[13:46:13]   [LEARN] Module 3 Knowledge Assessment Quiz: +30R +0V -0W",
-    "[13:46:17]   [LEARN] Module 3 Knowledge Assessment Quiz: +30R +0V -0W"
+    "[13:46:17]   [LEARN] Module 3 Knowledge Assessment Quiz: +30R +0V -0W",
+    "[13:47:05]   [SCORE] Module 3 Knowledge Assessment Quiz: 30.0/30.0 (100.0%)",
+    "[13:47:05]   [SELF-HEAL] Module 3 Knowledge Assessment Quiz: +30R +0V -0W",
+    "[13:47:08]   [LEARN] M1 Session 1 Self Check Quiz: +11R +0V -0W"
   ],
   "results": []
 }
