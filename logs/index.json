@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-30T01:19:31.539Z",
+  "updatedAt": "2026-12-30T01:21:01.539Z",
   "accounts": [
     {
       "user": "motta_sec1121_@gmail.com",
       "file": "motta_sec1121__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Checking cert",
-      "progress": 77,
-      "startedAt": "2026-12-30T01:16:57.156Z",
+      "phase": "C1 Retry 1 p5",
+      "progress": 91,
+      "startedAt": "2026-12-30T01:18:01.537Z",
       "endedAt": "",
-      "durationMs": 90002,
-      "quizzesDone": 3,
-      "cacheHits": 28,
-      "aiCalls": 1,
+      "durationMs": 180003,
+      "quizzesDone": 6,
+      "cacheHits": 77,
+      "aiCalls": 2,
       "certs": {
         "2": "LOCKED",
         "3": "OPEN",
@@ -24,12 +24,12 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
+          "finalQuizName": "M1 Session 1 Self Check Quiz",
+          "finalScore": 10,
+          "finalMax": 10,
+          "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 0,
+          "retryRounds": 1,
           "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
@@ -77,8 +77,8 @@
       },
       "courseStates": {
         "2": {
-          "badge": "⏳ Q 0/1",
-          "pct": 76
+          "badge": "🔁 1/4 p5",
+          "pct": 90
         }
       },
       "files": [
@@ -91,12 +91,12 @@
         "2",
         "4"
       ],
-      "stepCount": 2,
-      "warningCount": 2,
+      "stepCount": 3,
+      "warningCount": 1,
       "errorCount": 0,
       "runId": "52653156277",
       "runNumber": "100",
-      "updatedAt": "2026-12-30T01:19:31.539Z",
+      "updatedAt": "2026-12-30T01:21:01.539Z",
       "runsCount": 3
     },
     {
