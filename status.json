@@ -12,7 +12,7 @@
   "runId": "52728645132",
   "runNumber": "116",
   "startedAt": "2026-12-30T10:14:42.909Z",
-  "updatedAt": "2026-12-30T10:25:16.025Z",
+  "updatedAt": "2026-12-30T10:26:01.025Z",
   "currentAccount": "motta_sec669_@gmail.com",
   "activeAccounts": [
     "motta_sec669_@gmail.com"
@@ -53,11 +53,11 @@
       "file": "motta_sec669__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Retry 2 p5",
-      "progress": 34,
+      "phase": "C1 Retry 3/4",
+      "progress": 35,
       "startedAt": "2026-12-30T10:14:46.009Z",
       "endedAt": "",
-      "durationMs": 630012,
+      "durationMs": 675012,
       "quizzesDone": 8,
       "cacheHits": 108,
       "aiCalls": 2,
@@ -67,12 +67,12 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "Module 1 Knowledge Assessment Quiz",
+          "finalQuizName": "Module Two Knowledge Assesment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 2,
+          "retryRounds": 3,
           "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
@@ -84,8 +84,8 @@
       },
       "courseStates": {
         "2": {
-          "badge": "🔁 2/4 p5",
-          "pct": 92
+          "badge": "🔁 3/4 100%",
+          "pct": 94
         },
         "3": {
           "badge": "⬜",
@@ -101,7 +101,7 @@
       "failReason": "",
       "failedCourses": [],
       "stepCount": 3,
-      "warningCount": 0,
+      "warningCount": 1,
       "errorCount": 0,
       "runId": "52728645132",
       "runNumber": "116"
@@ -225,7 +225,13 @@
     "[10:25:00]   [SCORE] M2 Session 5 Self-check Quiz: 10.0/10.0 (100.0%)",
     "[10:25:00]   [SELF-HEAL] M2 Session 5 Self-check Quiz: +10R +0V -0W",
     "[10:25:02]   [LEARN] Module Two Knowledge Assesment Quiz: +30R +0V -0W",
-    "[10:25:04]   [LEARN] Module Two Knowledge Assesment Quiz: +30R +0V -0W"
+    "[10:25:04]   [LEARN] Module Two Knowledge Assesment Quiz: +30R +0V -0W",
+    "[10:25:32]   [SCORE] Module Two Knowledge Assesment Quiz: 30.0/30.0 (100.0%)",
+    "[10:25:32]   [SELF-HEAL] Module Two Knowledge Assesment Quiz: +30R +0V -0W",
+    "[10:25:58]   [C1] LOCKED -> Retry 3/4",
+    "[10:25:59]   [LEARN] M2 Session 1 Self-check Quiz: +10R +0V -0W",
+    "[10:26:00]   [LEARN] M2 Session 1 Self-check Quiz: +10R +0V -0W",
+    "[10:26:00]   [QUIZ BLOCKED] M2 Session 1 Self-check Quiz: No more attempts."
   ],
   "results": []
 }
