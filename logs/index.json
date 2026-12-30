@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-30T01:36:53.780Z",
+  "updatedAt": "2026-12-30T01:37:38.781Z",
   "accounts": [
     {
       "user": "motta_sec1121_@gmail.com",
       "file": "motta_sec1121__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Retry 4 p5",
-      "progress": 96,
-      "startedAt": "2026-12-30T01:18:01.537Z",
+      "phase": "C1 Retry 1 p1",
+      "progress": 91,
+      "startedAt": "2026-12-30T01:33:08.776Z",
       "endedAt": "",
-      "durationMs": 225005,
+      "durationMs": 270005,
       "quizzesDone": 3,
       "cacheHits": 40,
       "aiCalls": 1,
@@ -24,14 +24,14 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "M1 Session 4 Self Check Quiz",
-          "finalScore": 10,
-          "finalMax": 10,
+          "finalQuizName": "Module 1 Knowledge Assessment Quiz",
+          "finalScore": 30,
+          "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 4,
+          "retryRounds": 1,
           "notesLeft": 0,
-          "quizzesLeft": 1,
+          "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
           "pdf": "",
@@ -77,8 +77,8 @@
       },
       "courseStates": {
         "2": {
-          "badge": "🔁 4/4 p5",
-          "pct": 96
+          "badge": "🔁 1/4 p1",
+          "pct": 90
         }
       },
       "files": [
@@ -92,11 +92,11 @@
         "4"
       ],
       "stepCount": 3,
-      "warningCount": 4,
+      "warningCount": 5,
       "errorCount": 0,
       "runId": "52655362033",
       "runNumber": "102",
-      "updatedAt": "2026-12-30T01:36:53.780Z",
+      "updatedAt": "2026-12-30T01:37:38.781Z",
       "runsCount": 4
     },
     {
