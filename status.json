@@ -12,7 +12,7 @@
   "runId": "52757968786",
   "runNumber": "127",
   "startedAt": "2026-12-30T13:17:49.361Z",
-  "updatedAt": "2026-12-30T13:30:38.980Z",
+  "updatedAt": "2026-12-30T13:31:23.979Z",
   "currentAccount": "motta_sec520_@gmail.com",
   "activeAccounts": [
     "motta_sec520_@gmail.com"
@@ -53,11 +53,11 @@
       "file": "motta_sec520__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Retry 1 p5",
+      "phase": "C1 Retry 1 p10",
       "progress": 34,
       "startedAt": "2026-12-30T13:17:53.961Z",
       "endedAt": "",
-      "durationMs": 765013,
+      "durationMs": 810013,
       "quizzesDone": 6,
       "cacheHits": 79,
       "aiCalls": 1,
@@ -67,7 +67,7 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "Module 1 Knowledge Assessment Quiz",
+          "finalQuizName": "Module Two Knowledge Assesment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
@@ -84,7 +84,7 @@
       },
       "courseStates": {
         "2": {
-          "badge": "🔁 1/4 p5",
+          "badge": "🔁 1/4 p10",
           "pct": 90
         },
         "3": {
@@ -101,7 +101,7 @@
       "failReason": "",
       "failedCourses": [],
       "stepCount": 3,
-      "warningCount": 1,
+      "warningCount": 3,
       "errorCount": 0,
       "runId": "52757968786",
       "runNumber": "127"
@@ -194,7 +194,12 @@
     "[13:30:16]   [SCORE] M2 Session 5 Self-check Quiz: 10.0/10.0 (100.0%)",
     "[13:30:16]   [SELF-HEAL] M2 Session 5 Self-check Quiz: +10R +0V -0W",
     "[13:30:21]   [LEARN] Module Two Knowledge Assesment Quiz: +30R +0V -0W",
-    "[13:30:25]   [TG EDIT SKIP] fetch failed"
+    "[13:30:25]   [TG EDIT SKIP] fetch failed",
+    "[13:30:40]   [TG EDIT SKIP] fetch failed",
+    "[13:31:04]   [SCORE] Module Two Knowledge Assesment Quiz: 30.0/30.0 (100.0%)",
+    "[13:31:04]   [SELF-HEAL] Module Two Knowledge Assesment Quiz: +30R +0V -0W",
+    "[13:31:08]   [LEARN] M3 Session 1 Self-check Quiz: +10R +0V -0W",
+    "[13:31:11]   [TG EDIT SKIP] fetch failed"
   ],
   "results": []
 }
