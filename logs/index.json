@@ -1,21 +1,23 @@
 {
-  "updatedAt": "2026-12-30T12:53:02.047Z",
+  "updatedAt": "2026-12-30T12:54:32.048Z",
   "accounts": [
     {
       "user": "motta_sec573_@gmail.com",
       "file": "motta_sec573__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 — Cert",
-      "progress": 35,
+      "phase": "C3 — Cert",
+      "progress": 99,
       "startedAt": "2026-12-30T12:52:17.046Z",
       "endedAt": "",
-      "durationMs": 45001,
+      "durationMs": 135002,
       "quizzesDone": 0,
       "cacheHits": 0,
       "aiCalls": 0,
       "certs": {
-        "2": "OPEN"
+        "2": "OPEN",
+        "3": "OPEN",
+        "4": "OPEN"
       },
       "courseDetails": {
         "2": {
@@ -30,37 +32,73 @@
           "retryRounds": 0,
           "notesLeft": 0,
           "quizzesLeft": 0,
+          "failReason": "The operation was aborted due to timeout",
+          "lastError": "",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-30T12:53:05.364Z"
+        },
+        "3": {
+          "courseId": "3",
+          "tag": "Course2",
+          "status": "OPEN",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "The operation was aborted due to timeout",
+          "lastError": "",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-30T12:53:48.261Z"
+        },
+        "4": {
+          "courseId": "4",
+          "tag": "Course3",
+          "status": "OPEN",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-30T12:52:36.088Z"
+          "updatedAt": "2026-12-30T12:53:48.264Z"
         }
       },
       "courseStates": {
         "2": {
-          "badge": "📥",
-          "pct": 96
+          "badge": "⚠️",
+          "pct": 100
         },
         "3": {
-          "badge": "⬜",
-          "pct": 0
+          "badge": "⚠️",
+          "pct": 100
         },
         "4": {
-          "badge": "⬜",
-          "pct": 0
+          "badge": "📥",
+          "pct": 96
         }
       },
       "files": [],
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 3,
+      "stepCount": 7,
       "warningCount": 0,
       "errorCount": 0,
       "runId": "52753692281",
       "runNumber": "120",
-      "updatedAt": "2026-12-30T12:53:02.047Z",
+      "updatedAt": "2026-12-30T12:54:32.048Z",
       "runsCount": 1
     },
     {
