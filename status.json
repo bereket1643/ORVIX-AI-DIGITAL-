@@ -70,7 +70,10 @@
           "pct": 0
         }
       },
-      "files": [],
+      "files": [
+        "certificates/motta_sec1014_Course2.pdf",
+        "certificates/motta_sec1014_Course2.png"
+      ],
       "error": "",
       "failReason": "",
       "failedCourses": [],
