@@ -12,7 +12,7 @@
   "runId": "52728645132",
   "runNumber": "116",
   "startedAt": "2026-12-30T10:14:42.909Z",
-  "updatedAt": "2026-12-30T10:18:31.020Z",
+  "updatedAt": "2026-12-30T10:19:16.021Z",
   "currentAccount": "motta_sec669_@gmail.com",
   "activeAccounts": [
     "motta_sec669_@gmail.com"
@@ -53,11 +53,11 @@
       "file": "motta_sec669__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Retry 1 p10",
+      "phase": "C1 Retry 1 p15",
       "progress": 34,
       "startedAt": "2026-12-30T10:14:46.009Z",
       "endedAt": "",
-      "durationMs": 225007,
+      "durationMs": 270008,
       "quizzesDone": 8,
       "cacheHits": 108,
       "aiCalls": 2,
@@ -67,7 +67,7 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "M1 Session 2 Self Check Quiz",
+          "finalQuizName": "M1 Session 4 Self Check Quiz",
           "finalScore": 10,
           "finalMax": 10,
           "finalPercent": 100,
@@ -84,7 +84,7 @@
       },
       "courseStates": {
         "2": {
-          "badge": "🔁 1/4 p10",
+          "badge": "🔁 1/4 p15",
           "pct": 90
         },
         "3": {
@@ -154,7 +154,13 @@
     "[10:18:10]   [SCORE] M1 Session 2 Self Check Quiz: 10.0/10.0 (100.0%)",
     "[10:18:10]   [SELF-HEAL] M1 Session 2 Self Check Quiz: +15R +0V -0W",
     "[10:18:12]   [LEARN] M1 Session 3 Self Check Quiz: +14R +0V -0W",
-    "[10:18:12]   [LEARN] M1 Session 3 Self Check Quiz: +14R +0V -0W"
+    "[10:18:12]   [LEARN] M1 Session 3 Self Check Quiz: +14R +0V -0W",
+    "[10:18:32]   [SCORE] M1 Session 3 Self Check Quiz: 10.0/10.0 (100.0%)",
+    "[10:18:32]   [SELF-HEAL] M1 Session 3 Self Check Quiz: +14R +0V -0W",
+    "[10:18:34]   [LEARN] M1 Session 4 Self Check Quiz: +17R +0V -0W",
+    "[10:18:55]   [SCORE] M1 Session 4 Self Check Quiz: 10.0/10.0 (100.0%)",
+    "[10:18:55]   [SELF-HEAL] M1 Session 4 Self Check Quiz: +17R +0V -0W",
+    "[10:18:57]   [LEARN] Module 1 Knowledge Assessment Quiz: +30R +0V -0W"
   ],
   "results": []
 }
