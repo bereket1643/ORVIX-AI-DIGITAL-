@@ -12,7 +12,7 @@
   "runId": "52753633918",
   "runNumber": "119",
   "startedAt": "2026-12-30T12:51:24.943Z",
-  "updatedAt": "2026-12-30T12:52:11.722Z",
+  "updatedAt": "2026-12-30T12:53:41.715Z",
   "currentAccount": "motta_sec1159_@gmail.com",
   "activeAccounts": [
     "motta_sec1159_@gmail.com"
@@ -48,20 +48,41 @@
       "file": "motta_sec1159__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Checking cert",
-      "progress": 7,
+      "phase": "C2 — Cert",
+      "progress": 67,
       "startedAt": "2026-12-30T12:51:26.711Z",
       "endedAt": "",
-      "durationMs": 45001,
+      "durationMs": 135001,
       "quizzesDone": 0,
       "cacheHits": 0,
       "aiCalls": 0,
-      "certs": {},
+      "certs": {
+        "2": "OPEN",
+        "3": "OPEN"
+      },
       "courseDetails": {
         "2": {
           "courseId": "2",
           "tag": "Course1",
-          "status": "RUNNING",
+          "status": "OPEN",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "The operation was aborted due to timeout",
+          "lastError": "",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-30T12:53:17.026Z"
+        },
+        "3": {
+          "courseId": "3",
+          "tag": "Course2",
+          "status": "OPEN",
           "finalQuizName": "",
           "finalScore": null,
           "finalMax": null,
@@ -74,17 +95,17 @@
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-30T12:52:10.134Z"
+          "updatedAt": "2026-12-30T12:53:17.031Z"
         }
       },
       "courseStates": {
         "2": {
-          "badge": "🔎",
-          "pct": 5
+          "badge": "⚠️",
+          "pct": 100
         },
         "3": {
-          "badge": "⬜",
-          "pct": 0
+          "badge": "📥",
+          "pct": 96
         },
         "4": {
           "badge": "⬜",
@@ -95,7 +116,7 @@
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 2,
+      "stepCount": 5,
       "warningCount": 0,
       "errorCount": 0,
       "runId": "52753633918",
@@ -106,7 +127,9 @@
     "[12:51:24] ORVIX v4.0.1-tgfix | mode=cert_only delivery=img | Students=1 x1 | Courses=2,3,4",
     "[12:51:24] Telegram: ON -> 8198876779 | AI: G:8 Q:0 C:0 OR:0 OL:OFF",
     "[12:51:24] Loaded 1813 cached answers.",
-    "[12:52:10] Logged in: motta_sec1159_@gmail.com"
+    "[12:52:10] Logged in: motta_sec1159_@gmail.com",
+    "[12:52:25] [FAST CERT] C1 already OPEN — skipped all notes & quizzes!",
+    "[12:53:33] [FAST CERT] C2 already OPEN — skipped all notes & quizzes!"
   ],
   "results": []
 }
