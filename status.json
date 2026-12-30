@@ -4,13 +4,15 @@
   "mode": "full",
   "delivery": "img",
   "courses": [
-    "2"
+    "2",
+    "3",
+    "4"
   ],
   "parallel": 1,
   "runId": "52701349925",
   "runNumber": "105",
   "startedAt": "2026-12-30T07:15:43.770Z",
-  "updatedAt": "2026-12-30T08:06:47.267Z",
+  "updatedAt": "2026-12-30T08:07:32.267Z",
   "currentAccount": "motta_sec1014_@gmail.com",
   "activeAccounts": [
     "motta_sec1014_@gmail.com"
@@ -19,34 +21,49 @@
     "id": "startup",
     "name": "Set up & AI Preflight",
     "status": "success",
-    "startedAt": "2026-12-30T08:02:22.889Z",
-    "endedAt": "2026-12-30T08:02:23.449Z",
-    "durationMs": 560,
+    "startedAt": "2026-12-30T07:15:43.770Z",
+    "endedAt": "2026-12-30T07:15:44.444Z",
+    "durationMs": 674,
     "lines": [
       {
-        "ts": "08:02:22",
+        "ts": "07:15:43",
         "level": "info",
-        "text": "ORVIX v4.0.1-tgfix | mode=full delivery=img | Students=1 x1 | Courses=2"
+        "text": "ORVIX v4.0.1-tgfix | mode=full delivery=img | Students=1 x1 | Courses=2,3,4"
       },
       {
-        "ts": "08:02:22",
+        "ts": "07:15:43",
         "level": "info",
-        "text": "Telegram: ON -> 8198876779 | AI: G:10 Q:1 C:0 OR:0 OL:qwen2.5:1.5b"
+        "text": "Telegram: ON -> 8198876779 | AI: G:8 Q:0 C:0 OR:0 OL:OFF"
       },
       {
-        "ts": "08:02:22",
-        "level": "ok",
-        "text": "Ollama online -> qwen2.5:1.5b"
-      },
-      {
-        "ts": "08:02:23",
+        "ts": "07:15:44",
         "level": "ok",
         "text": "AI Preflight OK via Gemini(gemini-2.5-flash)"
       },
       {
-        "ts": "08:02:23",
+        "ts": "07:15:44",
         "level": "info",
-        "text": "Loaded 1801 cached answers."
+        "text": "Loaded 1798 cached answers."
+      },
+      {
+        "ts": "07:15:59",
+        "level": "warn",
+        "text": "  [TG EDIT SKIP] fetch failed"
+      },
+      {
+        "ts": "07:17:23",
+        "level": "warn",
+        "text": "  [TG EDIT SKIP] fetch failed"
+      },
+      {
+        "ts": "07:18:11",
+        "level": "warn",
+        "text": "  [TG EDIT SKIP] fetch failed"
+      },
+      {
+        "ts": "07:55:28",
+        "level": "warn",
+        "text": "  [TG EDIT SKIP] fetch failed"
       }
     ]
   },
@@ -56,11 +73,11 @@
       "file": "motta_sec1014__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C3 Retry 1 p1",
+      "phase": "C3 Retry 1 p10",
       "progress": 97,
       "startedAt": "2026-12-30T07:15:47.215Z",
       "endedAt": "",
-      "durationMs": 3060047,
+      "durationMs": 3105047,
       "quizzesDone": 122,
       "cacheHits": 1840,
       "aiCalls": 11,
@@ -72,13 +89,13 @@
         "2": {
           "courseId": "2",
           "tag": "Course1",
-          "status": "RUNNING",
-          "finalQuizName": "M2 Session 2 Self-check Quiz",
-          "finalScore": 10,
-          "finalMax": 10,
+          "status": "LOCKED",
+          "finalQuizName": "Module 4 Knowledge Assessment Quiz",
+          "finalScore": 30,
+          "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 1,
+          "retryRounds": 4,
           "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "100% < 80% • max attempts • 121 notes left • 21 quizzes left",
@@ -134,7 +151,7 @@
           "pct": 100
         },
         "4": {
-          "badge": "🔁 1/4 p1",
+          "badge": "🔁 1/4 p10",
           "pct": 90
         }
       },
@@ -143,25 +160,18 @@
         "certificates/motta_sec1014_Course2.png"
       ],
       "error": "",
-      "failReason": "",
-      "failedCourses": [],
-      "stepCount": 3,
-      "warningCount": 2,
+      "failReason": "C1: 100% < 80% • max attempts • 121 notes left • 21 quizzes left",
+      "failedCourses": [
+        "2"
+      ],
+      "stepCount": 8,
+      "warningCount": 11,
       "errorCount": 0,
-      "runId": "52707774242",
-      "runNumber": "107"
+      "runId": "52701349925",
+      "runNumber": "105"
     }
   ],
   "logs": [
-    "[07:50:47]   [SCORE] M4 Session 1 Self Check Quiz: 10.0/10.0 (100.0%)",
-    "[07:50:47]   [SELF-HEAL] M4 Session 1 Self Check Quiz: +10R +0V -0W",
-    "[07:50:49]   [LEARN] M4 Session 2 Self-check Quiz: +10R +0V -0W",
-    "[07:50:50]   [LEARN] M4 Session 2 Self-check Quiz: +10R +0V -0W",
-    "[07:51:05]   [SCORE] M4 Session 2 Self-check Quiz: 10.0/10.0 (100.0%)",
-    "[07:51:05]   [SELF-HEAL] M4 Session 2 Self-check Quiz: +10R +0V -0W",
-    "[07:51:08]   [LEARN] M4 Session 3 Self-check Quiz: +10R +0V -0W",
-    "[07:51:10]   [LEARN] M4 Session 3 Self-check Quiz: +10R +0V -0W",
-    "[07:51:29]   [SCORE] M4 Session 3 Self-check Quiz: 10.0/10.0 (100.0%)",
     "[07:51:29]   [SELF-HEAL] M4 Session 3 Self-check Quiz: +10R +0V -0W",
     "[07:51:34]   [LEARN] Module 4 Knowledge Assessment Quiz: +30R +0V -0W",
     "[07:52:23]   [SCORE] Module 4 Knowledge Assessment Quiz: 30.0/30.0 (100.0%)",
@@ -332,7 +342,16 @@
     "[08:06:03]   [LEARN] Module 1 Knowledge Assessment Question Quiz: +30R +0V -0W",
     "[08:06:40]   [SCORE] Module 1 Knowledge Assessment Question Quiz: 30.0/30.0 (100.0%)",
     "[08:06:40]   [SELF-HEAL] Module 1 Knowledge Assessment Question Quiz: +30R +0V -0W",
-    "[08:06:43]   [LEARN] M2-Session 1 Self Check1 Quiz: +10R +0V -0W"
+    "[08:06:43]   [LEARN] M2-Session 1 Self Check1 Quiz: +10R +0V -0W",
+    "[08:06:58]   [SCORE] M2-Session 1 Self Check1 Quiz: 10.0/10.0 (100.0%)",
+    "[08:06:58]   [SELF-HEAL] M2-Session 1 Self Check1 Quiz: +10R +0V -0W",
+    "[08:06:59]   [LEARN] M2-Session 2 Self check 1 Quiz: +10R +0V -0W",
+    "[08:07:12]   [SCORE] M2-Session 2 Self check 1 Quiz: 10.0/10.0 (100.0%)",
+    "[08:07:12]   [SELF-HEAL] M2-Session 2 Self check 1 Quiz: +10R +0V -0W",
+    "[08:07:14]   [LEARN] M2-Session 3 Self Check 1 Quiz: +10R +0V -0W",
+    "[08:07:27]   [SCORE] M2-Session 3 Self Check 1 Quiz: 10.0/10.0 (100.0%)",
+    "[08:07:27]   [SELF-HEAL] M2-Session 3 Self Check 1 Quiz: +10R +0V -0W",
+    "[08:07:29]   [LEARN] Module 2 Knowledge Assesment Quiz: +30R +0V -0W"
   ],
   "results": []
 }
