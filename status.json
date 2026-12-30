@@ -4,13 +4,15 @@
   "mode": "full",
   "delivery": "img",
   "courses": [
-    "2"
+    "2",
+    "3",
+    "4"
   ],
   "parallel": 1,
   "runId": "52701349925",
   "runNumber": "105",
   "startedAt": "2026-12-30T07:15:43.770Z",
-  "updatedAt": "2026-12-30T08:24:47.275Z",
+  "updatedAt": "2026-12-30T08:25:32.276Z",
   "currentAccount": "motta_sec1014_@gmail.com",
   "activeAccounts": [
     "motta_sec1014_@gmail.com"
@@ -19,34 +21,79 @@
     "id": "startup",
     "name": "Set up & AI Preflight",
     "status": "success",
-    "startedAt": "2026-12-30T08:09:10.311Z",
-    "endedAt": "2026-12-30T08:09:12.570Z",
-    "durationMs": 2259,
+    "startedAt": "2026-12-30T07:15:43.770Z",
+    "endedAt": "2026-12-30T07:15:44.444Z",
+    "durationMs": 674,
     "lines": [
       {
-        "ts": "08:09:10",
+        "ts": "07:15:43",
         "level": "info",
-        "text": "ORVIX v4.0.1-tgfix | mode=full delivery=img | Students=1 x1 | Courses=2"
+        "text": "ORVIX v4.0.1-tgfix | mode=full delivery=img | Students=1 x1 | Courses=2,3,4"
       },
       {
-        "ts": "08:09:10",
+        "ts": "07:15:43",
         "level": "info",
-        "text": "Telegram: ON -> 8198876779 | AI: G:10 Q:1 C:0 OR:0 OL:qwen2.5:1.5b"
+        "text": "Telegram: ON -> 8198876779 | AI: G:8 Q:0 C:0 OR:0 OL:OFF"
       },
       {
-        "ts": "08:09:10",
-        "level": "ok",
-        "text": "Ollama online -> qwen2.5:1.5b"
-      },
-      {
-        "ts": "08:09:12",
+        "ts": "07:15:44",
         "level": "ok",
         "text": "AI Preflight OK via Gemini(gemini-2.5-flash)"
       },
       {
-        "ts": "08:09:12",
+        "ts": "07:15:44",
         "level": "info",
-        "text": "Loaded 1802 cached answers."
+        "text": "Loaded 1798 cached answers."
+      },
+      {
+        "ts": "07:15:59",
+        "level": "warn",
+        "text": "  [TG EDIT SKIP] fetch failed"
+      },
+      {
+        "ts": "07:17:23",
+        "level": "warn",
+        "text": "  [TG EDIT SKIP] fetch failed"
+      },
+      {
+        "ts": "07:18:11",
+        "level": "warn",
+        "text": "  [TG EDIT SKIP] fetch failed"
+      },
+      {
+        "ts": "07:55:28",
+        "level": "warn",
+        "text": "  [TG EDIT SKIP] fetch failed"
+      },
+      {
+        "ts": "08:14:41",
+        "level": "warn",
+        "text": "  [TG EDIT SKIP] fetch failed"
+      },
+      {
+        "ts": "08:14:53",
+        "level": "warn",
+        "text": "  [TG EDIT SKIP] fetch failed"
+      },
+      {
+        "ts": "08:15:05",
+        "level": "warn",
+        "text": "  [TG EDIT SKIP] fetch failed"
+      },
+      {
+        "ts": "08:15:17",
+        "level": "warn",
+        "text": "  [TG EDIT SKIP] fetch failed"
+      },
+      {
+        "ts": "08:15:29",
+        "level": "warn",
+        "text": "  [TG EDIT SKIP] fetch failed"
+      },
+      {
+        "ts": "08:15:41",
+        "level": "warn",
+        "text": "  [TG EDIT SKIP] fetch failed"
       }
     ]
   },
@@ -56,11 +103,11 @@
       "file": "motta_sec1014__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C3 Retry 3 p35",
-      "progress": 98,
+      "phase": "C3 Retry 4 p1",
+      "progress": 99,
       "startedAt": "2026-12-30T07:15:47.215Z",
       "endedAt": "",
-      "durationMs": 4140056,
+      "durationMs": 4185056,
       "quizzesDone": 122,
       "cacheHits": 1840,
       "aiCalls": 11,
@@ -76,6 +123,24 @@
           "finalQuizName": "Module 4 Knowledge Assessment Quiz",
           "finalScore": 30,
           "finalMax": 30,
+          "finalPercent": 100,
+          "passPercent": 80,
+          "retryRounds": 4,
+          "notesLeft": 0,
+          "quizzesLeft": 1,
+          "failReason": "100% < 80% • max attempts • 121 notes left • 21 quizzes left",
+          "lastError": "",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-30T07:53:12.452Z"
+        },
+        "3": {
+          "courseId": "3",
+          "tag": "Course2",
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 70,
+          "finalMax": 70,
           "finalPercent": 100,
           "passPercent": 80,
           "retryRounds": 1,
@@ -96,14 +161,14 @@
           "finalMax": 70,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 3,
+          "retryRounds": 4,
           "notesLeft": 0,
           "quizzesLeft": 2,
           "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-30T08:09:19.232Z"
+          "updatedAt": "2026-12-30T08:00:18.362Z"
         }
       },
       "courseStates": {
@@ -116,8 +181,8 @@
           "pct": 100
         },
         "4": {
-          "badge": "🔁 3/4 p35",
-          "pct": 94
+          "badge": "🔁 4/4 p1",
+          "pct": 96
         }
       },
       "files": [
@@ -125,22 +190,18 @@
         "certificates/motta_sec1014_Course2.png"
       ],
       "error": "",
-      "failReason": "",
-      "failedCourses": [],
-      "stepCount": 3,
-      "warningCount": 2,
+      "failReason": "C1: 100% < 80% • max attempts • 121 notes left • 21 quizzes left",
+      "failedCourses": [
+        "2"
+      ],
+      "stepCount": 8,
+      "warningCount": 12,
       "errorCount": 0,
-      "runId": "52708823655",
-      "runNumber": "108"
+      "runId": "52701349925",
+      "runNumber": "105"
     }
   ],
   "logs": [
-    "[08:04:57]   [SELF-HEAL] M5-Session 1 Self Check 1 Quiz: +10R +0V -0W",
-    "[08:04:57]   [SCORE] M3-Session 5 Self Check 1 Quiz: 10.0/10.0 (100.0%)",
-    "[08:04:57]   [SELF-HEAL] M3-Session 5 Self Check 1 Quiz: +10R +0V -0W",
-    "[08:04:58] [C3] Pass 6: 0 notes | 2 quizzes",
-    "[08:04:58] [C3] Quiz: M3-Session 6 Self Check 1 Quiz",
-    "[08:04:58] [C3] Quiz: M5-Session 2 Self Check 1 Quiz",
     "[08:05:12]   [SCORE] M3-Session 6 Self Check 1 Quiz: 10.0/10.0 (100.0%)",
     "[08:05:12]   [SELF-HEAL] M3-Session 6 Self Check 1 Quiz: +10R +0V -0W",
     "[08:05:12]   [SCORE] M5-Session 2 Self Check 1 Quiz: 10.0/10.0 (100.0%)",
@@ -314,7 +375,13 @@
     "[08:23:06]   [SELF-HEAL] Module 5 Knowledge Assessment Quiz: +30R +0V -0W",
     "[08:23:36]   [C3] LOCKED -> Retry 3/4",
     "[08:24:23]   [SCORE] Final Assessment Quiz: 70.0/70.0 (100.0%)",
-    "[08:24:23]   [SELF-HEAL] Final Assessment Quiz: +35R +0V -0W"
+    "[08:24:23]   [SELF-HEAL] Final Assessment Quiz: +35R +0V -0W",
+    "[08:24:58]   [LEARN] M5-Session 1 Self Check 1 Quiz: +10R +0V -0W",
+    "[08:24:59]   [LEARN] M5-Session 1 Self Check 1 Quiz: +10R +0V -0W",
+    "[08:25:14]   [SCORE] M5-Session 1 Self Check 1 Quiz: 8.0/10.0 (80.0%)",
+    "[08:25:14]   [SELF-HEAL] M5-Session 1 Self Check 1 Quiz: +10R +0V -0W",
+    "[08:25:17]   [C3] LOCKED -> Retry 4/4",
+    "[08:25:19]   [LEARN] Final Assessment Quiz: +35R +0V -0W"
   ],
   "results": []
 }
