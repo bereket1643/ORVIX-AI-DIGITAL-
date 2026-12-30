@@ -10,7 +10,7 @@
   "runId": "52708823655",
   "runNumber": "108",
   "startedAt": "2026-12-30T08:09:10.311Z",
-  "updatedAt": "2026-12-30T08:19:45.100Z",
+  "updatedAt": "2026-12-30T08:20:30.100Z",
   "currentAccount": "motta_sec1014_@gmail.com",
   "activeAccounts": [
     "motta_sec1014_@gmail.com"
@@ -19,79 +19,34 @@
     "id": "startup",
     "name": "Set up & AI Preflight",
     "status": "success",
-    "startedAt": "2026-12-30T07:15:43.770Z",
-    "endedAt": "2026-12-30T07:15:44.444Z",
-    "durationMs": 674,
+    "startedAt": "2026-12-30T08:09:10.311Z",
+    "endedAt": "2026-12-30T08:09:12.570Z",
+    "durationMs": 2259,
     "lines": [
       {
-        "ts": "07:15:43",
+        "ts": "08:09:10",
         "level": "info",
         "text": "ORVIX v4.0.1-tgfix | mode=full delivery=img | Students=1 x1 | Courses=2"
       },
       {
-        "ts": "07:15:43",
+        "ts": "08:09:10",
         "level": "info",
         "text": "Telegram: ON -> 8198876779 | AI: G:10 Q:1 C:0 OR:0 OL:qwen2.5:1.5b"
       },
       {
-        "ts": "07:15:44",
+        "ts": "08:09:10",
+        "level": "ok",
+        "text": "Ollama online -> qwen2.5:1.5b"
+      },
+      {
+        "ts": "08:09:12",
         "level": "ok",
         "text": "AI Preflight OK via Gemini(gemini-2.5-flash)"
       },
       {
-        "ts": "07:15:44",
+        "ts": "08:09:12",
         "level": "info",
-        "text": "Loaded 1798 cached answers."
-      },
-      {
-        "ts": "07:15:59",
-        "level": "warn",
-        "text": "  [TG EDIT SKIP] fetch failed"
-      },
-      {
-        "ts": "07:17:23",
-        "level": "warn",
-        "text": "  [TG EDIT SKIP] fetch failed"
-      },
-      {
-        "ts": "07:18:11",
-        "level": "warn",
-        "text": "  [TG EDIT SKIP] fetch failed"
-      },
-      {
-        "ts": "07:55:28",
-        "level": "warn",
-        "text": "  [TG EDIT SKIP] fetch failed"
-      },
-      {
-        "ts": "08:14:41",
-        "level": "warn",
-        "text": "  [TG EDIT SKIP] fetch failed"
-      },
-      {
-        "ts": "08:14:53",
-        "level": "warn",
-        "text": "  [TG EDIT SKIP] fetch failed"
-      },
-      {
-        "ts": "08:15:05",
-        "level": "warn",
-        "text": "  [TG EDIT SKIP] fetch failed"
-      },
-      {
-        "ts": "08:15:17",
-        "level": "warn",
-        "text": "  [TG EDIT SKIP] fetch failed"
-      },
-      {
-        "ts": "08:15:29",
-        "level": "warn",
-        "text": "  [TG EDIT SKIP] fetch failed"
-      },
-      {
-        "ts": "08:15:41",
-        "level": "warn",
-        "text": "  [TG EDIT SKIP] fetch failed"
+        "text": "Loaded 1802 cached answers."
       }
     ]
   },
@@ -105,7 +60,7 @@
       "progress": 91,
       "startedAt": "2026-12-30T08:09:15.092Z",
       "endedAt": "",
-      "durationMs": 630004,
+      "durationMs": 675004,
       "quizzesDone": 5,
       "cacheHits": 83,
       "aiCalls": 0,
@@ -120,14 +75,14 @@
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 2,
+          "retryRounds": 1,
           "notesLeft": 0,
-          "quizzesLeft": 2,
+          "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-30T08:00:18.362Z"
+          "updatedAt": "2026-12-30T08:09:19.232Z"
         }
       },
       "courseStates": {
@@ -146,8 +101,8 @@
       "stepCount": 3,
       "warningCount": 2,
       "errorCount": 0,
-      "runId": "52701349925",
-      "runNumber": "105"
+      "runId": "52708823655",
+      "runNumber": "108"
     }
   ],
   "logs": [
@@ -265,7 +220,15 @@
     "[08:19:36]   [SCORE] Module 3 Knowledge Assessment Quiz: 30.0/30.0 (100.0%)",
     "[08:19:36]   [SELF-HEAL] Module 3 Knowledge Assessment Quiz: +30R +0V -0W",
     "[08:19:38]   [LEARN] M4 Session 1 Self Check Quiz: +10R +0V -0W",
-    "[08:19:39]   [LEARN] M4 Session 1 Self Check Quiz: +10R +0V -0W"
+    "[08:19:39]   [LEARN] M4 Session 1 Self Check Quiz: +10R +0V -0W",
+    "[08:19:56]   [SCORE] M4 Session 1 Self Check Quiz: 10.0/10.0 (100.0%)",
+    "[08:19:56]   [SELF-HEAL] M4 Session 1 Self Check Quiz: +10R +0V -0W",
+    "[08:19:58]   [LEARN] M4 Session 2 Self-check Quiz: +10R +0V -0W",
+    "[08:19:59]   [LEARN] M4 Session 2 Self-check Quiz: +10R +0V -0W",
+    "[08:20:16]   [SCORE] M4 Session 2 Self-check Quiz: 10.0/10.0 (100.0%)",
+    "[08:20:16]   [SELF-HEAL] M4 Session 2 Self-check Quiz: +10R +0V -0W",
+    "[08:20:17]   [LEARN] M4 Session 3 Self-check Quiz: +10R +0V -0W",
+    "[08:20:18]   [LEARN] M4 Session 3 Self-check Quiz: +10R +0V -0W"
   ],
   "results": []
 }
