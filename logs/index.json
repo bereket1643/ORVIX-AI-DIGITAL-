@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-30T14:34:06.692Z",
+  "updatedAt": "2026-12-30T15:17:01.565Z",
   "accounts": [
     {
       "user": "motta_sec520_@gmail.com",
       "file": "motta_sec520__gmail_com.json",
       "fullName": "",
-      "status": "warning",
-      "phase": "Locked",
+      "status": "success",
+      "phase": "Done",
       "progress": 100,
-      "startedAt": "2026-12-30T13:17:53.961Z",
-      "endedAt": "2026-12-30T14:34:06.691Z",
-      "durationMs": 4572730,
-      "quizzesDone": 164,
-      "cacheHits": 2489,
-      "aiCalls": 12,
+      "startedAt": "2026-12-30T15:16:51.368Z",
+      "endedAt": "2026-12-30T15:17:01.564Z",
+      "durationMs": 10196,
+      "quizzesDone": 0,
+      "cacheHits": 0,
+      "aiCalls": 0,
       "certs": {
-        "2": "LOCKED",
+        "2": "OPEN",
         "3": "OPEN",
         "4": "OPEN"
       },
@@ -23,20 +23,20 @@
         "2": {
           "courseId": "2",
           "tag": "Course1",
-          "status": "LOCKED",
-          "finalQuizName": "Module 5: Knowledge Assessment Quiz",
-          "finalScore": 30,
-          "finalMax": 30,
-          "finalPercent": 100,
+          "status": "OPEN",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
           "passPercent": 80,
-          "retryRounds": 4,
+          "retryRounds": 0,
           "notesLeft": 0,
-          "quizzesLeft": 1,
-          "failReason": "100% < 80% • max attempts • 121 notes left • 25 quizzes left",
+          "quizzesLeft": 0,
+          "failReason": "",
           "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-30T14:14:29.554Z"
+          "pdf": "certificates/motta_sec520_Course1.pdf",
+          "png": "certificates/motta_sec520_Course1.png",
+          "updatedAt": "2026-12-30T15:17:01.551Z"
         },
         "3": {
           "courseId": "3",
@@ -77,14 +77,6 @@
       },
       "courseStates": {
         "2": {
-          "badge": "🔒 100%",
-          "pct": 100
-        },
-        "3": {
-          "badge": "✅",
-          "pct": 100
-        },
-        "4": {
           "badge": "✅",
           "pct": 100
         }
@@ -93,20 +85,20 @@
         "certificates/motta_sec520_Course2.pdf",
         "certificates/motta_sec520_Course2.png",
         "certificates/motta_sec520_Course3.pdf",
-        "certificates/motta_sec520_Course3.png"
+        "certificates/motta_sec520_Course3.png",
+        "certificates/motta_sec520_Course1.pdf",
+        "certificates/motta_sec520_Course1.png"
       ],
       "error": "",
-      "failReason": "C1: 100% < 80% • max attempts • 121 notes left • 25 quizzes left",
-      "failedCourses": [
-        "2"
-      ],
-      "stepCount": 9,
-      "warningCount": 9,
+      "failReason": "",
+      "failedCourses": [],
+      "stepCount": 3,
+      "warningCount": 0,
       "errorCount": 0,
-      "runId": "52757968786",
-      "runNumber": "127",
-      "updatedAt": "2026-12-30T14:34:06.692Z",
-      "runsCount": 3
+      "runId": "52778644272",
+      "runNumber": "128",
+      "updatedAt": "2026-12-30T15:17:01.565Z",
+      "runsCount": 4
     },
     {
       "user": "motta_sec1159_@gmail.com",
