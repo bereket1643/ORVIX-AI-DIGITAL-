@@ -1,5 +1,5 @@
 {
-  "state": "running",
+  "state": "completed",
   "version": "v4.0.1-tgfix",
   "mode": "full",
   "delivery": "img",
@@ -86,20 +86,38 @@
         "2": {
           "courseId": "2",
           "tag": "Course1",
-          "status": "OPEN",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
+          "status": "LOCKED",
+          "finalQuizName": "Module 4 Knowledge Assessment Quiz",
+          "finalScore": 30,
+          "finalMax": 30,
+          "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 0,
+          "retryRounds": 4,
           "notesLeft": 0,
-          "quizzesLeft": 0,
+          "quizzesLeft": 1,
+          "failReason": "100% < 80% • max attempts • 121 notes left • 21 quizzes left",
+          "lastError": "",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-30T07:53:12.452Z"
+        },
+        "3": {
+          "courseId": "3",
+          "tag": "Course2",
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 70,
+          "finalMax": 70,
+          "finalPercent": 100,
+          "passPercent": 80,
+          "retryRounds": 1,
+          "notesLeft": 0,
+          "quizzesLeft": 2,
           "failReason": "",
           "lastError": "",
-          "pdf": "certificates/motta_sec1014_Course1.pdf",
-          "png": "certificates/motta_sec1014_Course1.png",
-          "updatedAt": "2026-12-30T08:26:42.932Z"
+          "pdf": "certificates/motta_sec1014_Course2.pdf",
+          "png": "certificates/motta_sec1014_Course2.png",
+          "updatedAt": "2026-12-30T08:00:18.357Z"
         },
         "4": {
           "courseId": "4",
@@ -110,10 +128,10 @@
           "finalMax": 70,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 0,
-          "notesLeft": 94,
-          "quizzesLeft": 26,
-          "failReason": "",
+          "retryRounds": 4,
+          "notesLeft": 0,
+          "quizzesLeft": 2,
+          "failReason": "100% < 80% • 94 notes left • 26 quizzes left",
           "lastError": "",
           "pdf": "certificates/motta_sec1014_Course3.pdf",
           "png": "certificates/motta_sec1014_Course3.png",
@@ -122,6 +140,10 @@
       },
       "courseStates": {
         "2": {
+          "badge": "🔒 100%",
+          "pct": 100
+        },
+        "3": {
           "badge": "✅",
           "pct": 100
         },
@@ -220,14 +242,11 @@
         "certificates/motta_sec1121_Course3.pdf",
         "certificates/motta_sec1121_Course3.png"
       ],
-      "error": "",
-      "failReason": "",
-      "failedCourses": [],
-      "stepCount": 5,
-      "warningCount": 0,
+      "stepCount": 8,
+      "warningCount": 12,
       "errorCount": 0,
-      "runId": "52711555514",
-      "runNumber": "109"
+      "runId": "52701349925",
+      "runNumber": "105"
     }
   ],
   "logs": [
@@ -285,64 +304,79 @@
   ],
   "results": [
     {
-      "user": "motta_sec1121_@gmail.com",
+      "user": "motta_sec1014_@gmail.com",
       "fullName": "",
-      "quizzesDone": 0,
-      "cacheHits": 0,
-      "aiCalls": 0,
+      "quizzesDone": 172,
+      "cacheHits": 2585,
+      "aiCalls": 16,
       "certs": {
-        "2": "OPEN",
-        "4": "OPEN"
+        "2": "LOCKED",
+        "3": "OPEN",
+        "4": "LOCKED"
       },
       "courseDetails": {
         "2": {
           "courseId": "2",
           "tag": "Course1",
-          "status": "OPEN",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
+          "status": "LOCKED",
+          "finalQuizName": "Module 4 Knowledge Assessment Quiz",
+          "finalScore": 30,
+          "finalMax": 30,
+          "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 0,
+          "retryRounds": 4,
           "notesLeft": 0,
-          "quizzesLeft": 0,
+          "quizzesLeft": 1,
+          "failReason": "100% < 80% • max attempts • 121 notes left • 21 quizzes left",
+          "lastError": "",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-30T07:53:12.452Z"
+        },
+        "3": {
+          "courseId": "3",
+          "tag": "Course2",
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 70,
+          "finalMax": 70,
+          "finalPercent": 100,
+          "passPercent": 80,
+          "retryRounds": 1,
+          "notesLeft": 0,
+          "quizzesLeft": 2,
           "failReason": "",
           "lastError": "",
-          "pdf": "certificates/motta_sec1121_Course1.pdf",
-          "png": "certificates/motta_sec1121_Course1.png",
-          "updatedAt": "2026-12-30T08:26:40.286Z"
+          "pdf": "certificates/motta_sec1014_Course2.pdf",
+          "png": "certificates/motta_sec1014_Course2.png",
+          "updatedAt": "2026-12-30T08:00:18.357Z"
         },
         "4": {
           "courseId": "4",
           "tag": "Course3",
-          "status": "OPEN",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
+          "status": "LOCKED",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 70,
+          "finalMax": 70,
+          "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 0,
+          "retryRounds": 4,
           "notesLeft": 0,
-          "quizzesLeft": 0,
-          "failReason": "",
+          "quizzesLeft": 2,
+          "failReason": "100% < 80% • 94 notes left • 26 quizzes left",
           "lastError": "",
-          "pdf": "certificates/motta_sec1121_Course3.pdf",
-          "png": "certificates/motta_sec1121_Course3.png",
-          "updatedAt": "2026-12-30T08:26:47.682Z"
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-30T08:27:09.599Z"
         }
       },
       "files": [
-        "certificates/motta_sec1121_Course2.pdf",
-        "certificates/motta_sec1121_Course2.png",
-        "certificates/motta_sec1121_Course1.pdf",
-        "certificates/motta_sec1121_Course1.png",
-        "certificates/motta_sec1121_Course3.pdf",
-        "certificates/motta_sec1121_Course3.png"
+        "certificates/motta_sec1014_Course2.pdf",
+        "certificates/motta_sec1014_Course2.png"
       ],
-      "durationMs": 18430,
-      "file": "motta_sec1121__gmail_com.json",
-      "failReason": "",
+      "durationMs": 4282388,
+      "file": "motta_sec1014__gmail_com.json",
+      "failReason": "C1: 100% < 80% • max attempts • 121 notes left • 21 quizzes left | C3: 100% < 80% • 94 notes left • 26 quizzes left",
       "error": ""
     },
     {
