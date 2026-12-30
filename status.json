@@ -4,9 +4,7 @@
   "mode": "full",
   "delivery": "img",
   "courses": [
-    "2",
-    "3",
-    "4"
+    "2"
   ],
   "parallel": 1,
   "runId": "52701349925",
@@ -21,27 +19,32 @@
     "id": "startup",
     "name": "Set up & AI Preflight",
     "status": "success",
-    "startedAt": "2026-12-30T07:15:43.770Z",
-    "endedAt": "2026-12-30T07:15:44.444Z",
-    "durationMs": 674,
+    "startedAt": "2026-12-30T08:09:10.311Z",
+    "endedAt": "2026-12-30T08:09:12.570Z",
+    "durationMs": 2259,
     "lines": [
       {
-        "ts": "07:15:43",
+        "ts": "08:09:10",
         "level": "info",
-        "text": "ORVIX v4.0.1-tgfix | mode=full delivery=img | Students=1 x1 | Courses=2,3,4"
+        "text": "ORVIX v4.0.1-tgfix | mode=full delivery=img | Students=1 x1 | Courses=2"
       },
       {
-        "ts": "07:15:43",
+        "ts": "08:09:10",
         "level": "info",
-        "text": "Telegram: ON -> 8198876779 | AI: G:8 Q:0 C:0 OR:0 OL:OFF"
+        "text": "Telegram: ON -> 8198876779 | AI: G:10 Q:1 C:0 OR:0 OL:qwen2.5:1.5b"
       },
       {
-        "ts": "07:15:44",
+        "ts": "08:09:10",
+        "level": "ok",
+        "text": "Ollama online -> qwen2.5:1.5b"
+      },
+      {
+        "ts": "08:09:12",
         "level": "ok",
         "text": "AI Preflight OK via Gemini(gemini-2.5-flash)"
       },
       {
-        "ts": "07:15:44",
+        "ts": "08:09:12",
         "level": "info",
         "text": "Loaded 1798 cached answers."
       },
@@ -119,28 +122,10 @@
         "2": {
           "courseId": "2",
           "tag": "Course1",
-          "status": "LOCKED",
-          "finalQuizName": "Module 4 Knowledge Assessment Quiz",
-          "finalScore": 30,
-          "finalMax": 30,
-          "finalPercent": 100,
-          "passPercent": 80,
-          "retryRounds": 4,
-          "notesLeft": 0,
-          "quizzesLeft": 1,
-          "failReason": "100% < 80% • max attempts • 121 notes left • 21 quizzes left",
-          "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-30T07:53:12.452Z"
-        },
-        "3": {
-          "courseId": "3",
-          "tag": "Course2",
-          "status": "OPEN",
-          "finalQuizName": "Final Assessment Quiz",
-          "finalScore": 70,
-          "finalMax": 70,
+          "status": "RUNNING",
+          "finalQuizName": "M1 Session 4 Self Check Quiz",
+          "finalScore": 10,
+          "finalMax": 10,
           "finalPercent": 100,
           "passPercent": 80,
           "retryRounds": 1,
@@ -168,7 +153,7 @@
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-30T08:00:18.362Z"
+          "updatedAt": "2026-12-30T08:09:19.232Z"
         }
       },
       "courseStates": {
@@ -197,8 +182,8 @@
       "stepCount": 8,
       "warningCount": 12,
       "errorCount": 0,
-      "runId": "52701349925",
-      "runNumber": "105"
+      "runId": "52708823655",
+      "runNumber": "108"
     }
   ],
   "logs": [
