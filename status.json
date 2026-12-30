@@ -12,7 +12,7 @@
   "runId": "52757968786",
   "runNumber": "127",
   "startedAt": "2026-12-30T13:17:49.361Z",
-  "updatedAt": "2026-12-30T13:20:08.967Z",
+  "updatedAt": "2026-12-30T13:20:53.970Z",
   "currentAccount": "motta_sec520_@gmail.com",
   "activeAccounts": [
     "motta_sec520_@gmail.com"
@@ -57,7 +57,7 @@
       "progress": 29,
       "startedAt": "2026-12-30T13:17:53.961Z",
       "endedAt": "",
-      "durationMs": 135001,
+      "durationMs": 180001,
       "quizzesDone": 1,
       "cacheHits": 10,
       "aiCalls": 0,
@@ -84,7 +84,7 @@
       },
       "courseStates": {
         "2": {
-          "badge": "⏳ N 70/121",
+          "badge": "⏳ Q 0/1",
           "pct": 76
         },
         "3": {
@@ -132,7 +132,8 @@
     "[13:19:07] [C1] Quiz: Module 3 Knowledge Assessment Quiz",
     "[13:19:28]   [SCORE] M4 Session 2 Self-check Quiz: 10.0/10.0 (100.0%)",
     "[13:19:28]   [SELF-HEAL] M4 Session 2 Self-check Quiz: +10R +0V -0W",
-    "[13:19:34] [C1] Pass 2: 121 notes | 1 quizzes"
+    "[13:19:34] [C1] Pass 2: 121 notes | 1 quizzes",
+    "[13:20:32] [C1] Quiz: M4 Session 3 Self-check Quiz"
   ],
   "results": []
 }
