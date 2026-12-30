@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-30T08:02:17.263Z",
+  "updatedAt": "2026-12-30T08:03:11.601Z",
   "accounts": [
     {
       "user": "motta_sec1014_@gmail.com",
       "file": "motta_sec1014__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C3 Checking cert",
-      "progress": 90,
-      "startedAt": "2026-12-30T07:15:47.215Z",
+      "phase": "C1 Checking cert",
+      "progress": 74,
+      "startedAt": "2026-12-30T08:02:26.600Z",
       "endedAt": "",
-      "durationMs": 2790049,
-      "quizzesDone": 100,
-      "cacheHits": 1523,
-      "aiCalls": 8,
+      "durationMs": 45002,
+      "quizzesDone": 0,
+      "cacheHits": 0,
+      "aiCalls": 0,
       "certs": {
         "2": "LOCKED",
         "3": "OPEN"
@@ -22,20 +22,20 @@
         "2": {
           "courseId": "2",
           "tag": "Course1",
-          "status": "LOCKED",
-          "finalQuizName": "Module 4 Knowledge Assessment Quiz",
-          "finalScore": 30,
-          "finalMax": 30,
-          "finalPercent": 100,
+          "status": "RUNNING",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
           "passPercent": 80,
-          "retryRounds": 4,
-          "notesLeft": 0,
-          "quizzesLeft": 1,
-          "failReason": "100% < 80% • max attempts • 121 notes left • 21 quizzes left",
+          "retryRounds": 0,
+          "notesLeft": 121,
+          "quizzesLeft": 21,
+          "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-30T07:53:12.452Z"
+          "updatedAt": "2026-12-30T08:02:30.072Z"
         },
         "3": {
           "courseId": "3",
@@ -76,16 +76,8 @@
       },
       "courseStates": {
         "2": {
-          "badge": "🔒 100%",
-          "pct": 100
-        },
-        "3": {
-          "badge": "✅",
-          "pct": 100
-        },
-        "4": {
-          "badge": "⏳ Q 4/6",
-          "pct": 67
+          "badge": "⏳ Q 19/21",
+          "pct": 73
         }
       },
       "files": [
@@ -93,17 +85,17 @@
         "certificates/motta_sec1014_Course2.png"
       ],
       "error": "",
-      "failReason": "C1: 100% < 80% • max attempts • 121 notes left • 21 quizzes left",
+      "failReason": "",
       "failedCourses": [
         "2"
       ],
-      "stepCount": 7,
-      "warningCount": 11,
+      "stepCount": 2,
+      "warningCount": 1,
       "errorCount": 0,
-      "runId": "52701349925",
-      "runNumber": "105",
-      "updatedAt": "2026-12-30T08:02:17.263Z",
-      "runsCount": 1
+      "runId": "52707774242",
+      "runNumber": "107",
+      "updatedAt": "2026-12-30T08:03:11.601Z",
+      "runsCount": 2
     },
     {
       "user": "motta_sec530_@gmail.com",

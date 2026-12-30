@@ -10,9 +10,11 @@
   "runId": "52707774242",
   "runNumber": "107",
   "startedAt": "2026-12-30T08:02:22.889Z",
-  "updatedAt": "2026-12-30T08:02:23.449Z",
-  "currentAccount": "",
-  "activeAccounts": [],
+  "updatedAt": "2026-12-30T08:03:11.610Z",
+  "currentAccount": "motta_sec1014_@gmail.com",
+  "activeAccounts": [
+    "motta_sec1014_@gmail.com"
+  ],
   "startup": {
     "id": "startup",
     "name": "Set up & AI Preflight",
@@ -53,32 +55,48 @@
       "user": "motta_sec1014_@gmail.com",
       "file": "motta_sec1014__gmail_com.json",
       "fullName": "",
-      "status": "queued",
-      "phase": "Queued",
-      "progress": 0,
-      "startedAt": "",
+      "status": "running",
+      "phase": "C1 Checking cert",
+      "progress": 74,
+      "startedAt": "2026-12-30T08:02:26.600Z",
       "endedAt": "",
-      "durationMs": 0,
+      "durationMs": 45000,
       "quizzesDone": 0,
       "cacheHits": 0,
       "aiCalls": 0,
       "certs": {},
-      "courseDetails": {},
-      "courseStates": {
+      "courseDetails": {
         "2": {
-          "badge": "⬜",
-          "pct": 0
+          "courseId": "2",
+          "tag": "Course1",
+          "status": "RUNNING",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 121,
+          "quizzesLeft": 21,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-30T08:02:30.072Z"
         }
       },
-      "files": [
-        "certificates/motta_sec1014_Course2.pdf",
-        "certificates/motta_sec1014_Course2.png"
-      ],
+      "courseStates": {
+        "2": {
+          "badge": "⏳ Q 19/21",
+          "pct": 73
+        }
+      },
+      "files": [],
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 0,
-      "warningCount": 0,
+      "stepCount": 2,
+      "warningCount": 1,
       "errorCount": 0,
       "runId": "52707774242",
       "runNumber": "107"
@@ -89,7 +107,31 @@
     "[08:02:22] Telegram: ON -> 8198876779 | AI: G:10 Q:1 C:0 OR:0 OL:qwen2.5:1.5b",
     "[08:02:22] Ollama online -> qwen2.5:1.5b",
     "[08:02:23] AI Preflight OK via Gemini(gemini-2.5-flash)",
-    "[08:02:23] Loaded 1801 cached answers."
+    "[08:02:23] Loaded 1801 cached answers.",
+    "[08:02:30] Logged in: motta_sec1014_@gmail.com",
+    "[08:02:33] [C1] Pass 1: 121 notes | 21 quizzes",
+    "[08:03:03] [C1] Quiz: M2 Session 1 Self-check Quiz",
+    "[08:03:03] [C1] Quiz: M2 Session 2 Self-check Quiz",
+    "[08:03:03] [C1] Quiz: M2 Session 3 Self-check Quiz",
+    "[08:03:04] [C1] Quiz: M2 Session 4 Self-check Quiz",
+    "[08:03:04]   [QUIZ BLOCKED] M2 Session 1 Self-check Quiz: No more attempts.",
+    "[08:03:04] [C1] Quiz: M2 Session 5 Self-check Quiz",
+    "[08:03:04] [C1] Quiz: Module Two Knowledge Assesment Quiz",
+    "[08:03:04] [C1] Quiz: M1 Session 2 Self Check Quiz",
+    "[08:03:05] [C1] Quiz: M1 Session 3 Self Check Quiz",
+    "[08:03:05] [C1] Quiz: M1 Session 4 Self Check Quiz",
+    "[08:03:05] [C1] Quiz: Module 1 Knowledge Assessment Quiz",
+    "[08:03:05] [C1] Quiz: M5 Session 1 Self Check Quiz",
+    "[08:03:05] [C1] Quiz: M5 Session 2 Self Check Quiz",
+    "[08:03:06] [C1] Quiz: M5 Session 3 Self Checck Quiz",
+    "[08:03:06] [C1] Quiz: M3 Session 1 Self-check Quiz",
+    "[08:03:06] [C1] Quiz: M3 Session 2 Self-check Quiz",
+    "[08:03:07] [C1] Quiz: M3 Session 3 Self-check Quiz",
+    "[08:03:07] [C1] Quiz: Module 3 Knowledge Assessment Quiz",
+    "[08:03:08] [C1] Quiz: M4 Session 1 Self Check Quiz",
+    "[08:03:09] [C1] Quiz: M4 Session 2 Self-check Quiz",
+    "[08:03:09] [C1] Quiz: M4 Session 3 Self-check Quiz",
+    "[08:03:10] [C1] Quiz: Module 4 Knowledge Assessment Quiz"
   ],
   "results": []
 }
