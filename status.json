@@ -10,7 +10,7 @@
   "runId": "52707774242",
   "runNumber": "107",
   "startedAt": "2026-12-30T08:02:22.889Z",
-  "updatedAt": "2026-12-30T08:08:26.611Z",
+  "updatedAt": "2026-12-30T08:09:56.610Z",
   "currentAccount": "motta_sec1014_@gmail.com",
   "activeAccounts": [
     "motta_sec1014_@gmail.com"
@@ -56,11 +56,11 @@
       "file": "motta_sec1014__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C3 Retry 1 p5",
-      "progress": 97,
-      "startedAt": "2026-12-30T07:15:47.215Z",
+      "phase": "C1 Retry 1 p30",
+      "progress": 91,
+      "startedAt": "2026-12-30T08:02:26.600Z",
       "endedAt": "",
-      "durationMs": 360006,
+      "durationMs": 450006,
       "quizzesDone": 6,
       "cacheHits": 75,
       "aiCalls": 1,
@@ -70,7 +70,7 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "Module Two Knowledge Assesment Quiz",
+          "finalQuizName": "Module 1 Knowledge Assessment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
@@ -78,60 +78,16 @@
           "retryRounds": 1,
           "notesLeft": 0,
           "quizzesLeft": 1,
-          "failReason": "100% < 80% • max attempts • 121 notes left • 21 quizzes left",
-          "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-30T07:53:12.452Z"
-        },
-        "3": {
-          "courseId": "3",
-          "tag": "Course2",
-          "status": "OPEN",
-          "finalQuizName": "Final Assessment Quiz",
-          "finalScore": 70,
-          "finalMax": 70,
-          "finalPercent": 100,
-          "passPercent": 80,
-          "retryRounds": 1,
-          "notesLeft": 0,
-          "quizzesLeft": 2,
-          "failReason": "",
-          "lastError": "",
-          "pdf": "certificates/motta_sec1014_Course2.pdf",
-          "png": "certificates/motta_sec1014_Course2.png",
-          "updatedAt": "2026-12-30T08:00:18.357Z"
-        },
-        "4": {
-          "courseId": "4",
-          "tag": "Course3",
-          "status": "RUNNING",
-          "finalQuizName": "Module 2 Knowledge Assesment Quiz",
-          "finalScore": 30,
-          "finalMax": 30,
-          "finalPercent": 100,
-          "passPercent": 80,
-          "retryRounds": 1,
-          "notesLeft": 0,
-          "quizzesLeft": 2,
           "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-30T08:00:18.362Z"
+          "updatedAt": "2026-12-30T08:02:30.072Z"
         }
       },
       "courseStates": {
         "2": {
-          "badge": "🔒 100%",
-          "pct": 100
-        },
-        "3": {
-          "badge": "✅",
-          "pct": 100
-        },
-        "4": {
-          "badge": "🔁 1/4 p5",
+          "badge": "🔁 1/4 p30",
           "pct": 90
         }
       },
@@ -234,7 +190,19 @@
     "[08:08:12]   [SCORE] M1 Session 2 Self Check Quiz: 10.0/10.0 (100.0%)",
     "[08:08:12]   [SELF-HEAL] M1 Session 2 Self Check Quiz: +15R +0V -0W",
     "[08:08:15]   [LEARN] M1 Session 3 Self Check Quiz: +14R +0V -0W",
-    "[08:08:16]   [LEARN] M1 Session 3 Self Check Quiz: +14R +0V -0W"
+    "[08:08:16]   [LEARN] M1 Session 3 Self Check Quiz: +14R +0V -0W",
+    "[08:08:37]   [SCORE] M1 Session 3 Self Check Quiz: 10.0/10.0 (100.0%)",
+    "[08:08:37]   [SELF-HEAL] M1 Session 3 Self Check Quiz: +14R +0V -0W",
+    "[08:08:39]   [LEARN] M1 Session 4 Self Check Quiz: +17R +0V -0W",
+    "[08:08:40]   [LEARN] M1 Session 4 Self Check Quiz: +17R +0V -0W",
+    "[08:09:06]   [SCORE] M1 Session 4 Self Check Quiz: 10.0/10.0 (100.0%)",
+    "[08:09:06]   [SELF-HEAL] M1 Session 4 Self Check Quiz: +17R +0V -0W",
+    "[08:09:09]   [LEARN] Module 1 Knowledge Assessment Quiz: +30R +0V -0W",
+    "[08:09:12]   [LEARN] Module 1 Knowledge Assessment Quiz: +30R +0V -0W",
+    "[08:09:51]   [SCORE] Module 1 Knowledge Assessment Quiz: 30.0/30.0 (100.0%)",
+    "[08:09:51]   [SELF-HEAL] Module 1 Knowledge Assessment Quiz: +30R +0V -0W",
+    "[08:09:53]   [LEARN] M3 Session 1 Self-check Quiz: +10R +0V -0W",
+    "[08:09:55]   [LEARN] M3 Session 1 Self-check Quiz: +10R +0V -0W"
   ],
   "results": []
 }
