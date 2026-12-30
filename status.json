@@ -12,7 +12,7 @@
   "runId": "52757968786",
   "runNumber": "127",
   "startedAt": "2026-12-30T13:17:49.361Z",
-  "updatedAt": "2026-12-30T13:38:53.982Z",
+  "updatedAt": "2026-12-30T13:39:38.982Z",
   "currentAccount": "motta_sec520_@gmail.com",
   "activeAccounts": [
     "motta_sec520_@gmail.com"
@@ -58,11 +58,11 @@
       "file": "motta_sec520__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Retry 1 p5",
+      "phase": "C1 Retry 1 p10",
       "progress": 34,
       "startedAt": "2026-12-30T13:17:53.961Z",
       "endedAt": "",
-      "durationMs": 1260016,
+      "durationMs": 1305016,
       "quizzesDone": 6,
       "cacheHits": 79,
       "aiCalls": 1,
@@ -89,7 +89,7 @@
       },
       "courseStates": {
         "2": {
-          "badge": "🔁 1/4 p5",
+          "badge": "🔁 1/4 p10",
           "pct": 90
         },
         "3": {
@@ -236,7 +236,9 @@
     "[13:38:07]   [LEARN] M5 Session 2 Self Check Quiz: +10R +0V -0W",
     "[13:38:31]   [SCORE] M5 Session 2 Self Check Quiz: 10.0/10.0 (100.0%)",
     "[13:38:31]   [SELF-HEAL] M5 Session 2 Self Check Quiz: +10R +0V -0W",
-    "[13:38:34]   [LEARN] M5 Session 3 Self Checck Quiz: +10R +0V -0W"
+    "[13:38:34]   [LEARN] M5 Session 3 Self Checck Quiz: +10R +0V -0W",
+    "[13:39:04]   [SCORE] M5 Session 3 Self Checck Quiz: 10.0/10.0 (100.0%)",
+    "[13:39:04]   [SELF-HEAL] M5 Session 3 Self Checck Quiz: +10R +0V -0W"
   ],
   "results": []
 }
