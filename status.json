@@ -12,7 +12,7 @@
   "runId": "52701349925",
   "runNumber": "105",
   "startedAt": "2026-12-30T07:15:43.770Z",
-  "updatedAt": "2026-12-30T08:15:02.270Z",
+  "updatedAt": "2026-12-30T08:16:32.271Z",
   "currentAccount": "motta_sec1014_@gmail.com",
   "activeAccounts": [
     "motta_sec1014_@gmail.com"
@@ -74,6 +74,26 @@
         "ts": "08:14:53",
         "level": "warn",
         "text": "  [TG EDIT SKIP] fetch failed"
+      },
+      {
+        "ts": "08:15:05",
+        "level": "warn",
+        "text": "  [TG EDIT SKIP] fetch failed"
+      },
+      {
+        "ts": "08:15:17",
+        "level": "warn",
+        "text": "  [TG EDIT SKIP] fetch failed"
+      },
+      {
+        "ts": "08:15:29",
+        "level": "warn",
+        "text": "  [TG EDIT SKIP] fetch failed"
+      },
+      {
+        "ts": "08:15:41",
+        "level": "warn",
+        "text": "  [TG EDIT SKIP] fetch failed"
       }
     ]
   },
@@ -83,11 +103,11 @@
       "file": "motta_sec1014__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Retry 1 p10",
-      "progress": 91,
-      "startedAt": "2026-12-30T08:02:26.600Z",
+      "phase": "C3 Retry 2 p5",
+      "progress": 97,
+      "startedAt": "2026-12-30T07:15:47.215Z",
       "endedAt": "",
-      "durationMs": 3555050,
+      "durationMs": 3645051,
       "quizzesDone": 122,
       "cacheHits": 1840,
       "aiCalls": 11,
@@ -136,7 +156,7 @@
           "courseId": "4",
           "tag": "Course3",
           "status": "RUNNING",
-          "finalQuizName": "Module 2 Knowledge Assesment Quiz",
+          "finalQuizName": "Module 1 Knowledge Assessment Question Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
@@ -153,8 +173,16 @@
       },
       "courseStates": {
         "2": {
-          "badge": "🔁 1/4 p10",
-          "pct": 90
+          "badge": "🔒 100%",
+          "pct": 100
+        },
+        "3": {
+          "badge": "✅",
+          "pct": 100
+        },
+        "4": {
+          "badge": "🔁 2/4 p5",
+          "pct": 92
         }
       },
       "files": [
@@ -167,30 +195,13 @@
         "2"
       ],
       "stepCount": 8,
-      "warningCount": 11,
+      "warningCount": 12,
       "errorCount": 0,
       "runId": "52701349925",
       "runNumber": "105"
     }
   ],
   "logs": [
-    "[07:58:47] [C2] Pass 5: 0 notes | 3 quizzes",
-    "[07:58:47] [C2] Quiz: Module 2 - Session 1 Self-check Quiz",
-    "[07:58:47] [C2] Quiz: Module 5 - Session 4 Self-check Quiz",
-    "[07:58:47] [C2] Quiz: Module 7 - Session 2 Self-check Quiz",
-    "[07:59:04]   [SCORE] Module 5 - Session 4 Self-check Quiz: 10.0/10.0 (100.0%)",
-    "[07:59:04]   [SELF-HEAL] Module 5 - Session 4 Self-check Quiz: +10R +0V -0W",
-    "[07:59:05]   [SCORE] Module 7 - Session 2 Self-check Quiz: 10.0/10.0 (100.0%)",
-    "[07:59:05]   [SELF-HEAL] Module 7 - Session 2 Self-check Quiz: +10R +0V -0W",
-    "[07:59:05]   [SCORE] Module 2 - Session 1 Self-check Quiz: 10.0/10.0 (100.0%)",
-    "[07:59:05]   [SELF-HEAL] Module 2 - Session 1 Self-check Quiz: +10R +0V -0W",
-    "[07:59:07] [C2] Pass 6: 0 notes | 2 quizzes",
-    "[07:59:07] [C2] Quiz: Module2 - Session 2 Self-check Quiz",
-    "[07:59:07] [C2] Quiz: Module 7 - Session 3 Self-check Quiz",
-    "[07:59:21]   [SCORE] Module2 - Session 2 Self-check Quiz: 10.0/10.0 (100.0%)",
-    "[07:59:21]   [SELF-HEAL] Module2 - Session 2 Self-check Quiz: +10R +0V -0W",
-    "[07:59:21]   [SCORE] Module 7 - Session 3 Self-check Quiz: 10.0/10.0 (100.0%)",
-    "[07:59:21]   [SELF-HEAL] Module 7 - Session 3 Self-check Quiz: +10R +0V -0W",
     "[07:59:21]   [C2] LOCKED -> Retry 1/4",
     "[07:59:24]   [LEARN] Final Assessment Quiz: +35R +0V -0W",
     "[08:00:12]   [SCORE] Final Assessment Quiz: 70.0/70.0 (100.0%)",
@@ -353,7 +364,24 @@
     "[08:14:55]   [SCORE] M1-Session 3 Self Check 1 Quiz: 9.0/10.0 (90.0%)",
     "[08:14:55]   [SELF-HEAL] M1-Session 3 Self Check 1 Quiz: +10R +0V -0W",
     "[08:14:58]   [LEARN] Module 1 Knowledge Assessment Question Quiz: +30R +0V -0W",
-    "[08:15:00]   [LEARN] Module 1 Knowledge Assessment Question Quiz: +30R +0V -0W"
+    "[08:15:00]   [LEARN] Module 1 Knowledge Assessment Question Quiz: +30R +0V -0W",
+    "[08:15:05]   [TG EDIT SKIP] fetch failed",
+    "[08:15:17]   [TG EDIT SKIP] fetch failed",
+    "[08:15:29]   [TG EDIT SKIP] fetch failed",
+    "[08:15:39]   [SCORE] Module 1 Knowledge Assessment Question Quiz: 30.0/30.0 (100.0%)",
+    "[08:15:39]   [SELF-HEAL] Module 1 Knowledge Assessment Question Quiz: +30R +0V -0W",
+    "[08:15:41]   [TG EDIT SKIP] fetch failed",
+    "[08:15:41]   [LEARN] M2-Session 1 Self Check1 Quiz: +10R +0V -0W",
+    "[08:15:43]   [LEARN] M2-Session 1 Self Check1 Quiz: +10R +0V -0W",
+    "[08:15:57]   [SCORE] M2-Session 1 Self Check1 Quiz: 10.0/10.0 (100.0%)",
+    "[08:15:57]   [SELF-HEAL] M2-Session 1 Self Check1 Quiz: +10R +0V -0W",
+    "[08:16:00]   [LEARN] M2-Session 2 Self check 1 Quiz: +10R +0V -0W",
+    "[08:16:01]   [LEARN] M2-Session 2 Self check 1 Quiz: +10R +0V -0W",
+    "[08:16:15]   [SCORE] M2-Session 2 Self check 1 Quiz: 10.0/10.0 (100.0%)",
+    "[08:16:15]   [SELF-HEAL] M2-Session 2 Self check 1 Quiz: +10R +0V -0W",
+    "[08:16:17]   [LEARN] M2-Session 3 Self Check 1 Quiz: +10R +0V -0W",
+    "[08:16:18]   [LEARN] M2-Session 3 Self Check 1 Quiz: +10R +0V -0W",
+    "[08:16:23]   [TG EDIT SKIP] fetch failed"
   ],
   "results": []
 }
