@@ -10,7 +10,7 @@
   "runId": "52653156277",
   "runNumber": "100",
   "startedAt": "2026-12-30T01:17:58.031Z",
-  "updatedAt": "2026-12-30T01:42:01.560Z",
+  "updatedAt": "2026-12-30T01:42:46.560Z",
   "currentAccount": "motta_sec1121_@gmail.com",
   "activeAccounts": [
     "motta_sec1121_@gmail.com"
@@ -51,11 +51,11 @@
       "file": "motta_sec1121__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Retry 4 p5",
+      "phase": "C1 Retry 4 p10",
       "progress": 96,
       "startedAt": "2026-12-30T01:18:01.537Z",
       "endedAt": "",
-      "durationMs": 1440018,
+      "durationMs": 1485018,
       "quizzesDone": 6,
       "cacheHits": 77,
       "aiCalls": 2,
@@ -65,7 +65,7 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "Module 3 Knowledge Assessment Quiz",
+          "finalQuizName": "Module Two Knowledge Assesment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
@@ -82,7 +82,7 @@
       },
       "courseStates": {
         "2": {
-          "badge": "🔁 4/4 p5",
+          "badge": "🔁 4/4 p10",
           "pct": 96
         }
       },
@@ -101,14 +101,6 @@
     }
   ],
   "logs": [
-    "[01:27:42]   [SCORE] M1 Session 1 Self Check Quiz: 10.0/10.0 (100.0%)",
-    "[01:27:42]   [SELF-HEAL] M1 Session 1 Self Check Quiz: +11R +0V -0W",
-    "[01:27:44]   [LEARN] M1 Session 2 Self Check Quiz: +15R +0V -0W",
-    "[01:27:45]   [LEARN] M1 Session 2 Self Check Quiz: +15R +0V -0W",
-    "[01:28:03]   [SCORE] M1 Session 2 Self Check Quiz: 10.0/10.0 (100.0%)",
-    "[01:28:03]   [SELF-HEAL] M1 Session 2 Self Check Quiz: +15R +0V -0W",
-    "[01:28:05]   [LEARN] M1 Session 3 Self Check Quiz: +14R +0V -0W",
-    "[01:28:06]   [LEARN] M1 Session 3 Self Check Quiz: +14R +0V -0W",
     "[01:28:23]   [SCORE] M1 Session 3 Self Check Quiz: 10.0/10.0 (100.0%)",
     "[01:28:23]   [SELF-HEAL] M1 Session 3 Self Check Quiz: +14R +0V -0W",
     "[01:28:24]   [LEARN] M1 Session 4 Self Check Quiz: +17R +0V -0W",
@@ -280,7 +272,15 @@
     "[01:41:51]   [SCORE] M2 Session 5 Self-check Quiz: 10.0/10.0 (100.0%)",
     "[01:41:51]   [SELF-HEAL] M2 Session 5 Self-check Quiz: +10R +0V -0W",
     "[01:41:53]   [LEARN] Module Two Knowledge Assesment Quiz: +30R +0V -0W",
-    "[01:41:55]   [LEARN] Module Two Knowledge Assesment Quiz: +30R +0V -0W"
+    "[01:41:55]   [LEARN] Module Two Knowledge Assesment Quiz: +30R +0V -0W",
+    "[01:42:19]   [SCORE] Module Two Knowledge Assesment Quiz: 30.0/30.0 (100.0%)",
+    "[01:42:19]   [SELF-HEAL] Module Two Knowledge Assesment Quiz: +30R +0V -0W",
+    "[01:42:20]   [LEARN] M4 Session 1 Self Check Quiz: +10R +0V -0W",
+    "[01:42:21]   [LEARN] M4 Session 1 Self Check Quiz: +10R +0V -0W",
+    "[01:42:34]   [SCORE] M4 Session 1 Self Check Quiz: 10.0/10.0 (100.0%)",
+    "[01:42:34]   [SELF-HEAL] M4 Session 1 Self Check Quiz: +10R +0V -0W",
+    "[01:42:35]   [LEARN] M4 Session 2 Self-check Quiz: +10R +0V -0W",
+    "[01:42:36]   [LEARN] M4 Session 2 Self-check Quiz: +10R +0V -0W"
   ],
   "results": []
 }
