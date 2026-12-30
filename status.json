@@ -1,5 +1,5 @@
 {
-  "state": "running",
+  "state": "completed",
   "version": "v4.0.1-tgfix",
   "mode": "full",
   "delivery": "img",
@@ -10,7 +10,7 @@
   "runId": "52655362033",
   "runNumber": "102",
   "startedAt": "2026-12-30T01:33:04.889Z",
-  "updatedAt": "2026-12-30T02:00:30.812Z",
+  "updatedAt": "2026-12-30T02:00:35.241Z",
   "currentAccount": "",
   "activeAccounts": [],
   "startup": {
@@ -50,6 +50,11 @@
         "ts": "02:00:30",
         "level": "ok",
         "text": "<<< Done motta_sec1121_@gmail.com (27m 22s) | Qz:76 Cache:1124 AI:4"
+      },
+      {
+        "ts": "02:00:32",
+        "level": "ok",
+        "text": "  [TG SENT] sendPhoto -> motta_sec1121_Course1.png"
       }
     ]
   },
@@ -113,7 +118,6 @@
     }
   ],
   "logs": [
-    "[01:45:44]   [SCORE] M1 Session 4 Self Check Quiz: 10.0/10.0 (100.0%)",
     "[01:45:44]   [SELF-HEAL] M1 Session 4 Self Check Quiz: +17R +0V -0W",
     "[01:45:46]   [LEARN] Module 1 Knowledge Assessment Quiz: +30R +0V -0W",
     "[01:45:47]   [LEARN] Module 1 Knowledge Assessment Quiz: +30R +0V -0W",
@@ -292,7 +296,8 @@
     "[02:00:25]   [C1] CERTIFICATE UNLOCKED (Round 3)!",
     "[02:00:29]   [CERT PDF] certificates/motta_sec1121_Course1.pdf (5802 KB)",
     "[02:00:30]   [CERT IMG] certificates/motta_sec1121_Course1.png",
-    "[02:00:30] <<< Done motta_sec1121_@gmail.com (27m 22s) | Qz:76 Cache:1124 AI:4"
+    "[02:00:30] <<< Done motta_sec1121_@gmail.com (27m 22s) | Qz:76 Cache:1124 AI:4",
+    "[02:00:32]   [TG SENT] sendPhoto -> motta_sec1121_Course1.png"
   ],
   "results": [
     {
