@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-30T12:54:32.048Z",
+  "updatedAt": "2026-12-30T12:54:56.018Z",
   "accounts": [
     {
-      "user": "motta_sec1159_@gmail.com",
-      "file": "motta_sec1159__gmail_com.json",
+      "user": "motta_sec573_@gmail.com",
+      "file": "motta_sec573__gmail_com.json",
       "fullName": "",
-      "status": "running",
-      "phase": "C3 — Cert",
-      "progress": 99,
+      "status": "success",
+      "phase": "Done",
+      "progress": 100,
       "startedAt": "2026-12-30T12:52:17.046Z",
-      "endedAt": "",
-      "durationMs": 135002,
+      "endedAt": "2026-12-30T12:54:56.017Z",
+      "durationMs": 158971,
       "quizzesDone": 0,
       "cacheHits": 0,
       "aiCalls": 0,
@@ -68,11 +68,11 @@
           "retryRounds": 0,
           "notesLeft": 0,
           "quizzesLeft": 0,
-          "failReason": "",
+          "failReason": "The operation was aborted due to timeout",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-30T12:53:48.264Z"
+          "updatedAt": "2026-12-30T12:54:56.013Z"
         }
       },
       "courseStates": {
@@ -85,8 +85,8 @@
           "pct": 100
         },
         "4": {
-          "badge": "📥",
-          "pct": 96
+          "badge": "⚠️",
+          "pct": 100
         }
       },
       "files": [],
@@ -98,7 +98,7 @@
       "errorCount": 0,
       "runId": "52753692281",
       "runNumber": "120",
-      "updatedAt": "2026-12-30T12:54:32.048Z",
+      "updatedAt": "2026-12-30T12:54:56.018Z",
       "runsCount": 1
     },
     {
