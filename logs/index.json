@@ -6,9 +6,9 @@
       "file": "motta_sec1121__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Retry 2 p10",
-      "progress": 92,
-      "startedAt": "2026-12-30T01:33:08.776Z",
+      "phase": "C1 Retry 4 p25",
+      "progress": 96,
+      "startedAt": "2026-12-30T01:18:01.537Z",
       "endedAt": "",
       "durationMs": 630007,
       "quizzesDone": 3,
@@ -36,7 +36,7 @@
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-30T01:33:13.279Z"
+          "updatedAt": "2026-12-30T01:18:05.706Z"
         },
         "3": {
           "courseId": "3",
@@ -77,8 +77,8 @@
       },
       "courseStates": {
         "2": {
-          "badge": "🔁 2/4 p10",
-          "pct": 92
+          "badge": "🔁 4/4 p25",
+          "pct": 96
         }
       },
       "files": [
@@ -92,7 +92,7 @@
         "4"
       ],
       "stepCount": 3,
-      "warningCount": 5,
+      "warningCount": 7,
       "errorCount": 0,
       "runId": "52655362033",
       "runNumber": "102",

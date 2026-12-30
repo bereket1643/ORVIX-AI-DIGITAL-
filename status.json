@@ -42,11 +42,6 @@
         "ts": "01:33:05",
         "level": "info",
         "text": "Loaded 1797 cached answers."
-      },
-      {
-        "ts": "01:34:21",
-        "level": "warn",
-        "text": "  [TG EDIT SKIP] fetch failed"
       }
     ]
   },
@@ -56,9 +51,9 @@
       "file": "motta_sec1121__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Retry 2 p10",
-      "progress": 92,
-      "startedAt": "2026-12-30T01:33:08.776Z",
+      "phase": "C1 Retry 4 p25",
+      "progress": 96,
+      "startedAt": "2026-12-30T01:18:01.537Z",
       "endedAt": "",
       "durationMs": 630006,
       "quizzesDone": 3,
@@ -82,13 +77,13 @@
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-30T01:33:13.279Z"
+          "updatedAt": "2026-12-30T01:18:05.706Z"
         }
       },
       "courseStates": {
         "2": {
-          "badge": "🔁 2/4 p10",
-          "pct": 92
+          "badge": "🔁 4/4 p25",
+          "pct": 96
         }
       },
       "files": [
@@ -99,7 +94,7 @@
       "failReason": "C3: 100% < 80% • 94 notes left • 26 quizzes left",
       "failedCourses": [],
       "stepCount": 3,
-      "warningCount": 5,
+      "warningCount": 7,
       "errorCount": 0,
       "runId": "52655362033",
       "runNumber": "102"
