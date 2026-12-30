@@ -42,6 +42,11 @@
         "ts": "01:17:58",
         "level": "info",
         "text": "Loaded 1797 cached answers."
+      },
+      {
+        "ts": "01:34:21",
+        "level": "warn",
+        "text": "  [TG EDIT SKIP] fetch failed"
       }
     ]
   },
@@ -65,7 +70,7 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "Module 5: Knowledge Assessment Quiz",
+          "finalQuizName": "Module 1 Knowledge Assessment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
