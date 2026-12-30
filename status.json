@@ -12,7 +12,7 @@
   "runId": "52713486552",
   "runNumber": "111",
   "startedAt": "2026-12-30T08:38:53.986Z",
-  "updatedAt": "2026-12-30T08:44:57.805Z",
+  "updatedAt": "2026-12-30T08:45:42.805Z",
   "currentAccount": "motta_sec495_@gmail.com",
   "activeAccounts": [
     "motta_sec495_@gmail.com"
@@ -54,6 +54,11 @@
         "ts": "08:44:36",
         "level": "warn",
         "text": "  [TG EDIT SKIP] fetch failed"
+      },
+      {
+        "ts": "08:45:36",
+        "level": "warn",
+        "text": "  [TG EDIT SKIP] fetch failed"
       }
     ]
   },
@@ -63,11 +68,11 @@
       "file": "motta_sec495__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Retry 1 p1",
+      "phase": "C1 Retry 1 p5",
       "progress": 34,
       "startedAt": "2026-12-30T08:38:57.801Z",
       "endedAt": "",
-      "durationMs": 360000,
+      "durationMs": 405000,
       "quizzesDone": 6,
       "cacheHits": 86,
       "aiCalls": 2,
@@ -94,7 +99,7 @@
       },
       "courseStates": {
         "2": {
-          "badge": "🔁 1/4 p1",
+          "badge": "🔁 1/4 p5",
           "pct": 90
         },
         "3": {
@@ -111,7 +116,7 @@
       "failReason": "",
       "failedCourses": [],
       "stepCount": 3,
-      "warningCount": 3,
+      "warningCount": 5,
       "errorCount": 0,
       "runId": "52713486552",
       "runNumber": "111"
@@ -194,7 +199,22 @@
     "[08:44:50]   [SCORE] M2 Session 1 Self-check Quiz: 10.0/10.0 (100.0%)",
     "[08:44:50]   [SELF-HEAL] M2 Session 1 Self-check Quiz: +10R +0V -0W",
     "[08:44:51]   [LEARN] M2 Session 2 Self-check Quiz: +10R +0V -0W",
-    "[08:44:52]   [LEARN] M2 Session 2 Self-check Quiz: +10R +0V -0W"
+    "[08:44:52]   [LEARN] M2 Session 2 Self-check Quiz: +10R +0V -0W",
+    "[08:45:02]   [TG EDIT SKIP] fetch failed",
+    "[08:45:09]   [SCORE] M2 Session 2 Self-check Quiz: 10.0/10.0 (100.0%)",
+    "[08:45:09]   [SELF-HEAL] M2 Session 2 Self-check Quiz: +10R +0V -0W",
+    "[08:45:11]   [LEARN] M2 Session 3 Self-check Quiz: +10R +0V -0W",
+    "[08:45:12]   [LEARN] M2 Session 3 Self-check Quiz: +10R +0V -0W",
+    "[08:45:17]   [TG EDIT SKIP] fetch failed",
+    "[08:45:24]   [SCORE] M2 Session 3 Self-check Quiz: 10.0/10.0 (100.0%)",
+    "[08:45:24]   [SELF-HEAL] M2 Session 3 Self-check Quiz: +10R +0V -0W",
+    "[08:45:26]   [LEARN] M2 Session 4 Self-check Quiz: +12R +0V -0W",
+    "[08:45:27]   [LEARN] M2 Session 4 Self-check Quiz: +12R +0V -0W",
+    "[08:45:33]   [SCORE] M2 Session 4 Self-check Quiz: 7.7/10.0 (76.9%)",
+    "[08:45:33]   [SELF-HEAL] M2 Session 4 Self-check Quiz: +12R +0V -0W",
+    "[08:45:34]   [LEARN] M2 Session 5 Self-check Quiz: +10R +0V -0W",
+    "[08:45:35]   [LEARN] M2 Session 5 Self-check Quiz: +10R +0V -0W",
+    "[08:45:36]   [TG EDIT SKIP] fetch failed"
   ],
   "results": []
 }
