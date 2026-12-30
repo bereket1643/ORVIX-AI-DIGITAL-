@@ -1,5 +1,5 @@
 {
-  "state": "running",
+  "state": "completed",
   "version": "v4.0.1-tgfix",
   "mode": "full",
   "delivery": "img",
@@ -12,7 +12,7 @@
   "runId": "52728645132",
   "runNumber": "116",
   "startedAt": "2026-12-30T10:14:42.909Z",
-  "updatedAt": "2026-12-30T11:01:01.438Z",
+  "updatedAt": "2026-12-30T11:01:07.086Z",
   "currentAccount": "",
   "activeAccounts": [],
   "startup": {
@@ -47,6 +47,16 @@
         "ts": "11:01:01",
         "level": "ok",
         "text": "<<< Done motta_sec669_@gmail.com (46m 15s) | Qz:146 Cache:2170 AI:16"
+      },
+      {
+        "ts": "11:01:03",
+        "level": "ok",
+        "text": "  [TG SENT] sendPhoto -> motta_sec669_Course2.png"
+      },
+      {
+        "ts": "11:01:04",
+        "level": "ok",
+        "text": "  [TG SENT] sendPhoto -> motta_sec669_Course3.png"
       }
     ]
   },
@@ -158,8 +168,6 @@
     }
   ],
   "logs": [
-    "[10:43:29] [C3] Pass 5: 0 notes | 2 quizzes",
-    "[10:43:29] [C3] Quiz: M3-Session 5 Self Check 1 Quiz",
     "[10:43:29] [C3] Quiz: M5-Session 1 Self Check 1 Quiz",
     "[10:43:42]   [SCORE] M5-Session 1 Self Check 1 Quiz: 9.0/10.0 (90.0%)",
     "[10:43:42]   [SELF-HEAL] M5-Session 1 Self Check 1 Quiz: +10R +0V -0W",
@@ -337,7 +345,9 @@
     "[11:00:55]   [C3] CERTIFICATE UNLOCKED (Round 2)!",
     "[11:00:59]   [CERT PDF] certificates/motta_sec669_Course3.pdf (5802 KB)",
     "[11:01:01]   [CERT IMG] certificates/motta_sec669_Course3.png",
-    "[11:01:01] <<< Done motta_sec669_@gmail.com (46m 15s) | Qz:146 Cache:2170 AI:16"
+    "[11:01:01] <<< Done motta_sec669_@gmail.com (46m 15s) | Qz:146 Cache:2170 AI:16",
+    "[11:01:03]   [TG SENT] sendPhoto -> motta_sec669_Course2.png",
+    "[11:01:04]   [TG SENT] sendPhoto -> motta_sec669_Course3.png"
   ],
   "results": [
     {
