@@ -10,11 +10,9 @@
   "runId": "52736402916",
   "runNumber": "118",
   "startedAt": "2026-12-30T11:03:58.617Z",
-  "updatedAt": "2026-12-30T11:19:47.860Z",
-  "currentAccount": "motta_sec669_@gmail.com",
-  "activeAccounts": [
-    "motta_sec669_@gmail.com"
-  ],
+  "updatedAt": "2026-12-30T11:20:01.253Z",
+  "currentAccount": "",
+  "activeAccounts": [],
   "startup": {
     "id": "startup",
     "name": "Set up & AI Preflight",
@@ -42,6 +40,11 @@
         "ts": "11:04:00",
         "level": "info",
         "text": "Loaded 1812 cached answers."
+      },
+      {
+        "ts": "11:20:01",
+        "level": "ok",
+        "text": "<<< Done motta_sec669_@gmail.com (15m 58s) | Qz:26 Cache:403 AI:1"
       }
     ]
   },
@@ -50,12 +53,12 @@
       "user": "motta_sec669_@gmail.com",
       "file": "motta_sec669__gmail_com.json",
       "fullName": "",
-      "status": "running",
-      "phase": "C1 — Cert",
-      "progress": 96,
+      "status": "success",
+      "phase": "Done",
+      "progress": 100,
       "startedAt": "2026-12-30T11:04:02.847Z",
-      "endedAt": "",
-      "durationMs": 945009,
+      "endedAt": "2026-12-30T11:20:01.248Z",
+      "durationMs": 958401,
       "quizzesDone": 26,
       "cacheHits": 403,
       "aiCalls": 1,
@@ -77,22 +80,24 @@
           "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-30T11:04:19.211Z"
+          "pdf": "certificates/motta_sec669_Course1.pdf",
+          "png": "certificates/motta_sec669_Course1.png",
+          "updatedAt": "2026-12-30T11:20:01.241Z"
         }
       },
       "courseStates": {
         "2": {
-          "badge": "📥",
-          "pct": 96
+          "badge": "✅",
+          "pct": 100
         }
       },
       "files": [
         "certificates/motta_sec669_Course2.pdf",
         "certificates/motta_sec669_Course2.png",
         "certificates/motta_sec669_Course3.pdf",
-        "certificates/motta_sec669_Course3.png"
+        "certificates/motta_sec669_Course3.png",
+        "certificates/motta_sec669_Course1.pdf",
+        "certificates/motta_sec669_Course1.png"
       ],
       "error": "",
       "failReason": "",
@@ -248,7 +253,53 @@
     "[11:17:53]   [SELF-HEAL] Module 5: Knowledge Assessment Quiz: +30R +0V -0W",
     "[11:18:49]   [C1] LOCKED -> Retry 2/4",
     "[11:19:37]   [SCORE] Final Assessment Quiz: 56.0/70.0 (80.0%)",
-    "[11:19:41]   [C1] CERTIFICATE UNLOCKED (Round 2)!"
+    "[11:19:41]   [C1] CERTIFICATE UNLOCKED (Round 2)!",
+    "[11:19:59]   [CERT PDF] certificates/motta_sec669_Course1.pdf (5802 KB)",
+    "[11:20:01]   [CERT IMG] certificates/motta_sec669_Course1.png",
+    "[11:20:01] <<< Done motta_sec669_@gmail.com (15m 58s) | Qz:26 Cache:403 AI:1"
   ],
-  "results": []
+  "results": [
+    {
+      "user": "motta_sec669_@gmail.com",
+      "fullName": "",
+      "quizzesDone": 26,
+      "cacheHits": 403,
+      "aiCalls": 1,
+      "certs": {
+        "2": "OPEN"
+      },
+      "courseDetails": {
+        "2": {
+          "courseId": "2",
+          "tag": "Course1",
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 56,
+          "finalMax": 70,
+          "finalPercent": 80,
+          "passPercent": 80,
+          "retryRounds": 2,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec669_Course1.pdf",
+          "png": "certificates/motta_sec669_Course1.png",
+          "updatedAt": "2026-12-30T11:20:01.241Z"
+        }
+      },
+      "files": [
+        "certificates/motta_sec669_Course2.pdf",
+        "certificates/motta_sec669_Course2.png",
+        "certificates/motta_sec669_Course3.pdf",
+        "certificates/motta_sec669_Course3.png",
+        "certificates/motta_sec669_Course1.pdf",
+        "certificates/motta_sec669_Course1.png"
+      ],
+      "durationMs": 958401,
+      "file": "motta_sec669__gmail_com.json",
+      "failReason": "",
+      "error": ""
+    }
+  ]
 }
