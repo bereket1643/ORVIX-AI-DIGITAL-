@@ -12,7 +12,7 @@
   "runId": "52757968786",
   "runNumber": "127",
   "startedAt": "2026-12-30T13:17:49.361Z",
-  "updatedAt": "2026-12-30T14:28:24.031Z",
+  "updatedAt": "2026-12-30T14:29:09.032Z",
   "currentAccount": "motta_sec520_@gmail.com",
   "activeAccounts": [
     "motta_sec520_@gmail.com"
@@ -72,7 +72,7 @@
       "progress": 97,
       "startedAt": "2026-12-30T13:17:53.961Z",
       "endedAt": "",
-      "durationMs": 4230065,
+      "durationMs": 4275066,
       "quizzesDone": 141,
       "cacheHits": 2136,
       "aiCalls": 10,
@@ -167,10 +167,6 @@
     }
   ],
   "logs": [
-    "[14:13:54]   [SELF-HEAL] Module 5: Knowledge Assessment Quiz: +30R +0V -0W",
-    "[14:14:31] [C2] Pass 1: 133 notes | 6 quizzes",
-    "[14:15:04] [C2] Quiz: Module1 Session 1 Self-check Quiz",
-    "[14:15:04] [C2] Quiz: Module 2 Knowledge Assessment Quiz",
     "[14:15:04] [C2] Quiz: Module 4 Knowledge Assessment Quiz",
     "[14:15:20]   [SCORE] Module1 Session 1 Self-check Quiz: 10.0/10.0 (100.0%)",
     "[14:15:20]   [SELF-HEAL] Module1 Session 1 Self-check Quiz: +10R +0V -0W",
@@ -346,7 +342,11 @@
     "[14:28:07]   [SELF-HEAL] M3-Session 1 Self Check 1 Quiz: +10R +0V -0W",
     "[14:28:09]   [LEARN] M3-Session 2 Self Check 1 Quiz: +10R +0V -0W",
     "[14:28:22]   [SCORE] M3-Session 2 Self Check 1 Quiz: 10.0/10.0 (100.0%)",
-    "[14:28:22]   [SELF-HEAL] M3-Session 2 Self Check 1 Quiz: +10R +0V -0W"
+    "[14:28:22]   [SELF-HEAL] M3-Session 2 Self Check 1 Quiz: +10R +0V -0W",
+    "[14:28:25]   [LEARN] M3-Session 3 Self Check 1 Quiz: +10R +0V -0W",
+    "[14:28:55]   [SCORE] M3-Session 3 Self Check 1 Quiz: 9.0/10.0 (90.0%)",
+    "[14:28:55]   [SELF-HEAL] M3-Session 3 Self Check 1 Quiz: +10R +0V -0W",
+    "[14:28:56]   [LEARN] M3-Session 4 Self Check 1 Quiz: +10R +0V -0W"
   ],
   "results": []
 }
