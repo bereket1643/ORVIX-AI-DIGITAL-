@@ -12,7 +12,7 @@
   "runId": "52713486552",
   "runNumber": "111",
   "startedAt": "2026-12-30T08:38:53.986Z",
-  "updatedAt": "2026-12-30T09:29:12.835Z",
+  "updatedAt": "2026-12-30T09:29:57.834Z",
   "currentAccount": "motta_sec495_@gmail.com",
   "activeAccounts": [
     "motta_sec495_@gmail.com"
@@ -128,11 +128,11 @@
       "file": "motta_sec495__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C3 Retry 1 p5",
+      "phase": "C3 Retry 1 p20",
       "progress": 97,
       "startedAt": "2026-12-30T08:38:57.801Z",
       "endedAt": "",
-      "durationMs": 3015029,
+      "durationMs": 3060029,
       "quizzesDone": 144,
       "cacheHits": 2113,
       "aiCalls": 9,
@@ -206,7 +206,7 @@
           "pct": 100
         },
         "4": {
-          "badge": "🔁 1/4 p5",
+          "badge": "🔁 1/4 p20",
           "pct": 90
         }
       },
@@ -227,12 +227,6 @@
     }
   ],
   "logs": [
-    "[09:18:09]   [SELF-HEAL] Module 4 Knowledge Assessment Quiz: +24R +0V -0W",
-    "[09:18:09] [C2] Quiz: Module 7 Knowledge Assessment Quiz",
-    "[09:18:17]   [SCORE] Module 5 Knowledge Assessment Quiz: 30.0/30.0 (100.0%)",
-    "[09:18:17]   [SELF-HEAL] Module 5 Knowledge Assessment Quiz: +30R +0V -0W",
-    "[09:18:32]   [SCORE] Module 6 Knowledge Assessment Quiz: 28.0/30.0 (93.3%)",
-    "[09:18:32]   [SELF-HEAL] Module 6 Knowledge Assessment Quiz: +30R +0V -0W",
     "[09:18:39]   [SCORE] Module 7 Knowledge Assessment Quiz: 30.0/30.0 (100.0%)",
     "[09:18:39]   [SELF-HEAL] Module 7 Knowledge Assessment Quiz: +30R +0V -0W",
     "[09:18:40] [C2] Pass 2: 133 notes | 4 quizzes",
@@ -406,7 +400,13 @@
     "[09:29:04]   [SCORE] M4-Session 1 Self check Quiz: 6.0/10.0 (60.0%)",
     "[09:29:04]   [SELF-HEAL] M4-Session 1 Self check Quiz: +6R +0V -0W",
     "[09:29:06]   [LEARN] M4-Session 2 Self check 1 Quiz: +8R +0V -0W",
-    "[09:29:07]   [TG EDIT SKIP] fetch failed"
+    "[09:29:07]   [TG EDIT SKIP] fetch failed",
+    "[09:29:20]   [SCORE] M4-Session 2 Self check 1 Quiz: 8.0/10.0 (80.0%)",
+    "[09:29:20]   [SELF-HEAL] M4-Session 2 Self check 1 Quiz: +8R +0V -0W",
+    "[09:29:21]   [LEARN] M4-Session 3 Self check 1 Quiz: +8R +0V -0W",
+    "[09:29:35]   [SCORE] M4-Session 3 Self check 1 Quiz: 8.0/10.0 (80.0%)",
+    "[09:29:35]   [SELF-HEAL] M4-Session 3 Self check 1 Quiz: +8R +0V -0W",
+    "[09:29:36]   [LEARN] Module 4 Knowledge Assessment Questions Quiz: +27R +0V -0W"
   ],
   "results": []
 }
