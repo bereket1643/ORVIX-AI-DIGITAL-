@@ -12,9 +12,11 @@
   "runId": "52701349925",
   "runNumber": "105",
   "startedAt": "2026-12-30T07:15:43.770Z",
-  "updatedAt": "2026-12-30T07:15:44.444Z",
-  "currentAccount": "",
-  "activeAccounts": [],
+  "updatedAt": "2026-12-30T07:16:32.224Z",
+  "currentAccount": "motta_sec1014_@gmail.com",
+  "activeAccounts": [
+    "motta_sec1014_@gmail.com"
+  ],
   "startup": {
     "id": "startup",
     "name": "Set up & AI Preflight",
@@ -42,6 +44,11 @@
         "ts": "07:15:44",
         "level": "info",
         "text": "Loaded 1798 cached answers."
+      },
+      {
+        "ts": "07:15:59",
+        "level": "warn",
+        "text": "  [TG EDIT SKIP] fetch failed"
       }
     ]
   },
@@ -50,21 +57,40 @@
       "user": "motta_sec1014_@gmail.com",
       "file": "motta_sec1014__gmail_com.json",
       "fullName": "",
-      "status": "queued",
-      "phase": "Queued",
-      "progress": 0,
-      "startedAt": "",
+      "status": "running",
+      "phase": "C1 Checking cert",
+      "progress": 28,
+      "startedAt": "2026-12-30T07:15:47.215Z",
       "endedAt": "",
-      "durationMs": 0,
+      "durationMs": 45000,
       "quizzesDone": 0,
       "cacheHits": 0,
       "aiCalls": 0,
       "certs": {},
-      "courseDetails": {},
+      "courseDetails": {
+        "2": {
+          "courseId": "2",
+          "tag": "Course1",
+          "status": "RUNNING",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 121,
+          "quizzesLeft": 11,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-30T07:15:51.882Z"
+        }
+      },
       "courseStates": {
         "2": {
-          "badge": "⬜",
-          "pct": 0
+          "badge": "⏳ Q 10/11",
+          "pct": 73
         },
         "3": {
           "badge": "⬜",
@@ -79,8 +105,8 @@
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 0,
-      "warningCount": 0,
+      "stepCount": 2,
+      "warningCount": 2,
       "errorCount": 0,
       "runId": "52701349925",
       "runNumber": "105"
@@ -90,7 +116,23 @@
     "[07:15:43] ORVIX v4.0.1-tgfix | mode=full delivery=img | Students=1 x1 | Courses=2,3,4",
     "[07:15:43] Telegram: ON -> 8198876779 | AI: G:8 Q:0 C:0 OR:0 OL:OFF",
     "[07:15:44] AI Preflight OK via Gemini(gemini-2.5-flash)",
-    "[07:15:44] Loaded 1798 cached answers."
+    "[07:15:44] Loaded 1798 cached answers.",
+    "[07:15:51] Logged in: motta_sec1014_@gmail.com",
+    "[07:15:56] [C1] Pass 1: 121 notes | 11 quizzes",
+    "[07:15:59]   [TG EDIT SKIP] fetch failed",
+    "[07:16:12]   [TG EDIT SKIP] fetch failed",
+    "[07:16:22] [C1] Quiz: M1 Session 2 Self Check Quiz",
+    "[07:16:22] [C1] Quiz: M1 Session 3 Self Check Quiz",
+    "[07:16:22] [C1] Quiz: M1 Session 4 Self Check Quiz",
+    "[07:16:23] [C1] Quiz: Module 1 Knowledge Assessment Quiz",
+    "[07:16:23] [C1] Quiz: M2 Session 1 Self-check Quiz",
+    "[07:16:23] [C1] Quiz: M2 Session 2 Self-check Quiz",
+    "[07:16:24] [C1] Quiz: M2 Session 3 Self-check Quiz",
+    "[07:16:24] [C1] Quiz: M2 Session 4 Self-check Quiz",
+    "[07:16:24] [C1] Quiz: M2 Session 5 Self-check Quiz",
+    "[07:16:24] [C1] Quiz: Module Two Knowledge Assesment Quiz",
+    "[07:16:24]   [TG EDIT SKIP] fetch failed",
+    "[07:16:24] [C1] Quiz: M3 Session 1 Self-check Quiz"
   ],
   "results": []
 }
