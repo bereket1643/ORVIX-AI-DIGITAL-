@@ -12,7 +12,7 @@
   "runId": "52701349925",
   "runNumber": "105",
   "startedAt": "2026-12-30T07:15:43.770Z",
-  "updatedAt": "2026-12-30T07:57:02.260Z",
+  "updatedAt": "2026-12-30T07:57:47.260Z",
   "currentAccount": "motta_sec1014_@gmail.com",
   "activeAccounts": [
     "motta_sec1014_@gmail.com"
@@ -74,12 +74,12 @@
       "fullName": "",
       "status": "running",
       "phase": "C2 Checking cert",
-      "progress": 62,
+      "progress": 63,
       "startedAt": "2026-12-30T07:15:47.215Z",
       "endedAt": "",
-      "durationMs": 2475040,
-      "quizzesDone": 84,
-      "cacheHits": 1294,
+      "durationMs": 2520040,
+      "quizzesDone": 88,
+      "cacheHits": 1359,
       "aiCalls": 7,
       "certs": {
         "2": "LOCKED"
@@ -107,14 +107,14 @@
           "courseId": "3",
           "tag": "Course2",
           "status": "RUNNING",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 70,
+          "finalMax": 70,
+          "finalPercent": 100,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 133,
-          "quizzesLeft": 4,
+          "notesLeft": 0,
+          "quizzesLeft": 3,
           "failReason": "",
           "lastError": "",
           "pdf": "",
@@ -128,8 +128,8 @@
           "pct": 100
         },
         "3": {
-          "badge": "⏳ Final p10",
-          "pct": 79
+          "badge": "⏳ Q 0/3",
+          "pct": 82
         },
         "4": {
           "badge": "⬜",
@@ -143,20 +143,13 @@
         "2"
       ],
       "stepCount": 4,
-      "warningCount": 9,
+      "warningCount": 10,
       "errorCount": 0,
       "runId": "52701349925",
       "runNumber": "105"
     }
   ],
   "logs": [
-    "[07:34:02]   [SCORE] M4 Session 1 Self Check Quiz: 10.0/10.0 (100.0%)",
-    "[07:34:02]   [SELF-HEAL] M4 Session 1 Self Check Quiz: +10R +0V -0W",
-    "[07:34:05]   [LEARN] M4 Session 2 Self-check Quiz: +10R +0V -0W",
-    "[07:34:07]   [LEARN] M4 Session 2 Self-check Quiz: +10R +0V -0W",
-    "[07:34:31]   [SCORE] M4 Session 2 Self-check Quiz: 10.0/10.0 (100.0%)",
-    "[07:34:31]   [SELF-HEAL] M4 Session 2 Self-check Quiz: +10R +0V -0W",
-    "[07:34:35]   [LEARN] M4 Session 3 Self-check Quiz: +10R +0V -0W",
     "[07:34:51]   [SCORE] M4 Session 3 Self-check Quiz: 10.0/10.0 (100.0%)",
     "[07:34:51]   [SELF-HEAL] M4 Session 3 Self-check Quiz: +10R +0V -0W",
     "[07:35:28]   [SCORE] Module 4 Knowledge Assessment Quiz: 30.0/30.0 (100.0%)",
@@ -329,7 +322,14 @@
     "[07:56:47]   [SELF-HEAL] Module 6 - Session 1 Self-check Quiz: +10R +0V -0W",
     "[07:56:47]   [SCORE] Module 5 - Session 1 Self-check Quiz: 10.0/10.0 (100.0%)",
     "[07:56:47]   [SELF-HEAL] Module 5 - Session 1 Self-check Quiz: +10R +0V -0W",
-    "[07:56:47] [C2] Final: Final Assessment Quiz"
+    "[07:56:47] [C2] Final: Final Assessment Quiz",
+    "[07:57:07]   [TG EDIT SKIP] fetch failed",
+    "[07:57:39]   [SCORE] Final Assessment Quiz: 70.0/70.0 (100.0%)",
+    "[07:57:39]   [SELF-HEAL] Final Assessment Quiz: +35R +0V -0W",
+    "[07:57:40] [C2] Pass 3: 0 notes | 3 quizzes",
+    "[07:57:40] [C2] Quiz: Module One Session 3 Self check Quiz",
+    "[07:57:40] [C2] Quiz: Module 5 - Session 2 Self-check Quiz",
+    "[07:57:40] [C2] Quiz: Module 6 - Session 2 Self-check Quiz"
   ],
   "results": []
 }
