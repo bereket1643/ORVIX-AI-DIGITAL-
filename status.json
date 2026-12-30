@@ -12,7 +12,7 @@
   "runId": "52701349925",
   "runNumber": "105",
   "startedAt": "2026-12-30T07:15:43.770Z",
-  "updatedAt": "2026-12-30T07:21:02.221Z",
+  "updatedAt": "2026-12-30T07:21:47.223Z",
   "currentAccount": "motta_sec1014_@gmail.com",
   "activeAccounts": [
     "motta_sec1014_@gmail.com"
@@ -72,7 +72,7 @@
       "progress": 34,
       "startedAt": "2026-12-30T07:15:47.215Z",
       "endedAt": "",
-      "durationMs": 315002,
+      "durationMs": 360003,
       "quizzesDone": 6,
       "cacheHits": 75,
       "aiCalls": 2,
@@ -82,9 +82,9 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "M2 Session 5 Self-check Quiz",
-          "finalScore": 10,
-          "finalMax": 10,
+          "finalQuizName": "Module Two Knowledge Assesment Quiz",
+          "finalScore": 30,
+          "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
           "retryRounds": 1,
@@ -186,7 +186,13 @@
     "[07:20:34]   [LEARN] M2 Session 5 Self-check Quiz: +10R +0V -0W",
     "[07:20:47]   [SCORE] M2 Session 5 Self-check Quiz: 10.0/10.0 (100.0%)",
     "[07:20:47]   [SELF-HEAL] M2 Session 5 Self-check Quiz: +10R +0V -0W",
-    "[07:20:49]   [LEARN] Module Two Knowledge Assesment Quiz: +30R +0V -0W"
+    "[07:20:49]   [LEARN] Module Two Knowledge Assesment Quiz: +30R +0V -0W",
+    "[07:21:14]   [SCORE] Module Two Knowledge Assesment Quiz: 30.0/30.0 (100.0%)",
+    "[07:21:14]   [SELF-HEAL] Module Two Knowledge Assesment Quiz: +30R +0V -0W",
+    "[07:21:16]   [LEARN] M1 Session 1 Self Check Quiz: +11R +0V -0W",
+    "[07:21:30]   [SCORE] M1 Session 1 Self Check Quiz: 10.0/10.0 (100.0%)",
+    "[07:21:30]   [SELF-HEAL] M1 Session 1 Self Check Quiz: +11R +0V -0W",
+    "[07:21:32]   [LEARN] M1 Session 2 Self Check Quiz: +15R +0V -0W"
   ],
   "results": []
 }
