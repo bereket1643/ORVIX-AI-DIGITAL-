@@ -12,7 +12,7 @@
   "runId": "52757968786",
   "runNumber": "127",
   "startedAt": "2026-12-30T13:17:49.361Z",
-  "updatedAt": "2026-12-30T13:23:53.969Z",
+  "updatedAt": "2026-12-30T13:24:38.971Z",
   "currentAccount": "motta_sec520_@gmail.com",
   "activeAccounts": [
     "motta_sec520_@gmail.com"
@@ -53,13 +53,13 @@
       "file": "motta_sec520__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Checking cert",
-      "progress": 29,
+      "phase": "C1 Retry 1 p5",
+      "progress": 34,
       "startedAt": "2026-12-30T13:17:53.961Z",
       "endedAt": "",
-      "durationMs": 360003,
-      "quizzesDone": 5,
-      "cacheHits": 69,
+      "durationMs": 405004,
+      "quizzesDone": 6,
+      "cacheHits": 79,
       "aiCalls": 1,
       "certs": {},
       "courseDetails": {
@@ -67,12 +67,12 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
+          "finalQuizName": "M1 Session 1 Self Check Quiz",
+          "finalScore": 10,
+          "finalMax": 10,
+          "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 0,
+          "retryRounds": 1,
           "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
@@ -84,8 +84,8 @@
       },
       "courseStates": {
         "2": {
-          "badge": "⏳ Q 0/1",
-          "pct": 76
+          "badge": "🔁 1/4 p5",
+          "pct": 90
         },
         "3": {
           "badge": "⬜",
@@ -100,7 +100,7 @@
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 2,
+      "stepCount": 3,
       "warningCount": 0,
       "errorCount": 0,
       "runId": "52757968786",
@@ -149,7 +149,16 @@
     "[13:23:26]   [SCORE] M5 Session 2 Self Check Quiz: 10.0/10.0 (100.0%)",
     "[13:23:26]   [SELF-HEAL] M5 Session 2 Self Check Quiz: +10R +0V -0W",
     "[13:23:35] [C1] Pass 6: 0 notes | 1 quizzes",
-    "[13:23:35] [C1] Quiz: M5 Session 3 Self Checck Quiz"
+    "[13:23:35] [C1] Quiz: M5 Session 3 Self Checck Quiz",
+    "[13:23:55]   [SCORE] M5 Session 3 Self Checck Quiz: 10.0/10.0 (100.0%)",
+    "[13:23:55]   [SELF-HEAL] M5 Session 3 Self Checck Quiz: +10R +0V -0W",
+    "[13:23:55]   [C1] LOCKED -> Retry 1/4",
+    "[13:23:58]   [LEARN] M1 Session 1 Self Check Quiz: +11R +0V -0W",
+    "[13:24:01]   [LEARN] M1 Session 1 Self Check Quiz: +11R +0V -0W",
+    "[13:24:20]   [SCORE] M1 Session 1 Self Check Quiz: 10.0/10.0 (100.0%)",
+    "[13:24:20]   [SELF-HEAL] M1 Session 1 Self Check Quiz: +11R +0V -0W",
+    "[13:24:23]   [LEARN] M1 Session 2 Self Check Quiz: +15R +0V -0W",
+    "[13:24:25]   [LEARN] M1 Session 2 Self Check Quiz: +15R +0V -0W"
   ],
   "results": []
 }
