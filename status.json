@@ -10,7 +10,7 @@
   "runId": "52707774242",
   "runNumber": "107",
   "startedAt": "2026-12-30T08:02:22.889Z",
-  "updatedAt": "2026-12-30T08:13:41.613Z",
+  "updatedAt": "2026-12-30T08:14:26.614Z",
   "currentAccount": "motta_sec1014_@gmail.com",
   "activeAccounts": [
     "motta_sec1014_@gmail.com"
@@ -19,49 +19,34 @@
     "id": "startup",
     "name": "Set up & AI Preflight",
     "status": "success",
-    "startedAt": "2026-12-30T07:15:43.770Z",
-    "endedAt": "2026-12-30T07:15:44.444Z",
-    "durationMs": 674,
+    "startedAt": "2026-12-30T08:02:22.889Z",
+    "endedAt": "2026-12-30T08:02:23.449Z",
+    "durationMs": 560,
     "lines": [
       {
-        "ts": "07:15:43",
+        "ts": "08:02:22",
         "level": "info",
         "text": "ORVIX v4.0.1-tgfix | mode=full delivery=img | Students=1 x1 | Courses=2"
       },
       {
-        "ts": "07:15:43",
+        "ts": "08:02:22",
         "level": "info",
         "text": "Telegram: ON -> 8198876779 | AI: G:10 Q:1 C:0 OR:0 OL:qwen2.5:1.5b"
       },
       {
-        "ts": "07:15:44",
+        "ts": "08:02:22",
+        "level": "ok",
+        "text": "Ollama online -> qwen2.5:1.5b"
+      },
+      {
+        "ts": "08:02:23",
         "level": "ok",
         "text": "AI Preflight OK via Gemini(gemini-2.5-flash)"
       },
       {
-        "ts": "07:15:44",
+        "ts": "08:02:23",
         "level": "info",
-        "text": "Loaded 1798 cached answers."
-      },
-      {
-        "ts": "07:15:59",
-        "level": "warn",
-        "text": "  [TG EDIT SKIP] fetch failed"
-      },
-      {
-        "ts": "07:17:23",
-        "level": "warn",
-        "text": "  [TG EDIT SKIP] fetch failed"
-      },
-      {
-        "ts": "07:18:11",
-        "level": "warn",
-        "text": "  [TG EDIT SKIP] fetch failed"
-      },
-      {
-        "ts": "07:55:28",
-        "level": "warn",
-        "text": "  [TG EDIT SKIP] fetch failed"
+        "text": "Loaded 1801 cached answers."
       }
     ]
   },
@@ -71,11 +56,11 @@
       "file": "motta_sec1014__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Retry 1 p1",
+      "phase": "C1 Retry 1 p10",
       "progress": 91,
       "startedAt": "2026-12-30T08:02:26.600Z",
       "endedAt": "",
-      "durationMs": 675009,
+      "durationMs": 720010,
       "quizzesDone": 6,
       "cacheHits": 75,
       "aiCalls": 1,
@@ -102,7 +87,7 @@
       },
       "courseStates": {
         "2": {
-          "badge": "🔁 1/4 p1",
+          "badge": "🔁 1/4 p10",
           "pct": 90
         }
       },
@@ -116,8 +101,8 @@
       "stepCount": 3,
       "warningCount": 3,
       "errorCount": 0,
-      "runId": "52701349925",
-      "runNumber": "105"
+      "runId": "52707774242",
+      "runNumber": "107"
     }
   ],
   "logs": [
@@ -260,7 +245,15 @@
     "[08:13:30]   [LEARN] M5 Session 1 Self Check Quiz: +10R +0V -0W",
     "[08:13:31]   [LEARN] M5 Session 1 Self Check Quiz: +10R +0V -0W",
     "[08:13:41]   [SCORE] M5 Session 1 Self Check Quiz: 7.0/10.0 (70.0%)",
-    "[08:13:41]   [SELF-HEAL] M5 Session 1 Self Check Quiz: +10R +0V -0W"
+    "[08:13:41]   [SELF-HEAL] M5 Session 1 Self Check Quiz: +10R +0V -0W",
+    "[08:13:45]   [LEARN] M5 Session 2 Self Check Quiz: +10R +0V -0W",
+    "[08:13:46]   [LEARN] M5 Session 2 Self Check Quiz: +10R +0V -0W",
+    "[08:13:52]   [SCORE] M5 Session 2 Self Check Quiz: 10.0/10.0 (100.0%)",
+    "[08:13:52]   [SELF-HEAL] M5 Session 2 Self Check Quiz: +10R +0V -0W",
+    "[08:13:54]   [LEARN] M5 Session 3 Self Checck Quiz: +10R +0V -0W",
+    "[08:14:09]   [SCORE] M5 Session 3 Self Checck Quiz: 10.0/10.0 (100.0%)",
+    "[08:14:09]   [SELF-HEAL] M5 Session 3 Self Checck Quiz: +10R +0V -0W",
+    "[08:14:11]   [LEARN] Module 5: Knowledge Assessment Quiz: +30R +0V -0W"
   ],
   "results": []
 }
