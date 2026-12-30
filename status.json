@@ -10,7 +10,7 @@
   "runId": "52708823655",
   "runNumber": "108",
   "startedAt": "2026-12-30T08:09:10.311Z",
-  "updatedAt": "2026-12-30T08:11:30.096Z",
+  "updatedAt": "2026-12-30T08:12:15.097Z",
   "currentAccount": "motta_sec1014_@gmail.com",
   "activeAccounts": [
     "motta_sec1014_@gmail.com"
@@ -19,34 +19,34 @@
     "id": "startup",
     "name": "Set up & AI Preflight",
     "status": "success",
-    "startedAt": "2026-12-30T08:02:22.889Z",
-    "endedAt": "2026-12-30T08:02:23.449Z",
-    "durationMs": 560,
+    "startedAt": "2026-12-30T08:09:10.311Z",
+    "endedAt": "2026-12-30T08:09:12.570Z",
+    "durationMs": 2259,
     "lines": [
       {
-        "ts": "08:02:22",
+        "ts": "08:09:10",
         "level": "info",
         "text": "ORVIX v4.0.1-tgfix | mode=full delivery=img | Students=1 x1 | Courses=2"
       },
       {
-        "ts": "08:02:22",
+        "ts": "08:09:10",
         "level": "info",
         "text": "Telegram: ON -> 8198876779 | AI: G:10 Q:1 C:0 OR:0 OL:qwen2.5:1.5b"
       },
       {
-        "ts": "08:02:22",
+        "ts": "08:09:10",
         "level": "ok",
         "text": "Ollama online -> qwen2.5:1.5b"
       },
       {
-        "ts": "08:02:23",
+        "ts": "08:09:12",
         "level": "ok",
         "text": "AI Preflight OK via Gemini(gemini-2.5-flash)"
       },
       {
-        "ts": "08:02:23",
+        "ts": "08:09:12",
         "level": "info",
-        "text": "Loaded 1801 cached answers."
+        "text": "Loaded 1802 cached answers."
       }
     ]
   },
@@ -60,9 +60,9 @@
       "progress": 77,
       "startedAt": "2026-12-30T08:09:15.092Z",
       "endedAt": "",
-      "durationMs": 135000,
-      "quizzesDone": 2,
-      "cacheHits": 33,
+      "durationMs": 180001,
+      "quizzesDone": 3,
+      "cacheHits": 43,
       "aiCalls": 0,
       "certs": {},
       "courseDetails": {
@@ -70,19 +70,19 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "Module 3 Knowledge Assessment Quiz",
-          "finalScore": 30,
-          "finalMax": 30,
-          "finalPercent": 100,
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
           "passPercent": 80,
           "retryRounds": 0,
-          "notesLeft": 121,
+          "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-30T08:02:30.072Z"
+          "updatedAt": "2026-12-30T08:09:19.232Z"
         }
       },
       "courseStates": {
@@ -96,15 +96,13 @@
         "certificates/motta_sec1014_Course2.png"
       ],
       "error": "",
-      "failReason": "C1: 100% < 80% • max attempts • 121 notes left • 21 quizzes left",
-      "failedCourses": [
-        "2"
-      ],
-      "stepCount": 8,
-      "warningCount": 11,
+      "failReason": "",
+      "failedCourses": [],
+      "stepCount": 2,
+      "warningCount": 1,
       "errorCount": 0,
-      "runId": "52707774242",
-      "runNumber": "107"
+      "runId": "52708823655",
+      "runNumber": "108"
     }
   ],
   "logs": [
@@ -149,7 +147,11 @@
     "[08:10:39]   [SCORE] Module 6 Knowledge Assessment Quiz: 30.0/30.0 (100.0%)",
     "[08:10:39]   [SELF-HEAL] Module 6 Knowledge Assessment Quiz: +30R +0V -0W",
     "[08:10:53] [C1] Pass 2: 121 notes | 1 quizzes",
-    "[08:11:21] [C1] Quiz: M7 Session 1 Self-check Quiz"
+    "[08:11:21] [C1] Quiz: M7 Session 1 Self-check Quiz",
+    "[08:11:39]   [SCORE] M7 Session 1 Self-check Quiz: 10.0/10.0 (100.0%)",
+    "[08:11:39]   [SELF-HEAL] M7 Session 1 Self-check Quiz: +10R +0V -0W",
+    "[08:12:06] [C1] Pass 3: 0 notes | 1 quizzes",
+    "[08:12:06] [C1] Quiz: M7 Session 2 Self-Check Quiz"
   ],
   "results": []
 }
