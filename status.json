@@ -12,7 +12,7 @@
   "runId": "52713486552",
   "runNumber": "111",
   "startedAt": "2026-12-30T08:38:53.986Z",
-  "updatedAt": "2026-12-30T08:41:57.805Z",
+  "updatedAt": "2026-12-30T08:43:27.806Z",
   "currentAccount": "motta_sec495_@gmail.com",
   "activeAccounts": [
     "motta_sec495_@gmail.com"
@@ -44,6 +44,11 @@
         "ts": "08:38:54",
         "level": "info",
         "text": "Loaded 1802 cached answers."
+      },
+      {
+        "ts": "08:42:00",
+        "level": "warn",
+        "text": "  [TG EDIT SKIP] fetch failed"
       }
     ]
   },
@@ -53,26 +58,26 @@
       "file": "motta_sec495__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Checking cert",
-      "progress": 29,
+      "phase": "C1 Retry 1 p10",
+      "progress": 34,
       "startedAt": "2026-12-30T08:38:57.801Z",
       "endedAt": "",
-      "durationMs": 180000,
-      "quizzesDone": 4,
-      "cacheHits": 46,
-      "aiCalls": 1,
+      "durationMs": 270001,
+      "quizzesDone": 6,
+      "cacheHits": 86,
+      "aiCalls": 2,
       "certs": {},
       "courseDetails": {
         "2": {
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
+          "finalQuizName": "M1 Session 2 Self Check Quiz",
+          "finalScore": 10,
+          "finalMax": 10,
+          "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 0,
+          "retryRounds": 1,
           "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
@@ -84,8 +89,8 @@
       },
       "courseStates": {
         "2": {
-          "badge": "⏳ Q 0/1",
-          "pct": 76
+          "badge": "🔁 1/4 p10",
+          "pct": 90
         },
         "3": {
           "badge": "⬜",
@@ -100,8 +105,8 @@
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 2,
-      "warningCount": 1,
+      "stepCount": 3,
+      "warningCount": 2,
       "errorCount": 0,
       "runId": "52713486552",
       "runNumber": "111"
@@ -148,7 +153,25 @@
     "[08:41:34]   [SCORE] M5 Session 3 Self Checck Quiz: 10.0/10.0 (100.0%)",
     "[08:41:34]   [SELF-HEAL] M5 Session 3 Self Checck Quiz: +10R +0V -0W",
     "[08:41:36] [C1] Pass 5: 0 notes | 1 quizzes",
-    "[08:41:36] [C1] Quiz: Module 5: Knowledge Assessment Quiz"
+    "[08:41:36] [C1] Quiz: Module 5: Knowledge Assessment Quiz",
+    "[08:42:00]   [TG EDIT SKIP] fetch failed",
+    "[08:42:16]   [SCORE] Module 5: Knowledge Assessment Quiz: 30.0/30.0 (100.0%)",
+    "[08:42:16]   [SELF-HEAL] Module 5: Knowledge Assessment Quiz: +30R +0V -0W",
+    "[08:42:19] [C1] Pass 6: 0 notes | 1 quizzes",
+    "[08:42:19] [C1] Quiz: M6 Session 1 Self Check Quiz",
+    "[08:42:34]   [SCORE] M6 Session 1 Self Check Quiz: 10.0/10.0 (100.0%)",
+    "[08:42:34]   [SELF-HEAL] M6 Session 1 Self Check Quiz: +11R +0V -0W",
+    "[08:42:34]   [C1] LOCKED -> Retry 1/4",
+    "[08:42:35]   [LEARN] M1 Session 1 Self Check Quiz: +11R +0V -0W",
+    "[08:42:49]   [SCORE] M1 Session 1 Self Check Quiz: 10.0/10.0 (100.0%)",
+    "[08:42:49]   [SELF-HEAL] M1 Session 1 Self Check Quiz: +11R +0V -0W",
+    "[08:42:50]   [LEARN] M1 Session 2 Self Check Quiz: +15R +0V -0W",
+    "[08:42:51]   [LEARN] M1 Session 2 Self Check Quiz: +15R +0V -0W",
+    "[08:43:01]   [TG EDIT SKIP] fetch failed",
+    "[08:43:09]   [SCORE] M1 Session 2 Self Check Quiz: 10.0/10.0 (100.0%)",
+    "[08:43:09]   [SELF-HEAL] M1 Session 2 Self Check Quiz: +15R +0V -0W",
+    "[08:43:10]   [LEARN] M1 Session 3 Self Check Quiz: +14R +0V -0W",
+    "[08:43:11]   [LEARN] M1 Session 3 Self Check Quiz: +14R +0V -0W"
   ],
   "results": []
 }
