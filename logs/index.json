@@ -22,8 +22,8 @@
         "2": {
           "courseId": "2",
           "tag": "Course1",
-          "status": "RUNNING",
-          "finalQuizName": "Module 3 Knowledge Assessment Quiz",
+          "status": "LOCKED",
+          "finalQuizName": "Module 4 Knowledge Assessment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
@@ -31,11 +31,11 @@
           "retryRounds": 1,
           "notesLeft": 0,
           "quizzesLeft": 1,
-          "failReason": "",
+          "failReason": "100% < 80% • max attempts • 121 notes left • 21 quizzes left",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-30T08:02:30.072Z"
+          "updatedAt": "2026-12-30T07:53:12.452Z"
         },
         "3": {
           "courseId": "3",
@@ -89,8 +89,8 @@
       "failedCourses": [
         "2"
       ],
-      "stepCount": 3,
-      "warningCount": 3,
+      "stepCount": 2,
+      "warningCount": 1,
       "errorCount": 0,
       "runId": "52707774242",
       "runNumber": "107",
