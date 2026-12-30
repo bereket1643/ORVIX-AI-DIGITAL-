@@ -1,165 +1,96 @@
 {
-  "state": "completed",
+  "state": "running",
   "version": "v4.0.1-tgfix",
-  "mode": "cert_only",
+  "mode": "full",
   "delivery": "img",
   "courses": [
-    "2"
+    "2",
+    "3",
+    "4"
   ],
   "parallel": 1,
-  "runId": "52728281649",
-  "runNumber": "114",
-  "startedAt": "2026-12-30T10:12:31.686Z",
-  "updatedAt": "2026-12-30T10:12:50.383Z",
+  "runId": "52728645132",
+  "runNumber": "116",
+  "startedAt": "2026-12-30T10:14:42.909Z",
+  "updatedAt": "2026-12-30T10:14:43.606Z",
   "currentAccount": "",
   "activeAccounts": [],
   "startup": {
     "id": "startup",
     "name": "Set up & AI Preflight",
     "status": "success",
-    "startedAt": "2026-12-30T10:12:31.686Z",
-    "endedAt": "2026-12-30T10:12:31.692Z",
-    "durationMs": 6,
+    "startedAt": "2026-12-30T10:14:42.909Z",
+    "endedAt": "2026-12-30T10:14:43.605Z",
+    "durationMs": 696,
     "lines": [
       {
-        "ts": "10:12:31",
+        "ts": "10:14:42",
         "level": "info",
-        "text": "ORVIX v4.0.1-tgfix | mode=cert_only delivery=img | Students=1 x1 | Courses=2"
+        "text": "ORVIX v4.0.1-tgfix | mode=full delivery=img | Students=1 x1 | Courses=2,3,4"
       },
       {
-        "ts": "10:12:31",
+        "ts": "10:14:42",
         "level": "info",
         "text": "Telegram: ON -> 8198876779 | AI: G:8 Q:0 C:0 OR:0 OL:OFF"
       },
       {
-        "ts": "10:12:31",
+        "ts": "10:14:43",
+        "level": "ok",
+        "text": "AI Preflight OK via Gemini(gemini-2.5-flash)"
+      },
+      {
+        "ts": "10:14:43",
         "level": "info",
         "text": "Loaded 1807 cached answers."
-      },
-      {
-        "ts": "10:12:44",
-        "level": "ok",
-        "text": "<<< Done motta_sec668_@gmail.com (9s) | Qz:0 Cache:0 AI:0"
-      },
-      {
-        "ts": "10:12:44",
-        "level": "warn",
-        "text": "  [TG EDIT SKIP] fetch failed"
-      },
-      {
-        "ts": "10:12:47",
-        "level": "ok",
-        "text": "  [TG SENT] sendPhoto -> motta_sec668_Course1.png"
       }
     ]
   },
   "accounts": [
     {
-      "user": "motta_sec668_@gmail.com",
-      "file": "motta_sec668__gmail_com.json",
+      "user": "motta_sec669_@gmail.com",
+      "file": "motta_sec669__gmail_com.json",
       "fullName": "",
-      "status": "success",
-      "phase": "Done",
-      "progress": 100,
-      "startedAt": "2026-12-30T10:12:34.943Z",
-      "endedAt": "2026-12-30T10:12:44.177Z",
-      "durationMs": 9234,
+      "status": "queued",
+      "phase": "Queued",
+      "progress": 0,
+      "startedAt": "",
+      "endedAt": "",
+      "durationMs": 0,
       "quizzesDone": 0,
       "cacheHits": 0,
       "aiCalls": 0,
-      "certs": {
-        "2": "OPEN"
-      },
-      "courseDetails": {
-        "2": {
-          "courseId": "2",
-          "tag": "Course1",
-          "status": "OPEN",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
-          "passPercent": 80,
-          "retryRounds": 0,
-          "notesLeft": 0,
-          "quizzesLeft": 0,
-          "failReason": "",
-          "lastError": "",
-          "pdf": "certificates/motta_sec668_Course1.pdf",
-          "png": "certificates/motta_sec668_Course1.png",
-          "updatedAt": "2026-12-30T10:12:44.167Z"
-        }
-      },
+      "certs": {},
+      "courseDetails": {},
       "courseStates": {
         "2": {
-          "badge": "✅",
-          "pct": 100
+          "badge": "⬜",
+          "pct": 0
+        },
+        "3": {
+          "badge": "⬜",
+          "pct": 0
+        },
+        "4": {
+          "badge": "⬜",
+          "pct": 0
         }
       },
-      "files": [
-        "certificates/motta_sec668_Course1.pdf",
-        "certificates/motta_sec668_Course1.png"
-      ],
+      "files": [],
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 3,
+      "stepCount": 0,
       "warningCount": 0,
       "errorCount": 0,
-      "runId": "52728281649",
-      "runNumber": "114"
+      "runId": "52728645132",
+      "runNumber": "116"
     }
   ],
   "logs": [
-    "[10:12:31] ORVIX v4.0.1-tgfix | mode=cert_only delivery=img | Students=1 x1 | Courses=2",
-    "[10:12:31] Telegram: ON -> 8198876779 | AI: G:8 Q:0 C:0 OR:0 OL:OFF",
-    "[10:12:31] Loaded 1807 cached answers.",
-    "[10:12:38] Logged in: motta_sec668_@gmail.com",
-    "[10:12:39] [FAST CERT] C1 already OPEN — skipped all notes & quizzes!",
-    "[10:12:42]   [CERT PDF] certificates/motta_sec668_Course1.pdf (5802 KB)",
-    "[10:12:44]   [CERT IMG] certificates/motta_sec668_Course1.png",
-    "[10:12:44] <<< Done motta_sec668_@gmail.com (9s) | Qz:0 Cache:0 AI:0",
-    "[10:12:44]   [TG EDIT SKIP] fetch failed",
-    "[10:12:47]   [TG SENT] sendPhoto -> motta_sec668_Course1.png"
+    "[10:14:42] ORVIX v4.0.1-tgfix | mode=full delivery=img | Students=1 x1 | Courses=2,3,4",
+    "[10:14:42] Telegram: ON -> 8198876779 | AI: G:8 Q:0 C:0 OR:0 OL:OFF",
+    "[10:14:43] AI Preflight OK via Gemini(gemini-2.5-flash)",
+    "[10:14:43] Loaded 1807 cached answers."
   ],
-  "results": [
-    {
-      "user": "motta_sec668_@gmail.com",
-      "fullName": "",
-      "quizzesDone": 0,
-      "cacheHits": 0,
-      "aiCalls": 0,
-      "certs": {
-        "2": "OPEN"
-      },
-      "courseDetails": {
-        "2": {
-          "courseId": "2",
-          "tag": "Course1",
-          "status": "OPEN",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
-          "passPercent": 80,
-          "retryRounds": 0,
-          "notesLeft": 0,
-          "quizzesLeft": 0,
-          "failReason": "",
-          "lastError": "",
-          "pdf": "certificates/motta_sec668_Course1.pdf",
-          "png": "certificates/motta_sec668_Course1.png",
-          "updatedAt": "2026-12-30T10:12:44.167Z"
-        }
-      },
-      "files": [
-        "certificates/motta_sec668_Course1.pdf",
-        "certificates/motta_sec668_Course1.png"
-      ],
-      "durationMs": 9234,
-      "file": "motta_sec668__gmail_com.json",
-      "failReason": "",
-      "error": ""
-    }
-  ]
+  "results": []
 }
