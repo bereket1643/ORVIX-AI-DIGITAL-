@@ -12,7 +12,7 @@
   "runId": "52755907225",
   "runNumber": "123",
   "startedAt": "2026-12-30T13:05:31.383Z",
-  "updatedAt": "2026-12-30T13:10:50.242Z",
+  "updatedAt": "2026-12-30T13:11:35.243Z",
   "currentAccount": "motta_sec520_@gmail.com",
   "activeAccounts": [
     "motta_sec520_@gmail.com"
@@ -53,14 +53,14 @@
       "file": "motta_sec520__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Checking cert",
-      "progress": 29,
+      "phase": "C1 Retry 1 p1",
+      "progress": 34,
       "startedAt": "2026-12-30T13:05:35.238Z",
       "endedAt": "",
-      "durationMs": 315000,
-      "quizzesDone": 5,
-      "cacheHits": 88,
-      "aiCalls": 1,
+      "durationMs": 360000,
+      "quizzesDone": 7,
+      "cacheHits": 127,
+      "aiCalls": 2,
       "certs": {},
       "courseDetails": {
         "2": {
@@ -72,7 +72,7 @@
           "finalMax": null,
           "finalPercent": null,
           "passPercent": 80,
-          "retryRounds": 0,
+          "retryRounds": 1,
           "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
@@ -84,8 +84,8 @@
       },
       "courseStates": {
         "2": {
-          "badge": "⏳ Q 0/1",
-          "pct": 76
+          "badge": "🔁 1/4 p1",
+          "pct": 90
         },
         "3": {
           "badge": "⬜",
@@ -100,7 +100,7 @@
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 2,
+      "stepCount": 3,
       "warningCount": 0,
       "errorCount": 0,
       "runId": "52755907225",
@@ -141,7 +141,15 @@
     "[13:10:09]   [SCORE] M3 Session 3 Self-check Quiz: 6.4/10.0 (64.3%)",
     "[13:10:09]   [SELF-HEAL] M3 Session 3 Self-check Quiz: +10R +0V -0W",
     "[13:10:14] [C1] Pass 5: 0 notes | 1 quizzes",
-    "[13:10:14] [C1] Quiz: Module 3 Knowledge Assessment Quiz"
+    "[13:10:14] [C1] Quiz: Module 3 Knowledge Assessment Quiz",
+    "[13:11:03]   [SCORE] Module 3 Knowledge Assessment Quiz: 30.0/30.0 (100.0%)",
+    "[13:11:03]   [SELF-HEAL] Module 3 Knowledge Assessment Quiz: +30R +0V -0W",
+    "[13:11:08] [C1] Pass 6: 0 notes | 1 quizzes",
+    "[13:11:08] [C1] Quiz: M4 Session 1 Self Check Quiz",
+    "[13:11:27]   [SCORE] M4 Session 1 Self Check Quiz: 10.0/10.0 (100.0%)",
+    "[13:11:27]   [SELF-HEAL] M4 Session 1 Self Check Quiz: +10R +0V -0W",
+    "[13:11:27]   [C1] LOCKED -> Retry 1/4",
+    "[13:11:30]   [LEARN] M1 Session 1 Self Check Quiz: +11R +0V -0W"
   ],
   "results": []
 }
