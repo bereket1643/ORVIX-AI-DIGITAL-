@@ -1,45 +1,45 @@
 {
-  "state": "completed",
+  "state": "running",
   "version": "v4.0.1-tgfix",
-  "mode": "cert_only",
+  "mode": "full",
   "delivery": "img",
   "courses": [
     "2"
   ],
   "parallel": 1,
-  "runId": "52736247334",
-  "runNumber": "117",
-  "startedAt": "2026-12-30T11:02:23.122Z",
-  "updatedAt": "2026-12-30T11:02:38.720Z",
+  "runId": "52736402916",
+  "runNumber": "118",
+  "startedAt": "2026-12-30T11:03:58.617Z",
+  "updatedAt": "2026-12-30T11:04:00.176Z",
   "currentAccount": "",
   "activeAccounts": [],
   "startup": {
     "id": "startup",
     "name": "Set up & AI Preflight",
     "status": "success",
-    "startedAt": "2026-12-30T11:02:23.122Z",
-    "endedAt": "2026-12-30T11:02:23.129Z",
-    "durationMs": 7,
+    "startedAt": "2026-12-30T11:03:58.617Z",
+    "endedAt": "2026-12-30T11:04:00.176Z",
+    "durationMs": 1559,
     "lines": [
       {
-        "ts": "11:02:23",
+        "ts": "11:03:58",
         "level": "info",
-        "text": "ORVIX v4.0.1-tgfix | mode=cert_only delivery=img | Students=1 x1 | Courses=2"
+        "text": "ORVIX v4.0.1-tgfix | mode=full delivery=img | Students=1 x1 | Courses=2"
       },
       {
-        "ts": "11:02:23",
+        "ts": "11:03:58",
         "level": "info",
         "text": "Telegram: ON -> 8198876779 | AI: G:8 Q:0 C:0 OR:0 OL:OFF"
       },
       {
-        "ts": "11:02:23",
-        "level": "info",
-        "text": "Loaded 1812 cached answers."
+        "ts": "11:04:00",
+        "level": "ok",
+        "text": "AI Preflight OK via Gemini(gemini-2.5-flash)"
       },
       {
-        "ts": "11:02:35",
-        "level": "ok",
-        "text": "<<< Done motta_sec669_@gmail.com (10s) | Qz:0 Cache:0 AI:0"
+        "ts": "11:04:00",
+        "level": "info",
+        "text": "Loaded 1812 cached answers."
       }
     ]
   },
@@ -48,110 +48,39 @@
       "user": "motta_sec669_@gmail.com",
       "file": "motta_sec669__gmail_com.json",
       "fullName": "",
-      "status": "warning",
-      "phase": "Locked",
-      "progress": 100,
-      "startedAt": "2026-12-30T11:02:25.482Z",
-      "endedAt": "2026-12-30T11:02:35.567Z",
-      "durationMs": 10085,
+      "status": "queued",
+      "phase": "Queued",
+      "progress": 0,
+      "startedAt": "",
+      "endedAt": "",
+      "durationMs": 0,
       "quizzesDone": 0,
       "cacheHits": 0,
       "aiCalls": 0,
-      "certs": {
-        "2": "LOCKED"
-      },
-      "courseDetails": {
-        "2": {
-          "courseId": "2",
-          "tag": "Course1",
-          "status": "LOCKED",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
-          "passPercent": 80,
-          "retryRounds": 0,
-          "notesLeft": 0,
-          "quizzesLeft": 0,
-          "failReason": "Not unlocked yet",
-          "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-30T11:02:35.554Z"
-        }
-      },
+      "certs": {},
+      "courseDetails": {},
       "courseStates": {
         "2": {
-          "badge": "🔒",
-          "pct": 100
+          "badge": "⬜",
+          "pct": 0
         }
       },
-      "files": [
-        "certificates/motta_sec669_Course2.pdf",
-        "certificates/motta_sec669_Course2.png",
-        "certificates/motta_sec669_Course3.pdf",
-        "certificates/motta_sec669_Course3.png"
-      ],
+      "files": [],
       "error": "",
-      "failReason": "C1: Not unlocked yet",
-      "failedCourses": [
-        "2"
-      ],
-      "stepCount": 2,
-      "warningCount": 1,
+      "failReason": "",
+      "failedCourses": [],
+      "stepCount": 0,
+      "warningCount": 0,
       "errorCount": 0,
-      "runId": "52736247334",
-      "runNumber": "117"
+      "runId": "52736402916",
+      "runNumber": "118"
     }
   ],
   "logs": [
-    "[11:02:23] ORVIX v4.0.1-tgfix | mode=cert_only delivery=img | Students=1 x1 | Courses=2",
-    "[11:02:23] Telegram: ON -> 8198876779 | AI: G:8 Q:0 C:0 OR:0 OL:OFF",
-    "[11:02:23] Loaded 1812 cached answers.",
-    "[11:02:29] Logged in: motta_sec669_@gmail.com",
-    "[11:02:35] [FAST CERT] C1 not open yet (cert_only — stopped).",
-    "[11:02:35] <<< Done motta_sec669_@gmail.com (10s) | Qz:0 Cache:0 AI:0"
+    "[11:03:58] ORVIX v4.0.1-tgfix | mode=full delivery=img | Students=1 x1 | Courses=2",
+    "[11:03:58] Telegram: ON -> 8198876779 | AI: G:8 Q:0 C:0 OR:0 OL:OFF",
+    "[11:04:00] AI Preflight OK via Gemini(gemini-2.5-flash)",
+    "[11:04:00] Loaded 1812 cached answers."
   ],
-  "results": [
-    {
-      "user": "motta_sec669_@gmail.com",
-      "fullName": "",
-      "quizzesDone": 0,
-      "cacheHits": 0,
-      "aiCalls": 0,
-      "certs": {
-        "2": "LOCKED"
-      },
-      "courseDetails": {
-        "2": {
-          "courseId": "2",
-          "tag": "Course1",
-          "status": "LOCKED",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
-          "passPercent": 80,
-          "retryRounds": 0,
-          "notesLeft": 0,
-          "quizzesLeft": 0,
-          "failReason": "Not unlocked yet",
-          "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-30T11:02:35.554Z"
-        }
-      },
-      "files": [
-        "certificates/motta_sec669_Course2.pdf",
-        "certificates/motta_sec669_Course2.png",
-        "certificates/motta_sec669_Course3.pdf",
-        "certificates/motta_sec669_Course3.png"
-      ],
-      "durationMs": 10085,
-      "file": "motta_sec669__gmail_com.json",
-      "failReason": "C1: Not unlocked yet",
-      "error": ""
-    }
-  ]
+  "results": []
 }
