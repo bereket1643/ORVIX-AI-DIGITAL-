@@ -10,29 +10,29 @@
   "runId": "52778770268",
   "runNumber": "130",
   "startedAt": "2026-12-30T15:17:24.010Z",
-  "updatedAt": "2026-12-30T15:17:55.738Z",
+  "updatedAt": "2026-12-30T15:18:01.546Z",
   "currentAccount": "",
   "activeAccounts": [],
   "startup": {
     "id": "startup",
     "name": "Set up & AI Preflight",
     "status": "success",
-    "startedAt": "2026-12-30T15:17:17.559Z",
-    "endedAt": "2026-12-30T15:17:17.566Z",
-    "durationMs": 7,
+    "startedAt": "2026-12-30T15:17:24.010Z",
+    "endedAt": "2026-12-30T15:17:24.019Z",
+    "durationMs": 9,
     "lines": [
       {
-        "ts": "15:17:17",
+        "ts": "15:17:24",
         "level": "info",
         "text": "ORVIX v4.0.1-tgfix | mode=cert_only delivery=img | Students=1 x1 | Courses=2"
       },
       {
-        "ts": "15:17:17",
+        "ts": "15:17:24",
         "level": "info",
         "text": "Telegram: ON -> 8198876779 | AI: G:8 Q:0 C:0 OR:0 OL:OFF"
       },
       {
-        "ts": "15:17:17",
+        "ts": "15:17:24",
         "level": "info",
         "text": "Loaded 1818 cached answers."
       },
@@ -40,6 +40,11 @@
         "ts": "15:17:55",
         "level": "ok",
         "text": "<<< Done motta_sec520_@gmail.com (26s) | Qz:0 Cache:0 AI:0"
+      },
+      {
+        "ts": "15:17:57",
+        "level": "ok",
+        "text": "  [TG SENT] sendPhoto -> motta_sec520_Course1.png"
       }
     ]
   },
@@ -100,8 +105,8 @@
       "stepCount": 3,
       "warningCount": 0,
       "errorCount": 0,
-      "runId": "52778750255",
-      "runNumber": "129"
+      "runId": "52778770268",
+      "runNumber": "130"
     }
   ],
   "logs": [
@@ -112,7 +117,8 @@
     "[15:17:50] [FAST CERT] C1 already OPEN — skipped all notes & quizzes!",
     "[15:17:53]   [CERT PDF] certificates/motta_sec520_Course1.pdf (5802 KB)",
     "[15:17:55]   [CERT IMG] certificates/motta_sec520_Course1.png",
-    "[15:17:55] <<< Done motta_sec520_@gmail.com (26s) | Qz:0 Cache:0 AI:0"
+    "[15:17:55] <<< Done motta_sec520_@gmail.com (26s) | Qz:0 Cache:0 AI:0",
+    "[15:17:57]   [TG SENT] sendPhoto -> motta_sec520_Course1.png"
   ],
   "results": [
     {
