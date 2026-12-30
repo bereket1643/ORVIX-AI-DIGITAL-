@@ -12,29 +12,29 @@
   "runId": "52754481146",
   "runNumber": "122",
   "startedAt": "2026-12-30T12:56:43.067Z",
-  "updatedAt": "2026-12-30T12:57:32.689Z",
+  "updatedAt": "2026-12-30T12:57:40.037Z",
   "currentAccount": "",
   "activeAccounts": [],
   "startup": {
     "id": "startup",
     "name": "Set up & AI Preflight",
     "status": "success",
-    "startedAt": "2026-12-30T12:56:25.951Z",
-    "endedAt": "2026-12-30T12:56:25.958Z",
-    "durationMs": 7,
+    "startedAt": "2026-12-30T12:56:43.067Z",
+    "endedAt": "2026-12-30T12:56:43.073Z",
+    "durationMs": 6,
     "lines": [
       {
-        "ts": "12:56:25",
+        "ts": "12:56:43",
         "level": "info",
         "text": "ORVIX v4.0.1-tgfix | mode=cert_only delivery=img | Students=1 x1 | Courses=2,3,4"
       },
       {
-        "ts": "12:56:25",
+        "ts": "12:56:43",
         "level": "info",
         "text": "Telegram: ON -> 8198876779 | AI: G:8 Q:0 C:0 OR:0 OL:OFF"
       },
       {
-        "ts": "12:56:25",
+        "ts": "12:56:43",
         "level": "info",
         "text": "Loaded 1813 cached answers."
       },
@@ -47,6 +47,16 @@
         "ts": "12:57:31",
         "level": "ok",
         "text": "  [TG SENT] sendPhoto -> motta_sec1159_Course1.png"
+      },
+      {
+        "ts": "12:57:38",
+        "level": "ok",
+        "text": "  [TG SENT] sendPhoto -> motta_sec1159_Course2.png"
+      },
+      {
+        "ts": "12:57:39",
+        "level": "ok",
+        "text": "  [TG SENT] sendPhoto -> motta_sec1159_Course3.png"
       }
     ]
   },
@@ -153,8 +163,8 @@
       "stepCount": 7,
       "warningCount": 0,
       "errorCount": 0,
-      "runId": "52754431719",
-      "runNumber": "121"
+      "runId": "52754481146",
+      "runNumber": "122"
     }
   ],
   "logs": [
@@ -172,7 +182,9 @@
     "[12:57:28]   [CERT PDF] certificates/motta_sec1159_Course3.pdf (5802 KB)",
     "[12:57:30]   [CERT IMG] certificates/motta_sec1159_Course3.png",
     "[12:57:30] <<< Done motta_sec1159_@gmail.com (43s) | Qz:0 Cache:0 AI:0",
-    "[12:57:31]   [TG SENT] sendPhoto -> motta_sec1159_Course1.png"
+    "[12:57:31]   [TG SENT] sendPhoto -> motta_sec1159_Course1.png",
+    "[12:57:38]   [TG SENT] sendPhoto -> motta_sec1159_Course2.png",
+    "[12:57:39]   [TG SENT] sendPhoto -> motta_sec1159_Course3.png"
   ],
   "results": [
     {
