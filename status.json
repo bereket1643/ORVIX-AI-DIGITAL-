@@ -1,5 +1,5 @@
 {
-  "state": "running",
+  "state": "completed",
   "version": "v4.0.1-tgfix",
   "mode": "cert_only",
   "delivery": "img",
@@ -12,7 +12,7 @@
   "runId": "52753692281",
   "runNumber": "120",
   "startedAt": "2026-12-30T12:52:13.626Z",
-  "updatedAt": "2026-12-30T12:54:56.021Z",
+  "updatedAt": "2026-12-30T12:54:57.980Z",
   "currentAccount": "",
   "activeAccounts": [],
   "startup": {
@@ -42,6 +42,11 @@
         "ts": "12:54:56",
         "level": "ok",
         "text": "<<< Done motta_sec573_@gmail.com (2m 39s) | Qz:0 Cache:0 AI:0"
+      },
+      {
+        "ts": "12:54:56",
+        "level": "warn",
+        "text": "  [TG EDIT SKIP] fetch failed"
       }
     ]
   },
@@ -153,7 +158,8 @@
     "[12:52:38] [FAST CERT] C1 already OPEN — skipped all notes & quizzes!",
     "[12:53:09] [FAST CERT] C2 already OPEN — skipped all notes & quizzes!",
     "[12:54:28] [FAST CERT] C3 already OPEN — skipped all notes & quizzes!",
-    "[12:54:56] <<< Done motta_sec573_@gmail.com (2m 39s) | Qz:0 Cache:0 AI:0"
+    "[12:54:56] <<< Done motta_sec573_@gmail.com (2m 39s) | Qz:0 Cache:0 AI:0",
+    "[12:54:56]   [TG EDIT SKIP] fetch failed"
   ],
   "results": [
     {
