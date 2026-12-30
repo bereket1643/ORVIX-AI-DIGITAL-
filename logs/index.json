@@ -6,9 +6,9 @@
       "file": "motta_sec1014__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C3 Retry 2 p10",
-      "progress": 97,
-      "startedAt": "2026-12-30T07:15:47.215Z",
+      "phase": "C1 Retry 1 p10",
+      "progress": 91,
+      "startedAt": "2026-12-30T08:02:26.600Z",
       "endedAt": "",
       "durationMs": 3555052,
       "quizzesDone": 122,
@@ -59,14 +59,14 @@
           "courseId": "4",
           "tag": "Course3",
           "status": "RUNNING",
-          "finalQuizName": "Module 2 Knowledge Assesment Quiz",
-          "finalScore": 30,
-          "finalMax": 30,
-          "finalPercent": 100,
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
           "passPercent": 80,
-          "retryRounds": 2,
-          "notesLeft": 0,
-          "quizzesLeft": 2,
+          "retryRounds": 0,
+          "notesLeft": 94,
+          "quizzesLeft": 6,
           "failReason": "",
           "lastError": "",
           "pdf": "",
@@ -76,16 +76,8 @@
       },
       "courseStates": {
         "2": {
-          "badge": "🔒 100%",
-          "pct": 100
-        },
-        "3": {
-          "badge": "✅",
-          "pct": 100
-        },
-        "4": {
-          "badge": "🔁 2/4 p10",
-          "pct": 92
+          "badge": "🔁 1/4 p10",
+          "pct": 90
         }
       },
       "files": [
@@ -93,7 +85,7 @@
         "certificates/motta_sec1014_Course2.png"
       ],
       "error": "",
-      "failReason": "C1: 100% < 80% • max attempts • 121 notes left • 21 quizzes left",
+      "failReason": "",
       "failedCourses": [
         "2"
       ],
