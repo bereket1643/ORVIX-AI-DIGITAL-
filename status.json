@@ -4,13 +4,15 @@
   "mode": "full",
   "delivery": "img",
   "courses": [
-    "2"
+    "2",
+    "3",
+    "4"
   ],
   "parallel": 1,
   "runId": "52701349925",
   "runNumber": "105",
   "startedAt": "2026-12-30T07:15:43.770Z",
-  "updatedAt": "2026-12-30T08:16:32.271Z",
+  "updatedAt": "2026-12-30T08:17:17.270Z",
   "currentAccount": "motta_sec1014_@gmail.com",
   "activeAccounts": [
     "motta_sec1014_@gmail.com"
@@ -19,32 +21,27 @@
     "id": "startup",
     "name": "Set up & AI Preflight",
     "status": "success",
-    "startedAt": "2026-12-30T08:09:10.311Z",
-    "endedAt": "2026-12-30T08:09:12.570Z",
-    "durationMs": 2259,
+    "startedAt": "2026-12-30T07:15:43.770Z",
+    "endedAt": "2026-12-30T07:15:44.444Z",
+    "durationMs": 674,
     "lines": [
       {
-        "ts": "08:09:10",
+        "ts": "07:15:43",
         "level": "info",
-        "text": "ORVIX v4.0.1-tgfix | mode=full delivery=img | Students=1 x1 | Courses=2"
+        "text": "ORVIX v4.0.1-tgfix | mode=full delivery=img | Students=1 x1 | Courses=2,3,4"
       },
       {
-        "ts": "08:09:10",
+        "ts": "07:15:43",
         "level": "info",
-        "text": "Telegram: ON -> 8198876779 | AI: G:10 Q:1 C:0 OR:0 OL:qwen2.5:1.5b"
+        "text": "Telegram: ON -> 8198876779 | AI: G:8 Q:0 C:0 OR:0 OL:OFF"
       },
       {
-        "ts": "08:09:10",
-        "level": "ok",
-        "text": "Ollama online -> qwen2.5:1.5b"
-      },
-      {
-        "ts": "08:09:12",
+        "ts": "07:15:44",
         "level": "ok",
         "text": "AI Preflight OK via Gemini(gemini-2.5-flash)"
       },
       {
-        "ts": "08:09:12",
+        "ts": "07:15:44",
         "level": "info",
         "text": "Loaded 1798 cached answers."
       },
@@ -106,11 +103,11 @@
       "file": "motta_sec1014__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C3 Retry 2 p5",
+      "phase": "C3 Retry 2 p30",
       "progress": 97,
       "startedAt": "2026-12-30T07:15:47.215Z",
       "endedAt": "",
-      "durationMs": 3645051,
+      "durationMs": 3690050,
       "quizzesDone": 122,
       "cacheHits": 1840,
       "aiCalls": 11,
@@ -122,10 +119,28 @@
         "2": {
           "courseId": "2",
           "tag": "Course1",
-          "status": "RUNNING",
-          "finalQuizName": "M1 Session 4 Self Check Quiz",
-          "finalScore": 10,
-          "finalMax": 10,
+          "status": "LOCKED",
+          "finalQuizName": "Module 4 Knowledge Assessment Quiz",
+          "finalScore": 30,
+          "finalMax": 30,
+          "finalPercent": 100,
+          "passPercent": 80,
+          "retryRounds": 4,
+          "notesLeft": 0,
+          "quizzesLeft": 1,
+          "failReason": "100% < 80% • max attempts • 121 notes left • 21 quizzes left",
+          "lastError": "",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-30T07:53:12.452Z"
+        },
+        "3": {
+          "courseId": "3",
+          "tag": "Course2",
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 70,
+          "finalMax": 70,
           "finalPercent": 100,
           "passPercent": 80,
           "retryRounds": 1,
@@ -153,7 +168,7 @@
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-30T08:09:19.232Z"
+          "updatedAt": "2026-12-30T08:00:18.362Z"
         }
       },
       "courseStates": {
@@ -166,7 +181,7 @@
           "pct": 100
         },
         "4": {
-          "badge": "🔁 2/4 p5",
+          "badge": "🔁 2/4 p30",
           "pct": 92
         }
       },
@@ -182,15 +197,11 @@
       "stepCount": 8,
       "warningCount": 12,
       "errorCount": 0,
-      "runId": "52708823655",
-      "runNumber": "108"
+      "runId": "52701349925",
+      "runNumber": "105"
     }
   ],
   "logs": [
-    "[07:59:21]   [C2] LOCKED -> Retry 1/4",
-    "[07:59:24]   [LEARN] Final Assessment Quiz: +35R +0V -0W",
-    "[08:00:12]   [SCORE] Final Assessment Quiz: 70.0/70.0 (100.0%)",
-    "[08:00:12]   [SELF-HEAL] Final Assessment Quiz: +35R +0V -0W",
     "[08:00:13]   [C2] CERTIFICATE UNLOCKED (Round 1)!",
     "[08:00:16]   [CERT PDF] certificates/motta_sec1014_Course2.pdf (5802 KB)",
     "[08:00:18]   [CERT IMG] certificates/motta_sec1014_Course2.png",
@@ -366,7 +377,11 @@
     "[08:16:15]   [SELF-HEAL] M2-Session 2 Self check 1 Quiz: +10R +0V -0W",
     "[08:16:17]   [LEARN] M2-Session 3 Self Check 1 Quiz: +10R +0V -0W",
     "[08:16:18]   [LEARN] M2-Session 3 Self Check 1 Quiz: +10R +0V -0W",
-    "[08:16:23]   [TG EDIT SKIP] fetch failed"
+    "[08:16:23]   [TG EDIT SKIP] fetch failed",
+    "[08:16:39]   [SCORE] M2-Session 3 Self Check 1 Quiz: 10.0/10.0 (100.0%)",
+    "[08:16:39]   [SELF-HEAL] M2-Session 3 Self Check 1 Quiz: +10R +0V -0W",
+    "[08:16:41]   [LEARN] Module 2 Knowledge Assesment Quiz: +30R +0V -0W",
+    "[08:16:43]   [LEARN] Module 2 Knowledge Assesment Quiz: +30R +0V -0W"
   ],
   "results": []
 }
