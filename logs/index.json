@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-30T07:41:17.236Z",
+  "updatedAt": "2026-12-30T07:42:02.236Z",
   "accounts": [
     {
       "user": "motta_sec1014_@gmail.com",
       "file": "motta_sec1014__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Retry 3 p5",
+      "phase": "C1 Retry 3 p30",
       "progress": 35,
       "startedAt": "2026-12-30T07:15:47.215Z",
       "endedAt": "",
-      "durationMs": 1530021,
+      "durationMs": 1575022,
       "quizzesDone": 6,
       "cacheHits": 75,
       "aiCalls": 2,
@@ -20,7 +20,7 @@
           "courseId": "2",
           "tag": "Course1",
           "status": "RUNNING",
-          "finalQuizName": "Module Two Knowledge Assesment Quiz",
+          "finalQuizName": "Module 3 Knowledge Assessment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
@@ -37,7 +37,7 @@
       },
       "courseStates": {
         "2": {
-          "badge": "🔁 3/4 p5",
+          "badge": "🔁 3/4 p30",
           "pct": 94
         },
         "3": {
@@ -58,7 +58,7 @@
       "errorCount": 0,
       "runId": "52701349925",
       "runNumber": "105",
-      "updatedAt": "2026-12-30T07:41:17.236Z",
+      "updatedAt": "2026-12-30T07:42:02.236Z",
       "runsCount": 1
     },
     {
