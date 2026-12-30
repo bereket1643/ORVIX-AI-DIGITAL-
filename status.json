@@ -4,7 +4,9 @@
   "mode": "full",
   "delivery": "img",
   "courses": [
-    "2"
+    "2",
+    "3",
+    "4"
   ],
   "parallel": 1,
   "runId": "52707774242",
@@ -19,34 +21,49 @@
     "id": "startup",
     "name": "Set up & AI Preflight",
     "status": "success",
-    "startedAt": "2026-12-30T08:02:22.889Z",
-    "endedAt": "2026-12-30T08:02:23.449Z",
-    "durationMs": 560,
+    "startedAt": "2026-12-30T07:15:43.770Z",
+    "endedAt": "2026-12-30T07:15:44.444Z",
+    "durationMs": 674,
     "lines": [
       {
-        "ts": "08:02:22",
+        "ts": "07:15:43",
         "level": "info",
-        "text": "ORVIX v4.0.1-tgfix | mode=full delivery=img | Students=1 x1 | Courses=2"
+        "text": "ORVIX v4.0.1-tgfix | mode=full delivery=img | Students=1 x1 | Courses=2,3,4"
       },
       {
-        "ts": "08:02:22",
+        "ts": "07:15:43",
         "level": "info",
-        "text": "Telegram: ON -> 8198876779 | AI: G:10 Q:1 C:0 OR:0 OL:qwen2.5:1.5b"
+        "text": "Telegram: ON -> 8198876779 | AI: G:8 Q:0 C:0 OR:0 OL:OFF"
       },
       {
-        "ts": "08:02:22",
-        "level": "ok",
-        "text": "Ollama online -> qwen2.5:1.5b"
-      },
-      {
-        "ts": "08:02:23",
+        "ts": "07:15:44",
         "level": "ok",
         "text": "AI Preflight OK via Gemini(gemini-2.5-flash)"
       },
       {
-        "ts": "08:02:23",
+        "ts": "07:15:44",
         "level": "info",
-        "text": "Loaded 1801 cached answers."
+        "text": "Loaded 1798 cached answers."
+      },
+      {
+        "ts": "07:15:59",
+        "level": "warn",
+        "text": "  [TG EDIT SKIP] fetch failed"
+      },
+      {
+        "ts": "07:17:23",
+        "level": "warn",
+        "text": "  [TG EDIT SKIP] fetch failed"
+      },
+      {
+        "ts": "07:18:11",
+        "level": "warn",
+        "text": "  [TG EDIT SKIP] fetch failed"
+      },
+      {
+        "ts": "07:55:28",
+        "level": "warn",
+        "text": "  [TG EDIT SKIP] fetch failed"
       }
     ]
   },
@@ -75,7 +92,7 @@
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 1,
+          "retryRounds": 4,
           "notesLeft": 0,
           "quizzesLeft": 1,
           "failReason": "",
@@ -101,8 +118,8 @@
       "stepCount": 3,
       "warningCount": 3,
       "errorCount": 0,
-      "runId": "52707774242",
-      "runNumber": "107"
+      "runId": "52701349925",
+      "runNumber": "105"
     }
   ],
   "logs": [
