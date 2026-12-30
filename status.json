@@ -12,7 +12,7 @@
   "runId": "52757968786",
   "runNumber": "127",
   "startedAt": "2026-12-30T13:17:49.361Z",
-  "updatedAt": "2026-12-30T13:27:38.971Z",
+  "updatedAt": "2026-12-30T13:29:08.979Z",
   "currentAccount": "motta_sec520_@gmail.com",
   "activeAccounts": [
     "motta_sec520_@gmail.com"
@@ -53,11 +53,11 @@
       "file": "motta_sec520__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C1 Retry 1 p30",
+      "phase": "C1 Retry 1 p5",
       "progress": 34,
       "startedAt": "2026-12-30T13:17:53.961Z",
       "endedAt": "",
-      "durationMs": 585005,
+      "durationMs": 675013,
       "quizzesDone": 6,
       "cacheHits": 79,
       "aiCalls": 1,
@@ -84,7 +84,7 @@
       },
       "courseStates": {
         "2": {
-          "badge": "🔁 1/4 p30",
+          "badge": "🔁 1/4 p5",
           "pct": 90
         },
         "3": {
@@ -172,7 +172,17 @@
     "[13:26:24]   [LEARN] Module 1 Knowledge Assessment Quiz: +30R +0V -0W",
     "[13:26:28]   [LEARN] Module 1 Knowledge Assessment Quiz: +30R +0V -0W",
     "[13:27:38]   [SCORE] Module 1 Knowledge Assessment Quiz: 30.0/30.0 (100.0%)",
-    "[13:27:38]   [SELF-HEAL] Module 1 Knowledge Assessment Quiz: +30R +0V -0W"
+    "[13:27:38]   [SELF-HEAL] Module 1 Knowledge Assessment Quiz: +30R +0V -0W",
+    "[13:27:42]   [LEARN] M2 Session 1 Self-check Quiz: +10R +0V -0W",
+    "[13:27:45]   [LEARN] M2 Session 1 Self-check Quiz: +10R +0V -0W",
+    "[13:28:11]   [SCORE] M2 Session 1 Self-check Quiz: 10.0/10.0 (100.0%)",
+    "[13:28:11]   [SELF-HEAL] M2 Session 1 Self-check Quiz: +10R +0V -0W",
+    "[13:28:16]   [LEARN] M2 Session 2 Self-check Quiz: +10R +0V -0W",
+    "[13:28:19]   [LEARN] M2 Session 2 Self-check Quiz: +10R +0V -0W",
+    "[13:28:53]   [SCORE] M2 Session 2 Self-check Quiz: 10.0/10.0 (100.0%)",
+    "[13:28:53]   [SELF-HEAL] M2 Session 2 Self-check Quiz: +10R +0V -0W",
+    "[13:28:57]   [LEARN] M2 Session 3 Self-check Quiz: +10R +0V -0W",
+    "[13:28:59]   [LEARN] M2 Session 3 Self-check Quiz: +10R +0V -0W"
   ],
   "results": []
 }
