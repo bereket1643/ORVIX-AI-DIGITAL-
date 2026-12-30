@@ -29,10 +29,10 @@
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 2,
+          "retryRounds": 4,
           "notesLeft": 0,
-          "quizzesLeft": 0,
-          "failReason": "",
+          "quizzesLeft": 1,
+          "failReason": "100% < 80% • max attempts • 121 notes left • 25 quizzes left",
           "lastError": "",
           "pdf": "",
           "png": "",
@@ -86,7 +86,7 @@
         "certificates/motta_sec1121_Course2.png"
       ],
       "error": "",
-      "failReason": "C3: 100% < 80% • 94 notes left • 26 quizzes left",
+      "failReason": "C1: 100% < 80% • max attempts • 121 notes left • 25 quizzes left | C3: 100% < 80% • 94 notes left • 26 quizzes left",
       "failedCourses": [
         "2",
         "4"
