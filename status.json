@@ -12,9 +12,11 @@
   "runId": "52753633918",
   "runNumber": "119",
   "startedAt": "2026-12-30T12:51:24.943Z",
-  "updatedAt": "2026-12-30T12:51:24.948Z",
-  "currentAccount": "",
-  "activeAccounts": [],
+  "updatedAt": "2026-12-30T12:52:11.722Z",
+  "currentAccount": "motta_sec1159_@gmail.com",
+  "activeAccounts": [
+    "motta_sec1159_@gmail.com"
+  ],
   "startup": {
     "id": "startup",
     "name": "Set up & AI Preflight",
@@ -45,21 +47,40 @@
       "user": "motta_sec1159_@gmail.com",
       "file": "motta_sec1159__gmail_com.json",
       "fullName": "",
-      "status": "queued",
-      "phase": "Queued",
-      "progress": 0,
-      "startedAt": "",
+      "status": "running",
+      "phase": "C1 Checking cert",
+      "progress": 7,
+      "startedAt": "2026-12-30T12:51:26.711Z",
       "endedAt": "",
-      "durationMs": 0,
+      "durationMs": 45001,
       "quizzesDone": 0,
       "cacheHits": 0,
       "aiCalls": 0,
       "certs": {},
-      "courseDetails": {},
+      "courseDetails": {
+        "2": {
+          "courseId": "2",
+          "tag": "Course1",
+          "status": "RUNNING",
+          "finalQuizName": "",
+          "finalScore": null,
+          "finalMax": null,
+          "finalPercent": null,
+          "passPercent": 80,
+          "retryRounds": 0,
+          "notesLeft": 0,
+          "quizzesLeft": 0,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-30T12:52:10.134Z"
+        }
+      },
       "courseStates": {
         "2": {
-          "badge": "⬜",
-          "pct": 0
+          "badge": "🔎",
+          "pct": 5
         },
         "3": {
           "badge": "⬜",
@@ -74,7 +95,7 @@
       "error": "",
       "failReason": "",
       "failedCourses": [],
-      "stepCount": 0,
+      "stepCount": 2,
       "warningCount": 0,
       "errorCount": 0,
       "runId": "52753633918",
@@ -84,7 +105,8 @@
   "logs": [
     "[12:51:24] ORVIX v4.0.1-tgfix | mode=cert_only delivery=img | Students=1 x1 | Courses=2,3,4",
     "[12:51:24] Telegram: ON -> 8198876779 | AI: G:8 Q:0 C:0 OR:0 OL:OFF",
-    "[12:51:24] Loaded 1813 cached answers."
+    "[12:51:24] Loaded 1813 cached answers.",
+    "[12:52:10] Logged in: motta_sec1159_@gmail.com"
   ],
   "results": []
 }
