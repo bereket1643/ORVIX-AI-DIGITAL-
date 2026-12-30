@@ -15,7 +15,7 @@
       "cacheHits": 83,
       "aiCalls": 0,
       "certs": {
-        "2": "LOCKED",
+        "2": "OPEN",
         "3": "OPEN"
       },
       "courseDetails": {
@@ -33,9 +33,9 @@
           "quizzesLeft": 0,
           "failReason": "",
           "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-30T08:09:19.232Z"
+          "pdf": "certificates/motta_sec1014_Course1.pdf",
+          "png": "certificates/motta_sec1014_Course1.png",
+          "updatedAt": "2026-12-30T08:16:15.895Z"
         },
         "3": {
           "courseId": "3",
@@ -59,14 +59,14 @@
           "courseId": "4",
           "tag": "Course3",
           "status": "RUNNING",
-          "finalQuizName": "",
-          "finalScore": null,
-          "finalMax": null,
-          "finalPercent": null,
+          "finalQuizName": "Module 1 Knowledge Assessment Question Quiz",
+          "finalScore": 30,
+          "finalMax": 30,
+          "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 0,
-          "notesLeft": 94,
-          "quizzesLeft": 6,
+          "retryRounds": 2,
+          "notesLeft": 0,
+          "quizzesLeft": 2,
           "failReason": "",
           "lastError": "",
           "pdf": "",
@@ -82,7 +82,9 @@
       },
       "files": [
         "certificates/motta_sec1014_Course2.pdf",
-        "certificates/motta_sec1014_Course2.png"
+        "certificates/motta_sec1014_Course2.png",
+        "certificates/motta_sec1014_Course1.pdf",
+        "certificates/motta_sec1014_Course1.png"
       ],
       "error": "",
       "failReason": "",

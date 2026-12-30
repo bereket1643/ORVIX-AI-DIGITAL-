@@ -1,5 +1,5 @@
 {
-  "state": "running",
+  "state": "completed",
   "version": "v4.0.1-tgfix",
   "mode": "full",
   "delivery": "img",
@@ -19,34 +19,44 @@
     "id": "startup",
     "name": "Set up & AI Preflight",
     "status": "success",
-    "startedAt": "2026-12-30T08:09:10.311Z",
-    "endedAt": "2026-12-30T08:09:12.570Z",
-    "durationMs": 2259,
+    "startedAt": "2026-12-30T08:02:22.889Z",
+    "endedAt": "2026-12-30T08:02:23.449Z",
+    "durationMs": 560,
     "lines": [
       {
-        "ts": "08:09:10",
+        "ts": "08:02:22",
         "level": "info",
         "text": "ORVIX v4.0.1-tgfix | mode=full delivery=img | Students=1 x1 | Courses=2"
       },
       {
-        "ts": "08:09:10",
+        "ts": "08:02:22",
         "level": "info",
         "text": "Telegram: ON -> 8198876779 | AI: G:10 Q:1 C:0 OR:0 OL:qwen2.5:1.5b"
       },
       {
-        "ts": "08:09:10",
+        "ts": "08:02:22",
         "level": "ok",
         "text": "Ollama online -> qwen2.5:1.5b"
       },
       {
-        "ts": "08:09:12",
+        "ts": "08:02:23",
         "level": "ok",
         "text": "AI Preflight OK via Gemini(gemini-2.5-flash)"
       },
       {
-        "ts": "08:09:12",
+        "ts": "08:02:23",
         "level": "info",
-        "text": "Loaded 1802 cached answers."
+        "text": "Loaded 1801 cached answers."
+      },
+      {
+        "ts": "08:16:15",
+        "level": "ok",
+        "text": "<<< Done motta_sec1014_@gmail.com (13m 49s) | Qz:31 Cache:439 AI:2"
+      },
+      {
+        "ts": "08:16:38",
+        "level": "ok",
+        "text": "  [TG SENT] sendPhoto -> motta_sec1014_Course1.png"
       }
     ]
   },
@@ -75,14 +85,14 @@
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
-          "retryRounds": 1,
+          "retryRounds": 2,
           "notesLeft": 0,
-          "quizzesLeft": 0,
+          "quizzesLeft": 1,
           "failReason": "",
           "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-30T08:09:19.232Z"
+          "pdf": "certificates/motta_sec1014_Course1.pdf",
+          "png": "certificates/motta_sec1014_Course1.png",
+          "updatedAt": "2026-12-30T08:16:15.895Z"
         }
       },
       "courseStates": {
@@ -93,7 +103,9 @@
       },
       "files": [
         "certificates/motta_sec1014_Course2.pdf",
-        "certificates/motta_sec1014_Course2.png"
+        "certificates/motta_sec1014_Course2.png",
+        "certificates/motta_sec1014_Course1.pdf",
+        "certificates/motta_sec1014_Course1.png"
       ],
       "error": "",
       "failReason": "",
@@ -101,8 +113,8 @@
       "stepCount": 3,
       "warningCount": 2,
       "errorCount": 0,
-      "runId": "52708823655",
-      "runNumber": "108"
+      "runId": "52707774242",
+      "runNumber": "107"
     }
   ],
   "logs": [
@@ -186,5 +198,46 @@
     "[08:16:16]   [LEARN] M2 Session 2 Self-check Quiz: +10R +0V -0W",
     "[08:16:17]   [LEARN] M2 Session 2 Self-check Quiz: +10R +0V -0W"
   ],
-  "results": []
+  "results": [
+    {
+      "user": "motta_sec1014_@gmail.com",
+      "fullName": "",
+      "quizzesDone": 31,
+      "cacheHits": 439,
+      "aiCalls": 2,
+      "certs": {
+        "2": "OPEN"
+      },
+      "courseDetails": {
+        "2": {
+          "courseId": "2",
+          "tag": "Course1",
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 56,
+          "finalMax": 70,
+          "finalPercent": 80,
+          "passPercent": 80,
+          "retryRounds": 2,
+          "notesLeft": 0,
+          "quizzesLeft": 1,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec1014_Course1.pdf",
+          "png": "certificates/motta_sec1014_Course1.png",
+          "updatedAt": "2026-12-30T08:16:15.895Z"
+        }
+      },
+      "files": [
+        "certificates/motta_sec1014_Course2.pdf",
+        "certificates/motta_sec1014_Course2.png",
+        "certificates/motta_sec1014_Course1.pdf",
+        "certificates/motta_sec1014_Course1.png"
+      ],
+      "durationMs": 829299,
+      "file": "motta_sec1014__gmail_com.json",
+      "failReason": "",
+      "error": ""
+    }
+  ]
 }
