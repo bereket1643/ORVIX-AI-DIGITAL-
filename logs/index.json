@@ -1,22 +1,23 @@
 {
-  "updatedAt": "2026-12-30T09:32:12.832Z",
+  "updatedAt": "2026-12-30T09:32:29.501Z",
   "accounts": [
     {
       "user": "motta_sec495_@gmail.com",
       "file": "motta_sec495__gmail_com.json",
       "fullName": "",
-      "status": "running",
-      "phase": "C3 Retry 2 p25",
-      "progress": 97,
+      "status": "warning",
+      "phase": "Locked",
+      "progress": 100,
       "startedAt": "2026-12-30T08:38:57.801Z",
-      "endedAt": "",
-      "durationMs": 3195032,
-      "quizzesDone": 144,
-      "cacheHits": 2113,
-      "aiCalls": 9,
+      "endedAt": "2026-12-30T09:32:29.500Z",
+      "durationMs": 3211699,
+      "quizzesDone": 167,
+      "cacheHits": 2466,
+      "aiCalls": 11,
       "certs": {
         "2": "LOCKED",
-        "3": "OPEN"
+        "3": "OPEN",
+        "4": "OPEN"
       },
       "courseDetails": {
         "2": {
@@ -58,20 +59,20 @@
         "4": {
           "courseId": "4",
           "tag": "Course3",
-          "status": "RUNNING",
-          "finalQuizName": "Module 2 Knowledge Assesment Quiz",
-          "finalScore": 30,
-          "finalMax": 30,
-          "finalPercent": 100,
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 68,
+          "finalMax": 70,
+          "finalPercent": 97.1,
           "passPercent": 80,
           "retryRounds": 2,
           "notesLeft": 0,
           "quizzesLeft": 2,
           "failReason": "",
           "lastError": "",
-          "pdf": "",
-          "png": "",
-          "updatedAt": "2026-12-30T09:21:34.709Z"
+          "pdf": "certificates/motta_sec495_Course3.pdf",
+          "png": "certificates/motta_sec495_Course3.png",
+          "updatedAt": "2026-12-30T09:32:29.495Z"
         }
       },
       "courseStates": {
@@ -84,25 +85,27 @@
           "pct": 100
         },
         "4": {
-          "badge": "🔁 2/4 p25",
-          "pct": 92
+          "badge": "✅",
+          "pct": 100
         }
       },
       "files": [
         "certificates/motta_sec495_Course2.pdf",
-        "certificates/motta_sec495_Course2.png"
+        "certificates/motta_sec495_Course2.png",
+        "certificates/motta_sec495_Course3.pdf",
+        "certificates/motta_sec495_Course3.png"
       ],
       "error": "",
       "failReason": "C1: 100% < 80% • max attempts • 121 notes left • 28 quizzes left",
       "failedCourses": [
         "2"
       ],
-      "stepCount": 8,
+      "stepCount": 9,
       "warningCount": 26,
       "errorCount": 0,
       "runId": "52713486552",
       "runNumber": "111",
-      "updatedAt": "2026-12-30T09:32:12.832Z",
+      "updatedAt": "2026-12-30T09:32:29.501Z",
       "runsCount": 1
     },
     {
