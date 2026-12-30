@@ -1,62 +1,102 @@
 {
-  "state": "completed",
+  "state": "running",
   "version": "v4.0.1-tgfix",
   "mode": "full",
   "delivery": "img",
   "courses": [
-    "2"
+    "2",
+    "3",
+    "4"
   ],
   "parallel": 1,
   "runId": "52701349925",
   "runNumber": "105",
   "startedAt": "2026-12-30T07:15:43.770Z",
-  "updatedAt": "2026-12-30T08:27:02.278Z",
-  "currentAccount": "motta_sec1014_@gmail.com",
-  "activeAccounts": [
-    "motta_sec1014_@gmail.com"
-  ],
+  "updatedAt": "2026-12-30T08:27:09.614Z",
+  "currentAccount": "",
+  "activeAccounts": [],
   "startup": {
     "id": "startup",
     "name": "Set up & AI Preflight",
     "status": "success",
-    "startedAt": "2026-12-30T08:09:10.311Z",
-    "endedAt": "2026-12-30T08:09:12.570Z",
-    "durationMs": 2259,
+    "startedAt": "2026-12-30T07:15:43.770Z",
+    "endedAt": "2026-12-30T07:15:44.444Z",
+    "durationMs": 674,
     "lines": [
       {
-        "ts": "08:09:10",
+        "ts": "07:15:43",
         "level": "info",
-        "text": "ORVIX v4.0.1-tgfix | mode=full delivery=img | Students=1 x1 | Courses=2"
+        "text": "ORVIX v4.0.1-tgfix | mode=full delivery=img | Students=1 x1 | Courses=2,3,4"
       },
       {
-        "ts": "08:09:10",
+        "ts": "07:15:43",
         "level": "info",
-        "text": "Telegram: ON -> 8198876779 | AI: G:10 Q:1 C:0 OR:0 OL:qwen2.5:1.5b"
+        "text": "Telegram: ON -> 8198876779 | AI: G:8 Q:0 C:0 OR:0 OL:OFF"
       },
       {
-        "ts": "08:09:10",
-        "level": "ok",
-        "text": "Ollama online -> qwen2.5:1.5b"
-      },
-      {
-        "ts": "08:09:12",
+        "ts": "07:15:44",
         "level": "ok",
         "text": "AI Preflight OK via Gemini(gemini-2.5-flash)"
       },
       {
-        "ts": "08:09:12",
+        "ts": "07:15:44",
         "level": "info",
-        "text": "Loaded 1802 cached answers."
+        "text": "Loaded 1798 cached answers."
       },
       {
-        "ts": "08:26:50",
-        "level": "ok",
-        "text": "<<< Done motta_sec1014_@gmail.com (17m 35s) | Qz:34 Cache:529 AI:1"
+        "ts": "07:15:59",
+        "level": "warn",
+        "text": "  [TG EDIT SKIP] fetch failed"
       },
       {
-        "ts": "08:26:51",
+        "ts": "07:17:23",
+        "level": "warn",
+        "text": "  [TG EDIT SKIP] fetch failed"
+      },
+      {
+        "ts": "07:18:11",
+        "level": "warn",
+        "text": "  [TG EDIT SKIP] fetch failed"
+      },
+      {
+        "ts": "07:55:28",
+        "level": "warn",
+        "text": "  [TG EDIT SKIP] fetch failed"
+      },
+      {
+        "ts": "08:14:41",
+        "level": "warn",
+        "text": "  [TG EDIT SKIP] fetch failed"
+      },
+      {
+        "ts": "08:14:53",
+        "level": "warn",
+        "text": "  [TG EDIT SKIP] fetch failed"
+      },
+      {
+        "ts": "08:15:05",
+        "level": "warn",
+        "text": "  [TG EDIT SKIP] fetch failed"
+      },
+      {
+        "ts": "08:15:17",
+        "level": "warn",
+        "text": "  [TG EDIT SKIP] fetch failed"
+      },
+      {
+        "ts": "08:15:29",
+        "level": "warn",
+        "text": "  [TG EDIT SKIP] fetch failed"
+      },
+      {
+        "ts": "08:15:41",
+        "level": "warn",
+        "text": "  [TG EDIT SKIP] fetch failed"
+      },
+      {
+        "ts": "08:27:09",
         "level": "ok",
-        "text": "  [TG SENT] sendPhoto -> motta_sec1014_Course1.png"
+        "text": "<<< Done motta_sec1014_@gmail.com (1h 11m) | Qz:172 Cache:2585 AI:16"
       }
     ]
   },
@@ -65,26 +105,46 @@
       "user": "motta_sec1014_@gmail.com",
       "file": "motta_sec1014__gmail_com.json",
       "fullName": "",
-      "status": "running",
-      "phase": "C3 Retry 4 p35",
-      "progress": 99,
+      "status": "warning",
+      "phase": "Locked",
+      "progress": 100,
       "startedAt": "2026-12-30T07:15:47.215Z",
-      "endedAt": "",
-      "durationMs": 4275057,
-      "quizzesDone": 122,
-      "cacheHits": 1840,
-      "aiCalls": 11,
+      "endedAt": "2026-12-30T08:27:09.603Z",
+      "durationMs": 4282388,
+      "quizzesDone": 172,
+      "cacheHits": 2585,
+      "aiCalls": 16,
       "certs": {
-        "2": "OPEN"
+        "2": "LOCKED",
+        "3": "OPEN",
+        "4": "LOCKED"
       },
       "courseDetails": {
         "2": {
           "courseId": "2",
           "tag": "Course1",
-          "status": "OPEN",
-          "finalQuizName": "Module 6 Knowledge Assessment Quiz",
+          "status": "LOCKED",
+          "finalQuizName": "Module 4 Knowledge Assessment Quiz",
           "finalScore": 30,
           "finalMax": 30,
+          "finalPercent": 100,
+          "passPercent": 80,
+          "retryRounds": 4,
+          "notesLeft": 0,
+          "quizzesLeft": 1,
+          "failReason": "100% < 80% • max attempts • 121 notes left • 21 quizzes left",
+          "lastError": "",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-30T07:53:12.452Z"
+        },
+        "3": {
+          "courseId": "3",
+          "tag": "Course2",
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 70,
+          "finalMax": 70,
           "finalPercent": 100,
           "passPercent": 80,
           "retryRounds": 1,
@@ -99,7 +159,7 @@
         "4": {
           "courseId": "4",
           "tag": "Course3",
-          "status": "RUNNING",
+          "status": "LOCKED",
           "finalQuizName": "Final Assessment Quiz",
           "finalScore": 70,
           "finalMax": 70,
@@ -108,37 +168,45 @@
           "retryRounds": 4,
           "notesLeft": 0,
           "quizzesLeft": 2,
-          "failReason": "",
+          "failReason": "100% < 80% • 94 notes left • 26 quizzes left",
           "lastError": "",
-          "pdf": "certificates/motta_sec1014_Course1.pdf",
-          "png": "certificates/motta_sec1014_Course1.png",
-          "updatedAt": "2026-12-30T08:26:50.355Z"
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-30T08:27:09.599Z"
         }
       },
       "courseStates": {
         "2": {
+          "badge": "🔒 100%",
+          "pct": 100
+        },
+        "3": {
           "badge": "✅",
+          "pct": 100
+        },
+        "4": {
+          "badge": "🔒 100%",
           "pct": 100
         }
       },
       "files": [
         "certificates/motta_sec1014_Course2.pdf",
-        "certificates/motta_sec1014_Course2.png",
-        "certificates/motta_sec1014_Course1.pdf",
-        "certificates/motta_sec1014_Course1.png"
+        "certificates/motta_sec1014_Course2.png"
       ],
       "error": "",
-      "failReason": "",
-      "failedCourses": [],
-      "stepCount": 4,
-      "warningCount": 2,
+      "failReason": "C1: 100% < 80% • max attempts • 121 notes left • 21 quizzes left | C3: 100% < 80% • 94 notes left • 26 quizzes left",
+      "failedCourses": [
+        "2",
+        "4"
+      ],
+      "stepCount": 8,
+      "warningCount": 12,
       "errorCount": 0,
-      "runId": "52708823655",
-      "runNumber": "108"
+      "runId": "52701349925",
+      "runNumber": "105"
     }
   ],
   "logs": [
-    "[08:05:30]   [SCORE] M1-Session1 Self Check 1 Quiz: 10.0/10.0 (100.0%)",
     "[08:05:30]   [SELF-HEAL] M1-Session1 Self Check 1 Quiz: +10R +0V -0W",
     "[08:05:32]   [LEARN] M1 Session 2 Self Check 1 Quiz: +10R +0V -0W",
     "[08:05:46]   [SCORE] M1 Session 2 Self Check 1 Quiz: 10.0/10.0 (100.0%)",
@@ -317,47 +385,84 @@
     "[08:26:45]   [LEARN] M5-Session 1 Self Check 1 Quiz: +10R +0V -0W",
     "[08:26:46]   [LEARN] M5-Session 1 Self Check 1 Quiz: +10R +0V -0W",
     "[08:27:02]   [SCORE] M5-Session 1 Self Check 1 Quiz: 7.0/10.0 (70.0%)",
-    "[08:27:02]   [SELF-HEAL] M5-Session 1 Self Check 1 Quiz: +10R +0V -0W"
+    "[08:27:02]   [SELF-HEAL] M5-Session 1 Self Check 1 Quiz: +10R +0V -0W",
+    "[08:27:09] <<< Done motta_sec1014_@gmail.com (1h 11m) | Qz:172 Cache:2585 AI:16"
   ],
   "results": [
     {
       "user": "motta_sec1014_@gmail.com",
       "fullName": "",
-      "quizzesDone": 34,
-      "cacheHits": 529,
-      "aiCalls": 1,
+      "quizzesDone": 172,
+      "cacheHits": 2585,
+      "aiCalls": 16,
       "certs": {
-        "2": "OPEN"
+        "2": "LOCKED",
+        "3": "OPEN",
+        "4": "LOCKED"
       },
       "courseDetails": {
         "2": {
           "courseId": "2",
           "tag": "Course1",
-          "status": "OPEN",
-          "finalQuizName": "Module 6 Knowledge Assessment Quiz",
+          "status": "LOCKED",
+          "finalQuizName": "Module 4 Knowledge Assessment Quiz",
           "finalScore": 30,
           "finalMax": 30,
           "finalPercent": 100,
           "passPercent": 80,
+          "retryRounds": 4,
+          "notesLeft": 0,
+          "quizzesLeft": 1,
+          "failReason": "100% < 80% • max attempts • 121 notes left • 21 quizzes left",
+          "lastError": "",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-30T07:53:12.452Z"
+        },
+        "3": {
+          "courseId": "3",
+          "tag": "Course2",
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 70,
+          "finalMax": 70,
+          "finalPercent": 100,
+          "passPercent": 80,
           "retryRounds": 1,
           "notesLeft": 0,
-          "quizzesLeft": 0,
+          "quizzesLeft": 2,
           "failReason": "",
           "lastError": "",
-          "pdf": "certificates/motta_sec1014_Course1.pdf",
-          "png": "certificates/motta_sec1014_Course1.png",
-          "updatedAt": "2026-12-30T08:26:50.355Z"
+          "pdf": "certificates/motta_sec1014_Course2.pdf",
+          "png": "certificates/motta_sec1014_Course2.png",
+          "updatedAt": "2026-12-30T08:00:18.357Z"
+        },
+        "4": {
+          "courseId": "4",
+          "tag": "Course3",
+          "status": "LOCKED",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 70,
+          "finalMax": 70,
+          "finalPercent": 100,
+          "passPercent": 80,
+          "retryRounds": 4,
+          "notesLeft": 0,
+          "quizzesLeft": 2,
+          "failReason": "100% < 80% • 94 notes left • 26 quizzes left",
+          "lastError": "",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-30T08:27:09.599Z"
         }
       },
       "files": [
         "certificates/motta_sec1014_Course2.pdf",
-        "certificates/motta_sec1014_Course2.png",
-        "certificates/motta_sec1014_Course1.pdf",
-        "certificates/motta_sec1014_Course1.png"
+        "certificates/motta_sec1014_Course2.png"
       ],
-      "durationMs": 1055267,
+      "durationMs": 4282388,
       "file": "motta_sec1014__gmail_com.json",
-      "failReason": "",
+      "failReason": "C1: 100% < 80% • max attempts • 121 notes left • 21 quizzes left | C3: 100% < 80% • 94 notes left • 26 quizzes left",
       "error": ""
     }
   ]
