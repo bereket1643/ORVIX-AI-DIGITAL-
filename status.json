@@ -78,11 +78,47 @@
           "retryRounds": 1,
           "notesLeft": 0,
           "quizzesLeft": 1,
+          "failReason": "100% < 80% • max attempts • 121 notes left • 21 quizzes left",
+          "lastError": "",
+          "pdf": "",
+          "png": "",
+          "updatedAt": "2026-12-30T07:53:12.452Z"
+        },
+        "3": {
+          "courseId": "3",
+          "tag": "Course2",
+          "status": "OPEN",
+          "finalQuizName": "Final Assessment Quiz",
+          "finalScore": 70,
+          "finalMax": 70,
+          "finalPercent": 100,
+          "passPercent": 80,
+          "retryRounds": 1,
+          "notesLeft": 0,
+          "quizzesLeft": 2,
+          "failReason": "",
+          "lastError": "",
+          "pdf": "certificates/motta_sec1014_Course2.pdf",
+          "png": "certificates/motta_sec1014_Course2.png",
+          "updatedAt": "2026-12-30T08:00:18.357Z"
+        },
+        "4": {
+          "courseId": "4",
+          "tag": "Course3",
+          "status": "RUNNING",
+          "finalQuizName": "M1 Session 2 Self Check 1 Quiz",
+          "finalScore": 10,
+          "finalMax": 10,
+          "finalPercent": 100,
+          "passPercent": 80,
+          "retryRounds": 1,
+          "notesLeft": 0,
+          "quizzesLeft": 2,
           "failReason": "",
           "lastError": "",
           "pdf": "",
           "png": "",
-          "updatedAt": "2026-12-30T08:02:30.072Z"
+          "updatedAt": "2026-12-30T08:00:18.362Z"
         }
       },
       "courseStates": {
