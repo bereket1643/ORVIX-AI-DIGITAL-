@@ -12,7 +12,7 @@
   "runId": "52757968786",
   "runNumber": "127",
   "startedAt": "2026-12-30T13:17:49.361Z",
-  "updatedAt": "2026-12-30T14:32:09.034Z",
+  "updatedAt": "2026-12-30T14:32:54.034Z",
   "currentAccount": "motta_sec520_@gmail.com",
   "activeAccounts": [
     "motta_sec520_@gmail.com"
@@ -68,11 +68,11 @@
       "file": "motta_sec520__gmail_com.json",
       "fullName": "",
       "status": "running",
-      "phase": "C3 Retry 1 p5",
+      "phase": "C3 Retry 1 p30",
       "progress": 97,
       "startedAt": "2026-12-30T13:17:53.961Z",
       "endedAt": "",
-      "durationMs": 4455068,
+      "durationMs": 4500068,
       "quizzesDone": 141,
       "cacheHits": 2136,
       "aiCalls": 10,
@@ -146,7 +146,7 @@
           "pct": 100
         },
         "4": {
-          "badge": "🔁 1/4 p5",
+          "badge": "🔁 1/4 p30",
           "pct": 90
         }
       },
@@ -167,11 +167,6 @@
     }
   ],
   "logs": [
-    "[14:18:02]   [SCORE] Final Assessment Quiz: 70.0/70.0 (100.0%)",
-    "[14:18:02]   [SELF-HEAL] Final Assessment Quiz: +35R +0V -0W",
-    "[14:18:04] [C2] Pass 3: 0 notes | 3 quizzes",
-    "[14:18:04] [C2] Quiz: Module One Session 3 Self check Quiz",
-    "[14:18:04] [C2] Quiz: Module 5 - Session 2 Self-check Quiz",
     "[14:18:04] [C2] Quiz: Module 6 - Session 2 Self-check Quiz",
     "[14:18:20]   [SCORE] Module 5 - Session 2 Self-check Quiz: 10.0/10.0 (100.0%)",
     "[14:18:20]   [SELF-HEAL] Module 5 - Session 2 Self-check Quiz: +10R +0V -0W",
@@ -346,7 +341,12 @@
     "[14:31:44]   [LEARN] M5-Session 1 Self Check 1 Quiz: +10R +0V -0W",
     "[14:31:57]   [SCORE] M5-Session 1 Self Check 1 Quiz: 7.0/10.0 (70.0%)",
     "[14:31:57]   [SELF-HEAL] M5-Session 1 Self Check 1 Quiz: +10R +0V -0W",
-    "[14:31:59]   [LEARN] M5-Session 2 Self Check 1 Quiz: +10R +0V -0W"
+    "[14:31:59]   [LEARN] M5-Session 2 Self Check 1 Quiz: +10R +0V -0W",
+    "[14:32:13]   [SCORE] M5-Session 2 Self Check 1 Quiz: 10.0/10.0 (100.0%)",
+    "[14:32:13]   [SELF-HEAL] M5-Session 2 Self Check 1 Quiz: +10R +0V -0W",
+    "[14:32:15]   [LEARN] Module 5 Knowledge Assessment Quiz: +30R +0V -0W",
+    "[14:32:49]   [SCORE] Module 5 Knowledge Assessment Quiz: 28.0/30.0 (93.3%)",
+    "[14:32:49]   [SELF-HEAL] Module 5 Knowledge Assessment Quiz: +30R +0V -0W"
   ],
   "results": []
 }
